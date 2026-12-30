@@ -1,0 +1,51 @@
+{
+  "basis": {
+    "choice_battle.py": "f6e23f15367d5912e1a272e2abcbed659bf95fe893c3bcf31f634fcd7953ce18",
+    "choice_climb.py": "c1b869874b8de9577116bfbe0ab8446ece164cd8a932ad92646ca423881e62b8",
+    "choice_continue.py": "3d807223d518edfeb838bdc3ae5bcb7fd524a2e8a3d346bd8b2d8aeaee388e42",
+    "choice_giant.py": "769e30ba05050ddb16450631cb2d38ae1591fabf135f4140bd3a248a049d036b",
+    "choice_passage.py": "ee94a14534b00530366bfca4d1c1541bd8911b7d479a1b67f7800712350d8562",
+    "choice_people.py": "4d3fb2cf2b2eb2bab27cc3f26fc8c7167d3f0f2f5105a20600de202fc6294510",
+    "choice_station.py": "11e8766df649235dbe7c9fcb87f67762097a85c211d93de5984d4e3409f4de47",
+    "cordon_grants.py": "aecb5335b7e08571d628f39724e73a1d10c57a2268bffada1771c8c3cd16c415",
+    "fort_encounter.py": "b56d91910fc1522a5ef03a1b96795e5a135d3cdd834dcadba5c638ea4d3cca60",
+    "fort_field.py": "91869b8c05451a6a0c4f76d28174384466e25e95996e87fe1836b82edc3ca273",
+    "fort_hostiles.py": "2881439d97fc570224a495d0c9f6c8dce689f80c835b3ee836d02d61a178c874",
+    "fort_map.py": "52077591dd90ef284ec5c3650c268acdf3b8e32aa70e3e9ed569222247ffaa48",
+    "fort_orders.py": "8c5e3819a73d46666cf31bb7269af9abd9ac558e957ef0ed6244387a9e53d825",
+    "lane_area.py": "c75722331b22904f42e3cafc7b18af66606259e036ab7eea6f570247d2a5f660",
+    "lane_position.py": "1356fcbf49c24e719aab86584260e0ee36dcb0f9d7d6388a34693785010e3396",
+    "lane_sources.json": "60b2ae6c3ce579b3dc7980875803b904008626b9e7bbb67d6d355ba71a46c9cb",
+    "lane_trio_report.py": "ef098d719fbebf1623aba0dbaf2f088e00a9c07c376991b4051bb42e38d9713f",
+    "lane_trios.py": "a7b89471fe6e5482e2a3d56b8a01ce87243c08fd156b513563e7fbc234344bb3",
+    "secure_cases.py": "755dbff1845d630f66f68dbcf7fd49c362345d2759fa5895c1b21d2759a3e1a7",
+    "secure_people.py": "53d922a68a9a2632aee1478eedd3bbd527c33344f304c856e3b3a5ba741e46cf",
+    "timely_trials.py": "f338bb569ba5a4425b5a6f90dde0d6289caccb7c4b60e08044966c971febd1b1",
+    "watch_trail.py": "7d05aa05e19d42819d14f1bb9a1e64261f696d66df2d6590c5b2b72b28ebb820"
+  },
+  "files": [
+    [
+      "trios.csv.gz",
+      27456,
+      "28dffd8d7c8c28b74fa3a4e79928b61f62fd333ba01401986e1ccbbed5d72d63"
+    ],
+    [
+      "teams.csv",
+      144,
+      "46e7ecc8c27a9df904ff812d5f3bf7d823f21d5542eff0a0dba7a42f2e16d7ab"
+    ],
+    [
+      "margins.csv",
+      72,
+      "230e9d872e3141dc74530c1901cd8c9c7eb2c5f1134c815769a7467046b3c64c"
+    ],
+    [
+      "interventions.csv",
+      72,
+      "c4ac2a2a91a9bcc76193ecafedd02c7be6813968c7c6c5a8ca84c8796c06d7ea"
+    ]
+  ],
+  "jobs": "7f9673a3f2c0522a614b0aeb9398d23c7497363db7f23b9b2297584c06a923a2",
+  "openings": 572,
+  "rankEligible": false
+}

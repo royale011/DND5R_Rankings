@@ -1,0 +1,22 @@
+{
+  "conditional": 216,
+  "inputs": "72b7e2a8a87a6c3211086b98adfe40d3eae0cd8c91365e160da3d8885e4c8fd2",
+  "paired": 2304,
+  "prior": "f5b64b61fb3bf43fed97defb466448255bf1b72bbdcbd871108b19713076c984",
+  "programs": {
+    "split_audit.py": "6844bc517e3c026052fcf2e6c5fcf280f6e707f4aa98f8a0715c4d3422d64e8b",
+    "split_boundary.py": "3989b1ff58b8532f151d75c47dfba0c34c3581b7143cc50dcb3f86a526019d5c",
+    "split_edition.py": "ed85559174c255d47dc092c85fdf91808d4a7b6003d0aeebe2b179d75ae5c972",
+    "split_options.mjs": "5bca448b73456bd472df2cbf6ef9e29fd9bfc73bd2e87d907817a05f98fe2dc6",
+    "split_rally.mjs": "344ec49b8341fffc87af197d198a5a679b78ca477c6421aa7a97ad27fa2dbcf6",
+    "split_report.py": "0449e992ad41477462b838b7db991cdca685dadfa7c4bfdcf4face5e27c524d8",
+    "split_return.mjs": "1f11d483bccb6bb6a8f55c5038ddf51e7cd92632ebeb1299a011ce60ed1f8f1e",
+    "split_trials.py": "c07ef91bb9c8cc20a83f23978660d8e29eae94668261a501aa4e79d3d48842a3"
+  },
+  "rankEligible": false,
+  "rules": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "runs": 4608
+}

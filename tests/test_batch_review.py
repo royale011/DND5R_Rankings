@@ -62,7 +62,20 @@ class BatchPositionTests(unittest.TestCase):
         self.assertEqual(self.checked["Barbarian/Path of Wild Magic/TCE", 1].category, STABLE)
         self.assertEqual(self.checked["Barbarian/Path of the Spell Scorned/CthulhuTorchlight", 1].category, RELATIVE)
         self.assertEqual(self.checked["Wizard/Chronurgy Magic/EGW", 1].category, STABLE)
-        self.assertEqual(counts(self.checked.values()), {STABLE: 2116, FIXED: 138, RELATIVE: 39, BOTH: 79})
+        # The immutable paired file still contains 16 careers. Check all
+        # four original categories first, then the exact admission projection.
+        from strength.batch_review import assess
+        from strength.build_scope import catalog
+        from strength.repeatability import estimate
+        original={(r.subject.key,r.tier):tuple(pair) for r,pair,_ in estimate(self.folder,archive=True)}
+        self.assertEqual(references(original),references(self.raw))
+        audited=assess(original,references(original))
+        self.assertEqual(counts(audited.values()), {STABLE: 2116, FIXED: 138, RELATIVE: 39, BOTH: 79})
+        removed={(r.key,t) for r in catalog().values() if r.missing for t in range(1,5)}
+        self.assertEqual(len(removed),24)
+        self.assertEqual(audited.keys()-self.checked.keys(),removed)
+        self.assertEqual(self.checked,{k:v for k,v in audited.items()if k not in removed})
+        self.assertEqual(counts(self.checked.values()), {STABLE: 2096, FIXED: 137, RELATIVE: 38, BOTH: 77})
 
     def test_only_reference_members_affect_the_distribution(self):
         original = references(self.raw)

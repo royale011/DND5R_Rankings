@@ -1,0 +1,214 @@
+{
+  "both": 7563,
+  "code": {
+    "lifeline_appeal.py": "073422ab4fcb0c1902fad31ddf81f1dea21269503266d898a9241fcd8160a9fe",
+    "lifeline_bank.py": "e91c4a60db20cc05601cf0f8edda30383b5dffce814e817941a1b808d4361ba5",
+    "lifeline_choice.py": "5e9d96889f592293894a8b8941d7bce9849f6d7193f6232d737c6dd0e64f03d5",
+    "lifeline_confirmation.py": "8559e128ac75c7b403cfb2d10b312f8bcd2f30bd08e5aa4f42c03b7fd0f347b6",
+    "lifeline_counts.py": "7dcb998c9631000728b426cd4c1b975a60e736b1fbc3a98392a867d4c08ce149",
+    "lifeline_effects.py": "d302560f5542c96771f5874b6ff43e81733d255df2f33cc4dca174412d73b6e3",
+    "lifeline_follow.py": "e5e0c0cc4830e833f93ca113e1bde6980090905e7084339d6545930b90fbae94",
+    "lifeline_fresh.py": "873f021248a16ca43ef0962e13fe3f09e849ae1781167e0de5a1fb5bddad55d6",
+    "lifeline_grid.py": "15c5966ca05e1de8bebe9c886996d9ad5b0cd45ba7b168d19142e258c398d5e0",
+    "lifeline_map.py": "d22557196d52c82f784707e690929971bb3451490fe83f872ab441bff07bce8c",
+    "lifeline_play.py": "26ba955cc6879a65417ac54fcbd993def648ec58608b7cf84aa60542f88bde0c",
+    "lifeline_report.py": "a8521fd036894b20fb4f99955b8187060474935ca9ea4aae9c4a2cebd7190db5",
+    "lifeline_requests.py": "8124145b1e2ea5d7c46cfd89e346eaec39b9bbc8e8bd2b88cdab018ab758bcc2",
+    "lifeline_roster.py": "a2e16dcac0cf156474567388f93b0155921f3660a18a19aa58b949c758bcb4d0",
+    "lifeline_sight.py": "68b327869576f7c94420bcf7a7135208080ff26a090f217ad08de8f76abeafeb",
+    "lifeline_study.py": "242ad45b7a07ffea96bc8dfbfc036a40442d456c68d64d1fb5a7586ce7c7a96a",
+    "lifeline_trials.py": "8d4699864213e49f87c2077c32fa27dfc206dc902c449ddcfb8618ff1135cd95",
+    "lifeline_trip.py": "7c5135d6cf8d9b637953eefe6838bdcc392727c6b1ea729da06911c6e0695620"
+  },
+  "comparisons": 64182,
+  "confirmation": {
+    "grid": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "runs": "1bd89700c5dfc7921a1e7a29749c4938344eb854a6375f896a44791852ae6c1b"
+  },
+  "effects": {
+    "ruler": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "runs": "81d1f15a29a671f2154e0d581336b76ca0584ef7b56ce00b1de28f4265b2d849"
+  },
+  "files": [
+    [
+      "actions.csv.gz",
+      1376,
+      "fdf95a87d40f4d98cacc5fb697035df6d1cf7a21a0e61f22f8b497af86324850"
+    ],
+    [
+      "batches.csv.gz",
+      11536,
+      "370c7c7dfc73df82730afae507d957271c76015512fcbcb3224a32cc5155ef66"
+    ],
+    [
+      "casting.csv",
+      8,
+      "d309c4130c1232c95ef4fd9478d6a2b554c194669c30c703922ef703b0ee7479"
+    ],
+    [
+      "choices.csv.gz",
+      4073,
+      "53f699dfde59d3e7e4bfce7fb2bef5bead204252e850d9d4901f766f6d2a734b"
+    ],
+    [
+      "comparisons.csv",
+      603,
+      "7d46731013e1e96ac43d5099b051d2839f1d1799d458298212e05c6cf12b589d"
+    ],
+    [
+      "confirmation.csv.gz",
+      384,
+      "68b96ceb77ac6240c863ef759304f929fbc67e77951bb0b24cd6a758f973fc98"
+    ],
+    [
+      "consent.csv",
+      256,
+      "3bfc43a88ae0a1299f3ccbe55543043b7c7b90ecb48f1d9446b8adec52d1fdd3"
+    ],
+    [
+      "control.csv",
+      8,
+      "39c36428803a22dd58959e9ac9667338994da87807347441abd9b694a7f70c82"
+    ],
+    [
+      "delay.csv",
+      216,
+      "0ee8b2020d33e171ffabe6edcd70cda4b4d1ce69b818656ca005cfca77ca60c8"
+    ],
+    [
+      "enemyTurns.csv.gz",
+      9297,
+      "64ede34ecf8f75974a519bab68da107192f6c2c0d96710dbb538c6e066451815"
+    ],
+    [
+      "fresh.csv",
+      22,
+      "6748e4bd4cb1e596049c08da2aa5ee437f096fa82362b85400eb57b21e87981a"
+    ],
+    [
+      "history.csv",
+      170,
+      "a0cc228bb1da35ccfed58cd083e17df4a595126ebe6f2d1f91b33e00162067f8"
+    ],
+    [
+      "openings.csv.gz",
+      2288,
+      "b072dc7125f220ecc9e2b9b3162760142368a50c3296d4b4167f41c7dafda1f9"
+    ],
+    [
+      "opposite.csv.gz",
+      14596,
+      "657c065e03b916600de020dda68c269a1357c6dc6cef759134159c13ece5e7df"
+    ],
+    [
+      "registry.csv",
+      572,
+      "a033164a0d01122737d55f414a1039378f4b15a4b181d8a3cb0e117775827ef8"
+    ],
+    [
+      "requests.csv.gz",
+      70602,
+      "3b52c6795787cf07a15d29c095a5145a8845fd1426f7362f3fd1d02c77499a1a"
+    ],
+    [
+      "roster.csv.gz",
+      4392,
+      "696b58c4144a873665988aaf7c188c0360df689abe7c729045988cf78fbae078"
+    ],
+    [
+      "seats.csv.gz",
+      2192,
+      "cb97d919ae2155de057732182588819d13f4220650f171503b7219353e4849ae"
+    ],
+    [
+      "shared.csv",
+      188,
+      "eda39c11b36eb7cc5a394a14413b64bee71ab21ab15ec5b1fcac55ccc90d39b2"
+    ],
+    [
+      "spells.csv.gz",
+      3213,
+      "e7528a652c3699225a1e9f938ba703f0bad6a3b120cb73838954fae10556b024"
+    ],
+    [
+      "windows.csv.gz",
+      35299,
+      "58a50c47e58948f0beaa6d9a451bdd0ddece479e43a0b61e100560f42801aad2"
+    ]
+  ],
+  "first": {
+    "checked": 34320,
+    "grid": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "results": "a82d067076b48b6335b2e3a630518afaf1142c30d153ec75c04b9be77769ef25"
+  },
+  "full": {
+    "fields": [
+      "safe",
+      "dead",
+      "patrol",
+      "patrolDead",
+      "trip",
+      "actor",
+      "present",
+      "round",
+      "cast",
+      "scroll",
+      "start",
+      "released",
+      "station",
+      "joined",
+      "slots",
+      "multi",
+      "laterHome",
+      "laterSlot",
+      "laterScroll",
+      "saves",
+      "afterDeath",
+      "signal",
+      "blocked",
+      "backups",
+      "aidAvailable",
+      "handoff"
+    ],
+    "identical": 188,
+    "inputs": "39256e64b45116c03edfbb3b4ada879d56bf4affd874c212cfd3df5c7412c090",
+    "patterns": 393,
+    "plans": [
+      "stand",
+      "unanswered",
+      "respond",
+      "ready"
+    ],
+    "ruler": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "runs": 968370,
+    "strictRuns": 26304,
+    "subjects": 547
+  },
+  "influence": {
+    "results": "7bbd3dfa0ec620fe37c932f8833bc19a535a7359b526e7ce059147850e73c1d3",
+    "ruler": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "initialGrid": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "primary": "square",
+  "rankEligible": false,
+  "reversed": 14596,
+  "source": "b6c518fb3c505089523594203278c0272245cf1279ea057c1ed72a16f40450a3"
+}

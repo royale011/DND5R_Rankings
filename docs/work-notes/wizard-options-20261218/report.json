@@ -1,0 +1,89 @@
+{
+  "assignment": {
+    "aligned": 2562,
+    "opposite-down": 630
+  },
+  "comparisons": 3192,
+  "conditional": 445,
+  "confirmationSize": 1024,
+  "dayCasts": 0,
+  "daySeeds": [
+    61172147,
+    70513931
+  ],
+  "distinct": 1180,
+  "distinctDirection": {
+    "aligned": 1298,
+    "opposite-down": 298
+  },
+  "distinctPairs": 1596,
+  "distinctSelected": {
+    "aligned": 670,
+    "ref-only-down": 226,
+    "same": 700
+  },
+  "driver": "8dc0bea00993162c8e5a4d90fb65c71b15d53c3fb0bc7914c1e368129071aba1",
+  "fieldCasts": 0,
+  "fieldSeeds": [
+    74252281,
+    89400169
+  ],
+  "files": {
+    "assigned.csv": "0d4a86f94a1a3ebea6de8f5f472035fc9106aac8df85ae33098492b10d7a7305",
+    "assignment.json.gz": "5550b3aac576cb5a58cd8ac668f66a66b11ec04ce3f0d13d8a6822df2944c49f",
+    "changes.csv": "3def4538a3fc7032ec0d81987d3d5ed5214640d6f6400109d515cf9a0b0e52ea",
+    "conditional.csv": "4fa47317d0af4ecf3bd09f925c1f5207d4436843c7a9bdf2106c6cc283b9c642",
+    "confirmation.csv.gz": "ed353c99e5c8d44663ed96e0df346bba319beb9f9584425246ab8074f257015c",
+    "final.csv.gz": "d596c6fe3e64c24c1098a3f525a5d342f8b463ad5cf05717619f0a506d56bbb2",
+    "histories.csv.gz": "90ae47690f2a129424608ac36fc3e5f84c5159d545405d107ca62e09d0ca4ac0",
+    "last-movement.json.gz": "797fa35cfb176682f18d5d78d35585f708cb293c98dcd9410d3f7c423c96a94e",
+    "locks.csv": "10027b80c9ce681e6d9b5002152a2bed7a984f357525026371d8060103b14b5e",
+    "locks.csv.gz": "c876ea626c594ae5db487e66d5090af63e25e93db40503a6a8dc9922f88e1af6",
+    "movement.json.gz": "f939af9964bd8a7897e55a5699e61ab677185dc4b01618f40520ba0d9550962f",
+    "movements.csv": "8c034cff48943598c0685729ee56f31b2e3fe21a8a907a3b3990adb8b8b762ee",
+    "observations.json.gz": "111de151a13b65ae9629bbfd9a7b0389938940c6872d692b6b9d3d1905902a88",
+    "order-confirmation.csv.gz": "aa18c51e0154aaf898ef37344e08e2426f972fad915d9b8a6bd41cede75482bb",
+    "order-control.csv.gz": "db52f3d3ec7e178cc56e68d1076f00aeb431d9bb816e7b9ce79dd73173efe5a5",
+    "order.csv": "bf590fd724d4fd793aeebd5235510b7f5d0a041941d8567b002dbe0b904fe7a3",
+    "paths.csv": "610799053a639ed4e50ac88c4c9039ddcfbd8348f959d814961a5d434db27b57",
+    "paths.csv.gz": "a54d713bfe2a47bcb22da2f055c287d60232f04799f2c68119a4f743a4ede1ba",
+    "reversals.csv": "fae3cdb3a07d9ee2bd3e24ccb8aa813e52fe23fb8b917290c802ea132f1348b3",
+    "stages.csv": "70f56c5d6613cd9bf2f0c242486a535e60d1237a1de825f95e493a3e91a9d004"
+  },
+  "finalSeeds": [
+    216014863,
+    308446627
+  ],
+  "freshSeeds": [
+    114608327,
+    187229411
+  ],
+  "histories": 100,
+  "inputs": 1625,
+  "orderControl": "90c58449eb6ce0e99113297539c05b3a2e4ee1bfc82811343fddbc9bcc242fec",
+  "paidOpenings": 0,
+  "parent": "f90d73cdb59093e0fef9c089d7a48740987db82e6efe149ea7c26bb9086b690b",
+  "rankEligible": false,
+  "rolesDriver": "0e581130590c790d37dd72a01ebbd2aae93d98b9386707a43fd4e6a386d8ac9c",
+  "samples": 256,
+  "selected": {
+    "aligned": 1524,
+    "ref-only-down": 452,
+    "same": 1216
+  },
+  "sources": {
+    "docs/work-notes/adventure-policy-evidence/margin-shelter-20261218/summary.csv": "0e70a24a242eb724af53bfe801a9f63f4f42364fee61cabe176ad829ea03f66a",
+    "docs/work-notes/adventure-policy-evidence/school-books-20261213/books.json": "6528075a0ac7030f44529714f8be7aa3f1ab242cfae7051aa0a76cef65365b40",
+    "docs/work-notes/adventure-policy-evidence/school-books-20261213/options.jsonl": "0362c98cf8c251fa59eb7684a479deb3f6480e30d2bd4aa7d3d0dfd2c15597b0",
+    "docs/work-notes/adventure-policy-evidence/school-books-20261213/report.json": "9480c79d3d42e8ab5679c4a3aa92a5924c4ccc75ba5b2032d46dec20f8be6d17",
+    "strength/adventure/career_replay.py": "ecc47dc733225a8fd79574caf165a45bef163cb6473ecac56581b6772b648366",
+    "strength/adventure/career_wizard.py": "e1db9bf82e277d829ba33611567256518e8c13c706536d3da9e51c3adadf3873",
+    "strength/adventure/knock_roles.py": "ceb3dde75b69f8d675ad941f425863519eee78c2b73f01813dae85127a67523e",
+    "strength/adventure/lock_followup.mjs": "f29f144823ab38802635f7adfe9262aa6512479216698c4dd1e1e61af8f5e7ae",
+    "strength/adventure/margin_review.py": "a83f1d76871c5492e2d0191b31907a4bcf997aa0cc49d8bdcda0cad807898b8a",
+    "strength/adventure/portfolio.py": "712ed1aa7118a09a95312df6db00ccfb1fb4860fbbb4707935c822b3628a7d1e",
+    "strength/adventure/school_capacity.py": "03d41b84cb5974744f9a58ce385ccc0fc31d89069f8b8728702716ec61559d6c",
+    "strength/adventure/wizard_portfolio_report.py": "ce60cdd21053192d005089c58e1d9d21d19d8df3b01a934fd4109eeda439624e"
+  },
+  "stillOpposite": 0
+}

@@ -1,0 +1,30 @@
+{
+  "adventure/adventure-veor.json": ["cbaa5a706ac4035b74f0cc7b2df97dbbea8f3d6247c95c4bacc6714904ac5d40", "VEoR", "/adventureData/0/data/10/entries/", {
+    "level": "2/entries/2", "ridge": "4", "vaeve": "4/entries/6/entries/1", "teleport": "4/entries/7/entries/1",
+    "tower": "5", "rout": "5/entries/6/entries/3/entries/3", "X1": "5/entries/6/entries/2/entries/5", "X2": "5/entries/6/entries/3/entries/4",
+    "fall": "5/entries/7", "impact": "5/entries/7/entries/2/items/0", "tower-notice": "5/entries/7/entries/2/items/3",
+    "Y7": "6/entries/5/entries/8", "intervenes": "6/entries/5/entries/8/entries/4", "portal": "6/entries/5/entries/8/entries/5",
+    "freed": "6/entries/5/entries/8/entries/6", "pull": "6/entries/5/entries/8/entries/7", "removal": "6/entries/6", "seal-notice": "6/entries/6/entries/1/items/1",
+    "redoubt": "7", "vents": "7/entries/3/entries/5", "F2": "7/entries/4/entries/3", "F3": "7/entries/4/entries/4", "fight": "8", "secret": "8/entries/5/entries/0/entries/0"
+  }],
+  "bestiary/bestiary-veor.json": ["9c8a82266d704104876f6776a62f1c484a84a8c8293536b7e9bbc091882d4e99", "VEoR", "/monster/", {"Kas": 27, "Miska": 36, "Vaeve": 61}],
+  "items.json": ["044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155", "VEoR", "/item/", {"chime": 444, "rod": 1933}],
+  "items.json#goggles": ["044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155", "XDMG", "/item/", {"goggles": 913}],
+  "items-base.json": ["73b9e26b579de8a2410a5a1f9964046e3aca2c62ea490b991ca0c52688685a0e", "XPHB", "/baseitem/", {"rapier": 157}],
+  "magicvariants.json": ["5a9c128225c73e5f2bd05491720bce0841bcca7aca9d66ca5e40f06e43672fc1", "XDMG", "/magicvariant/", {"magic-weapon": 25}],
+  "variantrules.json": ["497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c", "XPHB", "/variantrule/", {
+    "ability-check": 0, "advantage": 5, "breaking-objects": 19, "crit": 38, "death-save": 51, "expertise": 103, "initiative": 136,
+    "proficiency": 175, "saving-throw": 187, "short-rest": 195
+  }],
+  "skills.json": ["23327c7b6504232b0c6eb25690fec419c2aa447342337011668dbc53cc72c54f", "XPHB", "/skill/", {"Athletics": 7, "Investigation": 17}],
+  "conditionsdiseases.json": ["c561fbf148e1dd2c9db7a93ec8892af5b7c4ebdd6b2de2fcc7882d2796d6bef3", "XPHB", "/condition/", {"exhaustion": 7, "frightened": 9}],
+  "actions.json": ["691dc03cdf01d79d58d5881c134b1be01a668ced5f400828b9b39fd66941b5e5", "XPHB", "/action/", {"attack": 2, "magic": 28, "search": 37}],
+  "book/book-xphb.json": ["68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba", "XPHB", "/bookData/0/data/1/entries/", {
+    "checks": "11/entries/3", "combat": "16/entries/2/entries/1", "speak": "16/entries/2/entries/3/entries/2", "ranged-melee": "16/entries/6/entries/2",
+    "stabilizing": "17/entries/9/entries/5"
+  }],
+  "class/class-fighter.json": ["00ade2185686e9bb289b06071bd9cd2bff33c9565bfa6f71f176b2f2c51a2fa3", "XPHB", "/classFeature/", {"second-wind": 24, "tactical-mind": 27, "extra-attacks": 38}],
+  "class/class-rogue.json": ["a58cad58bb99170a89e98d460c7cf429a7e5ce7ce1eb6587f61617c1cd5459fb", "XPHB", "/classFeature/", {"sneak-attack": 24, "reliable-talent": 38}],
+  "class/class-rogue.json#table": ["a58cad58bb99170a89e98d460c7cf429a7e5ce7ce1eb6587f61617c1cd5459fb", "XPHB", "/class/", {"rogue-table": "1/classTableGroups/0"}],
+  "spells/spells-xphb.json": ["4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7", "XPHB", "/spell/", {"dispel": 103, "heal": 179, "magic-missile": 220, "mass-heal": 225}]
+}

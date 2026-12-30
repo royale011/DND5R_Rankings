@@ -1,0 +1,351 @@
+{
+  "5etools-src/data/actions.json": {
+    "locations": [
+      [
+        "XPHB",
+        "Dash",
+        365,
+        "/action/6"
+      ],
+      [
+        "XPHB",
+        "Help",
+        368,
+        "/action/21"
+      ],
+      [
+        "XPHB",
+        "Influence",
+        369,
+        "/action/27"
+      ],
+      [
+        "XPHB",
+        "Search",
+        373,
+        "/action/37"
+      ],
+      [
+        "XPHB",
+        "Study",
+        375,
+        "/action/41"
+      ]
+    ],
+    "sha256": "691dc03cdf01d79d58d5881c134b1be01a668ced5f400828b9b39fd66941b5e5"
+  },
+  "5etools-src/data/adventure/adventure-aud.json": {
+    "locations": [
+      [
+        "AUD",
+        "The Mavericks Are Dead",
+        "97",
+        "/adventureData/0/data/6/entries/9/entries/3/entries/1/entries/1"
+      ]
+    ],
+    "sha256": "27e22f865d5a3c36b31a5069de62c082520bfce56fe9f7e313233d714d283aba"
+  },
+  "5etools-src/data/adventure/adventure-drde-acfas.json": {
+    "locations": [
+      [
+        "DrDe-ACfaS",
+        "Bribery",
+        "168",
+        "/adventureData/0/data/1/entries/9/entries/2/entries/7/entries/4/entries/2/items/0/entry"
+      ],
+      [
+        "DrDe-ACfaS",
+        "Fear",
+        "168",
+        "/adventureData/0/data/1/entries/9/entries/2/entries/7/entries/4/entries/2/items/1/entry"
+      ],
+      [
+        "DrDe-ACfaS",
+        "Hill Giants",
+        168,
+        "/adventureData/0/data/1/entries/9/entries/2/entries/7/entries/4/entries/0"
+      ]
+    ],
+    "sha256": "9217889025db5709d612cfb87f0056fc33a20721491adef4994c07106eedfce5"
+  },
+  "5etools-src/data/adventure/adventure-drde-bts.json": {
+    "locations": [
+      [
+        "DrDe-BtS",
+        "Trapped under the Beam",
+        "131",
+        "/adventureData/0/data/1/entries/5/entries/4/entries/3/entries/0"
+      ]
+    ],
+    "sha256": "4563cbe64763337da14ddfbf48b2ae1a2ce96eb93680bd4b10ffad3f40e048e2"
+  },
+  "5etools-src/data/adventure/adventure-drde-dotsc.json": {
+    "locations": [
+      [
+        "DrDe-DotSC",
+        "Intimidate",
+        "182",
+        "/adventureData/0/data/1/entries/5/entries/5/items/0/entry"
+      ]
+    ],
+    "sha256": "722ae75335090398086cc32e714e3d38252b59bb0ac1d0c538919296ef8d2af1"
+  },
+  "5etools-src/data/adventure/adventure-drde-sd.json": {
+    "locations": [
+      [
+        "DrDe-SD",
+        "Rickety Tripod",
+        "154",
+        "/adventureData/0/data/1/entries/6/entries/4/entries/12/entries/3/entries/0"
+      ]
+    ],
+    "sha256": "fd90032b8086625a73f85e80c2046f237aec3bd2ca7fa6a6adea2c2b1c2a6c2b"
+  },
+  "5etools-src/data/adventure/adventure-drde-tdon.json": {
+    "locations": [
+      [
+        "DrDe-TDoN",
+        "The Ship Is Saved",
+        "85",
+        "/adventureData/0/data/1/entries/7/entries/3/entries/3/entries/1/entries/1"
+      ],
+      [
+        "DrDe-TDoN",
+        "Chest of Drawers",
+        "94",
+        "/adventureData/0/data/1/entries/8/entries/9/entries/5/entries/4/entries/0"
+      ],
+      [
+        "DrDe-TDoN",
+        "M5: Aviary",
+        "89",
+        "/adventureData/0/data/1/entries/8/entries/8/entries/5/entries/1"
+      ],
+      [
+        "DrDe-TDoN",
+        "Captain Orso",
+        null,
+        "/adventureData/0/data/1/entries/6/entries/6"
+      ]
+    ],
+    "sha256": "984cf1d882e3113fabdc05439867018f547142f2658688183bfa4f3c9256e430"
+  },
+  "5etools-src/data/adventure/adventure-drde-tfv.json": {
+    "locations": [
+      [
+        "DrDe-TFV",
+        "Secret Doors",
+        "115",
+        "/adventureData/0/data/1/entries/8/entries/2/entries/5/entries/2/entries/0"
+      ]
+    ],
+    "sha256": "e75ef5685565a91c8f0e70d7bbd03aaabcd7d319154ef98470c5074fa9a7c245"
+  },
+  "5etools-src/data/adventure/adventure-rwg.json": {
+    "locations": [
+      [
+        "RWG",
+        "Challenge: Tracking the Thayans",
+        "",
+        "/adventureData/0/data/1/entries/8/entries/2"
+      ]
+    ],
+    "sha256": "036951c6b3569f7aadaf82270ba38e8ab00830723fed353da1e34cfd006d0e64"
+  },
+  "5etools-src/data/adventure/adventure-sos.json": {
+    "locations": [
+      [
+        "SoS",
+        "Checking Graves",
+        "",
+        "/adventureData/0/data/1/entries/7"
+      ]
+    ],
+    "sha256": "9bac308b875714d14f699f8eda90d304ad29a93f88f9c0b0bfe996050611a659"
+  },
+  "5etools-src/data/class/class-bard.json": {
+    "locations": [
+      [
+        "XPHB",
+        "Bard",
+        58,
+        "/class/1"
+      ],
+      [
+        "XPHB",
+        "Bardic Inspiration",
+        59,
+        "/classFeature/28"
+      ],
+      [
+        "XPHB",
+        "Jack of All Trades",
+        60,
+        "/classFeature/31"
+      ]
+    ],
+    "sha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27"
+  },
+  "5etools-src/data/class/class-fighter.json": {
+    "locations": [
+      [
+        "XPHB",
+        "Fighter",
+        90,
+        "/class/1"
+      ],
+      [
+        "XPHB",
+        "Second Wind",
+        91,
+        "/classFeature/24"
+      ],
+      [
+        "XPHB",
+        "Tactical Mind",
+        91,
+        "/classFeature/27"
+      ]
+    ],
+    "sha256": "00ade2185686e9bb289b06071bd9cd2bff33c9565bfa6f71f176b2f2c51a2fa3"
+  },
+  "5etools-src/data/class/class-rogue.json": {
+    "locations": [
+      [
+        "XPHB",
+        "Rogue",
+        128,
+        "/class/1"
+      ],
+      [
+        "XPHB",
+        "Reliable Talent",
+        130,
+        "/classFeature/38"
+      ]
+    ],
+    "sha256": "a58cad58bb99170a89e98d460c7cf429a7e5ce7ce1eb6587f61617c1cd5459fb"
+  },
+  "5etools-src/data/class/class-warlock.json": {
+    "locations": [
+      [
+        "XPHB",
+        "Warlock",
+        152,
+        "/class/1"
+      ],
+      [
+        "XPHB",
+        "Eldritch Invocations",
+        153,
+        "/classFeature/19"
+      ]
+    ],
+    "sha256": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4"
+  },
+  "5etools-src/data/optionalfeatures.json": {
+    "locations": [
+      [
+        "XPHB",
+        "Pact of the Chain",
+        157,
+        "/optionalfeature/149"
+      ],
+      [
+        "XPHB",
+        "Pact of the Tome",
+        157,
+        "/optionalfeature/153"
+      ],
+      [
+        "XPHB",
+        "Whispers of the Grave",
+        157,
+        "/optionalfeature/230"
+      ]
+    ],
+    "sha256": "691c686e2f76cfdb8c01c89d2d9e9351887a66e33b4f95e6bf0868656b1c5992"
+  },
+  "5etools-src/data/spells/spells-xphb.json": {
+    "locations": [
+      [
+        "XPHB",
+        "Comprehend Languages",
+        252,
+        "/spell/60"
+      ],
+      [
+        "XPHB",
+        "Detect Magic",
+        262,
+        "/spell/96"
+      ],
+      [
+        "XPHB",
+        "Find Familiar",
+        272,
+        "/spell/135"
+      ],
+      [
+        "XPHB",
+        "Guidance",
+        282,
+        "/spell/171"
+      ],
+      [
+        "XPHB",
+        "Speak with Dead",
+        318,
+        "/spell/318"
+      ]
+    ],
+    "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7"
+  },
+  "5etools-src/data/variantrules.json": {
+    "locations": [
+      [
+        "XPHB",
+        "Ability Check",
+        360,
+        "/variantrule/0"
+      ],
+      [
+        "XPHB",
+        "Advantage",
+        360,
+        "/variantrule/5"
+      ],
+      [
+        "XPHB",
+        "Passive Perception",
+        372,
+        "/variantrule/166"
+      ],
+      [
+        "XPHB",
+        "Disadvantage",
+        366,
+        "/variantrule/56"
+      ],
+      [
+        "XPHB",
+        "Friendly [Attitude]",
+        367,
+        "/variantrule/116"
+      ],
+      [
+        "XPHB",
+        "Hostile [Attitude]",
+        368,
+        "/variantrule/129"
+      ],
+      [
+        "XPHB",
+        "Indifferent [Attitude]",
+        369,
+        "/variantrule/135"
+      ]
+    ],
+    "sha256": "497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c"
+  }
+}

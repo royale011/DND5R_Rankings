@@ -1,0 +1,156 @@
+{
+  "host": "NERO-PC",
+  "date": "2026-12-10",
+  "mode": "App Server Windows readOnly sandbox; one bounded process lane per physical core; each actual Node child affinity verified; thread pools 1",
+  "payloadSha256": "976b0339fe4218b58a0dbbf3ab3f79150206e1268eef962bb4ab19fb158022c0",
+  "rootCommit": "51dbf9e0529810b656616ebaa05b3652e867b3a3",
+  "frozenEditions": {
+    "doomvault": "00161a4195c70c0ce387b8fc3e35fafb454fdc3cf0664856b3fc1746cb95317e",
+    "ambush": "e4ad1b270203ba1c659186de0b6f4fd7382ae34e43cadc6b684b5c98097362f5"
+  },
+  "scripts": [
+    {
+      "script": "adventure-gate-geometry.test",
+      "cpu": 14,
+      "nodeChildAffinityMask": 16384,
+      "checks": 5,
+      "exitCode": 0,
+      "elapsedSeconds": 0.41663768101716414,
+      "stdoutSha256": "53ee99c25faeb66a3a8fb551587686952a4d24ec1fc7fe66634cd0f235798910",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "script": "adventure-information.test",
+      "cpu": 0,
+      "nodeChildAffinityMask": 1,
+      "checks": 18,
+      "exitCode": 0,
+      "elapsedSeconds": 0.7270730919553898,
+      "stdoutSha256": "13c3cc96e8f43279fb1e8604741d11cb8a26a77ff50fc83f0e27f7623336cafa",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "script": "adventure-metrics.test",
+      "cpu": 2,
+      "nodeChildAffinityMask": 4,
+      "checks": 2,
+      "exitCode": 0,
+      "elapsedSeconds": 0.6606562830274925,
+      "stdoutSha256": "f8e504d4dd6bd6337fd4291a9ba00cbf900d1e3cb17c41e5e933d57c1245d1aa",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "script": "adventure-objectives.test",
+      "cpu": 10,
+      "nodeChildAffinityMask": 1024,
+      "checks": 32,
+      "exitCode": 0,
+      "elapsedSeconds": 0.5413912399671972,
+      "stdoutSha256": "b1e32d4711ef18efdf73782bb75c11cfae8fd8131d684d60dcd21967f5d1430b",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "script": "adventure-obstacle-rules.test",
+      "cpu": 14,
+      "nodeChildAffinityMask": 16384,
+      "checks": 6,
+      "exitCode": 0,
+      "elapsedSeconds": 0.5536602389765903,
+      "stdoutSha256": "b68ada8bc4eb3a533ad0709a1bb23f0d6396f1d0ce0cf6bcbba795417762ae5e",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "script": "adventure-policy.test",
+      "cpu": 4,
+      "nodeChildAffinityMask": 16,
+      "checks": 10,
+      "exitCode": 0,
+      "elapsedSeconds": 0.6969665189972147,
+      "stdoutSha256": "1d713245d51d378d908d17109c56bffaff1f59d80581f8ae6570b237f310c596",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "script": "adventure-preparation.test",
+      "cpu": 6,
+      "nodeChildAffinityMask": 64,
+      "checks": 13,
+      "exitCode": 0,
+      "elapsedSeconds": 0.668812403047923,
+      "stdoutSha256": "fc0f277354bfb47fc7c0f0a50dd362c9d854ab9da76181b436ea605c7646898f",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "script": "adventure-rest.test",
+      "cpu": 8,
+      "nodeChildAffinityMask": 256,
+      "checks": 8,
+      "exitCode": 0,
+      "elapsedSeconds": 0.6776698419707827,
+      "stdoutSha256": "c8e70b69a5c64f6864547301556b07821aae77b1cad08d321afab420dd4012a8",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "script": "adventure-session.test",
+      "cpu": 10,
+      "nodeChildAffinityMask": 1024,
+      "checks": 13,
+      "exitCode": 0,
+      "elapsedSeconds": 0.5801378449541517,
+      "stdoutSha256": "d10d29908f1fe0258fdbeff8d9931ea3a57b6476f8f67a5e718cbbb09fd3a2f1",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "script": "adventure-transport.test",
+      "cpu": 12,
+      "nodeChildAffinityMask": 4096,
+      "checks": 4,
+      "exitCode": 0,
+      "elapsedSeconds": 0.6100304659921676,
+      "stdoutSha256": "8fe9ac2e05cc2c6583cb6c6adb90dffbc001e48128be546794a9b380e9983a88",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "script": "adventure_ambush",
+      "cpu": 2,
+      "nodeChildAffinityMask": 4,
+      "checks": 19,
+      "exitCode": 0,
+      "elapsedSeconds": 4.593828919983935,
+      "stdoutSha256": "5a98974c1ad131089445b2f61908afb91136ca66aa77a13bedbf6d386ce0dc39",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "script": "adventure_ambush_healing",
+      "cpu": 8,
+      "nodeChildAffinityMask": 256,
+      "checks": 8,
+      "exitCode": 0,
+      "elapsedSeconds": 1.2044759470154531,
+      "stdoutSha256": "cdc50e1c79071ce0fa64cb926e7682631242306d27a929a411dc9f95167b4d88",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "script": "adventure_ambush_policy",
+      "cpu": 6,
+      "nodeChildAffinityMask": 64,
+      "checks": 6,
+      "exitCode": 0,
+      "elapsedSeconds": 1.962865510955453,
+      "stdoutSha256": "18d3f17885b97748da2bf83c0867a04b1d4e502bd84fded100d029bcd92ec40a",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "script": "doomvault-v2",
+      "cpu": 12,
+      "nodeChildAffinityMask": 4096,
+      "checks": 27,
+      "exitCode": 0,
+      "elapsedSeconds": 12.386966279998887,
+      "stdoutSha256": "8c83b519f7f021dc6ad25103306f49305b0e80897de49f618d596ee719292926",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "totalChecks": 171,
+  "elapsedSeconds": 13.021366702974774,
+  "limits": "Cross-platform mechanism checks, not full Python suite, cold rebuild on PC, new success rates or formal scores. Source-dependent standalone casting suite was not in this payload. Existing remote checkout was not modified."
+}

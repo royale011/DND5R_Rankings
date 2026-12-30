@@ -1,0 +1,35 @@
+key	witness	focus	tested	remaining
+codex	hook_choices.py	goal	能否交还原书	查访、进入藏书处与实际返程
+hollow	foundry_home.py	stage	由已击昏的记录接续驱魔、救人和送回	三条入口、附身前段和未击昏的结局都要保留
+rhyme	spirit_cases.py	stage	魅惑、免疫、封印对象和豁免次数	隔离到实际封印的全队行动和代价
+salvage	quest_returns.py	goal	搬运、实际收箱和票据有效性	进入沉船、争夺、特殊运输与交还
+2A	raiders_aid_move.py	timed	两套量距和替补，从来袭、救援到守军停止或观察结束	抵城前准备、延后苏醒和不同职业的活动范围
+2B	machines_policy.mjs	timed	默认与闩锁受阻两组，从入口到三批居民和装置结算	入镇前准备、警报对照和其余受雇路线
+spa	lily_convergence.py	stage	既定人物和同伴下的厨房交锋、资源保留和救援	四人逐项验收、清场后休整及其余配法
+axe	axe_return.py	stage	携钥匙抵达箱前后的争夺和送还	取得情报、进入房间与取钥代价
+gold	goldwarren_routes.py	stage	王子和主管的核实、撤离和证言送达	调查、反驳和拘捕的真实人手
+miners	patient_delivery.py	stage	认定救援、矿工伤情与分段交付	矿区接近、分工和撤出时的资源与危险
+memories	chapter_endings.py	goal	穿过记忆之路与查明两项消息	分配角色和时限、途中消耗与消息传递
+shard	spirit_cases.py	stage	保护对附身与解救的影响	从震动线索到修复和止震的全程
+2E	bedside_day.py	timed	同一出发点的床边反应、重返庭院、拿钥匙和过门	受选择影响的前段、其他开局及未进入这些后续的情况
+express	quest_returns.py	goal	逐名核实记录与交付	接近、观察、保存和传达方式的连续检验
+pangil	pangil_exit.py	stage	四处腐化源、猎人交锋、脱险或未决	调查和最终回报获认可的过程
+festival	chapter_endings.py	goal	处理威胁与完成所选阵营委托	情报、立场和两项委托之间的真实消耗
+nightsea	nightsea_terms.py	stage	承诺、消息、原件与抄本资格	准备、潜水、取得实物和带回地表
+pages	quest_returns.py	goal	实际将书页交还守书人	追查、回收和返回全程
+colossus	carrier_costs.py	stage	持件、自毁、撤离与下层回援	上层后续保留区间，仍需全席位接入前段
+mark	chapter_endings.py	goal	印记解除的实际生效条件	发现、调查与赶路中的病程和整备
+3C	allies_fleet.mjs	timed	会见、雇船、交涉、两道实物命令与通路	岗哨交涉失败后的敌对遭遇、取得财物的前段和更多分工
+scroll	chapter_endings.py	goal	护送、使命与卷轴去向	沿途保护与交付后的真实生效状态
+3B	plague_cavern_policy.mjs	timed	读书、送补给、救出两人、清场、起身、断源与复发观察	调查者和固定队伍均为条件，队伍残缺时的改派及其他路线另核
+spire	spire_delivery.py	stage	清出停靠点和全队实际登高	接近、侦察、登船与绕行条件
+4C	continuity_column.mjs	timed	命令生效后，逐人核对交易、护送、移动与到达	下令前的威胁解除、非测绘道路、个体重伤和追兵实战
+4E@17	avernus_policy.mjs	timed	伏击后交涉、护送、赌场与取件	先前袭击、未获提前会面时的决斗和其他办法
+apparatus	chapter_endings.py	goal	教授被击败且装置已毁	飞艇、抵达和实际破坏装置的路径
+4E@18	sanctum_study.py	stage	交接、持杖、战斗和追踪的部分分支	合并策略覆盖和下一章真实承接
+trapdoor	chapter_endings.py	goal	实际穿过活板门	抵达城堡、威胁处置和此前交易的状态
+4A	joined_trials.py	timed	前室、连续追击、救龙与晶体交付的同一行动序列	其他配法和队伍、原版特设怪物以及后续未决
+4E@19	reseal_policy.mjs	timed	共同条件下的拔杖、短休、卡斯到场与得知地点	承接十八级、前段小规模战斗与 Y7 守卫
+guardians	chapter_endings.py	goal	真正通过守卫区抵达 Z14	接近、实际交涉或战斗以及升级承接
+4E@20	chime_target.mjs	stage	从印记城到半位面、仪式和放逐，保留未进终室的开局	其余队伍、上一章伤势、准备和物品承接
+throne	../../tools/adventure_exact/throne.mjs	stage	安全区近战条件下的交锋、反制与王冠交接	前面各首领、前往王座和不同阵型与承接状态

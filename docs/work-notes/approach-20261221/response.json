@@ -1,0 +1,98 @@
+{
+  "basis": {
+    "approach_first.py": "83f7301d07ff19b8f4847b9b0ac83207aa29f9420f3bc1c0d1fe47dc26fed177",
+    "approach_response.js.inc": "8b190467a973fdc07a895a68bc6c039934aae891f0b6cd3d475e59f11e0a1437",
+    "approach_response.py": "f103eaabebc378d0b06e33389d8dbfdad7ce2252002420abff0dde227a64f2d8",
+    "evidence.json": "648574204aef37251c45487a87b212991fea292ad455cc86463922c76bb975ea"
+  },
+  "files": [
+    [
+      "response.csv.gz",
+      2268,
+      "9a62e6340ac264382d957c43b1402892738833a8aaede88971028393453848f3"
+    ],
+    [
+      "first-round.csv",
+      60,
+      "6c80b73feac44e41b33af3666a375320928a7c8152350c7359e7a6be46bde79a"
+    ]
+  ],
+  "programs": {
+    "1": "c101aee0fb6bfa330bb6a7c544046a30d770afd03daa80f9edaa1e61413e3ae6",
+    "2": "6296ba8831a23547442c829e668559868c6c77e6f2b8622980a9d0d210b2c2b4",
+    "main": "077ba1c0c94e7699c4cc16a3ff3d15ee4993a087c33249e8c795fa2c29c12ba0"
+  },
+  "rankEligible": false,
+  "raw": {
+    "camp-full-aid": [
+      211,
+      "878c5a3927c60eb08c97dc78ef925acb8743783cae6227631d978d152baca924"
+    ],
+    "camp-full-hold": [
+      211,
+      "706ad2914768cb4182f30ef8e83efecc28c3ad86a28fbcf9f1a4615ed6829c41"
+    ],
+    "camp-ref-aid": [
+      167,
+      "faf1a85c8b9a65ace2157984d1a5604537e66fea47a33e991dd8ae4569f85773"
+    ],
+    "camp-ref-hold": [
+      167,
+      "e417812e18b2b9adc8095c5fea7b818128bfc8a09a1d73c72d233075de6c94ff"
+    ],
+    "scout-full-aid": [
+      211,
+      "f833ba5546fc4b98ca6d5d07f2b4e7e0b82f3194ff5449253daa216cb8d2a7aa"
+    ],
+    "scout-full-hold": [
+      211,
+      "331af657aed60fca4c437feac6bc85e488649684482bc13d7b4d95a856495fc6"
+    ],
+    "scout-ref-aid": [
+      167,
+      "1144c744916cd868adb6b60909ce7163c3cf462eb3ea5888ab5fa58cb7d2e221"
+    ],
+    "scout-ref-hold": [
+      167,
+      "e09a945e0711fe147a55c692b91ed874628fe33a837e829a4edd2417226a6e8f"
+    ],
+    "wade-full-aid": [
+      211,
+      "469eb325e79aa174387e886f8755dc3b3631a8a7af07c1fba59e2da0de79e73c"
+    ],
+    "wade-full-hold": [
+      211,
+      "efdd6a9f45150b3f73ec193a2852b95601fd15c32ed245cc8448944cd2700632"
+    ],
+    "wade-ref-aid": [
+      167,
+      "282777ee19acae9699a9192a4f88741f88a03afe27025fd793eced584985790c"
+    ],
+    "wade-ref-hold": [
+      167,
+      "65c94aebd43904aa2ed242d6ef65bd3e10b4bf4c2cb4c68f9ab7bf6c040bc76c"
+    ]
+  },
+  "sources": {
+    "aid": {
+      "ref": "5etools-src/data/actions.json#/action/21",
+      "sha256": "de4ece3fff7adf4f0b08a4ee6f16168d3c563c1344c17e76ca622567e82e5c88"
+    },
+    "death": {
+      "ref": "5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/17/entries/9",
+      "sha256": "cb728a1d79a4f986d12c2954d16ded420c421f558e6f3056a1b2257d0d210dcf"
+    },
+    "dodge": {
+      "ref": "5etools-src/data/actions.json#/action/11",
+      "sha256": "8b0c3b292a50a688d348145d5b0c4a335161d13a987b27083ad462eaafef1cf6"
+    },
+    "kit": {
+      "ref": "5etools-src/data/items.json#/item/1015",
+      "sha256": "489345f0187531259561a1f09b66dad03a4bf2b998dd40785bc914c311d28d5b"
+    },
+    "word": {
+      "ref": "5etools-src/data/spells/spells-xphb.json#/spell/180",
+      "sha256": "741ab26ef073d5ff4c029f5ecf6797ae9735fa5a784dc81e7786358799b9c6c7"
+    }
+  }
+}

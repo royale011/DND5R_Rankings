@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>闭馆前，谁来答话？ · 博物馆闭馆之夜</title>
+<style>
+:root{color-scheme:light dark;--ink:#183e36;--soft:#50645f;--paper:#f4f4eb;--face:#fffef8;--line:#c7d5ca;--brand:#146653;--wash:#e5eee5;--rust:#9b411c;--hot:#f4cead;--ground:#f8f8ef;--chip:#fffef8}
+@media(prefers-color-scheme:dark){:root{--ink:#e2f2e3;--soft:#b4cec3;--paper:#0f211f;--face:#172d27;--line:#435d53;--brand:#9ed9be;--wash:#203d34;--rust:#ffb38d;--hot:#664332;--ground:#152b25;--chip:#163229}}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.72 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1080px;margin:auto;padding:24px 4% 54px}
+header{margin:31px 0 20px}header p{max-width:50em}
+nav,footer{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;font-size:.93rem}nav b{margin-right:auto}a{color:inherit;text-underline-offset:4px}
+h1,h2{font-family:serif;text-wrap:balance;line-height:1.35;margin:6px 0 13px}h1{font-size:clamp(2rem,5vw,2.84rem)}h2{font-size:clamp(1.42rem,3vw,1.8rem)}h3{margin:0;font-size:1.12rem}
+p{margin:6px 0 12px}.muted,small,footer{color:var(--soft);font-size:.92rem}small{display:block}
+section{margin:20px 0 24px;border-radius:12px;background:var(--face);border:1px solid var(--line);padding:22px 26px}
+.tag{color:var(--rust);font-size:.88rem;font-weight:650;letter-spacing:.1em}
+button,select{border:1px solid var(--line);background:var(--face);color:var(--ink);min-height:43px;font:inherit;cursor:pointer;border-radius:6px;text-align:left;padding:7px 11px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.94rem}
+th,td{border-bottom:1px solid var(--line);text-align:right;padding:9px 5px}
+th:first-child,td:first-child{text-align:left}thead{color:var(--soft)}tbody tr:last-child{background:var(--wash)}
+.panel{display:flex;align-items:center;gap:9px 14px;flex-wrap:wrap}
+label{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.hero{display:grid;gap:10px;grid-template-columns:repeat(3,1fr);margin:14px 0 18px}
+.hero div{border-radius:9px;padding:13px;background:var(--wash)}
+.hero strong{font-size:1.8rem;display:block;letter-spacing:-.02em;color:var(--brand)}
+.lede{font-weight:650;color:var(--brand)}
+@media(max-width:640px){main{padding:15px 3%}section{padding:15px 12px}td,th{font-size:.83rem;padding:8px 2px}label{font-size:.95rem}.hero{gap:6px}.hero div{padding:9px 6px;font-size:.85rem}.hero strong{font-size:1.38rem}h1{font-size:1.9rem}}
+</style>
+<main>
+<nav><b>冒险日研究　1C</b><a href="bayvisit.html">交甲时间</a><a href="outrun.html">逃离博物馆</a><a href="index.html">权重预览</a></nav>
+<header><span class="tag">博物馆晚宴　·　清洁通道</span><h1>闭馆前，谁来答话？</h1>
+<p>工作人员发现了人。能不能回到原处，取决于闭馆前还剩多久、守卫有没有介入，以及队友当时还在不在身边。</p>
+<small>一级队伍的条件重放。每个时点采用相同的 8 个开场、两种激励安排与七套准备方案。不同条件不代表实际出现频率。</small></header>
+<div class="panel"><label>斜格<select id="mode"><option value="square">固定 5 尺</option><option value="alternating">交替 5／10 尺</option></select></label></div>
+<section><h2>这次遇见工作人员，接下来呢？</h2>
+<label>被发现时刻<select id="case"><option value="inside">19:57:24　来取用品</option><option value="interrupt">19:57:12　进门时相遇</option><option value="north">19:57:32　另一侧来人</option><option value="bad-tip">19:59:00　消息过时</option></select></label>
+<table><thead><tr><th>现场反应</th><th>重新<br>就位</th><th>确认<br>送达</th><th>转入<br>V15</th><th>呼叫<br>增援</th></tr></thead><tbody id="events"></tbody></table>
+<p id="timing" class="lede"></p>
+<small>“只请离开”仍须离开、重新查看、确认无人并按时返回。“守卫询问”只在未呼救时允许一次说服。“持续关注”组另找地方躲藏。V15 可以藏人，回展台还要经过其他守卫。</small>
+</section>
+<section id="return"><h2>接受引导，先回展厅</h2>
+<p>按上面选择的到访时刻重放。游侠穿礼服回到宝石厅，不试图说服守卫离开。什么时候能再进通道，要等他亲自看过才知道。</p>
+<table><thead><tr><th>守卫继续观察</th><th>重新<br>就位</th><th>改去<br>V15</th><th>确认<br>交付</th><th>交付且<br>全员自由</th></tr></thead><tbody id="accept"></tbody></table>
+<p id="uniform" class="lede" aria-live="polite"></p>
+<small>每行 112 条。各观察时长都是项目假设。假定守卫肯代管带到展厅的甲，寄存后按礼服行动。留在馆内、被要求离开或听见呼援都不能单独证明被捕。</small>
+<h3>原本引发呼援的开局，改为配合后如何？</h3>
+<p>只取守卫回岗的条件。保留原来的答复、装备和架绳过程，改掷后半段的骰子，每次开局分八次续跑。这里沿用进入展厅前的分工，不让人物预知自己会失手。</p>
+<table><thead><tr><th>晚宴激励</th><th>原本呼援<br>续跑数</th><th>其中确认<br>交付</th><th>全部续跑<br>交付</th></tr></thead><tbody id="branches"></tbody></table>
+<p id="branchesNote" class="note"></p>
+<small>这是两种选择在同一批情境中的对照。没有把原来呼援的路线判为失败。续跑共用前段，不能按八倍独立样本理解。</small></section>
+<section id="stalls"><h2>清洁门一直有人盯着，还能改道吗？</h2>
+<p>这里合看四个到访时刻，只切换上方量距。游侠从宝石厅西门通过 V12，走到盥洗室 V15 需要八十五尺。赶在闭馆前躲进隔间，能避开闭馆时的检查。</p>
+<label>走到隔间的时间<select id="walk"><option value="timed">按图走，另留一轮藏好</option><option value="crowd">有人群阻挡，速度减半</option><option value="minute">沿用原先预留的一分钟</option></select></label>
+<label>距闭馆已不足一分钟<select id="when"><option value="1">立即改走公开通道</option><option value="0">再花六秒查看清洁门</option></select></label>
+<p class="lede" id="during" aria-live="polite"></p>
+<p id="refused" class="muted"></p>
+<h3>闭馆之后，还要再过两处巡逻</h3>
+<p>下表只看按图走、时间不足时立即改道的队伍。假定守卫连续三轮未能发现或拦截游侠。他仍须完成躲藏、攀爬和取件，再从追捕中脱身。上方时间对照不会改变这套固定条件。</p>
+<table><thead><tr><th>已选做法</th><th>到展台</th><th>交付</th><th>交付且<br>全员自由</th></tr></thead><tbody id="steal"></tbody></table>
+<small id="clearRoute"></small>
+<p class="muted">每行 512 条，来自八个原始开局。三轮是有利条件，巡逻中途发现人的后续仍未决。手里没有的甲不能穿，法师护甲与铆钉皮甲分开核算。</p>
+</section>
+<section><h2>把两队的分工放在一起比较</h2>
+<p>同一条当面交甲路线，原先法师队由诗人带袋，替补队由替补本人带袋。法师在这三种对照里都没有使用法师护甲。</p>
+<label>分工<select id="seats"><option value="original">原来的带袋人</option><option value="self">一律由游侠出面</option><option value="bard">两队都由诗人带袋</option></select></label>
+<table><thead><tr><th>队伍</th><th>说服<br>成功</th><th>确认<br>送达</th><th>确认无人<br>被扣留</th></tr></thead><tbody id="roles"></tbody></table>
+<p id="compare" class="lede" aria-live="polite"></p>
+<small>每队 64 条。只有在场并且没有忙于其他行动的人能够代答。旧的开窗指标中，替补和诗人都得 7 分。诗人能否在场，取决于同分时如何安排任务。</small>
+</section>
+<section><h2>一枚激励能帮到哪一步？</h2><p>守卫尚未呼救，游侠第一次说服失败。此处比较是否花掉他在晚宴中已经获得的激励。花掉后不能再用同一枚骰子挣脱擒抱。</p>
+<div id="figures" class="hero"></div>
+<p id="detail"></p>
+<small>追加交锋只涉及两个开场，每条各重放八次。沿用已付出的交涉、开窗和结绳记录。没有按重复次数推算一般成功率。</small>
+</section>
+<section><h2>闭馆以后</h2>
+<p>工作人员实际走回大厅报告，V13 一名守卫再去暗门查看。这里的 18 秒是项目对照。报告、当场认出、擒抱和押送分别核实。</p>
+<small id="late"></small>
+</section>
+<footer><a href="../work-notes/stalls-20261226/clocks.csv">改道时间</a><a href="../work-notes/stalls-20261226/approach.csv">巡逻对照</a><a href="../work-notes/2026-12-25-gala-return.md">配合守卫与后续交付</a><a href="../work-notes/gala-choices-20261225/branches.csv">分段重放</a><a href="../work-notes/2026-12-25-gallery.md">核对依据与假设</a><a href="../work-notes/gallery-20261225/counts.csv">分组读数</a><a href="../work-notes/gallery-20261225/path.csv">备用路线</a></footer>
+</main>
+<script>
+const detours=@@DIVERSION@@,data=@@GUEST@@,el=id=>document.getElementById(id);
+function row(...a){return '<tr>'+a.map((v,i)=>i?'<td>'+v+'</td>':'<th scope="row">'+v+'</th>').join('')+'</tr>'}
+function paint(){
+ const get=(k,c='all',a='all')=>data[[el('mode').value,k,c,a].join('/')];
+ const c=el('case').value;
+ el('events').innerHTML=['redirect','appeal','watch'].map((k,i)=>{
+  const z=get(k,c);return row(['只请离开','守卫询问','持续关注'][i],z.launch,z.delivery,z.stalls,z.called)
+ }).join('');
+ el('timing').textContent='每行 '+get('watch',c).n+' 条。'+(c==='bad-tip'?'19:59:06 回到展厅。只剩 54 秒，赶不上本组原先预留的一分钟。下方另按图测量实际走法。':'有时间去 V15。是否能在闭馆后返回展厅，需要另看路线和安保。');
+ const pick=(label,decision,tail='')=>data[[el('mode').value,label,c,decision,...(tail?[tail]:[])].join('/')];
+ const first=pick('keep','0','accept'),deny=pick('keep','0','exclude');
+ el('accept').innerHTML=['0','30','60','close'].map((d,i)=>{
+  const t=pick('keep',d,'accept');
+  return row(['立即回岗','30 秒','60 秒','直到闭馆'][i],t.ready,t.stall,t.delivery,t.free)
+ }).join('');
+ el('uniform').textContent='立即回岗时，原游说方案确认交付 '+first.oldHand+' 次，改为配合有 '+first.delivery+' 次。'+(deny?'其中 '+first.deposit+' 次须寄存甲。若守卫拒绝代管，这 '+deny.leave+' 次须另查离场，见下方改道对照。':'这组没有游侠当面交甲给守卫的情况。');
+ const variants=['grasp','none'].map(k=>pick('late',k));
+ el('branches').innerHTML=variants.map((z,i)=>row(i?'没给':'已给游侠',z.fromShout,z.whenShout,z.handoff+' / '+z.n)).join('');
+ el('branchesNote').textContent='全部续跑中，有 '+variants.reduce((a,v)=>a+v.clear,0)+' 次既确认交付，也确认全队未被扣留。实际用掉激励 '+variants[0].used+' 次。';
+ const path=detours[el('mode').value],time=path.clocks[el('walk').value+el('when').value];
+ el('during').textContent='448 条路线里，'+time[0]+' 条赶在闭馆前藏好，'+time[2]+' 条时间不够，后续未决。藏好后有 '+time[1]+' 条能从同伴的袋中取甲穿上。';
+ el('refused').textContent='另外 64 条要求离场的路线里，有 '+time[3]+' 条能及时走到馆外。游侠仍持有甲，尚未重返馆内。';
+ const z=path.outcomes;
+ el('steal').innerHTML=[['base','普通替补队'],['skip','法师未施法'],['ward','法师护甲'],['base-kit','计划当面交甲'],['base-cache','预存甲']].map(([k,title])=>row(title,...z[k].slice(1))).join('');
+ el('clearRoute').textContent='与第一行相比，法师护甲多确认 '+(z.ward[2]-z.base[2])+' 次交付。后两行用普通替补队，未施法法师队的对应结果相同。';
+ const mode=el('seats').value;
+ const pair=[get(mode==='original'?'appeal':mode,'all','base-kit'),get(mode==='self'?'self':'appeal','all','skip-kit')];
+ el('roles').innerHTML=pair.map((z,i)=>row(['普通替补队','法师队'][i],z.answered,z.delivery,z.safe)).join('');
+ const gap=pair[1].delivery-pair[0].delivery;
+ el('compare').textContent=gap?'法师队多送达 '+gap+' 次。试着把两队的带袋人都换成诗人。':'两队确认送达的次数相同。';
+ const a=get('die'),b=get('reroll');
+ el('figures').innerHTML=[['有激励且失手',a.n],['挽回交涉',a.answered],['原骰送达',a.delivery]].map(([k,v])=>'<div>'+k+'<strong>'+v+'</strong></div>').join('');
+ el('detail').textContent='固定交涉和准备过程，重放之后的交锋。'+b.n+' 条里有 '+b.delivery+' 条确认送达，'+b.safe+' 条还确认无人被扣留。';
+ el('late').textContent='这把尺下，'+get('late').arrived+' 条闭馆后接触记录获得了实际出警结果。现场后续待核，未按任务失败处理。';
+}
+for(const id of ['mode','case','seats','walk','when'])el(id).onchange=paint;
+paint();
+</script>
+</html>

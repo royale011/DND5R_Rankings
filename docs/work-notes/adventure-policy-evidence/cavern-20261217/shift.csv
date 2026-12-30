@@ -1,0 +1,145 @@
+﻿grid,batch,team,seat,plan,metric,more,less,change
+alternating,check,fixed,Druid,quiet,down,0,7,-7
+alternating,check,fixed,Druid,quiet,alert,3,0,3
+alternating,check,fixed,Druid,quiet,reported,5,3,2
+alternating,check,fixed,Druid,quiet,installed,2,1,1
+alternating,check,fixed,Druid,quiet,slots,4,0,8
+alternating,check,fixed,Druid,survey,down,0,4,-4
+alternating,check,fixed,Druid,survey,alert,1,0,1
+alternating,check,fixed,Druid,survey,reported,4,1,3
+alternating,check,fixed,Druid,survey,installed,1,0,1
+alternating,check,fixed,Druid,survey,slots,1,0,3
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,down,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,alert,2,0,2
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,reported,0,1,-1
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,installed,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,slots,2,0,8
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,down,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,alert,1,0,1
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,reported,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,installed,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,slots,1,0,4
+alternating,check,mixed,Druid,aura,down,1,8,-7
+alternating,check,mixed,Druid,aura,alert,3,0,3
+alternating,check,mixed,Druid,aura,reported,6,6,0
+alternating,check,mixed,Druid,aura,slots,0,0,0
+alternating,check,mixed,Druid,plain,down,0,4,-4
+alternating,check,mixed,Druid,plain,alert,1,0,1
+alternating,check,mixed,Druid,plain,reported,4,1,3
+alternating,check,mixed,Druid,plain,slots,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,down,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,alert,2,0,2
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,reported,0,4,-4
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,slots,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,down,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,alert,1,0,1
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,reported,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,slots,0,0,0
+alternating,prior,fixed,Druid,quiet,down,3,4,-1
+alternating,prior,fixed,Druid,quiet,alert,2,0,2
+alternating,prior,fixed,Druid,quiet,reported,2,5,-3
+alternating,prior,fixed,Druid,quiet,installed,2,1,1
+alternating,prior,fixed,Druid,quiet,slots,2,0,4
+alternating,prior,fixed,Druid,survey,down,3,4,-1
+alternating,prior,fixed,Druid,survey,alert,1,0,1
+alternating,prior,fixed,Druid,survey,reported,2,3,-1
+alternating,prior,fixed,Druid,survey,installed,2,1,1
+alternating,prior,fixed,Druid,survey,slots,2,0,4
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,down,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,alert,1,0,1
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,reported,1,1,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,installed,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,slots,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,down,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,alert,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,reported,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,installed,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,slots,0,0,0
+alternating,prior,mixed,Druid,aura,down,3,4,-1
+alternating,prior,mixed,Druid,aura,alert,2,0,2
+alternating,prior,mixed,Druid,aura,reported,2,5,-3
+alternating,prior,mixed,Druid,aura,slots,0,0,0
+alternating,prior,mixed,Druid,plain,down,3,4,-1
+alternating,prior,mixed,Druid,plain,alert,1,0,1
+alternating,prior,mixed,Druid,plain,reported,2,2,0
+alternating,prior,mixed,Druid,plain,slots,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,down,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,alert,1,0,1
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,reported,1,1,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,slots,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,down,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,alert,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,reported,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,slots,0,0,0
+square,check,fixed,Druid,quiet,down,0,5,-5
+square,check,fixed,Druid,quiet,alert,3,0,3
+square,check,fixed,Druid,quiet,reported,5,3,2
+square,check,fixed,Druid,quiet,installed,2,2,0
+square,check,fixed,Druid,quiet,slots,8,1,11
+square,check,fixed,Druid,survey,down,0,4,-4
+square,check,fixed,Druid,survey,alert,2,0,2
+square,check,fixed,Druid,survey,reported,4,2,2
+square,check,fixed,Druid,survey,installed,2,1,1
+square,check,fixed,Druid,survey,slots,5,0,8
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,down,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,alert,1,0,1
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,reported,1,0,1
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,installed,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,slots,2,1,1
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,down,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,alert,1,0,1
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,reported,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,installed,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,slots,1,0,2
+square,check,mixed,Druid,aura,down,0,4,-4
+square,check,mixed,Druid,aura,alert,3,0,3
+square,check,mixed,Druid,aura,reported,3,3,0
+square,check,mixed,Druid,aura,slots,0,0,0
+square,check,mixed,Druid,plain,down,0,2,-2
+square,check,mixed,Druid,plain,alert,2,0,2
+square,check,mixed,Druid,plain,reported,2,2,0
+square,check,mixed,Druid,plain,slots,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,down,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,alert,1,0,1
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,reported,1,0,1
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,slots,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,down,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,alert,1,0,1
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,reported,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,slots,0,0,0
+square,prior,fixed,Druid,quiet,down,0,4,-4
+square,prior,fixed,Druid,quiet,alert,4,0,4
+square,prior,fixed,Druid,quiet,reported,3,2,1
+square,prior,fixed,Druid,quiet,installed,1,1,0
+square,prior,fixed,Druid,quiet,slots,5,0,9
+square,prior,fixed,Druid,survey,down,0,2,-2
+square,prior,fixed,Druid,survey,alert,2,0,2
+square,prior,fixed,Druid,survey,reported,1,2,-1
+square,prior,fixed,Druid,survey,installed,0,1,-1
+square,prior,fixed,Druid,survey,slots,3,0,6
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,down,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,alert,1,0,1
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,reported,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,installed,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,slots,1,0,1
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,down,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,alert,1,0,1
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,reported,0,1,-1
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,installed,0,1,-1
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,slots,1,0,3
+square,prior,mixed,Druid,aura,down,0,4,-4
+square,prior,mixed,Druid,aura,alert,4,0,4
+square,prior,mixed,Druid,aura,reported,3,3,0
+square,prior,mixed,Druid,aura,slots,0,0,0
+square,prior,mixed,Druid,plain,down,0,1,-1
+square,prior,mixed,Druid,plain,alert,2,0,2
+square,prior,mixed,Druid,plain,reported,1,2,-1
+square,prior,mixed,Druid,plain,slots,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,down,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,alert,2,0,2
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,reported,0,1,-1
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,slots,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,down,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,alert,1,0,1
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,reported,0,1,-1
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,slots,0,0,0

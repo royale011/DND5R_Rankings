@@ -1,0 +1,111 @@
+{
+  "rankEligible": false,
+  "raw": "6eaec2b153c4f3988ecc17beaa9b5721dc79c467b90da7ca559c2a34b732c3b6",
+  "script": "3093a10b9b2b95726d53aa73309ad2554d42fc4a5f30a299338a19d5f13acec9",
+  "shares": {
+    "alternating": {
+      "afterRestSlot": 40,
+      "awake": 42,
+      "clearRoute": 39,
+      "dayCarrier": 0,
+      "delay": 17,
+      "divine": 0,
+      "handed": 16,
+      "hit": 23,
+      "knownSending": 1,
+      "message": 0,
+      "norHP": 42,
+      "otherPCsLeft": 0,
+      "otherSlots": 1,
+      "planeShift": 1,
+      "possibleSending": 0,
+      "preparedTeleport": 40,
+      "reached": 17,
+      "recall": 0,
+      "restBy": 40,
+      "restCast": 40,
+      "restRank": 40,
+      "stoneAtHome": 20,
+      "stoneHandoff": 0,
+      "stoneWithSpeaker": 19,
+      "walk": 17,
+      "wind": 0
+    },
+    "square": {
+      "afterRestSlot": 21,
+      "awake": 61,
+      "clearRoute": 21,
+      "dayCarrier": 0,
+      "delay": 10,
+      "divine": 0,
+      "handed": 10,
+      "hit": 19,
+      "knownSending": 0,
+      "message": 0,
+      "norHP": 61,
+      "otherPCsLeft": 0,
+      "otherSlots": 2,
+      "planeShift": 0,
+      "possibleSending": 0,
+      "preparedTeleport": 21,
+      "reached": 10,
+      "recall": 0,
+      "restBy": 10,
+      "restCast": 21,
+      "restRank": 21,
+      "stoneAtHome": 61,
+      "stoneHandoff": 0,
+      "stoneWithSpeaker": 40,
+      "walk": 10,
+      "wind": 0
+    }
+  },
+  "source": "283c57b9ee12f8c11880b8998a88726a4b48cdf2cf32805a227d624d5e1ceb9c",
+  "sources": [
+    [
+      "items.json",
+      "/item/2043",
+      "37a7f2cfa38385f2cf352269a82e97aad71a8f5856af1d0764e425e8c7f2cabe"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/147",
+      "8e4401307279c9fdaa94916ce964a32b34a8b4008edcd7ea3f6ac96fb2a85052"
+    ],
+    [
+      "adventure/adventure-aud.json",
+      "/adventureData/0/data/4/entries/14",
+      "f672a1eb47dd9b390652a18e667f7225249f9b4cdf6d06593e7f53bc9e78d81b"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/300",
+      "159b5c0c60f6b20be9cdb0e59b5af99799f809b0c1eddaf52fe2d7fde2dbf59e"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/382",
+      "896533b0dae59b4264c1c65d99861fbf7985df6f1d5be88158b848520601d888"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/387",
+      "69632101eca24e4067dc2d9bddaf198f5bc1176b340e4247e85a9c0e2d8da8d1"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/261",
+      "5f022c21f84327f20f22460924e1a5242e4db16364ad6c6c2c213f7892fcfbc9"
+    ],
+    [
+      "class/class-cleric.json",
+      "/classFeature/39",
+      "81475432e6f87cfffaf98869c590aadaf01f4d8d12fd40c5d6b2a0e43f4a8c3d"
+    ]
+  ],
+  "table": [
+    "contact.csv",
+    103,
+    "90ad3ecf2d46d20a05209ef2da0c256ebf2196c5c69ee248fd1fee929a22c965"
+  ]
+}

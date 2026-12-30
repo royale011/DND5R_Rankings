@@ -1,0 +1,24 @@
+{
+  "description": "项目复核坐标；职业名单以对应印本 JSON 的逐条数据为准，本表不授予法术。",
+  "publication": {
+    "path": "5etools-homebrew/collection/D&D Beyond; D&D Beyond Drops.json",
+    "pointer": "/_meta/sources/0",
+    "sha256": "c9e023ca8a9b40a0027742988bcc8531b682992632b5fe3de4b5a7adbc298cae"
+  },
+  "listConvention": {
+    "path": "5etools-src/data/book/book-xphb.json",
+    "pointer": "/bookData/0/data/7/entries/3/entries/3",
+    "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba"
+  },
+  "classFeatures": {
+    "Bard": ["XPHB", "Spellcasting", "/classFeature/29", "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27"],
+    "Cleric": ["XPHB", "Spellcasting", "/classFeature/26", "1d9100e7546ead72d1ee59d888f53b7d2ba228d94641761666a311c83d374851"],
+    "Druid": ["XPHB", "Spellcasting", "/classFeature/22", "e0292c6e303254d9fed96d10336886118f04deedc3fbfee83db839fda6c5dfa0"],
+    "Paladin": ["XPHB", "Spellcasting", "/classFeature/25", "3a282030fe790e9f8ce07768caadce5e8f211c6840b74f3616fdccfb5aa0b53f"],
+    "Ranger": ["XPHB", "Spellcasting", "/classFeature/32", "f899dca581eeac5c8b30af37fa4da8773d5dd9d742bacf6f4bfc314b963d875a"],
+    "Sorcerer": ["XPHB", "Spellcasting", "/classFeature/21", "25cee9c9c50750db33fc988287acddc4b54329079cde4302bc97dfda301ae91e"],
+    "Warlock": ["XPHB", "Pact Magic", "/classFeature/20", "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4"],
+    "Wizard": ["XPHB", "Spellcasting", "/classFeature/16", "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70"],
+    "Artificer": ["EFA", "Spellcasting", "/classFeature/0", "7f26e424a66cf06b3671cdd2e3a05bfe334b33fa5ddce5a27f8885bd4c6a01d6"]
+  }
+}

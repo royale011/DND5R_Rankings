@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>毒云升起，谁还能反制？ · 死于赛尔</title>
+<style>
+:root{color-scheme:light dark;--ink:#183e36;--soft:#50645f;--paper:#f4f4eb;--face:#fffef8;--line:#c7d5ca;--brand:#146653;--wash:#e5eee5;--rust:#9b411c;--hot:#f4cead;--ground:#f8f8ef;--chip:#fffef8}
+@media(prefers-color-scheme:dark){:root{--ink:#e2f2e3;--soft:#b4cec3;--paper:#0f211f;--face:#172d27;--line:#435d53;--brand:#9ed9be;--wash:#203d34;--rust:#ffb38d;--hot:#664332;--ground:#152b25;--chip:#163229}}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.72 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1080px;margin:auto;padding:24px 4% 54px}
+header{margin:31px 0 20px}header p{max-width:50em}
+nav,footer{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;font-size:.93rem}nav b{margin-right:auto}a{color:inherit;text-underline-offset:4px}
+h1,h2{font-family:serif;text-wrap:balance;line-height:1.35;margin:6px 0 13px}h1{font-size:clamp(2rem,5vw,2.84rem)}h2{font-size:clamp(1.42rem,3vw,1.8rem)}h3{margin:0;font-size:1.12rem}
+p{margin:6px 0 12px}.muted,small,footer{color:var(--soft);font-size:.92rem}small{display:block}
+section{margin:20px 0 24px;border-radius:12px;background:var(--face);border:1px solid var(--line);padding:22px 26px}
+.tag{color:var(--rust);font-size:.88rem;font-weight:650;letter-spacing:.1em}
+button,select{border:1px solid var(--line);background:var(--face);color:var(--ink);min-height:43px;font:inherit;cursor:pointer;border-radius:6px;text-align:left;padding:7px 11px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+button[aria-pressed=true]{background:var(--brand);color:var(--face);border-color:var(--brand)}
+.picks{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
+label{display:flex;gap:10px;flex-wrap:wrap;align-items:center;color:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px}
+.steps button{text-align:center}
+.split{display:grid;grid-template-columns:1.55fr 1fr;align-items:center;gap:18px}
+svg{display:block;width:100%;background:var(--ground);border-radius:8px}
+aside{padding:15px 0}#verdict{font-size:1.1em;font-weight:bold;color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0;line-height:1.5}
+td,th{padding:9px 4px;text-align:right;border-bottom:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left}
+thead{color:var(--soft)}tbody tr:first-child{background:var(--wash)}
+#tabs{margin-bottom:14px}
+@media(max-width:760px){.split{grid-template-columns:1fr;gap:4px}section{padding:16px 14px}main{padding:16px 3%}td,th{font-size:.86rem;padding:9px 3px}.steps button{font-size:.93rem;padding:6px 3px}}
+</style>
+<main>
+<nav><b>冒险日研究　2E</b><a href="refuge.html">伤员安置</a><a href="friendly.html">火球与尸妖</a><a href="connection.html">瓦尔与反制</a><a href="index.html">权重预览</a></nav>
+<header><span class="tag">死于赛尔　·　法师庭院</span>
+<h1>毒云升起，谁还能反制？</h1>
+<p>魔契师看得见第一名恐惧武士施法。等第二名武士出手，浓雾已经隔开双方。法师还留着五环位，此时能做什么？</p>
+<small>同一支九级队伍，同一开局。只重放巡逻队出现以后的战斗和后续行动，未计入正式总榜。</small></header>
+<div class="picks">
+<label>起雾位置<select id="origin"><option value="middle">队伍中央</option><option value="east">队伍东侧</option></select></label>
+<label>斜向移动<select id="lane"><option value="square">固定 5 尺</option><option value="alternating">交替 5／10 尺</option></select></label></div>
+<section>
+<h2>第 26 次交锋</h2>
+<div id="tabs" class="steps" role="group" aria-label="按施法顺序查看">
+<button>初次施法</button><button>随后的火球</button><button>下一轮</button></div>
+<div class="split"><svg id="court" viewBox="-36 -30 88 60" role="img" aria-label="庭院局部站位和视线"></svg>
+<aside aria-live="polite"><span class="tag" id="stage"></span><h3 id="spell"></h3>
+<p id="verdict"></p><p id="why"></p>
+<small id="where"></small></aside></div>
+<small>每格 5 尺。武代表西口的施法者，尸、法、契、游、牧分别为尸妖、法师、魔契师、游荡者、牧师。绿色阴影为浓雾，虚线表示视线受阻。图中只画与这次施法有关的局部位置。</small>
+</section>
+<section><h2>真的起雾后，哪种做法更有利？</h2>
+<p>32 次接管中有 18 次拦下了所有死云术。下表只看其余 14 次。选择不适用时沿用主动离雾的实际结果。</p>
+<table><thead><tr><th>行动</th><th>清除<br>巡逻队</th><th>全队<br>失能</th><th>死亡<br>人次</th><th>确认<br>交付</th></tr></thead><tbody id="actions"></tbody></table>
+<small id="tips"></small>
+</section>
+<section><h2>替换一项能力，结果如何变化？</h2>
+<p>固定中央起雾的打法，比较所有 32 次接管。只改变接管时还可用的一项能力。预兆假设还留着一枚 8，黑暗强运假设还剩一次。</p>
+<table><thead><tr><th>启用能力</th><th>起雾<br>次数</th><th>确认<br>交付</th><th>交付<br>净增</th><th>死亡<br>人次</th></tr></thead><tbody id="traits"></tbody></table>
+<small>已联络门房的队伍仍可能继续行动。失能也不自动判死。这里在同一位置停下来比较。下表接着看幸存者能走多远。</small></section>
+<section><h2>求援以后，队伍还能继续吗？</h2>
+<p>固定上述 14 次初始交锋，重新比较死云术与火球术。幸存者须检查伤亡、拿到钥印、问话、查书、通过黑门，最后让后援真正通行。两道门都破坏后才算完整交付。</p>
+<table><thead><tr><th>开场与豁免</th><th>联络<br>求援</th><th>后援<br>通行</th><th>完整<br>交付</th><th>死亡<br>人次</th></tr></thead><tbody id="last"></tbody></table>
+<small>沿用表示保留当时的死亡豁免。另掷只更换庭院后段的死亡豁免，按角色和时点配对。两组都可能留有未决结果，不能相加为新开局。</small></section>
+<section><h2>把三项能力也跟到终点</h2>
+<p>只取基础队伍会遇到死云的 14 次。改变能力后，即使成功反制也保留在分母里。伤亡算到各队实际抵达的终点。</p>
+<label>庭院死亡豁免<select id="draw"><option value="fixed">沿用</option><option value="fresh">按角色与时点另掷</option></select></label>
+<table><thead><tr><th>启用能力</th><th>清除<br>巡逻队</th><th>完整<br>交付</th><th>交付<br>净增</th><th>死亡<br>人次</th></tr></thead><tbody id="extended"></tbody></table>
+<small>净增为同期多确认的交付减去少确认的交付。伤亡随接战长度变化，未确认的后续不记成成功或死亡。</small></section>
+<section><h2>法师倒下，钥印还能交给谁？</h2>
+<p>第 28、39、63 次还有游荡者能行动。他先检查法师，再捡起钥印。提前交代过方法时，他也能尝试破坏第二座黑门。原有骰序里三次都没破坏成功。</p>
+<p>两种通路裁定都让后援实际通过了。每次可以确认通路的 10%，第二座门的 45% 仍需单独完成。</p>
+<small>这是上表终点以后的另行补测。<a href="../work-notes/cloud-gates-20261225/handover.csv">核对通行</a>　<a href="../work-notes/cloud-gates-20261225/chance.csv">核对奥秘检定与风险</a></small></section>
+<footer><a href="../work-notes/2026-12-25-cloud.md">规则与复盘</a><a href="../work-notes/cloud-20261225/summary.csv">分组汇总</a><a href="../work-notes/cloud-20261225/stages.csv">后续逐场结果</a></footer>
+</main>
+<script>
+const db=@@FOG@@,el=id=>document.getElementById(id);
+let frame=1;
+const names={wizard:'法',warlock:'契',rogue:'游',cleric:'牧',caster:'武',wight:'尸'};
+function row(arr){return '<tr>'+arr.map((v,i)=>i?'<td>'+v+'</td>':'<th scope="row">'+v+'</th>').join('')+'</tr>'}
+function draw(){
+ const origin=el('origin').value,lane=el('lane').value;
+ const z=db[lane],model=z[origin],f=model.scene[frame];
+ for(const [i,b]of Array.from(el('tabs').children).entries())b.setAttribute('aria-pressed',i===frame);
+ let pic='<defs><pattern id="lines" x="-2.5" y="-2.5" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M5 0H0V5" fill="none" stroke="var(--line)" stroke-width=".19"/></pattern></defs><rect x="-36" y="-30" width="88" height="60" fill="url(#lines)"/>';
+ if(f.centre)pic+='<circle cx="'+f.centre[0]+'" cy="'+f.centre[1]+'" r="19.84" stroke="var(--brand)" stroke-width=".38" fill="#85ab49" fill-opacity=".34"/>';
+ const target=frame===1?'wizard':'warlock',xy=f.pos[target];
+ pic+='<path d="M-30 0 L'+xy[0]+' '+xy[1]+'" stroke-width=".45" fill="none" '+(frame===1?'stroke="var(--rust)" stroke-dasharray="1 1"':'stroke="var(--brand)"')+'/>';
+ for(const [i,[x,y]] of Object.entries(f.pos)){
+  const foe=i==='caster'||i==='wight',ink=foe?'var(--rust)':'var(--brand)';
+  pic+='<g transform="translate('+x+' '+y+')"><circle r="2.2" fill="'+ink+'"/><text text-anchor="middle" y="1.06" font-size="3.15" fill="var(--face)">'+names[i]+'</text></g>';
+ }
+ el('court').innerHTML=pic;
+ el('stage').textContent=frame<2?'第四轮':'第五轮';
+ el('spell').textContent=['死云术','火球术','灼热射线'][frame];
+ el('verdict').textContent=frame===1?'法师还留着反应，但看不到施法者。':'魔契师支付五环契约位，未能打断施法。';
+ el('why').textContent=['双方还看得见对方。武士通过体质豁免后，死云才成形并造成第一次伤害。','队员还没移动。瓦尔沿用刚才看到的安全落点，躲在雾里的法师也会受到伤害。','魔契师和游荡者已经走出毒云。武士可以瞄准他们，魔契师也重新获得了反制机会。'][frame];
+ el('where').textContent=frame===2?'从起雾到此时，两人合计花了 '+model.feet+' 尺移动。':'能推断落点和能看见施法动作分开核实。';
+ el('actions').innerHTML=['主动离雾','尝试解除','原地防御','敌人等视野'].map((s,i)=>{const r=model.options[i];return row([s,r.clear,r.lost,r.deaths,r.full])}).join('');
+ el('tips').textContent='尝试解除组中，'+model.options[1].reserve+' 次法师还留有五环位，实际施放 '+model.options[1].dispel+' 次。最后一行改为瓦尔等到看清对手后再施法，小队仍主动离雾。';
+ const n=z.traits[0].full;
+ el('traits').innerHTML=['基础队伍','预兆','强力戏法','黑暗强运'].map((s,i)=>{const r=z.traits[i];return row([s,r.cloud,r.full,(r.full>n?'+':'')+(r.full-n),r.deaths])}).join('');
+ el('extended').innerHTML=['基础队伍','预兆','强力戏法','黑暗强运'].map((s,i)=>{const r=z[el('draw').value][i],net=r.gained-r.lostFull;return row([s,r.clear,r.full,(net>0?'+':'')+net,r.deaths])}).join('');
+ el('last').innerHTML=['毒云 · 沿用','火球 · 沿用','毒云 · 另掷','火球 · 另掷'].map((s,i)=>{const r=z.after[i];return row([s,r.call,r.route,r.full,r.deaths])}).join('');
+}
+for(const [i,b]of Array.from(el('tabs').children).entries())b.onclick=()=>{frame=i;draw()};
+for(const id of ['lane','origin','draw'])el(id).onchange=draw;
+draw()
+</script>
+</html>

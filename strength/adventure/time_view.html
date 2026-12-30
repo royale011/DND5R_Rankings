@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>评一个子职要多久 · 5R 冒险日</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f4ed;color:#173f3a;font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;margin:0}main{width:min(1100px,94%);margin:24px auto 60px}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#5e675c;font-size:13px;letter-spacing:.07em;border-bottom:1px solid #b7c6ba;padding:8px 0}
+h1,h2,p{margin:0}h1{font:700 clamp(28px,4vw,44px)/1.5 "Noto Serif CJK SC",serif;margin:20px 0 5px}h2{font-size:18px;margin-bottom:9px}
+input,button,select{font:inherit;color:inherit}select,input[type=number],button{padding:6px 9px;background:white;border:1px solid #8ca69b;border-radius:6px;max-width:100%}select{width:100%}
+button{cursor:pointer}button:hover{background:#f0f7f2}input{accent-color:#126450}
+label{cursor:pointer}#controls{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:12px 20px;padding:20px 0}#controls label{font-size:14px;font-weight:600}
+select{display:block;margin-top:5px}input[type=range]{width:100%;display:block;margin:13px 0}
+#grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}article{background:#fffefa;border:1px solid #d4d9ce;border-radius:14px;padding:20px}
+.result{font-size:clamp(25px,3.4vw,39px);font-weight:650;font-variant-numeric:tabular-nums;line-height:1.5;white-space:normal}
+article:first-child{background:#143f39;color:#fff;border-color:#143f39}article:first-child .result{color:#b4eed3}
+.muted,.hint,small{font-size:14px;color:#495e54}.hint{margin-top:12px}
+article p{font-size:14px;margin-bottom:10px}article label{font-size:14px;display:block}article select{margin-top:6px}
+#budget{background:#fffefa;padding:16px 20px;border:1px solid #d4d9ce;border-radius:12px;margin:14px 0}
+.track{background:#efece0;height:12px;display:flex;overflow:hidden;border-radius:8px;margin:5px 0;min-width:0}.track i{display:block;background:#358274;transition:width .12s}.track b{display:block;background:#e09a4f}
+.bar{display:grid;grid-template-columns:66px 1fr 118px;align-items:center;gap:9px;font-size:14px}.bar span:last-child{text-align:right}
+.toolbar{display:flex;align-items:center;gap:8px;justify-content:space-between;margin-top:22px}.toolbar h2{margin:0}
+summary{font-weight:600;padding:14px 4px;cursor:pointer}details{border-bottom:1px solid #becfc1}details:first-of-type{margin-top:9px}
+table{width:100%;text-align:left;border-spacing:0;table-layout:fixed;border-collapse:collapse;margin:0 0 16px}
+td,th{font-size:14px;padding:10px 7px;border-bottom:1px solid #d2dbd3;vertical-align:top;overflow-wrap:anywhere}td:nth-child(2){font-variant-numeric:tabular-nums}th{color:#526459}th:first-child{width:28%}th:nth-child(2){width:16%}small{display:block;font-size:13px}
+td label{display:flex;gap:5px;align-items:flex-start}input[type=checkbox]{flex-shrink:0;width:17px;height:17px;margin:3px 2px 0 0}
+tr.omit{background:#ecebe3;color:#67746c}.warn{color:#93440b;font-weight:600}#notice{margin-top:8px}footer{margin-top:22px;font-size:14px}footer p{margin:8px 0}a{color:#126450}
+@media(max-width:700px){main{width:92%;margin-top:10px}#controls,#grid{grid-template-columns:1fr}#controls{padding:13px 0;gap:11px}article{padding:15px}.bar{grid-template-columns:54px 1fr 102px;gap:6px}.bar,td,th{font-size:13px}th:first-child{width:39%}th:nth-child(2){width:21%}td,th{padding:8px 3px}.toolbar h2{font-size:17px}button{font-size:13px}#budget{padding:13px 12px}header{font-size:11px}}
+</style>
+<main>
+<header><strong>5R　·　冒险日评测</strong><span>2026.12.27　试算</span></header>
+<h1>评一个新子职要多久？</h1>
+<p class="muted">两批各 286 组同伴。按开局和原份额确定同伴配法。试算只在本页进行。</p>
+<section id="controls">
+<label>职业<select id="profession"></select></label>
+<label>题库方案<select id="scheme">
+<option value="full">53 题 · 当前试排</option><option value="distinct">48 题 · 合并跨级重复</option><option value="focused">36 题 · 减少相似目标</option>
+<option value="support">32 题 · 保留巨人前哨</option><option value="swap">32 题 · 改测阵营委托</option>
+<option value="breadth">27 题 · 保留各类挑战</option><option value="minimum">22 题 · 保留巨人前哨</option><option value="alternate">22 题 · 盟军拦截与阵营委托</option>
+<option value="own" disabled>手动选题</option></select></label>
+<label>8 核机每天可用 <output id="clock"></output> 小时<input type="range" min="0" max="24" value="12" id="power"></label>
+<label id="manual" hidden>每级常规配法数<input id="builds" type="number" min="1" max="100" step="1" value="1"></label>
+</section>
+<section id="grid" aria-live="polite">
+<article><h2>单个新子职 · 冒险日</h2><div class="result" id="one"></div><p id="subject"></p>
+<label><input id="early" type="checkbox"> 从 1 级起算，并重跑普通替补</label>
+<label><input id="single" type="checkbox"> 已证实两环境输入完全相同，只算一遍</label></article>
+<article><h2>公开整榜 · 冒险日</h2><div class="result" id="all"></div><p id="weeks"></p>
+<label>整榜复用假设<select id="reuse"><option value="none">同一路线共用替补</option><option value="env">另试两环境相同的开局只算一遍</option><option value="refs">另试跨路线共用相同替补</option><option value="both">两项都能实现</option></select></label>
+</article></section>
+<div id="budget"><h2>各阶用时 · 公开整榜</h2><div id="tiers"></div>
+<p class="hint">色条依较慢的派工方式绘制。深绿有对应的流程记录，橙色借用海湾行程估时。同色只表示时间来源。</p>
+<p id="notice"></p></div>
+<div class="toolbar"><h2>逐题比较与取舍</h2><button id="reset" type="button">恢复全部题目</button></div>
+<p class="muted">可勾选或移除单题。表内为保留该题需占用的整榜天数，评分权重始终不动。</p>
+<section id="choices"></section>
+<footer>
+<p>范围两端分别假设有空核就接下一场、等本批结束再接下一批。16 核机保持运行。短任务若赶不上 8 核机的空档，请把每天可用时间调到 0。</p>
+<p>职业均值仅按已有子职逐级配法数估计。没有根据职业强弱、具体施法复杂度额外调整。选“自定”可以直接试算每级固定几套配法。单个子职默认复用前两级和已核准的替补，实际不符请改选。</p>
+<p>默认有 40 个题位缺少直接计时。民团使用 16 核单机实测，计入到站后的重复验证。其他部分不含新增规则实现、评审写作、DPR、岗位、受控题另算、跨机传输和无限制的团风组合。</p>
+<p>两环境和跨路线复用仍需逐项核对。只改标签或分数恰好相同不足以共用结果。精简方案没有进入正式评分。</p>
+</footer></main>
+<script>
+"use strict";
+const data=__EXPERIMENT__;
+const el=id=>document.getElementById(id);
+const pct=hours=>hours/24;
+const rows=Object.values(data.bank).sort((a,b)=>a.level-b.level||a.day.localeCompare(b.day));
+const opts=data.classes, custom="custom";
+const place=(parent,tag,text="",name="")=>{const v=document.createElement(tag);if(name)v.className=name;v.textContent=text;parent.append(v);return v};
+for(const r of opts)el("profession").add(new Option(r.label+"（"+r.n+" 个参照）",r.key));
+el("profession").add(new Option("自定 · 每级固定配法数",custom));
+const byTier=[1,2,3,4].map(t=>rows.filter(r=>r.tier===t));
+const checks=new Map(),costs=new Map(),titles=[],bars=[];
+for(const [i,items] of byTier.entries()){
+  const box=place(el("choices"),"details");
+  box.open=i===2;
+  titles.push(place(box,"summary"));
+  const table=place(box,"table"),head=place(place(table,"thead"),"tr");
+  for(const label of ["题位与主要考察","估算天数","相似题与缺少的考察"])place(head,"th",label);
+  const body=place(table,"tbody");
+  for(const r of items){
+    const tr=place(body,"tr"),label=place(place(tr,"td"),"label");
+    const pick=place(label,"input");
+    pick.type="checkbox";pick.value=r.id;pick.checked=true;
+    pick.addEventListener("change",()=>{el("scheme").value="own";refresh()});
+    checks.set(r.id,pick);
+    const names=place(label,"span",r.level+" 级 · "+r.label);
+    place(names,"small",r.day+"　"+r.tests);
+    costs.set(r.id,place(tr,"td"));
+    const peer=data.bank[r.near];
+    const detail=place(tr,"td");
+    place(detail,"small","同阶对照 · "+peer.level+" 级"+peer.label+"（"+r.common+"）");
+    place(detail,"span",r.loss);
+  }
+  const bar=place(el("tiers"),"div","","bar");
+  place(bar,"span","T"+(i+1));
+  const track=place(bar,"span","","track");
+  bars.push([place(track,"i"),place(track,"b"),place(bar,"span")]);
+}
+function unit(r,halfDuty,pace){
+  const sec=k=>1/(data.rates[k+"/linux16/"+pace]+halfDuty*data.rates[k+"/win8/"+pace]);
+  const k=r.anchor;
+  if(k==="1E")return [sec("1E-cleric"),sec("1E-reference")];
+  const v=k==="pyarados"?data.fixed:sec(k==="proxy"?"2D":k);
+  return [v,v];
+}
+function estimate(row,b,pc,pace,early,single,share){
+  const [unitA,unitB]=unit(row,pc,pace),n=row.assigned;
+  const [cards,menus]=data.screen[row.level];
+  const env=share==="both"||share==="env";
+  const allOwn=row.profiles-(env?cards/2:0);
+  const allReserve=share==="both"||share==="refs"?1:row.routes-(env?menus/2:0);
+  return {days:(unitA*allOwn+unitB*allReserve)*n/86400,
+    hours:early||row.level>=3?(unitA*b+(early?unitB:0))*n/(single?7200:3600):0};
+}
+function pair(a,b,unit,d=1){
+  const values=[a,b].sort((x,y)=>x-y).map(v=>v.toFixed(d));
+  return [...new Set(values)].join("–")+" "+unit;
+}
+function refresh(){
+  const profession=el("profession").value, p=opts.find(r=>r.key===profession);
+  const hours=+el("power").value, pc=pct(hours), early=el("early").checked, single=el("single").checked;
+  const reuse=el("reuse").value;
+  el("clock").textContent=hours;
+  el("manual").hidden=!!p;
+  const fixed=Math.min(100,Math.max(1,Math.floor(+el("builds").value||1)));
+  const a=[0,0],b=[0,0],alerts=[];
+  let count=0, proxy=0;
+  const stats=byTier.map((entries,i)=>{
+    const sums=[0,0];
+    let inferred=0;
+    const selected=entries.filter(r=>checks.get(r.id).checked);
+    const known=new Set(selected.flatMap(r=>r.tests.split(" ")));
+    const absent=[...new Set(entries.flatMap(r=>r.tests.split(" ")))].filter(v=>!known.has(v));
+    const levels=new Set(selected.map(r=>r.level));
+    const chains=new Set(selected.map(r=>r.book+" / "+r.chain));
+    const lost=[...new Set(entries.map(r=>r.level))].filter(k=>!levels.has(k));
+    if(lost.length)alerts.push("T"+(i+1)+" 缺 "+lost.join("、")+" 级");
+    if(chains.size<5)alerts.push("T"+(i+1)+" 不足五条任务链");
+    if(absent.length)alerts.push("T"+(i+1)+" 未覆盖"+absent.join("、"));
+    titles[i].textContent="T"+(i+1)+"　"+selected.length+" / "+entries.length+" 题位 · "+chains.size+" 条任务链";
+    for(const r of entries){
+      const yes=checks.get(r.id).checked, extrapolated=r.anchor==="proxy";
+      const prices=["busy","wave"].map((key,j)=>{
+        const rate=estimate(r,p?p.profiles[r.level]:fixed,pc,key,early,single,reuse);
+        if(yes){a[j]+=rate.hours;b[j]+=rate.days;sums[j]+=rate.days;
+          if(j&&extrapolated)inferred+=rate.days;}
+        return rate.days;
+      });
+      const cell=costs.get(r.id);
+      cell.parentElement.classList.toggle("omit",!yes);
+      cell.textContent=pair(prices[0],prices[1],"天");
+      place(cell,"small",extrapolated?"借海湾估时":"有对应流程");
+      if(yes){count++;if(extrapolated)proxy++;}
+    }
+    return {sums,inferred};
+  });
+  if(checks.get("4E@18").checked!==checks.get("4E@19").checked)alerts.push("4E 的 18、19 级接续需另审");
+  const max=Math.max(.001,...stats.map(q=>q.sums[1]));
+  for(const [i,{sums,inferred}] of stats.entries()){
+    const [left,right,days]=bars[i];
+    left.style.width=Math.max(0,100*(sums[1]-inferred)/max)+"%";
+    right.style.width=(100*inferred/max)+"%";
+    days.textContent=pair(...sums,"天",1);
+  }
+  el("one").textContent=pair(...a,"小时",2);
+  el("all").textContent=pair(...b,"天",1);
+  el("subject").textContent=(p?p.label+" · "+p.n+" 个子职各占一份":"每级 "+fixed+" 套配法")+" · "+(early?"1–20 级":"3–20 级");
+  el("weeks").textContent=count+" 个题位中，"+proxy+" 个借用海湾耗时。"+(reuse==="none"?"":"复用假设尚待实证。");
+  el("notice").className=alerts.length?"warn":"muted";
+  el("notice").textContent=alerts.length?alerts.join("。")+"。":"覆盖全部等级和本次标记的挑战类别。仍需验证相似题之间的实际差异。";
+}
+function setPlan(){
+  const ids=data.plans[el("scheme").value];
+  if(ids)for(const [key,input]of checks)input.checked=ids.includes(key);
+  refresh();
+}
+for(const k of ["power","profession","early","single","reuse","builds"])el(k).addEventListener("input",refresh);
+el("builds").addEventListener("change",()=>{el("builds").value=Math.min(100,Math.max(1,Math.floor(+el("builds").value||1)));refresh()});
+el("reset").onclick=()=>{el("scheme").value="full";setPlan()};
+el("scheme").onchange=setPlan;
+setPlan();
+</script></html>

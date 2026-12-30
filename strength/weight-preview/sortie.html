@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>撤离以后 · 税站守军与建卡选择</title>
+    <style>
+      :root {
+        --ink: #153b32;
+        --soft: #4b625c;
+        --line: #cdd7ce;
+        --bg: #f3f1e9;
+        --paper: #fffef9;
+        --teal: #126654;
+        --gold: #9b5216;
+        --muted: #e4e9e1;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          16px/1.65 system-ui,
+          "Noto Sans CJK SC",
+          sans-serif;
+        font-variant-numeric: tabular-nums;
+      }
+      main {
+        max-width: 1060px;
+        margin: auto;
+        padding: 28px 24px 46px;
+      }
+      a {
+        color: var(--teal);
+        text-underline-offset: 4px;
+      }
+      header,
+      footer,
+      .trail {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+        font-size: 0.9rem;
+      }
+      header {
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 12px;
+      }
+      h1 {
+        font:
+          bold clamp(30px, 4vw, 46px)/1.36 "Noto Serif CJK SC",
+          serif;
+        letter-spacing: 0.035em;
+        margin: 22px 0 6px;
+      }
+      h2 {
+        font-size: 1.24rem;
+        margin: 0;
+      }
+      p {
+        margin: 0;
+        color: var(--soft);
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin: 22px 0 14px;
+      }
+      button,
+      select {
+        font: inherit;
+        color: var(--ink);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        min-height: 44px;
+        background: var(--paper);
+        cursor: pointer;
+        padding: 7px 12px;
+      }
+      button:hover {
+        border-color: var(--teal);
+      }
+      button[aria-pressed="true"] {
+        background: var(--ink);
+        border-color: var(--ink);
+        color: white;
+      }
+      select {
+        width: 100%;
+        min-width: 0;
+        font-weight: 500;
+        text-overflow: ellipsis;
+      }
+      select:focus-visible,
+      button:focus-visible {
+        outline: 3px solid #d9882a;
+        outline-offset: 2px;
+      }
+      section {
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 22px;
+        margin-bottom: 14px;
+      }
+      .chooser,
+      .pair {
+        display: grid;
+        grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+        gap: 16px;
+      }
+      .pair {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        margin: 12px 0;
+      }
+      label {
+        font-size: 0.91rem;
+        color: var(--soft);
+        font-weight: 600;
+        min-width: 0;
+      }
+      label span {
+        padding-bottom: 5px;
+        display: block;
+      }
+      .trail {
+        margin-bottom: 12px;
+      }
+      #a span,
+      .aa {
+        color: var(--gold);
+      }
+      #b span,
+      .bb {
+        color: var(--teal);
+      }
+      .subtitle {
+        font-size: 0.91rem;
+        line-height: 1.7;
+      }
+      #result {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 26px;
+        border-block: 1px solid var(--line);
+        padding: 17px 0;
+        margin: 14px 0;
+      }
+      b {
+        font-weight: 650;
+      }
+      .big {
+        font-size: 1.7rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+      .track {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin: 7px 0;
+        font-size: 0.91rem;
+      }
+      .track .rail {
+        height: 11px;
+        background: var(--muted);
+        border-radius: 4px;
+        flex: 1;
+        overflow: hidden;
+      }
+      .bar {
+        display: block;
+        height: 100%;
+        background: currentColor;
+      }
+      small {
+        color: var(--soft);
+        font-size: 0.87rem;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 0.92rem;
+        table-layout: fixed;
+      }
+      th,
+      td {
+        padding: 7px 4px;
+        border-bottom: 1px solid #dbe1d8;
+        text-align: right;
+      }
+      th:first-child,
+      td:first-child {
+        text-align: left;
+        width: 38%;
+      }
+      th {
+        font-weight: 600;
+      }
+      td {
+        overflow-wrap: anywhere;
+      }
+      section h2 + small {
+        display: block;
+        margin: 4px 0;
+      }
+      footer {
+        margin: 18px 0;
+      }
+      #counts {
+        font-weight: 500;
+        color: var(--soft);
+      }
+      @media (max-width: 690px) {
+        main {
+          padding: 15px 12px;
+        }
+        section {
+          padding: 14px;
+        }
+        .chooser,
+        .pair,
+        #result {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 10px;
+        }
+        nav button {
+          font-size: 0.87rem;
+          padding: 5px 9px;
+        }
+        table {
+          font-size: 0.83rem;
+        }
+        th:first-child,
+        td:first-child {
+          width: 36%;
+        }
+        th,
+        td {
+          padding: 7px 1px;
+        }
+        .big {
+          font-size: 1.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header><b>第 18 号税务站　／　13 级</b><a href="interpreter.html">山路交涉和门洞对照 ↗</a></header>
+      <h1>冒险者撤走后，谁还能守住税站？</h1>
+      <p>
+        看守军能否坚持，再查小队还有没有能用的传送术、卷轴和实际交付机会。这里的条件可逐项对照，不改变正式榜单。
+      </p>
+      <nav id="topics" aria-label="切换问题"></nav>
+      <section>
+        <div class="chooser">
+          <label
+            ><span>参评席</span
+            ><select id="subject"></select
+          ></label>
+          <label id="metric"
+            ><span>斜向量距</span
+            ><select id="rule">
+              <option value="square">每格五尺</option>
+              <option value="alternating">五、十尺交替</option>
+            </select></label
+          >
+        </div>
+        <label id="relayBox" hidden
+          ><span>老兵转达条件</span
+          ><select id="relay">
+            <option value="common">只确认通用语</option>
+            <option value="either">两名老兵都可转达</option>
+          </select></label
+        >
+        <div class="pair">
+          <label id="a"
+            ><span>甲 · 起始条件</span
+            ><select id="first"></select
+          ></label>
+          <label id="b"
+            ><span>乙 · 比较条件</span
+            ><select id="second"></select
+          ></label>
+        </div>
+        <p class="subtitle" id="scope"></p>
+      </section>
+      <section aria-live="polite">
+        <div class="trail">
+          <h2 id="query"></h2>
+          <span id="counts"></span>
+        </div>
+        <p id="summary"></p>
+        <div id="result"></div>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">对照项目</th>
+              <th class="aa" scope="col">甲</th>
+              <th class="bb" scope="col">乙</th>
+              <th scope="col">乙减甲</th>
+            </tr>
+          </thead>
+          <tbody id="details"></tbody>
+        </table>
+      </section>
+      <section>
+        <h2>怎样读这组数</h2>
+        <p id="explain"></p>
+        <p>
+          每个身份各有两批 286
+          组搭档。十三本职等份共用开场。净增把同条件下的普通替补作为参照，比较两种安排时替补也会调整分工。表里同一场可以留下多项记录，不要把各项相加计分。
+        </p>
+      </section>
+      <footer>
+        <a href="../work-notes/2026-12-20-sortie.md">实测和限制</a
+        ><a href="../work-notes/sortie-20261220/audit.json">验收记录</a><a href="afterguard.html">等待与交付复核</a><a href="index.html">试算首页</a>
+      </footer>
+    </main>
+    <script type="application/json" id="db">
+      @@MODEL@@
+    </script>
+    <script>
+      const el = (id) => document.getElementById(id),
+        db = JSON.parse(el("db").textContent);
+      const modes = {
+        roster: "全名册续战",
+        pilot: "主动观察后续战",
+        briefing: "开团前的语言提示",
+        lock: "技能和工具",
+      };
+      const methods = {
+        old: "到上次记录为止",
+        wait: "守军续战 · 原队不折返",
+        fork: "先到指定岔路 · 步行接近",
+        gate: "直接折返 · 见过一次",
+        clearGate: "直接折返 · 准确落地对照",
+        treat: "治疗一轮再折返 · 见过一次",
+        treatClear: "治疗一轮再折返 · 准确落地",
+        concentration: "不折返 · 保持力场墙专注",
+      };
+      const arms = {
+        roster: methods,
+        pilot: methods,
+        briefing: {
+          rolled: "按建卡表随机",
+          late: "建卡后才收到提示",
+          fill: "事前提示 · 缺人时补上",
+          speaker: "事前提示 · 交涉者选修",
+          sole: "只有交涉者会",
+          everyone: "全队都会",
+        },
+        lock: {
+          legacy: "旧工具加值",
+          pack: "核对携行、巧手和工具熟练",
+          loan: "再允许出发前交接",
+          buy: "缺工具时安排一人自购",
+        },
+      };
+      const initial = {
+        roster: ["Cleric/Life Domain/XPHB@", "old", "wait"],
+        pilot: ["Cleric@", "old", "wait"],
+        briefing: ["13@", "rolled", "fill"],
+        lock: ["13@", "pack", "buy"],
+      };
+      const battle =
+        "涉及折返的选项只在还有人付得起时执行。直接折返仅作能力对照。准确落地也可能遇到落点被占或战斗失利。";
+      const info = {
+        roster: "含 547 条路线和普通替补。沿用税站门洞对照的开场，按当时站位应对。" + battle,
+        pilot: "十三本职、命流武者和普通替补另试主动换位看门内，再接算余下的战斗。" + battle,
+        briefing:
+          "使用山路交涉的十六种队内语言分布。只有开团前确实收到有关精灵语的提示，才改变普通建卡选择。随机组的数值是条件期望。",
+        lock: "独立试题，假设队伍都已安全到门旁，路障解除，门仍上锁。DC 20，每次一个动作。首次成功就停止。",
+      };
+      const baseRows = [
+        ["team", "原队确认脱险人次"],
+        ["personal", "本人脱险人次"],
+        ["others", "其余队友脱险人次"],
+        ["dead", "原队死亡人次"],
+        ["open", "原队未决人次"],
+        ["joined", "结盟并交付"],
+        ["arrival", "进入税站"],
+        ["out", "从税站撤回"],
+        ["encounter", "留场续战核查"],
+        ["clear", "续战后威胁解除"],
+        ["taken", "另行取回传讯石"],
+        ["wake", "清场后等待苏醒"],
+        ["restored", "留场后新增交付"],
+        ["capable", "撤回后仍有传送资源"],
+        ["paid", "实际再付传送代价"],
+        ["scroll", "再用卷轴"],
+        ["slot", "再用法术位"],
+        ["on", "抵达所选地点"],
+        ["arrived", "回到税站现场"],
+        ["returnClear", "回到现场且清场"],
+        ["returnMet", "折返后新增交付"],
+        ["window", "观察结束仍未定"],
+        ["missionPP", "结盟净增（百分点）"],
+        ["teamPP", "脱险净增（百分点）"],
+        ["lowerPP", "计入未决的下界"],
+        ["upperPP", "计入未决的上界"],
+      ];
+      let tab;
+      const show = (x, d = 2) => x.toLocaleString("zh-CN", { maximumFractionDigits: d });
+      const signed = (x) => (x > 0 ? "+" : "") + show(x);
+      function options(id, obj, selected) {
+        const node = el(id);
+        node.replaceChildren(...Object.entries(obj).map(([k, name]) => new Option(name, k)));
+        node.value = selected;
+      }
+      function draw(k) {
+        tab = k;
+        const [who, a, b] = initial[k];
+        for (const btn of el("topics").children) btn.setAttribute("aria-pressed", String(btn.value === k));
+        options(
+          "subject",
+          Object.fromEntries(
+            Object.keys(db.sheets[k])
+              .sort((a, b) => db.labels[a].localeCompare(db.labels[b], "zh"))
+              .map((id) => [id, db.labels[id]]),
+          ),
+          who,
+        );
+        for (const [id, sel] of [
+          ["first", a],
+          ["second", b],
+        ])
+          options(id, arms[k], sel);
+        el("metric").hidden = k === "lock";
+        if (k !== "lock" && el("rule").value === "") el("rule").value = db.rule;
+        el("scope").textContent = info[k];
+        refresh();
+      }
+      function panel(title, av, bv, rateA, rateB) {
+        const node = document.createElement("div");
+        node.innerHTML =
+          "<b>" + title + '</b><div class="big">' + show(bv, 3) + "% <small>乙的结果</small></div>";
+        for (const [tag, c, r] of [
+          ["甲", "aa", av],
+          ["乙", "bb", bv],
+        ])
+          node.innerHTML +=
+            '<div class="track ' +
+            c +
+            '">' +
+            tag +
+            '<span class="rail"><span class="bar" style="width:' +
+            r +
+            '%"></span></span><b>' +
+            show(r, 3) +
+            "%</b></div>";
+        node.innerHTML +=
+          "<small>相对替补净增　" + signed(rateA) + " → " + signed(rateB) + " 个百分点</small>";
+        return node;
+      }
+      function refresh() {
+        const id = el("subject").value,
+          n = id === "13@" ? 7436 : 572;
+        const kit = tab === "lock",
+          lang = tab === "briefing",
+          fight = !kit && !lang;
+        const mode = kit ? "door" : (lang ? el("relay").value + "/" : "") + el("rule").value;
+        el("relayBox").hidden = !lang;
+        const data = db.sheets[tab][id][mode],
+          cols = db.cols[tab] || db.cols.roster;
+        function record(k) {
+          return Object.fromEntries(cols.map((c, i) => [c, data[el(k).value][i]]));
+        }
+        const a = record("first"),
+          b = record("second");
+        el("counts").textContent = show(n) + " 组配对";
+        el("query").textContent = kit ? "门能及时打开吗？" : lang ? "普通建卡能帮谁？" : "最后有多少人脱险？";
+        let lines, metrics;
+        if (fight) {
+          metrics = [
+            ["原队脱险率", "team", "teamPP", 4],
+            ["结盟交付率", "joined", "missionPP", 1],
+          ];
+          lines = baseRows;
+          el("explain").textContent =
+            "旧终点没有逐项追踪的部分用横线表示。其余列都从同一个真实局面接算。脱险率按四人计，结盟率按场计。未决者可能改变净增，表末展示相对替补的上下界，单位为百分点。";
+        } else if (kit) {
+          metrics = [
+            ["第一次开锁", "try1", "try1Net", 1],
+            ["最多三次开锁", "try3", "try3Net", 1],
+          ];
+          lines = [
+            ["held", "队内原有工具"],
+            ["bought", "另买一套"],
+            ["loan", "交接过工具"],
+            ["ready", "能实际尝试"],
+            ["edge", "同时熟练获优势"],
+            ["subject", "参评者负责开锁"],
+            ["try1", "首次成功期望"],
+            ["try3", "三次内成功期望"],
+            ["try10", "十次内成功期望"],
+          ];
+          el("explain").textContent =
+            "自购对照只对缺工具的队伍开放，每队最多一套，需要 25 金币并负担一磅。小数表示期望场次。这道试题不假定每支队伍都实际走到了门口。";
+        } else {
+          metrics = [
+            ["巡逻队脱险率", "patrol", "patrolNet", 3],
+            ["Ezkaar 脱险率", "ez", "ezNet", 1],
+          ];
+          lines = [
+            ["team", "原队脱险人次"],
+            ["patrol", "巡逻队脱险人次"],
+            ["ez", "Ezkaar 脱险人次"],
+            ["joined", "结盟并交付"],
+          ];
+          el("explain").textContent =
+            "「交涉者」按当前队伍里日常说服检定的平均值选定。角色各自选两门语言，缺人时补上只替换一人的一个选择。小数表示期望人次或场次，不能当作真实玩家调查。";
+        }
+        el("summary").textContent =
+          "乙相对甲，" +
+          metrics
+            .map(
+              ([name, k, , den]) => name + "变化 " + signed((100 * (b[k] - a[k])) / (n * den)) + " 个百分点",
+            )
+            .join("，") +
+          "。";
+        el("result").replaceChildren(
+          ...metrics.map(([name, k, net, den]) =>
+            panel(
+              name,
+              (a[k] * 100) / n / den,
+              (b[k] * 100) / n / den,
+              a[net] * (fight ? 1 : 100 / n / den),
+              b[net] * (fight ? 1 : 100 / n / den),
+            ),
+          ),
+        );
+        const body = el("details");
+        body.replaceChildren();
+        for (const [k, label] of lines) {
+          const omit = ["encounter", "clear", "taken", "wake", "window", "capable", "out"].includes(k);
+          const noA = omit && el("first").value === "old";
+          const noB = omit && el("second").value === "old";
+          const tr = body.insertRow();
+          for (const [i, value] of [
+            label,
+            noA ? "—" : show(a[k]),
+            noB ? "—" : show(b[k]),
+            noA || noB ? "—" : signed(b[k] - a[k]),
+          ].entries()) {
+            const c = document.createElement(i === 0 ? "th" : "td");
+            if (!i) c.scope = "row";
+            c.textContent = value;
+            tr.append(c);
+          }
+        }
+      }
+      for (const [k, label] of Object.entries(modes)) {
+        const b = document.createElement("button");
+        b.value = k;
+        b.textContent = label;
+        b.onclick = () => draw(k);
+        el("topics").append(b);
+      }
+      for (const select of document.querySelectorAll("select")) select.onchange = refresh;
+      el("rule").value = db.rule;
+      draw("roster");
+    </script>
+  </body>
+</html>

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>留活口，能救回人质吗？ · 冒险日 1A</title>
+<style>
+:root{color-scheme:light;--ink:#192d2c;--green:#09675b;--rust:#a64f25;--quiet:#536761;--rule:#cfd9d2;--paper:#faf9f3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1100px;margin:auto;padding:22px 5% 60px}
+a{color:var(--green);text-underline-offset:4px}
+nav,header,.key{display:flex;gap:16px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+nav{border-bottom:1px solid var(--rule);padding-bottom:14px;font-size:.9rem}nav b{letter-spacing:.12em}
+header{padding-top:24px}h1,h2{font-family:serif;text-wrap:balance;line-height:1.34;margin:.36em 0}h1{font-size:clamp(1.7rem,5vw,3rem);letter-spacing:-.035em}
+h2{font-size:1.44rem}p{margin:.55em 0 1em;max-width:55em}small,.hint,footer{color:var(--quiet);font-size:.91rem}
+fieldset{border:0;padding:0;min-width:0;margin:23px 0 0;display:grid;gap:10px;grid-template-columns:1.7fr 1fr 1fr 1fr}
+label{display:grid;min-width:0;grid-template-columns:minmax(0,1fr);gap:4px;font-weight:600;color:var(--green);font-size:.87rem}
+select{color:var(--ink);font:inherit;font-size:.97rem;font-weight:500;border:1px solid #aabeb6;background:#fff;border-radius:6px;padding:10px 6px;width:100%;min-width:0}
+:focus-visible{outline:3px solid #ca6a30;outline-offset:2px}
+#note{border-left:3px solid var(--green);padding-left:12px;margin:15px 0 22px}
+.lead{padding:22px 26px;background:#133f3a;color:#fff;border-radius:10px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.lead b{display:block;font-size:clamp(1.8rem,6vw,3.5rem);line-height:1.2;font-weight:500}.lead span{font-size:.95rem;color:#d3ede3}
+.lead div:last-of-type{border-left:1px solid #598279;padding-left:22px}.lead div:last-of-type b{color:#ffdda3}
+#paired{grid-column:1/-1;font-size:.93rem;border-top:1px solid #598279;padding-top:12px;margin:4px 0 0}
+section{margin-top:28px}
+.key{border-block:1px solid var(--rule);padding:6px 0;font-size:.9rem;gap:5px}.key span{white-space:nowrap}
+.wiz{color:var(--green)}.sub{color:var(--rust)}
+.step{display:grid;grid-template-columns:24% 1fr 8%;gap:12px;align-items:center;border-bottom:1px solid var(--rule);padding:10px 0}
+.step>strong{text-align:right}
+.line{display:grid;grid-template-columns:1fr 36px;gap:7px;align-items:center;text-align:right;font-weight:600;font-size:.9rem;line-height:1.42}
+.line span{background:#e7ebe5}.line i{height:9px;display:block;background:currentColor;border-radius:0 2px 2px 0}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+table{width:100%;border-collapse:collapse;font-size:.94rem}th,td{font-weight:400;text-align:right;border-bottom:1px solid var(--rule);padding:6px 2px}th:first-child{text-align:left}thead th{font-weight:600}
+footer{margin-top:28px;border-top:1px solid var(--rule);padding-top:16px}
+@media(max-width:760px){fieldset{grid-template-columns:1fr 1fr}.columns{grid-template-columns:1fr;gap:0}.step{grid-template-columns:32% 1fr 34px;gap:6px;font-size:.88rem}
+.lead{padding:16px;gap:8px}.lead span{font-size:.82rem}.lead div:last-of-type{padding-left:10px}nav{gap:6px;font-size:.84rem}}
+@media(max-width:460px){label:first-child,label:last-child{grid-column:1/-1}.lead span{font-size:.76rem}.lead{padding:14px 10px}.lead div:last-of-type{padding-left:6px}.line{grid-template-columns:1fr 27px}.key{font-size:.8rem}}
+</style>
+<main>
+<nav><b>冒险日 1A　官道伏击</b><a href="wagon.html">一车实际送达</a><a href="well.html">井口攻防与救援 →</a></nav>
+<header><h1>留活口，能救回人质吗？</h1><small>条件试测 · 未计入榜单</small></header>
+<p>四人队把法师换成同级普通替补，牧师、魔契师和游荡者不变。两队从相同开场出发，各自决定谁出手、谁问话。只在希尔达活着回到村庄后确认送回。</p>
+<fieldset aria-label="选择已重放的条件">
+<label>本次怎么处理<select id="arm">
+<optgroup label="同类共用先攻 · 5R">
+<option value="group-ordinary">现成近战留活口</option>
+<option value="group-blunt">只认钝击，原打法</option>
+<option value="group-adapt">只认钝击，主动换招</option>
+<option value="group-close">主动靠近争取生擒</option>
+<option value="group-unguided">问话后自行找路</option>
+<option value="group-able">只剩一人能打，增援 H6</option>
+<option value="group-ordinary-post">只剩一人活着，留在外围</option>
+<option value="group-able-post">只剩一人能打，留在外围</option>
+<option value="group-ordinary-chief">只剩一人活着，报告首领</option>
+<option value="group-able-chief">只剩一人能打，报告首领</option>
+</optgroup>
+<optgroup label="逐只先攻 · 俘虏与小路">
+<option value="ordinary">现成近战留活口</option>
+<option value="blunt">只认钝击，原打法</option>
+<option value="adapt">只认钝击，主动换招</option>
+<option value="close">主动靠近争取生擒</option>
+<option value="unguided">问话后自行找路</option>
+<option value="silent">俘虏不提供消息</option>
+<option value="clear">小路已清理</option>
+</optgroup>
+<optgroup label="逐只先攻 · 逃兵去向">
+<option value="able">只剩一人能打，增援 H6</option>
+<option value="ordinary-post">只剩一人活着，留在外围</option>
+<option value="able-post">只剩一人能打，留在外围</option>
+<option value="ordinary-chief">只剩一人活着，报告首领</option>
+<option value="able-chief">只剩一人能打，报告首领</option>
+</optgroup>
+</select></label>
+<label>队伍等级<select id="level"><option value="1">一级 · 原章</option><option value="2">二级 · 同阶对照</option></select></label>
+<label>斜格距离<select id="grid"><option value="square">固定五尺</option><option value="alternating">五尺、十尺交替</option></select></label>
+<label>同批开场<select id="part"><option value="all">两批合看</option><option value="c">第一批</option><option value="d">第二批</option></select></label>
+</fieldset>
+<p id="note"></p>
+<div class="lead" aria-live="polite">
+<div><span>法师队送回</span><b id="full"></b></div>
+<div><span>替补队送回</span><b id="ref"></b></div>
+<div><span>相差场数</span><b id="net"></b></div>
+<p id="paired"></p>
+</div>
+<p id="bounds" class="hint"></p>
+<section><h2>从官道到洞穴</h2>
+<div class="key"><span id="sample"></span><span><b class="wiz">上栏　法师队</b>　<b class="sub">下栏　替补队</b></span><span>右列为场数差</span></div>
+<div id="steps"></div>
+<p class="hint">每行都按全部开场计算。问出人质位置和说服地精带路是两次请求，可以单独成功。地精逃跑和生擒也可能发生在同一场。</p>
+</section>
+<div class="columns">
+<section><h2>路上付出了什么</h2><div id="hazards"></div></section>
+<section><h2>四名队员最后怎样了</h2><div id="safety"></div></section>
+</div>
+<section id="resource"><h2>改用戏法能省下法术位吗？</h2>
+<p class="hint">只改官道上的施法选择。若已经留了活口，四名队员都能行动，且 60 尺内只剩最后一名对手，法师用冷冻射线代替魔法飞弹。两组都按同类共用先攻、逃兵回 H6 处理。</p>
+<div id="spells"></div>
+<p class="hint">这一栏固定合看两批各 128 场，只跟随上方等级和量距。法术位差只比较两路都到洞口的场次。死亡、回村与安危未决按全队人次合计。</p>
+</section>
+<section><h2>若洞口的三名守卫还在</h2>
+<p class="hint">以下单独演算 H2，尚未接入上面的送回结果。小队从安静处接近，先行者中最低的隐匿总值决定三次察觉检定的难度。表中是三名守卫全受突袭的概率，只取决于配法与先行者。</p>
+<div id="scouts"></div>
+<p class="hint">突袭使先攻有劣势。独自靠近的人仍会遇到敌人。队友的支援距离、照明和时间还要另算。</p></section>
+<footer>
+<strong>怎样读这组结果</strong>
+<p id="delta"></p>
+<p>此处保留当地人清理前五区、队伍先去人质洞、路口能安全短休的条件。得知人质在哪对选路的帮助还没有测到。逃兵去向是项目对照。受护送的希尔达和带路的地精分开记录。不同条件重复使用同一批开场，不能相加扩大样本。</p>
+<a href="https://5e.tools/adventure.html#pabtso,1">冒险章节</a>　<a href="https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game#KnockingOutaCreature">击昏规则</a>　<a href="../work-notes/captive-20261221/group-teams.csv">共用先攻明细</a>　<a href="../work-notes/captive-20261221/runner-paired.csv">逐只先攻对照</a>
+</footer></main>
+<script>
+const data=@@DATA@@;
+const id=k=>document.getElementById(k),value=k=>id(k).value;
+const signed=n=>n>0?'+'+n:String(n);
+const notes={
+ ordinary:'按原来的打法，第一次有机会用近战击昏地精时就留活口。',
+ blunt:'保留原来的武器与打法。细剑、匕首的穿刺伤害都不能击昏。',
+ adapt:'全队能行动、敌人至多两名且目标已陷入浴血状态时，尝试剑柄钝击或徒手。',
+ close:'认出失踪者的马匹，全队能行动且敌人至多两名时，尝试靠近。',
+ unguided:'照常问两件事。即使地精答应带路，小队也自行搜寻两处陷阱。',
+ silent:'保留击昏与看守，俘虏不说话，小队自行探路。',
+ clear:'当地人已处理两处陷阱，地精不用陪走。',
+ able:'第一次有机会用近战击昏地精时就留活口。'
+};
+const list=[['roadWin','官道获胜'],['ko','击昏一人'],['custody','控制住俘虏'],['informed','问出人质位置'],['agreed','愿意带路'],['crossed','实际带路避险'],['bolted','地精逃出官道'],['reinforced','逃兵加入 H6'],['reachedH8','进入首领洞穴'],['delivered','确认送回人质']];
+function table(rows,f,r){
+ return '<table><thead><tr><th scope="col">观察项</th><th scope="col" class="wiz">法师队</th><th scope="col" class="sub">替补队</th></tr></thead><tbody>'+rows.map(([k,name])=>'<tr><th scope="row">'+name+'</th><td>'+f[k]+'</td><td>'+r[k]+'</td></tr>').join('')+'</tbody></table>';
+}
+function redraw(){
+ const arm=value('arm'),key=['level','grid','part'].map(value).join('/');
+ const record=data.cases[arm+'/'+key],base=data.cases['group-ordinary/'+key];
+ const get=(t,s)=>Object.fromEntries(data.keys.map((k,i)=>[k,t[s][i]]));
+ const f=get(record,'full'),r=get(record,'ref'),n=f.n,net=f.delivered-r.delivered;
+ const [win,loss,lo,hi]=record.paired;
+ const grouped=arm.startsWith('group-');
+ const [policy,where]=arm.replace(/^group-/,'').split('-');
+ id('note').textContent=(grouped?'同类敌人共用先攻，各自行动。':'敌人各掷先攻。')+notes[policy]+(policy==='able'?'只剩一人还能战斗时':'只剩一人活着时')+'逃跑。'+
+   ({post:'逃兵留在外围，不加入洞内战斗。',chief:'逃兵去通知克拉格，随后返回外围。'}[where]||'逃兵赶回人质洞，参与 H6 战斗。');
+ id('full').textContent=f.delivered;id('ref').textContent=r.delivered;id('net').textContent=signed(net);
+ id('paired').textContent='同样的 '+n+' 个开场里，只有法师队确认送回 '+win+' 场，只有替补队确认送回 '+loss+' 场。';
+ id('bounds').textContent='护送未决还有 '+f.open+' 场和 '+r.open+' 场。若把未知结局分别放到两端，送回场数差在 '+signed(lo)+' 到 '+signed(hi)+' 之间。这个范围只说明还缺多少信息。';
+ id('sample').textContent='每队 '+n+' 场 · '+(data.primary===value('grid')?'主量距':'量距对照');
+ const bar=(v,cls)=>'<div class="line '+cls+'"><span><i style="width:'+100*v/n+'%"></i></span>'+v+'</div>';
+ id('steps').innerHTML=list.map(([k,name])=>'<div class="step"><span>'+name+'</span><div>'+bar(f[k],'wiz')+bar(r[k],'sub')+'</div><strong>'+signed(f[k]-r[k])+'</strong></div>').join('');
+ id('hazards').innerHTML=table([['caught','被套索吊起（场）'],['pit','跌入坑中（场）'],['pitDamage','落坑伤害合计'],['h6Loss','人质洞战败（场）']],f,r);
+ id('safety').innerHTML=table([['seatSafe','受测席回村（人次）'],['otherSafe','同伴回村（人次）'],['dead','死亡（人次）'],['missing','安危未决（人次）']],f,r);
+ const measures=k=>data.spells[value('grid')+'/'+value('level')+'/'+k];
+ const x=measures('ordinary'),y=measures('able');
+ id('spells').innerHTML='<table><thead><tr><th>逃跑时机</th><th>仅一人存活</th><th>仅一人能打</th></tr></thead><tbody>'+['每组开场','实际换招','多留的法术位','原打法送回','用戏法后送回','死亡变化','回村变化','安危未决变化'].map((t,i)=>'<tr><th scope="row">'+t+'</th><td>'+(i>=5?signed(x[i]):x[i])+'</td><td>'+(i>=5?signed(y[i]):y[i])+'</td></tr>').join('')+'</tbody></table>';
+ const watchers=['scout','pair','four'];
+ const chances=side=>Object.fromEntries(watchers.map(k=>[k,data.guards[side+'/'+value('level')+'/'+k]]));
+ id('scouts').innerHTML=table([['scout','只派游荡者'],['pair','受测席和游荡者'],['four','四人同行']],chances('full'),chances('ref'));
+ id('delta').textContent=arm==='group-ordinary'?'这组保留既有武器，用足以击倒地精的一次近战攻击留活口。切换条件，可查看同批开场的变化。':'与同一批“共用先攻、现成近战留活口”相比，法师队确认送回的场数变化为 '+signed(f.delivered-get(base,'full').delivered)+'，替补队为 '+signed(r.delivered-get(base,'ref').delivered)+'。';
+}
+id('grid').value=data.primary;
+document.querySelectorAll('select').forEach(el=>el.addEventListener('change',redraw));
+redraw();
+</script>
+</html>

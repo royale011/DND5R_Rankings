@@ -1,0 +1,44 @@
+import assert from 'node:assert/strict';
+import {arsenal,plan,condition,poisoned,finish} from '../strength/adventure/giant_hands.mjs';
+
+const a = {kind:'Hill Giant', actor:{}, items:[{name:'Greatclub',held:true}], width:15, height:18, xy:[0,0,0], reserve:4};
+const b = {actor:{}, width:5, height:6, xy:[15+1e-13,0,0], size:'M', turn:5, id:'wizard'};
+const hit = plan(a,b,'XMM');
+assert.equal(hit.name,'Tree Club');
+assert.equal(hit.count,2);
+assert.equal(plan(a,b,'XMM',true).count,1);
+assert.equal(plan(a,b,'MM').name,'Greatclub');
+b.xy[0]=15.001;
+assert.equal(plan(a,b,'MM').name,'Rock');
+assert.equal(plan(a,b,'MM').count,1);
+assert.equal(plan(a,b,'XMM').name,'Trash Lob');
+assert.equal(plan(a,b,'XMM').count,2);
+assert.equal(plan(a,b,'XMM',true),null);
+b.xy[0]=65;
+assert.equal(plan(a,b,'XMM').long,false);
+b.xy[0]=65.02;
+assert.equal(plan(a,b,'XMM').long,true);
+b.xy[0]=245.1;
+assert.equal(plan(a,b,'XMM'),null);
+a.reserve=0;
+b.xy[0]=28;
+assert.equal(plan(a,b,'reach'),null);
+assert.equal(arsenal('XMM','o',2,false),3);
+for(let seed=0;seed<32;seed++){
+  const n=arsenal('MM','h',seed,true);
+  assert.ok(n>=2&&n<=8);
+  assert.equal(n,arsenal('MM','h',seed,true));
+}
+const log=[],emit=x=>log.push(x);
+condition('Trash Lob',b,emit,1);
+assert.ok(poisoned(b));
+finish(b,emit);
+assert.ok(poisoned(b));
+b.turn++;
+assert.ok(poisoned(b));
+finish(b,emit);
+assert.ok(!poisoned(b));
+condition('Tree Club',b,emit,2);
+assert.equal(b.actor.prone,true);
+condition('Rock',b,emit,3);
+assert.equal(log.length,3);

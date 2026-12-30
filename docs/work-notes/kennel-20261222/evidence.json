@@ -1,0 +1,793 @@
+{
+  "basis": {
+    "evidence.json": "9e58f8e810fe94707277932ee71c147214efd38c3071e5596268abfd6e8dedfb",
+    "grid_policy.py": "333879410744074820896ce40f9535a3b6db549822c283257e8bc55f39d0ff96",
+    "kennel_audit.py": "2a3adb20ba01309af361ff193a5f5db036f1e1fa6ae29b1b3601bb894ac7d336",
+    "kennel_bite.js.inc": "1ae5f52169686da126a4e6afc6bb528ed128d3778569ba9304543a898b6f48a7",
+    "kennel_calm.py": "f7d2753509963e5e6b5ef8c4f2dff16e5934816fd83c8f43892af4171f3992a7",
+    "kennel_clock.py": "b7403aa3586c157130aa85ca4d2f17cadeea84bde46472f015043127719579cf",
+    "kennel_exact.py": "a6788f8b69f55fc69bf7d595ea5393c083a80ff2e8252dab100bfee5d8b768b9",
+    "kennel_geometry.py": "5b6c8313bddd04bde0cac9e08efc526b6817a4f94e31a853ed2deb60de8963c5",
+    "kennel_report.py": "cd011d776eab19d5df3c3706cb7a16ef28581de9729d2aed6104eb92b58bb1a6",
+    "kennel_rules.mjs": "e297a2ae9d6c7bf6b66cc137ec150b4009c4f969ef541dd8bf463556dc9eeb8b",
+    "kennel_runs.py": "5a62d6efa3056a1c1be43c68a48d437328cc48ae627b218097479e9ef8313573",
+    "kennel_vacant.py": "bb612308e3c6c184769209b3a3f2fb3ddff8179368905c69a1093ca9c1c9f0dc",
+    "kennel_watch.js.inc": "46abdfc455bac7f753665fb9347143d9d4c3a507b999c116e71585b207611048",
+    "margin_review.py": "a83f1d76871c5492e2d0191b31907a4bcf997aa0cc49d8bdcda0cad807898b8a",
+    "picket_audit.py": "0591d8ad9cb34e761b502109e9f1dc6d8e9a25069ae6f127fcdf59d8fe0e2568"
+  },
+  "cells": {
+    "boarding-scout-full": [
+      19,
+      "547305455ceb276add5ec203b5fd8a4d6d1aeae70017e0a7c3c12316804e2330"
+    ],
+    "boarding-scout-ref": [
+      18,
+      "aab916b23cd7163f5c4e5398cfb8c675357a9f529018ccc91c3f730becb189bf"
+    ],
+    "boarding-wade-full": [
+      24,
+      "8dcbff008269b47c0bf70ca4af67646c6f23492bf0dd2ba26db1ebebeb8d9e64"
+    ],
+    "boarding-wade-ref": [
+      18,
+      "5db7f9aaa01ff295f71a72208ddb55ba3f208d5dee342862036bdd5bcb1587f7"
+    ],
+    "bond-scout-full": [
+      19,
+      "f13c63c11c310076fc98daecb7a84b92efb7133c76e5a4c30fd4b6b10cc52cf4"
+    ],
+    "bond-scout-ref": [
+      18,
+      "502b6974517b7de320206d5a28b6267d7696f5e6788e4b04e5abcb03b3b1af4e"
+    ],
+    "bond-wade-full": [
+      24,
+      "8c288953414a27bc6fb02e7c0624e7a68266f42ea8f99fff0c539a190c49512d"
+    ],
+    "bond-wade-ref": [
+      18,
+      "a2a13d061ddb9cd16f56afc2e8a2c22408b56415310027fcead100c91bd25e39"
+    ],
+    "calm-scout-full": [
+      8,
+      "3189b07d8ac17299993669463b49a099521afce614ac72dda7e20d65a693188a"
+    ],
+    "calm-scout-ref": [
+      7,
+      "281db657c5eecd1c66ba4a7b4fdb24725b8982e0706bc9831be8d0b028273259"
+    ],
+    "calm-wade-full": [
+      10,
+      "8eb04af970e4c47907e02a406d33a0b7dff774b2a4bf2a06342de4622908dadc"
+    ],
+    "calm-wade-ref": [
+      4,
+      "8e6e09293196775b679da151dc1c08f17227d7058f5069efcabfdd1630a8cf33"
+    ],
+    "fire-scout-full": [
+      19,
+      "1f92c87f472a4d41d5de8f8fadb2add4671346807963987a5f4d27780f34e26b"
+    ],
+    "fire-scout-ref": [
+      18,
+      "8590e664ffa7e669d868b2f9590da99680b49735399e1c95d08b32a7bcdf3fa7"
+    ],
+    "fire-wade-full": [
+      24,
+      "1410ba759de868e0a33f5a19dc1fccf48ed1ccfef0b976f1a5a344cb7588a487"
+    ],
+    "fire-wade-ref": [
+      18,
+      "c82d191902b4c42d869088019783f8e23172b19f297cb9ee05cc1692ce25f3a8"
+    ],
+    "guarded-scout-full": [
+      19,
+      "c4ae8ed8be414265e2fc80faaf3bf1c2e7a250bd7bc2d8ee7b8da418add51bba"
+    ],
+    "guarded-scout-ref": [
+      18,
+      "f9bef5943b57b5a845eb4492ba5b8382a648d837916204a7fda881998f102a3f"
+    ],
+    "guarded-wade-full": [
+      24,
+      "7bf39f278fae1aaa82278f40bd4b82c58502a4cdb9213ee653a5b8c498a94379"
+    ],
+    "guarded-wade-ref": [
+      18,
+      "bb8940dc5dbdd164a1b57d6d146078a1ba6ba1706fa0012e00439bd5ad2cb631"
+    ],
+    "handler-scout-full": [
+      19,
+      "fd2d58b80220476c11e7f3ab48920d9a9aebb2e49535569f90a217aade91ec93"
+    ],
+    "handler-scout-ref": [
+      18,
+      "a62741a7cd14a9ebdac1afb256167013ff2ee1471b91b0d5968e5f754f811f30"
+    ],
+    "handler-wade-full": [
+      24,
+      "4b50b391685aaed8606dbbdfb60c8e2858d7474eed31dd74007c6d8e0390a02c"
+    ],
+    "handler-wade-ref": [
+      18,
+      "21f519e0f52d2776bff2ef6d1545e03f832de6f25f3ed785a25ebe411c4db3ae"
+    ],
+    "immediate-scout-full": [
+      19,
+      "7098c5593d0628a1912b518d2ef0328766cf73ac98da82965e252a7d4718847a"
+    ],
+    "immediate-scout-ref": [
+      18,
+      "63349c7be8fd3fbfff52cc9f1e09001a22edd93dd8b7276e686a745b763258df"
+    ],
+    "immediate-wade-full": [
+      24,
+      "ceed9dca0f7f705b208724a38431b31eed94694d1fca4acdafa6155f533a443c"
+    ],
+    "immediate-wade-ref": [
+      18,
+      "191a2e17652b21b4e380e01010b130496f03c3907e3be8bf58d69f7ee0439ceb"
+    ],
+    "keeperA-scout-full": [
+      19,
+      "104b518a9bfc25bf3177e3bdaefc15432c7f4fb494513fd7ccba77df19838aa2"
+    ],
+    "keeperA-scout-ref": [
+      18,
+      "ba7f1df1bcb7eb78beb0200ed116328b10d5747f0d4674ab933a91081ff3646c"
+    ],
+    "keeperA-wade-full": [
+      24,
+      "059985bce30d756bd7f309c16d345d00c72c609270fff0e4952c09b7173a3d71"
+    ],
+    "keeperA-wade-ref": [
+      18,
+      "b1350fb11047964b178336d83f94ae6ee9ce60039ff0b59889a93314853c66e2"
+    ],
+    "keeperB-scout-full": [
+      19,
+      "e626fa688471a1fb21210a1008751d501803912643292d8bcd26bb9e4088fae7"
+    ],
+    "keeperB-scout-ref": [
+      18,
+      "26579fa967e8ebd7bd8f84dbecc23d3f656d72f6e8c5835c618aa9973bb4d865"
+    ],
+    "keeperB-wade-full": [
+      24,
+      "4badaa2c3c15f014758c1a7b8511b86b33f573675b7d9db75bb6ec764d305630"
+    ],
+    "keeperB-wade-ref": [
+      18,
+      "937443be177c296edf569ef8bf6f1d05ecd3102d8b74c0587dfa65890faa758b"
+    ],
+    "lit-scout-full": [
+      19,
+      "0afcac4a7a77341bd8124d4af15dc9e1247e460bc6c97594cdc0a1a565ab3ce9"
+    ],
+    "lit-scout-ref": [
+      18,
+      "e9fe7e0e168b12aff9f083d9eac36add37d546ea1abdac424b0a7b8bbb1277b2"
+    ],
+    "lit-wade-full": [
+      24,
+      "0923abd15bf0086cac27798825b0331ddc4bd754e9a4ee43d1024efb73f824f2"
+    ],
+    "lit-wade-ref": [
+      18,
+      "07a8db7f93bd6560e9e0ce875c86df6d0a3d4a3e3a9f0f49c5dd06283dac4c8a"
+    ],
+    "literal-scout-full": [
+      19,
+      "3daa1b85a16f8a222dfa757f82bba7521a7a0e19a696f865ac472044491d3d17"
+    ],
+    "literal-scout-ref": [
+      18,
+      "ff6a96b9aa20a58564a03005d922e4679dd4dc3b083bb663d2be259b6c23196e"
+    ],
+    "literal-wade-full": [
+      24,
+      "20c0f10e5c18cc996e6e4a6eca7d6ea017788d7bde842458346efbe952b48a6c"
+    ],
+    "literal-wade-ref": [
+      18,
+      "2282e991281cf0eb1326866627844519d2c5687d5c9c187606801f14aaabe866"
+    ],
+    "loose-scout-full": [
+      19,
+      "c5365ff78f65eaae5a5548d3c31c4d504633a39a596de90bee98900065e1d6b3"
+    ],
+    "loose-scout-ref": [
+      18,
+      "ef1a7ed5653915a5cddd6bf148ea3a292d8a2ae89cc77310244a02fa467fd03a"
+    ],
+    "loose-wade-full": [
+      24,
+      "d5a89cbf6eae44b17b55278299f970d1659f83c6c6da631c1eb8ba7769990d29"
+    ],
+    "loose-wade-ref": [
+      18,
+      "890c74d062c22ef365dcbb27a5e1410ee4ddb5a79b78320453c33a0c54cbc44d"
+    ],
+    "ordinary-scout-full": [
+      19,
+      "bcce4e4264b758fa91c2f69ae1cc48f22f90ba396b7b9136911206f6ef30a850"
+    ],
+    "ordinary-scout-ref": [
+      18,
+      "38c1bbad909dcbf798e828512707be58d9e86bae5a1ac65bcbcb22b1d6e9d05e"
+    ],
+    "ordinary-wade-full": [
+      24,
+      "118dc66e2cc0494d59e47c199a203f0e755dfeccc40d505ecea2253b067375dd"
+    ],
+    "ordinary-wade-ref": [
+      18,
+      "d71363728bfde4bb74047110a0c0f65134e628bd6547aa5ac254353860756750"
+    ],
+    "placate-scout-full": [
+      19,
+      "dc966019197e21ecbdfd6504d8349fd09f92cd5ac1250fb1d4a369a3601fd7eb"
+    ],
+    "placate-scout-ref": [
+      18,
+      "5496e0c7b2a6d7c116d66d0605ad959cfb960110cab4b0286bb2aa2275a866fd"
+    ],
+    "placate-wade-full": [
+      24,
+      "e0bed1f2bcfb2f750df7cf7ad6b913695ad943845f84e778ec1983bc95166b34"
+    ],
+    "placate-wade-ref": [
+      18,
+      "74005c027ee49af054590d633e143e2fa7ab206dfcc4661fefa64f274657fc30"
+    ],
+    "retreat-scout-full": [
+      19,
+      "1051f8a253b48f1c9e807c2087ae5da93bd9d045102d8d103922ac2e04db0b9a"
+    ],
+    "retreat-scout-ref": [
+      18,
+      "a34087eaf01fc59e211a51651a2ad38e2e9ca27381f79dd77caa0541ec8f93b4"
+    ],
+    "retreat-wade-full": [
+      24,
+      "0250252dce4cca65019348b18beb407a201d489e0acec86d1c27972e1a9578b1"
+    ],
+    "retreat-wade-ref": [
+      18,
+      "fa20ee4439bff6481c4829e8d3aecf0e7b4422451e19ee28daa309c79282246b"
+    ],
+    "stand-scout-full": [
+      19,
+      "0f27ce468f045433b7d4c1d65432b426c3e1c0971e0d7a137d290cb132a44d7f"
+    ],
+    "stand-scout-ref": [
+      18,
+      "a3e5fd3e55218163e0f13835541baf7b38c9d801ba2b62b12bd1f2368ebdcf7e"
+    ],
+    "stand-wade-full": [
+      24,
+      "731a13302cfcc915bf02d2da569d3924d86bda76a834bc7dd34aee5b1ef76eb8"
+    ],
+    "stand-wade-ref": [
+      18,
+      "93758a2bddbf5dc4600c7d0b005a6efef7eccc8e97e7a4c4db53f54e6c10c3e3"
+    ],
+    "tree-bond-full": [
+      48,
+      "cc94a7c71fd68676ab9d570207126e9eea19e725c2da3dc98081095cc1c6ea12"
+    ],
+    "tree-bond-ref": [
+      23,
+      "00d4235235ed14a5db6b56f4c54b607a71277c234d81dafbe79f37d068b7976c"
+    ],
+    "tree-fire-full": [
+      80,
+      "f2b982b7d50d4ee52120c000cf34208a9693e2c3efdea7f72ed5bf1cf85fcafd"
+    ],
+    "tree-fire-ref": [
+      40,
+      "4d8aac38e4ef6fb88155ed3eb6059bfaeddad73df3a49050663fb66078b4b8a8"
+    ],
+    "tree-guarded-full": [
+      62,
+      "a3a5bb4d45532b0284d3b46d038dbe09ba8864e10d13652fb1f94c2edf65d8ac"
+    ],
+    "tree-guarded-ref": [
+      31,
+      "94b9064505f8cc19c6043104f341b514f1a5ddffc465cb9a21ef895110754970"
+    ],
+    "tree-immediate-full": [
+      35,
+      "b583f71b4412aff62dad0beda440ce51ff554ad7d73292fa94ca09ead4cc47ae"
+    ],
+    "tree-immediate-ref": [
+      12,
+      "8d20e2f148775e980f2a63043336d447d6a6ec58eb46ec5aa554309db8e804c7"
+    ],
+    "tree-loose-full": [
+      64,
+      "547cb65803853cd08fc02fd8ae5bbc4da08cb5774b0c425e50d39df149957e70"
+    ],
+    "tree-loose-ref": [
+      24,
+      "c0b9f2cff063ea3df9e1af86d87058990a9bd64206d7d309b674c74ce64e0449"
+    ],
+    "tree-stand-full": [
+      250,
+      "5047c94a868641dc64b48c1f996252f56ad5bebc559c2bda2e58162d38bb979f"
+    ],
+    "tree-stand-ref": [
+      165,
+      "9c19c017c5bad1d5a399004964e0c6b39645766afdde5e6d14833362572b3a79"
+    ],
+    "wait-scout-full": [
+      19,
+      "c56ce3eb02fb95cd40156fbdb26d0ea02b19fd083d1ea9fd10ac5ae598257caa"
+    ],
+    "wait-scout-ref": [
+      18,
+      "bacc5257c8f380a0511bb160bae6a76048a04736a4f5676a2ffb940ff736c6e1"
+    ],
+    "wait-wade-full": [
+      24,
+      "36319b9b262190d06e27c3ac76ac7eaa4d8817fae62d49b003c4abaf3ff8c30c"
+    ],
+    "wait-wade-ref": [
+      18,
+      "c5cc5508a318417a465949435ec1da7337652bab9f7e919b2df5f681c2b376f4"
+    ]
+  },
+  "files": [
+    [
+      "contact.csv.gz",
+      1264,
+      "237321214c7dd3b11ed602aa4310dbbb65421880e0221b05c002d92c4d692216"
+    ],
+    [
+      "tree.csv.gz",
+      834,
+      "7ffba0f205ad39a99ae8e1e3630f0ddc4357a9e8e2362d71558d9f0a372842d1"
+    ],
+    [
+      "vacancies.csv",
+      19,
+      "16f6a30b06adef3b48285da42c3e177174aa08d855fbf5b80924662dae2d7ac2"
+    ],
+    [
+      "attempts.csv",
+      58,
+      "27cf1c80fff9d842ef7b6077e03b59efd10ddf101070b82c6f4ebc1d1920089e"
+    ],
+    [
+      "visitors.csv",
+      54,
+      "6efdd4eaf5e2a6c83f4c12a7a3160ac402bc168b72bb4fbd81d6cf2fbe88d97b"
+    ],
+    [
+      "summary.csv",
+      288,
+      "8155c6a1ead2522c5dd30844c14d40c4089f7a366a7301a4d95e24c32f7d6168"
+    ],
+    [
+      "expected.csv",
+      16,
+      "ad5ed9fc1b21b87463086fd4b1f41fb7156ec8c54c4498352a0b9dc343916f0c"
+    ],
+    [
+      "paired.csv",
+      320,
+      "173f137caa3d5f107d8e36eba1451dbb63e4a1615cfa6067c25ce2bb454b5f4b"
+    ],
+    [
+      "history.csv",
+      253,
+      "af59b52be25629976cafa38db0e56ba475b0afad28f982f9098745dcafc25a47"
+    ]
+  ],
+  "geometry": {
+    "boarding-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "boarding-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "boarding-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "boarding-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "bond-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "bond-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "bond-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "bond-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "calm-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "calm-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "calm-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "calm-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "fire-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "fire-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "fire-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "fire-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "guarded-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "guarded-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "guarded-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "guarded-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "handler-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "handler-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "handler-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "handler-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "immediate-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "immediate-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "immediate-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "immediate-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "keeperA-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "keeperA-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "keeperA-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "keeperA-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "keeperB-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "keeperB-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "keeperB-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "keeperB-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lit-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lit-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lit-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lit-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "literal-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "literal-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "literal-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "literal-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "loose-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "loose-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "loose-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "loose-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ordinary-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ordinary-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ordinary-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ordinary-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "placate-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "placate-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "placate-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "placate-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "retreat-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "retreat-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "retreat-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "retreat-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "stand-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "stand-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "stand-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "stand-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "tree-bond-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "tree-bond-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "tree-fire-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "tree-fire-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "tree-guarded-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "tree-guarded-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "tree-immediate-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "tree-immediate-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "tree-loose-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "tree-loose-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "tree-stand-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "tree-stand-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "wait-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "wait-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "wait-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "wait-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "primary": "square",
+  "programs": {
+    "calm": {
+      "1": "795c64ee789fa537fffb0ee2614059949bb1294d8ab8104b1f16cc9b676952a3",
+      "2": "0ccab530298842205f7038d730ff58e53268f7e23756f2c7724135ba0cb20f9a",
+      "main": "7f2e922857c47ad7e4b464c74376514350eafab05c74facd9149b55a9ac0c922"
+    },
+    "clock": {
+      "1": "3d4099f0a8464c34666962cf75195d5d5c1fb41ec7ec10d2372bb8c7eb1fd5f9",
+      "2": "602c5cb9907c433ca6126d20a7979530294d341b6e148aaee2f4338f5ee3a1c5",
+      "main": "37d937b66d524e429cabf3b00c22b6937a0febff180969638a719e016c19ac3f"
+    },
+    "life": {
+      "1": "a0e416fed4e3307d2a3e3cf6b3e0e694a521c6ac7a6375dece319136d8e123eb",
+      "2": "4b7a0e1d75a4f6de43b07fcdd08159ec4d68b507cabeec0a82b35f55002ba99e",
+      "main": "dafa27bd28e415cf4eb64cf9ca235255225b560b40a501ed6a80ea25a9bf50b3"
+    },
+    "watch": {
+      "1": "f4138f3b422903a052a1c62f09a34baae8cf33a0672cfc162cdd6a483106a8fb",
+      "2": "cdf590754ca4146a78131e003aa5ca464c865d7f83c883a361f99c86d77c94e0",
+      "main": "4acb2e619a4a781e9a83f6a418def101cb370700fce432e7f77a5a25413c1b8a"
+    }
+  },
+  "rankEligible": false,
+  "scoresWritten": false,
+  "sources": {
+    "bridge": {
+      "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/6",
+      "sha256": "9d452161dd84d6f9a2477562852b77c33217160cc54aec5d17eb98a39dab0991"
+    },
+    "chief": {
+      "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/9",
+      "sha256": "5224b94b805e9014b6eb2f8ed17002950e7012b4a694a491b4e456db67d957db"
+    },
+    "features": {
+      "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/3",
+      "sha256": "52c4550f67db32410f54f676f486cffc0426e34b810a6c701f3b46b818733941"
+    },
+    "former": {
+      "ref": "5etools-src/data/adventure/adventure-lmop.json#/adventureData/0/data/1/entries/10/entries/8",
+      "sha256": "1861e4f20bd3e8fac738dadc9272c385522aa80afd962fbe10c1d381b574de8a"
+    },
+    "guards": {
+      "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/3",
+      "sha256": "7ca48542ac4d560b59a3d11e132f924cf3b2f34c77f568a766fb4322fd77feca"
+    },
+    "hostage": {
+      "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/7",
+      "sha256": "1d59acb41cafff6ee7aa9b2deeac9d41c6a343f5643fd3c8127c324d92820604"
+    },
+    "hostility": {
+      "ref": "5etools-src/data/variantrules.json#/variantrule/129",
+      "sha256": "2d63f956eb55426b49b616889e19fffddb6f59fcc481749f2120436f5e073212"
+    },
+    "influence": {
+      "ref": "5etools-src/data/actions.json#/action/27",
+      "sha256": "46c1d269efb45157c49374b936109d538109a97bcf92619366ee2b2cb5bae033"
+    },
+    "initiative": {
+      "ref": "5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/16/entries/2/entries/2",
+      "sha256": "588c2015e1bf5c5d8382020fbfe2b1c4c979931807f26e56e7c9175acc0b11e6"
+    },
+    "kennel": {
+      "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/4",
+      "sha256": "59a4405c3505e518122a40c90ba18a8c025f453d494c38ef009f60cf77acb2d3"
+    },
+    "map": {
+      "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/1/images/0",
+      "sha256": "eed2c7e857fbfc738849f50d52eefaed698030e069b7437fc62eb16295f86ad4"
+    },
+    "passage": {
+      "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/5",
+      "sha256": "4e37743f527977459a9b252d0678c8f23f90e1d93d187c22b931cabd3509d187"
+    },
+    "pools": {
+      "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/8",
+      "sha256": "88b499a81f989825dbb3020a8668293e259ea634574922a87aaf9617e87039db"
+    },
+    "wolf": {
+      "ref": "5etools-src/data/bestiary/bestiary-mm.json#/monster/425",
+      "sha256": "b60cee8fca8452f08864ef28699dc29bf6d80f17428d4005cbc0ba24b4378b18"
+    }
+  }
+}

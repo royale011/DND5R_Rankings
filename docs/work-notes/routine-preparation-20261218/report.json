@@ -1,0 +1,104 @@
+{
+  "changed": {
+    "absent": 445,
+    "absentFamiliar": 445,
+    "earlier": 1100,
+    "focus": 1090,
+    "focusPet": 1090,
+    "interpreter": 1140,
+    "legacy": 445,
+    "ordinary": 889,
+    "present": 1100,
+    "quiet": 1100,
+    "repack": 1100
+  },
+  "contrasts": 90,
+  "derived": {
+    "activity.csv": "5557292dcaf2703fb4d664eeca2d9ae895cf4794e2361266a2a0e3af60d2d2a3",
+    "controls.csv": "8cf9cfe94350257e1aa8853422b95b02c0817584bef26aa2f3ea7dc78dbdc358",
+    "days.csv": "8471eff5bbb62b7b52cd416f29c245b581eb2b5e977475a8f1790ff2cabae2e5",
+    "gifts.csv": "c32a889b7857fd6790422640160c447270ca3f79494645b2bb1ce8ded9df91df",
+    "local.csv": "6fb92bd76e4cad6ef725c677e872d06ba9c407c19b76750fe99a46754ef77bce",
+    "scope.csv": "b3c744a75778c18dbfefd2764ab8106a59a115eeab2c49571469265b79755c08",
+    "seagrow.csv": "2d9f3229e890618ced11cb9fe65905c63e16c8a8a2c5c11a69239bc9ebd60ead"
+  },
+  "displaced": {
+    "4A": 20,
+    "4E": 54
+  },
+  "entries": 60,
+  "familiarCases": 18,
+  "fleet": 5,
+  "inputs": {
+    "census.json.gz": "36e7cef7b00df4f9a4202c84e517036dc4a185ed050513d60f0741817f3b1853",
+    "controls.json.gz": "46b6c019c662b2ebb4046e53636bf5d1fe74ca2c338e4931934f44eee2ce4143",
+    "manifest.json": "5403bc917d8616cb1b6cf65a9d15d293838d575ed14cfce4bca5c4f399388ea9",
+    "observations.json.gz": "5a671e0014c942af1af002b34e437f2f850ec3046be3a311f8d4f6284be0d4df",
+    "prior-cave.json.gz": "49b2e282aadaf4fb0f61aa3eed6c18e3763374c6534ccf9ec34e6f23e16ab6a7",
+    "salsvault.json": "62ae11b6d07753ac50212041118428954a539d5a0c4f24afa8e458f94ea1906e",
+    "seagrow.json.gz": "cdc650a84618f4e2d13c2ecb969bd8c53489a387aaf1f228b4b921a434ac4f87",
+    "survey.json": "92e9656e865bcfe8e425e217430e306e4de9065b2ed3a77b03bfda180b4f9497"
+  },
+  "rankEligible": false,
+  "roster": {
+    "clair": {
+      "identities": 201,
+      "levels": 3195
+    },
+    "familiar": {
+      "identities": 132,
+      "levels": 2612
+    },
+    "listedCost": {
+      "identities": 372,
+      "levels": 6917
+    },
+    "missile": {
+      "identities": 130,
+      "levels": 2569
+    },
+    "read": {
+      "identities": 158,
+      "levels": 3101
+    },
+    "ritual": {
+      "identities": 85,
+      "levels": 1687
+    }
+  },
+  "samples": 128,
+  "seeds": [
+    262715233,
+    718548143
+  ],
+  "sources": {
+    "__init__.py": "e2aec37d59fd48e4682104d3ae01a5f19a48d1ae16de23a567df2d36d8972169",
+    "card_contracts.mjs": "8ef177b843319433c9ba6a93e0fb8f846a2d1c9c7f06d78562dbb0a401ad76d7",
+    "controls_report.py": "ee9000f4c38953abcb3aa5245372d3e582bfd872cad8f0cfabd565e8907a6644",
+    "current_contracts.mjs": "464295ce6206d0e95149e017a2e2031f22b4d0c31b699135b8ee10ac9fd507e8",
+    "familiar_departure.mjs": "a6209ac4ef39699a11151711baf15a98061906e892c4d8b8032ce6e14b687efa",
+    "fungi.mjs": "7a1d8154e498ccba68ad97dee4386b3180f666fbfe231a6e5607facb8a259bf1",
+    "fungi_edition.py": "2d1a9310a480482460b51d4c9d2d628f802ef105190d3093e29de8a0d08377f1",
+    "fungi_gift.mjs": "f2c3c71c044a719494676343d15ebddd4e96b43993b6c5f8a11a205b65d8b706",
+    "fungi_goals.mjs": "00132457bfeab44aaac22c89a680f95416f3fd3cfc67c6e9b242210eb2cc283f",
+    "fungi_turns.mjs": "61e06d284f03b0c7e08f4a011333deb18e44b2ce902503dd09a7f14b1e790524",
+    "glass_eye.mjs": "779e97362b665dab9da281f48d0a1e7182f7a52a7567515d86f17ae053638052",
+    "manifest_check.mjs": "4b64da780723a8f343e244906c197a206fbb44b37b73745b0e0b96d9d5b0f777",
+    "objectives.mjs": "ad9dfbf7d4bf3e1ac97d71eaf17505e999392afa2362c9750c83f7103c21abcd",
+    "routine_check.py": "2f1822f99e11fcff4e000d8ee7cd82fd3e1b7270f706ec3036d9e2c1ce9f860b",
+    "routine_evidence.py": "37eb5d7fde3fbb2c1b84e53bbd59aac76666050c458d729aaa1c4fe9e8cf2520",
+    "routine_preparation.py": "b6b29c89774876369ec519694af0b1958834fb46189d3b6dc46fd7c4f68f639f",
+    "routine_runner.py": "b84b618ca3f4580b5a0bcebf82376c75b34489abc107de3b972a77d535d41c8c",
+    "routine_scope.py": "bf27decb8a74eb030fb71fce5e5bc6aadb24f0336aa7225fd0871a7116e46289",
+    "salsvault.mjs": "d22696770543836d9e139ecfd0aaea987d094323beca7e544cbdbee9835459cb",
+    "salsvault.py": "c1316582104226372dea234bb32dfb44f61cd77c38d9c4c6180d45224f9caf16",
+    "salsvault_pins.json": "d950883b69f076cd8f5dc327368e10eca424e1409936430277ed458146236706",
+    "salsvault_policy.mjs": "0b9646d5af17ad1498358137097dac0c6475e7eb2d073b8cab39f80d7d7fa76a",
+    "seagrow_opening.py": "86fabb0df4eb021e700ffdd11e1450dab4622008a82a0705af92c8ccf787a602",
+    "seagrow_report.py": "75e1bcb1b0b47abeb623ce1bf2e9a66c750b870b583222b0a9b908e5a2ca7352",
+    "seagrow_trial.mjs": "76e6350e81c299edc4542d169afb9e94a8bef460a2f66ae8c84ea2385bdda12a",
+    "survey_opening.py": "3952d8809077544022dcd981642b7132974ded8437be8579c3ec2974174be335"
+  },
+  "survey": 11,
+  "uniqueWithinGroups": 9437
+}

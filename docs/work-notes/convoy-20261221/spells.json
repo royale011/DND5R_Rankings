@@ -1,0 +1,58 @@
+{
+  "controller": "5b0a827be7ab15614ccf7d47d9f114892b9ad892f199b2f4a9991c8161a075a8",
+  "files": [
+    [
+      "spell-use.csv.gz",
+      6144,
+      "bee93e40a9be3b45e19515bc38e5ff9c384b23a28dee44baceaa983351f786f9"
+    ],
+    [
+      "spell-check.csv",
+      24,
+      "dc22273c7fa24d9ea0883e8eb5b238b07dfee8e39682a6026d2f3f6bb5f7be92"
+    ]
+  ],
+  "geometry": {
+    "archive-1-warlock-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "archive-2-warlock-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "repeat-1-warlock-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "repeat-2-warlock-full": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "inputs": {
+    "convoy_reserve.py": "b43bee22e8bb0ce6c6bbbfd19576b1ce211d007537871723eb465f586251136d",
+    "convoy_slots.py": "0a9967fd316280aa8a4ab6b73dd54b1d2d27adec0bf46eb53e7d75b47447f217",
+    "evidence.json": "93510e8bae1288893f002478ca2d473de8e4c558b18eb52efbded5df19616deb"
+  },
+  "primary": "square",
+  "rankEligible": false,
+  "raw": {
+    "archive-1-warlock-full": [
+      512,
+      "edbe000c5851ecf89f1ce71572736253073486aac293aa19e953edf91cd8075b"
+    ],
+    "archive-2-warlock-full": [
+      512,
+      "cc5216fa7386af548f6ae3dce515889c5bbab63b22e137fa95db73f354d9b860"
+    ],
+    "repeat-1-warlock-full": [
+      512,
+      "382834d6320ce83ee3b223991e558e7a3688f8756b0019f46e90f1528a143e95"
+    ],
+    "repeat-2-warlock-full": [
+      512,
+      "41bc0504424d4ef790e1487e2ddc552f2162c851d0a556776e2700d7764cb4e8"
+    ]
+  }
+}

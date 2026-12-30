@@ -1,0 +1,142 @@
+{
+  "files": {
+    "docs/work-notes/relief-20261219/audit.json": "9c2db7a2e80631656c6b49379a1144f85f63151f6d3263835019527ca6f3b68e",
+    "docs/work-notes/relief-20261219/history.csv": "453a1e946c4f203e8cf5cf6452a547d5faedef663703e3974435c21c3b77508b",
+    "docs/work-notes/relief-20261219/road.csv": "c603f3e6b7da7063b24e8935eb900717fb70bb72816702176335b98a169730eb",
+    "strength/adventure/field_challenges.py": "90cb5f0a6e3a8cdd81a501dff896c7c773498a5eb057f16b65c1db4e63ce2481",
+    "strength/adventure/fort_aid.py": "e26eae5cecaf5b0d5680158e9f506418d8aeec8573a10a15676b98a6ed1f6798",
+    "strength/adventure/fort_attack.py": "c3c84914cbf3d8b9c463019123f64f30d53c92fef6f145dbd1a97da37d2ee69c",
+    "strength/adventure/fort_encounter.py": "b56d91910fc1522a5ef03a1b96795e5a135d3cdd834dcadba5c638ea4d3cca60",
+    "strength/adventure/fort_field.py": "91869b8c05451a6a0c4f76d28174384466e25e95996e87fe1836b82edc3ca273",
+    "strength/adventure/fort_heroes.py": "37dcad101e8dba7f218315d6a0a5b5def5510295c1aae5a14b04ebd50d33a634",
+    "strength/adventure/fort_map.py": "52077591dd90ef284ec5c3650c268acdf3b8e32aa70e3e9ed569222247ffaa48",
+    "strength/adventure/grid_policy.py": "333879410744074820896ce40f9535a3b6db549822c283257e8bc55f39d0ff96",
+    "strength/adventure/relay_rescue.py": "5b84047ca41934966939f49739f3231746832c73cdd738be33cf4a69415a1d1d",
+    "strength/adventure/relief_sources.json": "600029b541165a9db5a2d72c1a4c29adc08501d3b1596de7696a444f45b24452",
+    "strength/adventure/roles_actions.py": "490c249b5fa1cd4ec64ea13adebfbff7e53f207fcf1b727d58ca4e02a4305183",
+    "strength/adventure/roles_loadout.py": "b5d6e12d72ccaff6eabcece8d3882f15a345974cf99eafe3a62a9d4b276e7c0b",
+    "strength/adventure/secure_day.py": "bfdbd5d043ac0416a12bc65e9288f008f5feb58eb081ea83d440f997ba0f417e",
+    "strength/adventure/secure_features.py": "6a3e42e32ddddf800052a4809c5fc6d0ff2d62d6f29b13394bbb44d45411c8a7",
+    "strength/adventure/secure_portal.py": "357e96bbe8459324e40b7d1ea747e032b17f4f9058e8a1ca050ee696d918ecbd",
+    "strength/adventure/social_roster.py": "e0c4aa6a6575e577ef2085139061882c87085aedeb6c2f227ced0b06a764219b",
+    "strength/adventure/timely_aid.py": "cd4e49e3e6eba2acec457195cd3043fd1626fa5f7053c3539584cb97ddc7b60a",
+    "strength/adventure/timely_order.py": "3e75827682adfd636b3e6ac3d43792dd6ece9ff6d8466e2214de036815c457f0",
+    "strength/adventure/timely_station.py": "9b9cd7bc82ec72115289d6f3a03ab0935a3e62c6e86fc597c194938ed8cca139",
+    "strength/adventure/timely_trials.py": "f338bb569ba5a4425b5a6f90dde0d6289caccb7c4b60e08044966c971febd1b1",
+    "strength/adventure/watch_trail.py": "7d05aa05e19d42819d14f1bb9a1e64261f696d66df2d6590c5b2b72b28ebb820"
+  },
+  "references": [
+    [
+      "actions.json",
+      "/action/35",
+      "8beef263b6f98fd9a0b84afd7de9193906a41a10e8d6b8baf5404802390af040"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/180",
+      "093d1b6aa2d5181f498f397e2b456c2a6dd99009c37b0c4c182d29d02121581e"
+    ],
+    [
+      "conditionsdiseases.json",
+      "/condition/13",
+      "df82dcac74cf85647cb27c56180bbe7d5f3e36b4136e88717b4a1473727b1c9f"
+    ],
+    [
+      "conditionsdiseases.json",
+      "/status/2",
+      "be5b2601e1c4b4464bdf2ffcf825626788e928f80252afdb6fb35e704df02bef"
+    ],
+    [
+      "items.json",
+      "/item/2200",
+      "93eee17ea509a223ba70734a9619ae9ceae2900cf80d4f9e276bbc705c673571"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/350",
+      "97247c2523e710db51eed7ee2d7b964cf242d6d48506cc05c12cee175e45e1bc"
+    ],
+    [
+      "bestiary/bestiary-aud.json",
+      "/monster/0",
+      "649220b2d7aa71decfb408ef7d8b7ec244c9a32fa8988b01a24e74a7fe81b6b9"
+    ],
+    [
+      "bestiary/bestiary-xmm.json",
+      "/monster/207",
+      "71b382e2ced6275edc87f2d24fc8faf61902afb80e40c247238e1ec07ad3ba18"
+    ],
+    [
+      "book/book-xsac.json",
+      "/bookData/0/data/0/entries/5/entries/0/entries/0/entries/1",
+      "a0a787157df22397598aff9ad376e434bd96f90e423b1473fff5b637d1bb2cf6"
+    ],
+    [
+      "book/book-xsac.json",
+      "/bookData/0/data/0/entries/5/entries/0/entries/0/entries/12",
+      "3c869161b2d405ad984dc2761125ced731848fd70f4a768459d57a201708cdab"
+    ],
+    [
+      "book/book-xsac.json",
+      "/bookData/0/data/0/entries/5/entries/0/entries/0/entries/13",
+      "4237191fa349c191df3de03f985b74a9eb27276ee7056d22d90962652c8bf3c2"
+    ],
+    [
+      "book/book-xsac.json",
+      "/bookData/0/data/0/entries/5/entries/0/entries/0/entries/14",
+      "c17d3e28ef2db14c1c484b4a721bf5ef5a654ab7c44b3404ed60ded61082cac2"
+    ],
+    [
+      "adventure/adventure-aud.json",
+      "/adventureData/0/data/4/entries/7",
+      "31b41c002faaae1af1cb5176faed56952495617fd74ece4d498e66ddd001979b"
+    ],
+    [
+      "adventure/adventure-aud.json",
+      "/adventureData/0/data/4/entries/8",
+      "be959abdf72b24274633883f09920f9ead6272985c6ecfb0a97507b433790811"
+    ],
+    [
+      "adventure/adventure-aud.json",
+      "/adventureData/0/data/4/entries/9",
+      "c38b00fc7d9f34f2a4e0aad8deb898e19cf1adcb7070b41865ea32d99cea2105"
+    ],
+    [
+      "adventure/adventure-aud.json",
+      "/adventureData/0/data/4/entries/10",
+      "d6f1b15bf41f3c284b5a4b8e045d0e2400bbf156bb8cf02af9bf233e60d694d8"
+    ],
+    [
+      "bestiary/bestiary-xmm.json",
+      "/monster/465",
+      "af602f165a9db5049e1ef8343bc115c02f217549c31d4d1d3c3661e5248eb570"
+    ],
+    [
+      "bestiary/bestiary-xmm.json",
+      "/monster/89",
+      "954123c8e4049b12691579f5e7f64951a792706a5ed04410616020a778d97939"
+    ],
+    [
+      "actions.json",
+      "/action/27",
+      "46c1d269efb45157c49374b936109d538109a97bcf92619366ee2b2cb5bae033"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/116",
+      "bf77d752e6cc681fc44c5466d832c868fa19a6043c1ffa2ae27eef9340976f29"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/135",
+      "7a47439a77c4146a97377bff7c2075737f2f4b8db5b0a1bfe5c4ec6d31eceda7"
+    ]
+  ],
+  "registry": "39256e64b45116c03edfbb3b4ada879d56bf4affd874c212cfd3df5c7412c090",
+  "series": {
+    "appeal": "7bbd3dfa0ec620fe37c932f8833bc19a535a7359b526e7ce059147850e73c1d3",
+    "fresh": "1bd89700c5dfc7921a1e7a29749c4938344eb854a6375f896a44791852ae6c1b",
+    "panel": "a82d067076b48b6335b2e3a630518afaf1142c30d153ec75c04b9be77769ef25",
+    "turns": "81d1f15a29a671f2154e0d581336b76ca0584ef7b56ce00b1de28f4265b2d849"
+  }
+}

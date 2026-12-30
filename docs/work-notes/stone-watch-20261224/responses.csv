@@ -1,0 +1,65 @@
+﻿plan,mode,level,seed,when,point,phase,observer,opponents,down,healed,healAt,rank
+hold,square,9,4,96,area32,0,wizard,cell-southeast,,,,
+hold,alternating,9,4,96,area32,0,wizard,cell-southeast,,,,
+hold,square,9,5,102,area32,0,wizard,evoker cell-southeast cell-southwest,,,,
+hold,alternating,9,5,102,area32,0,wizard,evoker cell-southeast cell-southwest,,,,
+hold,square,9,7,102,area32,0,wizard,evoker,rogue,rogue,102,1
+hold,alternating,9,7,102,area32,0,wizard,evoker,rogue,rogue,102,1
+hold,square,9,11,96,stone32,1,wizard,apprentice-cell,,,,
+hold,square,9,11,102,stone32,1,wizard,evoker cell-southeast cell-southwest,rogue,rogue,102,1
+hold,alternating,9,11,96,stone32,1,wizard,apprentice-cell,,,,
+hold,alternating,9,11,102,stone32,1,wizard,evoker cell-southeast cell-southwest,rogue,rogue,102,1
+hold,square,9,310017,102,area32,0,wizard,apprentice-cell,,,,
+hold,alternating,9,310017,102,area32,0,wizard,apprentice-cell,,,,
+hold,square,9,310031,102,area32,0,wizard,evoker,,,,
+hold,alternating,9,310031,102,area32,0,wizard,evoker,,,,
+hold,square,10,7,90,area32,0,wizard,evoker,warlock,warlock,90,1
+hold,alternating,10,7,90,area32,0,wizard,evoker,warlock,warlock,90,1
+hold,square,10,10,96,area32,0,wizard,evoker apprentice-cell cell-southeast,,,,
+hold,alternating,10,10,96,area32,0,wizard,evoker apprentice-cell cell-southeast,,,,
+hold,square,10,310010,96,area32,0,wizard,apprentice-cell cell-southeast cell-southwest,,,,
+hold,alternating,10,310010,96,area32,0,wizard,apprentice-cell cell-southeast cell-southwest,,,,
+hold,square,10,310016,102,area32,0,wizard,evoker,warlock,warlock,102,1
+hold,alternating,10,310016,102,area32,0,wizard,evoker,warlock,warlock,102,1
+hold,square,10,310025,96,area32,0,wizard,evoker,,,,
+hold,alternating,10,310025,96,area32,0,wizard,evoker,,,,
+hold,square,10,310027,96,area32,0,wizard,evoker,,,,
+hold,alternating,10,310027,96,area32,0,wizard,evoker,,,,
+hold,square,10,310029,102,area32,0,wizard,evoker cell-southeast cell-southwest,,,,
+hold,alternating,10,310029,102,area32,0,wizard,evoker cell-southeast cell-southwest,,,,
+hold,square,10,310030,96,area32,0,wizard,evoker,,,,
+hold,alternating,10,310030,96,area32,0,wizard,evoker,,,,
+hold,square,10,310032,96,area32,0,wizard,apprentice-cell,,,,
+hold,alternating,10,310032,96,area32,0,wizard,apprentice-cell,,,,
+always,square,9,4,96,area32,0,wizard,cell-southeast,,,,
+always,alternating,9,4,96,area32,0,wizard,cell-southeast,,,,
+always,square,9,5,102,area32,0,wizard,evoker cell-southeast cell-southwest,,,,
+always,alternating,9,5,102,area32,0,wizard,evoker cell-southeast cell-southwest,,,,
+always,square,9,7,102,area32,0,wizard,evoker,rogue,rogue,102,1
+always,alternating,9,7,102,area32,0,wizard,evoker,rogue,rogue,102,1
+always,square,9,11,96,stone32,1,wizard,apprentice-cell,,,,
+always,square,9,11,102,stone32,1,wizard,evoker cell-southeast cell-southwest,rogue,rogue,102,1
+always,alternating,9,11,96,stone32,1,wizard,apprentice-cell,,,,
+always,alternating,9,11,102,stone32,1,wizard,evoker cell-southeast cell-southwest,rogue,rogue,102,1
+always,square,9,310017,102,area32,0,wizard,apprentice-cell,,,,
+always,alternating,9,310017,102,area32,0,wizard,apprentice-cell,,,,
+always,square,9,310031,102,area32,0,wizard,evoker,,,,
+always,alternating,9,310031,102,area32,0,wizard,evoker,,,,
+always,square,10,7,90,area32,0,wizard,evoker,warlock,warlock,90,1
+always,alternating,10,7,90,area32,0,wizard,evoker,warlock,warlock,90,1
+always,square,10,10,96,area32,0,wizard,evoker apprentice-cell cell-southeast,,,,
+always,alternating,10,10,96,area32,0,wizard,evoker apprentice-cell cell-southeast,,,,
+always,square,10,310010,96,area32,0,wizard,apprentice-cell cell-southeast cell-southwest,,,,
+always,alternating,10,310010,96,area32,0,wizard,apprentice-cell cell-southeast cell-southwest,,,,
+always,square,10,310016,102,area32,0,wizard,evoker,warlock,warlock,102,1
+always,alternating,10,310016,102,area32,0,wizard,evoker,warlock,warlock,102,1
+always,square,10,310025,96,area32,0,wizard,evoker,,,,
+always,alternating,10,310025,96,area32,0,wizard,evoker,,,,
+always,square,10,310027,96,area32,0,wizard,evoker,,,,
+always,alternating,10,310027,96,area32,0,wizard,evoker,,,,
+always,square,10,310029,102,area32,0,wizard,evoker cell-southeast cell-southwest,,,,
+always,alternating,10,310029,102,area32,0,wizard,evoker cell-southeast cell-southwest,,,,
+always,square,10,310030,96,area32,0,wizard,evoker,,,,
+always,alternating,10,310030,96,area32,0,wizard,evoker,,,,
+always,square,10,310032,96,area32,0,wizard,apprentice-cell,,,,
+always,alternating,10,310032,96,area32,0,wizard,apprentice-cell,,,,

@@ -1,0 +1,171 @@
+{
+  "cases": 47,
+  "dayWeight": "1/2",
+  "hashes": {
+    "docs/work-notes/career-options-20261218/paired.csv.gz": "7b4cd5c07a5b1a6079b6f97a6111423c7bcd46d03e8898b3b9b739e83d547d24",
+    "docs/work-notes/module-context-20261218/panel.json.gz": "f8468f167731420d5880ddd1419093b2b06545ead796c238f88c884b213e6c98",
+    "docs/work-notes/routine-preparation-20261218/observations.json.gz": "5a671e0014c942af1af002b34e437f2f850ec3046be3a311f8d4f6284be0d4df",
+    "docs/work-notes/tier-adventure-days/cards.json": "cfcac7b6303d548721fbf113d8b6cb1acb270cee2ed8413bc35143107b35f565",
+    "strength/adventure/bank_review.py": "9aab3f7642e410946ea24bb6e2b1f5725f9ea040503f3e28a19cefb7ddae54f8",
+    "strength/adventure/candidate_days.json": "78fd19c5b475441d114408864fe793d6fa3666f7832ad0b354f4c6f3912aaf04",
+    "strength/adventure/chain_candidates.json": "e07d50748efb5aa22ca29995926fbce31383d14dd6cdbeef883da2bb0dcd68f0",
+    "strength/adventure/companion_levels.json": "5cecc4495555d0ed05d4373e50f0eb93611c1e390f77884ac79ed800498a1228",
+    "strength/adventure/day_bank.py": "c198f104d6b21ae12348cb6ead61c4cde9beef74579ea4f555f5172d1dcbb3da"
+  },
+  "plans": [
+    {
+      "byBook": {
+        "dosi": "5/16",
+        "hotdq": "1/16",
+        "kftgv": "1/16",
+        "pabtso": "1/16",
+        "tftyp-tfof": "1/4"
+      },
+      "chains": 5,
+      "dayKeys": 5,
+      "missing": [
+        4
+      ],
+      "preview": false,
+      "slots": 6,
+      "tier": 1,
+      "unallocated": "1/4"
+    },
+    {
+      "byBook": {
+        "cm": "1/12",
+        "dosi": "3/16",
+        "fs": "1/8",
+        "gos": "1/12",
+        "hotdq": "1/16",
+        "jttrc": "1/12",
+        "kftgv": "3/16",
+        "pabtso": "1/16",
+        "tftyp-tfof": "1/8"
+      },
+      "chains": 10,
+      "dayKeys": 10,
+      "missing": [],
+      "preview": true,
+      "slots": 11,
+      "tier": 1,
+      "unallocated": "0"
+    },
+    {
+      "byBook": {
+        "drde-bts": "1/6",
+        "jttrc": "1/6",
+        "kftgv": "1/12",
+        "skt": "1/12",
+        "tftyp-dit": "1/6"
+      },
+      "chains": 5,
+      "dayKeys": 5,
+      "missing": [
+        7,
+        8
+      ],
+      "preview": false,
+      "slots": 5,
+      "tier": 2,
+      "unallocated": "1/3"
+    },
+    {
+      "byBook": {
+        "cm": "1/18",
+        "drde-bts": "1/12",
+        "dsotdq": "1/12",
+        "jttrc": "1/4",
+        "kftgv": "11/36",
+        "pabtso": "1/12",
+        "skt": "1/18",
+        "tftyp-dit": "1/12"
+      },
+      "chains": 13,
+      "dayKeys": 13,
+      "missing": [],
+      "preview": true,
+      "slots": 13,
+      "tier": 2,
+      "unallocated": "0"
+    },
+    {
+      "byBook": {
+        "aud": "1/12",
+        "cm": "1/6",
+        "jttrc": "1/12",
+        "rot": "1/6",
+        "tftyp-atg": "1/6"
+      },
+      "chains": 5,
+      "dayKeys": 5,
+      "missing": [
+        12,
+        13
+      ],
+      "preview": false,
+      "slots": 6,
+      "tier": 3,
+      "unallocated": "1/3"
+    },
+    {
+      "byBook": {
+        "aud": "5/36",
+        "cm": "5/18",
+        "icc": "1/12",
+        "jttrc": "11/36",
+        "rot": "1/9",
+        "tftyp-atg": "1/12"
+      },
+      "chains": 13,
+      "dayKeys": 13,
+      "missing": [],
+      "preview": true,
+      "slots": 14,
+      "tier": 3,
+      "unallocated": "0"
+    },
+    {
+      "byBook": {
+        "aud": "1/16",
+        "icc": "1/12",
+        "tofw": "1/16",
+        "veor": "19/48",
+        "wdmm": "19/48"
+      },
+      "chains": 8,
+      "dayKeys": 5,
+      "missing": [],
+      "preview": false,
+      "slots": 11,
+      "tier": 4,
+      "unallocated": "0"
+    },
+    {
+      "byBook": {
+        "aud": "47/240",
+        "icc": "47/240",
+        "tofw": "1/20",
+        "veor": "67/240",
+        "wdmm": "67/240"
+      },
+      "chains": 12,
+      "dayKeys": 9,
+      "missing": [],
+      "preview": true,
+      "slots": 15,
+      "tier": 4,
+      "unallocated": "0"
+    }
+  ],
+  "rankEligible": false,
+  "results": {
+    "allocation.csv": "6baa75e312433267964a54a6f314b924e9b38fdde14e4be0c60ea627b09a195e",
+    "candidates.csv": "d0104f329dfd07d0d966c9ece9543708cd9b165f2d276588476005e9046b49fd",
+    "comparison.csv": "37febf28d0e70aa7b8a3621895becc86dde794b7577eb3550c2320cf43a59f26",
+    "impact.csv": "2396dc5a896a40ade6927412e0acd760afd4dd0bc1503a0d820468d7ce783709",
+    "levels.csv": "37dc2f9c48a352c9879115152ab4f93121f1d6a0c48a55343fa1ecb5e267ed22",
+    "quiver-pairs.csv": "67ae5e737316790595f64b62f4f570e78b78fe7f0103fbe871318d5d6cbe43e2",
+    "quiver.csv": "928c90aee009f37b44c42beff754e5a1aa7bbadb9e51b68a32a5e268733629f7"
+  }
+}

@@ -1,0 +1,1025 @@
+﻿mode,retry,rule,feature,allies,targets,cast,stopped,firstPoint,wightBefore,wightWhenHit,wightLost,extraAttacks,extraDamage,turnShot,threat,advantage,sneak,shotDamage
+square,2,spare,plain,1,3,Scorching Ray,0,,21,,0,8,32,west-3,1,0,0,6
+square,2,spare,evoker,1,3,Scorching Ray,0,,21,,0,8,32,west-3,1,0,0,6
+square,2,spare,diviner,1,3,Scorching Ray,1,,21,,0,8,32,west-3,1,0,0,6
+square,2,spare,fiend,1,3,Scorching Ray,0,,21,,0,8,32,west-3,1,0,0,6
+square,2,risk,plain,1,3,Fireball,0,area32,21,21,1,0,0,west-3,0,1,1,29
+square,2,risk,evoker,1,3,Fireball,0,area32,21,21,1,0,0,west-3,0,1,1,29
+square,2,risk,diviner,1,3,Fireball,1,area32,21,21,1,0,0,west-3,0,1,1,29
+square,2,risk,fiend,1,3,Fireball,0,area32,21,21,1,0,0,west-3,0,1,1,29
+square,2,edge,plain,0,3,Fireball,0,court-east-aim,21,,0,18,66,west-3,1,0,0,6
+square,2,edge,evoker,0,3,Fireball,0,court-east-aim,21,,0,18,66,west-3,1,0,0,6
+square,2,edge,diviner,0,3,Fireball,1,court-east-aim,21,,0,8,24,west-3,1,0,0,6
+square,2,edge,fiend,0,3,Fireball,0,court-east-aim,21,,0,8,26,west-3,1,0,0,6
+alternating,2,spare,plain,1,3,Scorching Ray,0,,21,,0,8,32,west-3,1,0,0,6
+alternating,2,spare,evoker,1,3,Scorching Ray,0,,21,,0,8,32,west-3,1,0,0,6
+alternating,2,spare,diviner,1,3,Scorching Ray,1,,21,,0,8,32,west-3,1,0,0,6
+alternating,2,spare,fiend,1,3,Scorching Ray,0,,21,,0,8,32,west-3,1,0,0,6
+alternating,2,risk,plain,1,3,Fireball,0,area32,21,21,1,0,0,west-3,0,1,1,29
+alternating,2,risk,evoker,1,3,Fireball,0,area32,21,21,1,0,0,west-3,0,1,1,29
+alternating,2,risk,diviner,1,3,Fireball,1,area32,21,21,1,0,0,west-3,0,1,1,29
+alternating,2,risk,fiend,1,3,Fireball,0,area32,21,21,1,0,0,west-3,0,1,1,29
+alternating,2,edge,plain,0,3,Fireball,0,court-east-aim,21,,0,18,66,west-3,1,0,0,6
+alternating,2,edge,evoker,0,3,Fireball,0,court-east-aim,21,,0,18,66,west-3,1,0,0,6
+alternating,2,edge,diviner,0,3,Fireball,1,court-east-aim,21,,0,8,24,west-3,1,0,0,6
+alternating,2,edge,fiend,0,3,Fireball,0,court-east-aim,21,,0,8,26,west-3,1,0,0,6
+square,4,spare,plain,1,3,Scorching Ray,1,,20,,0,4,28,west-3,1,0,0,9
+square,4,spare,evoker,1,3,Scorching Ray,1,,20,,0,4,28,west-3,1,0,0,9
+square,4,spare,diviner,1,3,Scorching Ray,1,,20,,0,4,28,west-3,1,0,0,9
+square,4,spare,fiend,1,3,Scorching Ray,1,,20,,0,4,28,west-3,1,0,0,9
+square,4,risk,plain,1,3,Fireball,1,area32,20,,0,4,28,west-3,1,0,0,9
+square,4,risk,evoker,1,3,Fireball,1,area32,20,,0,4,28,west-3,1,0,0,9
+square,4,risk,diviner,1,3,Fireball,1,area32,20,,0,4,28,west-3,1,0,0,9
+square,4,risk,fiend,1,3,Fireball,1,area32,20,,0,4,28,west-3,1,0,0,9
+square,4,edge,plain,0,3,Fireball,1,court-east-aim,20,,0,4,28,west-3,1,0,0,9
+square,4,edge,evoker,0,3,Fireball,1,court-east-aim,20,,0,4,28,west-3,1,0,0,9
+square,4,edge,diviner,0,3,Fireball,1,court-east-aim,20,,0,4,28,west-3,1,0,0,9
+square,4,edge,fiend,0,3,Fireball,1,court-east-aim,20,,0,4,28,west-3,1,0,0,9
+alternating,4,spare,plain,1,3,Scorching Ray,1,,20,,0,4,28,west-3,1,0,0,9
+alternating,4,spare,evoker,1,3,Scorching Ray,1,,20,,0,4,28,west-3,1,0,0,9
+alternating,4,spare,diviner,1,3,Scorching Ray,1,,20,,0,4,28,west-3,1,0,0,9
+alternating,4,spare,fiend,1,3,Scorching Ray,1,,20,,0,4,28,west-3,1,0,0,9
+alternating,4,risk,plain,1,3,Fireball,1,area32,20,,0,4,28,west-3,1,0,0,9
+alternating,4,risk,evoker,1,3,Fireball,1,area32,20,,0,4,28,west-3,1,0,0,9
+alternating,4,risk,diviner,1,3,Fireball,1,area32,20,,0,4,28,west-3,1,0,0,9
+alternating,4,risk,fiend,1,3,Fireball,1,area32,20,,0,4,28,west-3,1,0,0,9
+alternating,4,edge,plain,0,3,Fireball,1,court-east-aim,20,,0,4,28,west-3,1,0,0,9
+alternating,4,edge,evoker,0,3,Fireball,1,court-east-aim,20,,0,4,28,west-3,1,0,0,9
+alternating,4,edge,diviner,0,3,Fireball,1,court-east-aim,20,,0,4,28,west-3,1,0,0,9
+alternating,4,edge,fiend,0,3,Fireball,1,court-east-aim,20,,0,4,28,west-3,1,0,0,9
+square,6,spare,plain,1,3,Scorching Ray,1,,30,,0,2,17,west-0,1,0,1,14
+square,6,spare,evoker,1,3,Scorching Ray,1,,30,,0,2,17,west-0,1,0,1,14
+square,6,spare,diviner,1,3,Scorching Ray,1,,30,,0,2,17,west-0,1,0,1,14
+square,6,spare,fiend,1,3,Scorching Ray,1,,30,,0,2,17,west-0,1,0,1,14
+square,6,risk,plain,1,3,Fireball,1,area32,30,,0,2,17,west-0,1,0,1,14
+square,6,risk,evoker,1,3,Fireball,1,area32,30,,0,2,17,west-0,1,0,1,14
+square,6,risk,diviner,1,3,Fireball,1,area32,30,,0,2,17,west-0,1,0,1,14
+square,6,risk,fiend,1,3,Fireball,1,area32,30,,0,2,17,west-0,1,0,1,14
+square,6,edge,plain,0,3,Fireball,1,court-east-aim,30,,0,2,17,west-0,1,0,1,14
+square,6,edge,evoker,0,3,Fireball,1,court-east-aim,30,,0,2,17,west-0,1,0,1,14
+square,6,edge,diviner,0,3,Fireball,1,court-east-aim,30,,0,2,17,west-0,1,0,1,14
+square,6,edge,fiend,0,3,Fireball,1,court-east-aim,30,,0,2,17,west-0,1,0,1,14
+alternating,6,spare,plain,1,3,Scorching Ray,1,,30,,0,2,17,west-0,1,0,1,14
+alternating,6,spare,evoker,1,3,Scorching Ray,1,,30,,0,2,17,west-0,1,0,1,14
+alternating,6,spare,diviner,1,3,Scorching Ray,1,,30,,0,2,17,west-0,1,0,1,14
+alternating,6,spare,fiend,1,3,Scorching Ray,1,,30,,0,2,17,west-0,1,0,1,14
+alternating,6,risk,plain,1,3,Fireball,1,area32,30,,0,2,17,west-0,1,0,1,14
+alternating,6,risk,evoker,1,3,Fireball,1,area32,30,,0,2,17,west-0,1,0,1,14
+alternating,6,risk,diviner,1,3,Fireball,1,area32,30,,0,2,17,west-0,1,0,1,14
+alternating,6,risk,fiend,1,3,Fireball,1,area32,30,,0,2,17,west-0,1,0,1,14
+alternating,6,edge,plain,0,3,Fireball,1,court-east-aim,30,,0,2,17,west-0,1,0,1,14
+alternating,6,edge,evoker,0,3,Fireball,1,court-east-aim,30,,0,2,17,west-0,1,0,1,14
+alternating,6,edge,diviner,0,3,Fireball,1,court-east-aim,30,,0,2,17,west-0,1,0,1,14
+alternating,6,edge,fiend,0,3,Fireball,1,court-east-aim,30,,0,2,17,west-0,1,0,1,14
+square,8,spare,plain,1,3,Scorching Ray,1,,24,,0,4,25,west-3,1,0,0,15
+square,8,spare,evoker,1,3,Scorching Ray,1,,24,,0,4,25,west-3,1,0,0,15
+square,8,spare,diviner,1,3,Scorching Ray,1,,24,,0,4,25,west-3,1,0,0,15
+square,8,spare,fiend,1,3,Scorching Ray,1,,24,,0,4,25,west-3,1,0,0,15
+square,8,risk,plain,1,3,Fireball,1,area32,24,,0,4,25,west-3,1,0,0,15
+square,8,risk,evoker,1,3,Fireball,1,area32,24,,0,4,25,west-3,1,0,0,15
+square,8,risk,diviner,1,3,Fireball,1,area32,24,,0,4,25,west-3,1,0,0,15
+square,8,risk,fiend,1,3,Fireball,1,area32,24,,0,4,25,west-3,1,0,0,15
+square,8,edge,plain,0,3,Fireball,1,court-east-aim,24,,0,4,25,west-3,1,0,0,15
+square,8,edge,evoker,0,3,Fireball,1,court-east-aim,24,,0,4,25,west-3,1,0,0,15
+square,8,edge,diviner,0,3,Fireball,1,court-east-aim,24,,0,4,25,west-3,1,0,0,15
+square,8,edge,fiend,0,3,Fireball,1,court-east-aim,24,,0,4,25,west-3,1,0,0,15
+alternating,8,spare,plain,1,3,Scorching Ray,1,,24,,0,4,25,west-3,1,0,0,15
+alternating,8,spare,evoker,1,3,Scorching Ray,1,,24,,0,4,25,west-3,1,0,0,15
+alternating,8,spare,diviner,1,3,Scorching Ray,1,,24,,0,4,25,west-3,1,0,0,15
+alternating,8,spare,fiend,1,3,Scorching Ray,1,,24,,0,4,25,west-3,1,0,0,15
+alternating,8,risk,plain,1,3,Fireball,1,area32,24,,0,4,25,west-3,1,0,0,15
+alternating,8,risk,evoker,1,3,Fireball,1,area32,24,,0,4,25,west-3,1,0,0,15
+alternating,8,risk,diviner,1,3,Fireball,1,area32,24,,0,4,25,west-3,1,0,0,15
+alternating,8,risk,fiend,1,3,Fireball,1,area32,24,,0,4,25,west-3,1,0,0,15
+alternating,8,edge,plain,0,3,Fireball,1,court-east-aim,24,,0,4,25,west-3,1,0,0,15
+alternating,8,edge,evoker,0,3,Fireball,1,court-east-aim,24,,0,4,25,west-3,1,0,0,15
+alternating,8,edge,diviner,0,3,Fireball,1,court-east-aim,24,,0,4,25,west-3,1,0,0,15
+alternating,8,edge,fiend,0,3,Fireball,1,court-east-aim,24,,0,4,25,west-3,1,0,0,15
+square,12,spare,plain,1,3,Scorching Ray,1,,13,,0,0,0,west-0,1,0,1,10
+square,12,spare,evoker,1,3,Scorching Ray,1,,13,,0,0,0,west-0,1,0,1,10
+square,12,spare,diviner,1,3,Scorching Ray,1,,13,,0,0,0,west-0,1,0,1,10
+square,12,spare,fiend,1,3,Scorching Ray,1,,13,,0,0,0,west-0,1,0,1,10
+square,12,risk,plain,1,3,Fireball,1,area32,13,,0,0,0,west-0,1,0,1,10
+square,12,risk,evoker,1,3,Fireball,1,area32,13,,0,0,0,west-0,1,0,1,10
+square,12,risk,diviner,1,3,Fireball,1,area32,13,,0,0,0,west-0,1,0,1,10
+square,12,risk,fiend,1,3,Fireball,1,area32,13,,0,0,0,west-0,1,0,1,10
+square,12,edge,plain,0,3,Fireball,1,court-east-aim,13,,0,0,0,west-0,1,0,1,10
+square,12,edge,evoker,0,3,Fireball,1,court-east-aim,13,,0,0,0,west-0,1,0,1,10
+square,12,edge,diviner,0,3,Fireball,1,court-east-aim,13,,0,0,0,west-0,1,0,1,10
+square,12,edge,fiend,0,3,Fireball,1,court-east-aim,13,,0,0,0,west-0,1,0,1,10
+alternating,12,spare,plain,1,3,Scorching Ray,1,,13,,0,0,0,west-0,1,0,1,10
+alternating,12,spare,evoker,1,3,Scorching Ray,1,,13,,0,0,0,west-0,1,0,1,10
+alternating,12,spare,diviner,1,3,Scorching Ray,1,,13,,0,0,0,west-0,1,0,1,10
+alternating,12,spare,fiend,1,3,Scorching Ray,1,,13,,0,0,0,west-0,1,0,1,10
+alternating,12,risk,plain,1,3,Fireball,1,area32,13,,0,0,0,west-0,1,0,1,10
+alternating,12,risk,evoker,1,3,Fireball,1,area32,13,,0,0,0,west-0,1,0,1,10
+alternating,12,risk,diviner,1,3,Fireball,1,area32,13,,0,0,0,west-0,1,0,1,10
+alternating,12,risk,fiend,1,3,Fireball,1,area32,13,,0,0,0,west-0,1,0,1,10
+alternating,12,edge,plain,0,3,Fireball,1,court-east-aim,13,,0,0,0,west-0,1,0,1,10
+alternating,12,edge,evoker,0,3,Fireball,1,court-east-aim,13,,0,0,0,west-0,1,0,1,10
+alternating,12,edge,diviner,0,3,Fireball,1,court-east-aim,13,,0,0,0,west-0,1,0,1,10
+alternating,12,edge,fiend,0,3,Fireball,1,court-east-aim,13,,0,0,0,west-0,1,0,1,10
+square,13,spare,plain,1,3,Scorching Ray,1,,14,,0,2,3,west-4,1,0,0,9
+square,13,spare,evoker,1,3,Scorching Ray,1,,14,,0,2,3,west-4,1,0,0,9
+square,13,spare,diviner,1,3,Scorching Ray,1,,14,,0,2,3,west-4,1,0,0,9
+square,13,spare,fiend,1,3,Scorching Ray,1,,14,,0,2,3,west-4,1,0,0,9
+square,13,risk,plain,1,3,Fireball,1,area32,14,,0,2,3,west-4,1,0,0,9
+square,13,risk,evoker,1,3,Fireball,1,area32,14,,0,2,3,west-4,1,0,0,9
+square,13,risk,diviner,1,3,Fireball,1,area32,14,,0,2,3,west-4,1,0,0,9
+square,13,risk,fiend,1,3,Fireball,1,area32,14,,0,2,3,west-4,1,0,0,9
+square,13,edge,plain,0,3,Fireball,1,court-east-aim,14,,0,2,3,west-4,1,0,0,9
+square,13,edge,evoker,0,3,Fireball,1,court-east-aim,14,,0,2,3,west-4,1,0,0,9
+square,13,edge,diviner,0,3,Fireball,1,court-east-aim,14,,0,2,3,west-4,1,0,0,9
+square,13,edge,fiend,0,3,Fireball,1,court-east-aim,14,,0,2,3,west-4,1,0,0,9
+alternating,13,spare,plain,1,3,Scorching Ray,1,,14,,0,2,3,west-4,1,0,0,9
+alternating,13,spare,evoker,1,3,Scorching Ray,1,,14,,0,2,3,west-4,1,0,0,9
+alternating,13,spare,diviner,1,3,Scorching Ray,1,,14,,0,2,3,west-4,1,0,0,9
+alternating,13,spare,fiend,1,3,Scorching Ray,1,,14,,0,2,3,west-4,1,0,0,9
+alternating,13,risk,plain,1,3,Fireball,1,area32,14,,0,2,3,west-4,1,0,0,9
+alternating,13,risk,evoker,1,3,Fireball,1,area32,14,,0,2,3,west-4,1,0,0,9
+alternating,13,risk,diviner,1,3,Fireball,1,area32,14,,0,2,3,west-4,1,0,0,9
+alternating,13,risk,fiend,1,3,Fireball,1,area32,14,,0,2,3,west-4,1,0,0,9
+alternating,13,edge,plain,0,3,Fireball,1,court-east-aim,14,,0,2,3,west-4,1,0,0,9
+alternating,13,edge,evoker,0,3,Fireball,1,court-east-aim,14,,0,2,3,west-4,1,0,0,9
+alternating,13,edge,diviner,0,3,Fireball,1,court-east-aim,14,,0,2,3,west-4,1,0,0,9
+alternating,13,edge,fiend,0,3,Fireball,1,court-east-aim,14,,0,2,3,west-4,1,0,0,9
+square,14,spare,plain,1,3,Scorching Ray,1,,30,,0,4,0,west-4,1,0,0,8
+square,14,spare,evoker,1,3,Scorching Ray,1,,30,,0,4,0,west-4,1,0,0,8
+square,14,spare,diviner,1,3,Scorching Ray,1,,30,,0,4,0,west-4,1,0,0,8
+square,14,spare,fiend,1,3,Scorching Ray,1,,30,,0,4,0,west-4,1,0,0,8
+square,14,risk,plain,1,3,Fireball,1,area32,30,,0,4,0,west-4,1,0,0,8
+square,14,risk,evoker,1,3,Fireball,1,area32,30,,0,4,0,west-4,1,0,0,8
+square,14,risk,diviner,1,3,Fireball,1,area32,30,,0,4,0,west-4,1,0,0,8
+square,14,risk,fiend,1,3,Fireball,1,area32,30,,0,4,0,west-4,1,0,0,8
+square,14,edge,plain,0,3,Fireball,1,court-east-aim,30,,0,4,0,west-4,1,0,0,8
+square,14,edge,evoker,0,3,Fireball,1,court-east-aim,30,,0,4,0,west-4,1,0,0,8
+square,14,edge,diviner,0,3,Fireball,1,court-east-aim,30,,0,4,0,west-4,1,0,0,8
+square,14,edge,fiend,0,3,Fireball,1,court-east-aim,30,,0,4,0,west-4,1,0,0,8
+alternating,14,spare,plain,1,3,Scorching Ray,1,,30,,0,4,0,west-4,1,0,0,8
+alternating,14,spare,evoker,1,3,Scorching Ray,1,,30,,0,4,0,west-4,1,0,0,8
+alternating,14,spare,diviner,1,3,Scorching Ray,1,,30,,0,4,0,west-4,1,0,0,8
+alternating,14,spare,fiend,1,3,Scorching Ray,1,,30,,0,4,0,west-4,1,0,0,8
+alternating,14,risk,plain,1,3,Fireball,1,area32,30,,0,4,0,west-4,1,0,0,8
+alternating,14,risk,evoker,1,3,Fireball,1,area32,30,,0,4,0,west-4,1,0,0,8
+alternating,14,risk,diviner,1,3,Fireball,1,area32,30,,0,4,0,west-4,1,0,0,8
+alternating,14,risk,fiend,1,3,Fireball,1,area32,30,,0,4,0,west-4,1,0,0,8
+alternating,14,edge,plain,0,3,Fireball,1,court-east-aim,30,,0,4,0,west-4,1,0,0,8
+alternating,14,edge,evoker,0,3,Fireball,1,court-east-aim,30,,0,4,0,west-4,1,0,0,8
+alternating,14,edge,diviner,0,3,Fireball,1,court-east-aim,30,,0,4,0,west-4,1,0,0,8
+alternating,14,edge,fiend,0,3,Fireball,1,court-east-aim,30,,0,4,0,west-4,1,0,0,8
+square,18,spare,plain,1,3,Scorching Ray,1,,9,,0,2,6,west-4,1,0,0,10
+square,18,spare,evoker,1,3,Scorching Ray,1,,9,,0,2,6,west-4,1,0,0,10
+square,18,spare,diviner,1,3,Scorching Ray,1,,9,,0,2,6,west-4,1,0,0,10
+square,18,spare,fiend,1,3,Scorching Ray,1,,9,,0,2,6,west-4,1,0,0,10
+square,18,risk,plain,1,3,Fireball,1,area32,9,,0,2,6,west-4,1,0,0,10
+square,18,risk,evoker,1,3,Fireball,1,area32,9,,0,2,6,west-4,1,0,0,10
+square,18,risk,diviner,1,3,Fireball,1,area32,9,,0,2,6,west-4,1,0,0,10
+square,18,risk,fiend,1,3,Fireball,1,area32,9,,0,2,6,west-4,1,0,0,10
+square,18,edge,plain,0,3,Fireball,1,court-east-aim,9,,0,2,6,west-4,1,0,0,10
+square,18,edge,evoker,0,3,Fireball,1,court-east-aim,9,,0,2,6,west-4,1,0,0,10
+square,18,edge,diviner,0,3,Fireball,1,court-east-aim,9,,0,2,6,west-4,1,0,0,10
+square,18,edge,fiend,0,3,Fireball,1,court-east-aim,9,,0,2,6,west-4,1,0,0,10
+alternating,18,spare,plain,1,3,Scorching Ray,1,,9,,0,2,6,west-4,1,0,0,10
+alternating,18,spare,evoker,1,3,Scorching Ray,1,,9,,0,2,6,west-4,1,0,0,10
+alternating,18,spare,diviner,1,3,Scorching Ray,1,,9,,0,2,6,west-4,1,0,0,10
+alternating,18,spare,fiend,1,3,Scorching Ray,1,,9,,0,2,6,west-4,1,0,0,10
+alternating,18,risk,plain,1,3,Fireball,1,area32,9,,0,2,6,west-4,1,0,0,10
+alternating,18,risk,evoker,1,3,Fireball,1,area32,9,,0,2,6,west-4,1,0,0,10
+alternating,18,risk,diviner,1,3,Fireball,1,area32,9,,0,2,6,west-4,1,0,0,10
+alternating,18,risk,fiend,1,3,Fireball,1,area32,9,,0,2,6,west-4,1,0,0,10
+alternating,18,edge,plain,0,3,Fireball,1,court-east-aim,9,,0,2,6,west-4,1,0,0,10
+alternating,18,edge,evoker,0,3,Fireball,1,court-east-aim,9,,0,2,6,west-4,1,0,0,10
+alternating,18,edge,diviner,0,3,Fireball,1,court-east-aim,9,,0,2,6,west-4,1,0,0,10
+alternating,18,edge,fiend,0,3,Fireball,1,court-east-aim,9,,0,2,6,west-4,1,0,0,10
+square,19,spare,plain,1,3,Scorching Ray,0,,16,,0,4,8,west-4,1,0,0,0
+square,19,spare,evoker,1,3,Scorching Ray,0,,16,,0,4,8,west-4,1,0,0,0
+square,19,spare,diviner,1,3,Scorching Ray,1,,16,,0,4,8,west-4,1,0,0,0
+square,19,spare,fiend,1,3,Scorching Ray,0,,16,,0,4,8,west-4,1,0,0,0
+square,19,risk,plain,1,3,Fireball,0,area32,16,16,1,0,0,,,,,
+square,19,risk,evoker,1,3,Fireball,0,area32,16,16,1,0,0,,,,,
+square,19,risk,diviner,1,3,Fireball,1,area32,16,,0,4,8,west-4,1,0,0,0
+square,19,risk,fiend,1,3,Fireball,0,area32,16,16,1,0,0,,,,,
+square,19,edge,plain,0,3,Fireball,0,court-east-aim,16,,0,4,6,west-4,1,0,0,0
+square,19,edge,evoker,0,3,Fireball,0,court-east-aim,16,,0,4,6,west-4,1,0,0,0
+square,19,edge,diviner,0,3,Fireball,1,court-east-aim,16,,0,4,8,west-4,1,0,0,0
+square,19,edge,fiend,0,3,Fireball,0,court-east-aim,16,,0,4,6,west-4,1,0,0,0
+alternating,19,spare,plain,1,3,Scorching Ray,0,,16,,0,4,8,west-4,1,0,0,0
+alternating,19,spare,evoker,1,3,Scorching Ray,0,,16,,0,4,8,west-4,1,0,0,0
+alternating,19,spare,diviner,1,3,Scorching Ray,1,,16,,0,4,8,west-4,1,0,0,0
+alternating,19,spare,fiend,1,3,Scorching Ray,0,,16,,0,4,8,west-4,1,0,0,0
+alternating,19,risk,plain,1,3,Fireball,0,area32,16,16,1,0,0,,,,,
+alternating,19,risk,evoker,1,3,Fireball,0,area32,16,16,1,0,0,,,,,
+alternating,19,risk,diviner,1,3,Fireball,1,area32,16,,0,4,8,west-4,1,0,0,0
+alternating,19,risk,fiend,1,3,Fireball,0,area32,16,16,1,0,0,,,,,
+alternating,19,edge,plain,0,3,Fireball,0,court-east-aim,16,,0,4,6,west-4,1,0,0,0
+alternating,19,edge,evoker,0,3,Fireball,0,court-east-aim,16,,0,4,6,west-4,1,0,0,0
+alternating,19,edge,diviner,0,3,Fireball,1,court-east-aim,16,,0,4,8,west-4,1,0,0,0
+alternating,19,edge,fiend,0,3,Fireball,0,court-east-aim,16,,0,4,6,west-4,1,0,0,0
+square,21,spare,plain,1,3,Scorching Ray,1,,20,,0,4,23,west-4,1,0,0,8
+square,21,spare,evoker,1,3,Scorching Ray,1,,20,,0,4,23,west-4,1,0,0,8
+square,21,spare,diviner,1,3,Scorching Ray,1,,20,,0,4,23,west-4,1,0,0,8
+square,21,spare,fiend,1,3,Scorching Ray,1,,20,,0,4,23,west-4,1,0,0,8
+square,21,risk,plain,1,3,Fireball,1,area32,20,,0,4,23,west-4,1,0,0,8
+square,21,risk,evoker,1,3,Fireball,1,area32,20,,0,4,23,west-4,1,0,0,8
+square,21,risk,diviner,1,3,Fireball,1,area32,20,,0,4,23,west-4,1,0,0,8
+square,21,risk,fiend,1,3,Fireball,1,area32,20,,0,4,23,west-4,1,0,0,8
+square,21,edge,plain,0,3,Fireball,1,court-east-aim,20,,0,4,23,west-4,1,0,0,8
+square,21,edge,evoker,0,3,Fireball,1,court-east-aim,20,,0,4,23,west-4,1,0,0,8
+square,21,edge,diviner,0,3,Fireball,1,court-east-aim,20,,0,4,23,west-4,1,0,0,8
+square,21,edge,fiend,0,3,Fireball,1,court-east-aim,20,,0,4,23,west-4,1,0,0,8
+alternating,21,spare,plain,1,3,Scorching Ray,1,,20,,0,4,23,west-4,1,0,0,8
+alternating,21,spare,evoker,1,3,Scorching Ray,1,,20,,0,4,23,west-4,1,0,0,8
+alternating,21,spare,diviner,1,3,Scorching Ray,1,,20,,0,4,23,west-4,1,0,0,8
+alternating,21,spare,fiend,1,3,Scorching Ray,1,,20,,0,4,23,west-4,1,0,0,8
+alternating,21,risk,plain,1,3,Fireball,1,area32,20,,0,4,23,west-4,1,0,0,8
+alternating,21,risk,evoker,1,3,Fireball,1,area32,20,,0,4,23,west-4,1,0,0,8
+alternating,21,risk,diviner,1,3,Fireball,1,area32,20,,0,4,23,west-4,1,0,0,8
+alternating,21,risk,fiend,1,3,Fireball,1,area32,20,,0,4,23,west-4,1,0,0,8
+alternating,21,edge,plain,0,3,Fireball,1,court-east-aim,20,,0,4,23,west-4,1,0,0,8
+alternating,21,edge,evoker,0,3,Fireball,1,court-east-aim,20,,0,4,23,west-4,1,0,0,8
+alternating,21,edge,diviner,0,3,Fireball,1,court-east-aim,20,,0,4,23,west-4,1,0,0,8
+alternating,21,edge,fiend,0,3,Fireball,1,court-east-aim,20,,0,4,23,west-4,1,0,0,8
+square,24,spare,plain,1,3,Scorching Ray,1,,18,,0,18,61,west-2,1,0,0,10
+square,24,spare,evoker,1,3,Scorching Ray,1,,18,,0,16,56,west-3,1,0,0,16
+square,24,spare,diviner,1,3,Scorching Ray,1,,18,,0,18,61,west-2,1,0,0,10
+square,24,spare,fiend,1,3,Scorching Ray,1,,18,,0,18,61,west-2,1,0,0,10
+square,24,risk,plain,1,3,Fireball,1,area32,18,18,1,0,0,west-3,0,1,1,58
+square,24,risk,evoker,1,3,Fireball,1,area32,18,18,1,0,0,west-3,0,1,1,58
+square,24,risk,diviner,1,3,Fireball,1,area32,18,18,1,0,0,west-3,0,1,1,58
+square,24,risk,fiend,1,3,Fireball,1,area32,18,18,1,0,0,west-3,0,1,1,58
+square,24,edge,plain,0,3,Fireball,1,court-east-aim,18,,0,12,32,west-2,1,0,0,10
+square,24,edge,evoker,0,3,Fireball,1,court-east-aim,18,,0,12,32,west-3,1,0,0,16
+square,24,edge,diviner,0,3,Fireball,1,court-east-aim,18,,0,12,32,west-2,1,0,0,10
+square,24,edge,fiend,0,3,Fireball,1,court-east-aim,18,,0,12,32,west-2,1,0,0,10
+alternating,24,spare,plain,1,3,Scorching Ray,1,,18,,0,18,61,west-2,1,0,0,10
+alternating,24,spare,evoker,1,3,Scorching Ray,1,,18,,0,16,56,west-3,1,0,0,16
+alternating,24,spare,diviner,1,3,Scorching Ray,1,,18,,0,18,61,west-2,1,0,0,10
+alternating,24,spare,fiend,1,3,Scorching Ray,1,,18,,0,18,61,west-2,1,0,0,10
+alternating,24,risk,plain,1,3,Fireball,1,area32,18,18,1,0,0,west-3,0,1,1,58
+alternating,24,risk,evoker,1,3,Fireball,1,area32,18,18,1,0,0,west-3,0,1,1,58
+alternating,24,risk,diviner,1,3,Fireball,1,area32,18,18,1,0,0,west-3,0,1,1,58
+alternating,24,risk,fiend,1,3,Fireball,1,area32,18,18,1,0,0,west-3,0,1,1,58
+alternating,24,edge,plain,0,3,Fireball,1,court-east-aim,18,,0,12,32,west-2,1,0,0,10
+alternating,24,edge,evoker,0,3,Fireball,1,court-east-aim,18,,0,12,32,west-3,1,0,0,16
+alternating,24,edge,diviner,0,3,Fireball,1,court-east-aim,18,,0,12,32,west-2,1,0,0,10
+alternating,24,edge,fiend,0,3,Fireball,1,court-east-aim,18,,0,12,32,west-2,1,0,0,10
+square,26,spare,plain,1,3,Scorching Ray,0,,11,,0,0,0,west-0,1,0,1,11
+square,26,spare,evoker,1,3,Scorching Ray,0,,11,,0,0,0,west-0,1,0,1,11
+square,26,spare,diviner,1,3,Scorching Ray,1,,11,,0,0,0,west-0,1,0,1,11
+square,26,spare,fiend,1,3,Scorching Ray,0,,11,,0,0,0,west-0,1,0,1,11
+square,26,risk,plain,1,3,Fireball,0,area32,11,11,1,0,0,,,,,
+square,26,risk,evoker,1,3,Fireball,0,area32,11,11,1,0,0,,,,,
+square,26,risk,diviner,1,3,Fireball,1,area32,11,,0,0,0,west-0,1,0,1,11
+square,26,risk,fiend,1,3,Fireball,0,area32,11,11,1,0,0,,,,,
+square,26,edge,plain,0,3,Fireball,0,court-east-aim,11,,0,0,0,west-0,1,0,1,11
+square,26,edge,evoker,0,3,Fireball,0,court-east-aim,11,,0,0,0,west-0,1,0,1,11
+square,26,edge,diviner,0,3,Fireball,1,court-east-aim,11,,0,0,0,west-0,1,0,1,11
+square,26,edge,fiend,0,3,Fireball,0,court-east-aim,11,,0,0,0,west-0,1,0,1,11
+alternating,26,spare,plain,1,3,Scorching Ray,0,,11,,0,0,0,west-0,1,0,1,11
+alternating,26,spare,evoker,1,3,Scorching Ray,0,,11,,0,0,0,west-0,1,0,1,11
+alternating,26,spare,diviner,1,3,Scorching Ray,1,,11,,0,0,0,west-0,1,0,1,11
+alternating,26,spare,fiend,1,3,Scorching Ray,0,,11,,0,0,0,west-0,1,0,1,11
+alternating,26,risk,plain,1,3,Fireball,0,area32,11,11,1,0,0,,,,,
+alternating,26,risk,evoker,1,3,Fireball,0,area32,11,11,1,0,0,,,,,
+alternating,26,risk,diviner,1,3,Fireball,1,area32,11,,0,0,0,west-0,1,0,1,11
+alternating,26,risk,fiend,1,3,Fireball,0,area32,11,11,1,0,0,,,,,
+alternating,26,edge,plain,0,3,Fireball,0,court-east-aim,11,,0,0,0,west-0,1,0,1,11
+alternating,26,edge,evoker,0,3,Fireball,0,court-east-aim,11,,0,0,0,west-0,1,0,1,11
+alternating,26,edge,diviner,0,3,Fireball,1,court-east-aim,11,,0,0,0,west-0,1,0,1,11
+alternating,26,edge,fiend,0,3,Fireball,0,court-east-aim,11,,0,0,0,west-0,1,0,1,11
+square,27,spare,plain,1,3,Scorching Ray,0,,19,,0,2,6,west-4,1,0,0,11
+square,27,spare,evoker,1,3,Scorching Ray,0,,19,,0,2,6,west-4,1,0,0,11
+square,27,spare,diviner,1,3,Scorching Ray,1,,19,,0,2,6,west-4,1,0,0,11
+square,27,spare,fiend,1,3,Scorching Ray,0,,19,,0,2,6,west-4,1,0,0,11
+square,27,risk,plain,1,3,Fireball,0,area32,19,19,1,0,0,west-4,0,1,1,30
+square,27,risk,evoker,1,3,Fireball,0,area32,19,19,1,0,0,west-4,0,1,1,30
+square,27,risk,diviner,1,3,Fireball,1,area32,19,,0,2,6,west-4,1,0,0,11
+square,27,risk,fiend,1,3,Fireball,0,area32,19,19,1,0,0,west-4,0,1,1,30
+square,27,edge,plain,0,3,Fireball,0,court-east-aim,19,,0,2,6,west-4,1,0,0,11
+square,27,edge,evoker,0,3,Fireball,0,court-east-aim,19,,0,2,6,west-4,1,0,0,11
+square,27,edge,diviner,0,3,Fireball,1,court-east-aim,19,,0,2,6,west-4,1,0,0,11
+square,27,edge,fiend,0,3,Fireball,0,court-east-aim,19,,0,2,6,west-4,1,0,0,11
+alternating,27,spare,plain,1,3,Scorching Ray,0,,19,,0,2,6,west-4,1,0,0,11
+alternating,27,spare,evoker,1,3,Scorching Ray,0,,19,,0,2,6,west-4,1,0,0,11
+alternating,27,spare,diviner,1,3,Scorching Ray,1,,19,,0,2,6,west-4,1,0,0,11
+alternating,27,spare,fiend,1,3,Scorching Ray,0,,19,,0,2,6,west-4,1,0,0,11
+alternating,27,risk,plain,1,3,Fireball,0,area32,19,19,1,0,0,west-4,0,1,1,30
+alternating,27,risk,evoker,1,3,Fireball,0,area32,19,19,1,0,0,west-4,0,1,1,30
+alternating,27,risk,diviner,1,3,Fireball,1,area32,19,,0,2,6,west-4,1,0,0,11
+alternating,27,risk,fiend,1,3,Fireball,0,area32,19,19,1,0,0,west-4,0,1,1,30
+alternating,27,edge,plain,0,3,Fireball,0,court-east-aim,19,,0,2,6,west-4,1,0,0,11
+alternating,27,edge,evoker,0,3,Fireball,0,court-east-aim,19,,0,2,6,west-4,1,0,0,11
+alternating,27,edge,diviner,0,3,Fireball,1,court-east-aim,19,,0,2,6,west-4,1,0,0,11
+alternating,27,edge,fiend,0,3,Fireball,0,court-east-aim,19,,0,2,6,west-4,1,0,0,11
+square,28,spare,plain,1,3,Scorching Ray,0,,16,,0,2,12,west-4,1,0,0,11
+square,28,spare,evoker,1,3,Scorching Ray,0,,16,,0,2,12,west-4,1,0,0,11
+square,28,spare,diviner,1,3,Scorching Ray,1,,16,,0,2,12,west-4,1,0,0,11
+square,28,spare,fiend,1,3,Scorching Ray,0,,16,,0,2,12,west-4,1,0,0,11
+square,28,risk,plain,1,3,Fireball,0,area32,16,16,1,0,0,west-3,0,1,1,30
+square,28,risk,evoker,1,3,Fireball,0,area32,16,16,1,0,0,west-3,0,1,1,30
+square,28,risk,diviner,1,3,Fireball,1,area32,16,16,1,0,0,,,,,
+square,28,risk,fiend,1,3,Fireball,0,area32,16,16,1,0,0,west-3,0,1,1,30
+square,28,edge,plain,0,3,Fireball,0,court-east-aim,16,,0,5,27,west-3,1,0,0,10
+square,28,edge,evoker,0,3,Fireball,0,court-east-aim,16,,0,5,27,west-3,1,0,0,10
+square,28,edge,diviner,0,3,Fireball,1,court-east-aim,16,,0,2,12,west-4,1,0,0,11
+square,28,edge,fiend,0,3,Fireball,0,court-east-aim,16,,0,5,27,west-3,1,0,0,10
+alternating,28,spare,plain,1,3,Scorching Ray,0,,16,,0,2,12,west-4,1,0,0,11
+alternating,28,spare,evoker,1,3,Scorching Ray,0,,16,,0,2,12,west-4,1,0,0,11
+alternating,28,spare,diviner,1,3,Scorching Ray,1,,16,,0,2,12,west-4,1,0,0,11
+alternating,28,spare,fiend,1,3,Scorching Ray,0,,16,,0,2,12,west-4,1,0,0,11
+alternating,28,risk,plain,1,3,Fireball,0,area32,16,16,1,0,0,west-3,0,1,1,30
+alternating,28,risk,evoker,1,3,Fireball,0,area32,16,16,1,0,0,west-3,0,1,1,30
+alternating,28,risk,diviner,1,3,Fireball,1,area32,16,16,1,0,0,,,,,
+alternating,28,risk,fiend,1,3,Fireball,0,area32,16,16,1,0,0,west-3,0,1,1,30
+alternating,28,edge,plain,0,3,Fireball,0,court-east-aim,16,,0,5,27,west-3,1,0,0,10
+alternating,28,edge,evoker,0,3,Fireball,0,court-east-aim,16,,0,5,27,west-3,1,0,0,10
+alternating,28,edge,diviner,0,3,Fireball,1,court-east-aim,16,,0,2,12,west-4,1,0,0,11
+alternating,28,edge,fiend,0,3,Fireball,0,court-east-aim,16,,0,5,27,west-3,1,0,0,10
+square,29,spare,plain,1,3,Scorching Ray,1,,12,,0,0,0,west-0,1,0,1,13
+square,29,spare,evoker,1,3,Scorching Ray,1,,12,,0,0,0,west-0,1,0,1,13
+square,29,spare,diviner,1,3,Scorching Ray,1,,12,,0,0,0,west-0,1,0,1,13
+square,29,spare,fiend,1,3,Scorching Ray,1,,12,,0,0,0,west-0,1,0,1,13
+square,29,risk,plain,1,3,Fireball,1,area32,12,,0,0,0,west-0,1,0,1,13
+square,29,risk,evoker,1,3,Fireball,1,area32,12,,0,0,0,west-0,1,0,1,13
+square,29,risk,diviner,1,3,Fireball,1,area32,12,,0,0,0,west-0,1,0,1,13
+square,29,risk,fiend,1,3,Fireball,1,area32,12,,0,0,0,west-0,1,0,1,13
+square,29,edge,plain,0,3,Fireball,1,court-east-aim,12,,0,0,0,west-0,1,0,1,13
+square,29,edge,evoker,0,3,Fireball,1,court-east-aim,12,,0,0,0,west-0,1,0,1,13
+square,29,edge,diviner,0,3,Fireball,1,court-east-aim,12,,0,0,0,west-0,1,0,1,13
+square,29,edge,fiend,0,3,Fireball,1,court-east-aim,12,,0,0,0,west-0,1,0,1,13
+alternating,29,spare,plain,1,3,Scorching Ray,1,,12,,0,0,0,west-0,1,0,1,13
+alternating,29,spare,evoker,1,3,Scorching Ray,1,,12,,0,0,0,west-0,1,0,1,13
+alternating,29,spare,diviner,1,3,Scorching Ray,1,,12,,0,0,0,west-0,1,0,1,13
+alternating,29,spare,fiend,1,3,Scorching Ray,1,,12,,0,0,0,west-0,1,0,1,13
+alternating,29,risk,plain,1,3,Fireball,1,area32,12,,0,0,0,west-0,1,0,1,13
+alternating,29,risk,evoker,1,3,Fireball,1,area32,12,,0,0,0,west-0,1,0,1,13
+alternating,29,risk,diviner,1,3,Fireball,1,area32,12,,0,0,0,west-0,1,0,1,13
+alternating,29,risk,fiend,1,3,Fireball,1,area32,12,,0,0,0,west-0,1,0,1,13
+alternating,29,edge,plain,0,3,Fireball,1,court-east-aim,12,,0,0,0,west-0,1,0,1,13
+alternating,29,edge,evoker,0,3,Fireball,1,court-east-aim,12,,0,0,0,west-0,1,0,1,13
+alternating,29,edge,diviner,0,3,Fireball,1,court-east-aim,12,,0,0,0,west-0,1,0,1,13
+alternating,29,edge,fiend,0,3,Fireball,1,court-east-aim,12,,0,0,0,west-0,1,0,1,13
+square,31,spare,plain,1,3,Scorching Ray,1,,11,,0,2,3,west-4,1,0,0,9
+square,31,spare,evoker,1,3,Scorching Ray,1,,11,,0,2,3,west-4,1,0,0,9
+square,31,spare,diviner,1,3,Scorching Ray,1,,11,,0,2,3,west-4,1,0,0,9
+square,31,spare,fiend,1,3,Scorching Ray,1,,11,,0,2,3,west-4,1,0,0,9
+square,31,risk,plain,1,3,Fireball,1,area32,11,,0,2,3,west-4,1,0,0,9
+square,31,risk,evoker,1,3,Fireball,1,area32,11,,0,2,3,west-4,1,0,0,9
+square,31,risk,diviner,1,3,Fireball,1,area32,11,,0,2,3,west-4,1,0,0,9
+square,31,risk,fiend,1,3,Fireball,1,area32,11,,0,2,3,west-4,1,0,0,9
+square,31,edge,plain,0,3,Fireball,1,court-east-aim,11,,0,2,3,west-4,1,0,0,9
+square,31,edge,evoker,0,3,Fireball,1,court-east-aim,11,,0,2,3,west-4,1,0,0,9
+square,31,edge,diviner,0,3,Fireball,1,court-east-aim,11,,0,2,3,west-4,1,0,0,9
+square,31,edge,fiend,0,3,Fireball,1,court-east-aim,11,,0,2,3,west-4,1,0,0,9
+alternating,31,spare,plain,1,3,Scorching Ray,1,,11,,0,2,3,west-4,1,0,0,9
+alternating,31,spare,evoker,1,3,Scorching Ray,1,,11,,0,2,3,west-4,1,0,0,9
+alternating,31,spare,diviner,1,3,Scorching Ray,1,,11,,0,2,3,west-4,1,0,0,9
+alternating,31,spare,fiend,1,3,Scorching Ray,1,,11,,0,2,3,west-4,1,0,0,9
+alternating,31,risk,plain,1,3,Fireball,1,area32,11,,0,2,3,west-4,1,0,0,9
+alternating,31,risk,evoker,1,3,Fireball,1,area32,11,,0,2,3,west-4,1,0,0,9
+alternating,31,risk,diviner,1,3,Fireball,1,area32,11,,0,2,3,west-4,1,0,0,9
+alternating,31,risk,fiend,1,3,Fireball,1,area32,11,,0,2,3,west-4,1,0,0,9
+alternating,31,edge,plain,0,3,Fireball,1,court-east-aim,11,,0,2,3,west-4,1,0,0,9
+alternating,31,edge,evoker,0,3,Fireball,1,court-east-aim,11,,0,2,3,west-4,1,0,0,9
+alternating,31,edge,diviner,0,3,Fireball,1,court-east-aim,11,,0,2,3,west-4,1,0,0,9
+alternating,31,edge,fiend,0,3,Fireball,1,court-east-aim,11,,0,2,3,west-4,1,0,0,9
+square,34,spare,plain,1,3,Scorching Ray,1,,28,,0,6,22,west-3,1,0,0,10
+square,34,spare,evoker,1,3,Scorching Ray,1,,28,,0,6,22,west-3,1,0,0,10
+square,34,spare,diviner,1,3,Scorching Ray,1,,28,,0,6,22,west-3,1,0,0,10
+square,34,spare,fiend,1,3,Scorching Ray,1,,28,,0,6,22,west-3,1,0,0,10
+square,34,risk,plain,1,3,Fireball,1,area32,28,,0,6,22,west-3,1,0,0,10
+square,34,risk,evoker,1,3,Fireball,1,area32,28,,0,6,22,west-3,1,0,0,10
+square,34,risk,diviner,1,3,Fireball,1,area32,28,,0,6,22,west-3,1,0,0,10
+square,34,risk,fiend,1,3,Fireball,1,area32,28,,0,6,22,west-3,1,0,0,10
+square,34,edge,plain,0,3,Fireball,1,court-east-aim,28,,0,6,22,west-3,1,0,0,10
+square,34,edge,evoker,0,3,Fireball,1,court-east-aim,28,,0,6,22,west-3,1,0,0,10
+square,34,edge,diviner,0,3,Fireball,1,court-east-aim,28,,0,6,22,west-3,1,0,0,10
+square,34,edge,fiend,0,3,Fireball,1,court-east-aim,28,,0,6,22,west-3,1,0,0,10
+alternating,34,spare,plain,1,3,Scorching Ray,1,,28,,0,6,22,west-3,1,0,0,10
+alternating,34,spare,evoker,1,3,Scorching Ray,1,,28,,0,6,22,west-3,1,0,0,10
+alternating,34,spare,diviner,1,3,Scorching Ray,1,,28,,0,6,22,west-3,1,0,0,10
+alternating,34,spare,fiend,1,3,Scorching Ray,1,,28,,0,6,22,west-3,1,0,0,10
+alternating,34,risk,plain,1,3,Fireball,1,area32,28,,0,6,22,west-3,1,0,0,10
+alternating,34,risk,evoker,1,3,Fireball,1,area32,28,,0,6,22,west-3,1,0,0,10
+alternating,34,risk,diviner,1,3,Fireball,1,area32,28,,0,6,22,west-3,1,0,0,10
+alternating,34,risk,fiend,1,3,Fireball,1,area32,28,,0,6,22,west-3,1,0,0,10
+alternating,34,edge,plain,0,3,Fireball,1,court-east-aim,28,,0,6,22,west-3,1,0,0,10
+alternating,34,edge,evoker,0,3,Fireball,1,court-east-aim,28,,0,6,22,west-3,1,0,0,10
+alternating,34,edge,diviner,0,3,Fireball,1,court-east-aim,28,,0,6,22,west-3,1,0,0,10
+alternating,34,edge,fiend,0,3,Fireball,1,court-east-aim,28,,0,6,22,west-3,1,0,0,10
+square,38,spare,plain,1,3,Scorching Ray,1,,10,,0,4,20,west-4,1,0,0,6
+square,38,spare,evoker,1,3,Scorching Ray,1,,10,,0,4,20,west-4,1,0,0,6
+square,38,spare,diviner,1,3,Scorching Ray,1,,10,,0,4,20,west-4,1,0,0,6
+square,38,spare,fiend,1,3,Scorching Ray,1,,10,,0,4,20,west-4,1,0,0,6
+square,38,risk,plain,1,3,Fireball,1,area32,10,,0,4,20,west-4,1,0,0,6
+square,38,risk,evoker,1,3,Fireball,1,area32,10,,0,4,20,west-4,1,0,0,6
+square,38,risk,diviner,1,3,Fireball,1,area32,10,,0,4,20,west-4,1,0,0,6
+square,38,risk,fiend,1,3,Fireball,1,area32,10,,0,4,20,west-4,1,0,0,6
+square,38,edge,plain,0,3,Fireball,1,court-east-aim,10,,0,4,20,west-4,1,0,0,6
+square,38,edge,evoker,0,3,Fireball,1,court-east-aim,10,,0,4,20,west-4,1,0,0,6
+square,38,edge,diviner,0,3,Fireball,1,court-east-aim,10,,0,4,20,west-4,1,0,0,6
+square,38,edge,fiend,0,3,Fireball,1,court-east-aim,10,,0,4,20,west-4,1,0,0,6
+alternating,38,spare,plain,1,3,Scorching Ray,1,,10,,0,4,20,west-4,1,0,0,6
+alternating,38,spare,evoker,1,3,Scorching Ray,1,,10,,0,4,20,west-4,1,0,0,6
+alternating,38,spare,diviner,1,3,Scorching Ray,1,,10,,0,4,20,west-4,1,0,0,6
+alternating,38,spare,fiend,1,3,Scorching Ray,1,,10,,0,4,20,west-4,1,0,0,6
+alternating,38,risk,plain,1,3,Fireball,1,area32,10,,0,4,20,west-4,1,0,0,6
+alternating,38,risk,evoker,1,3,Fireball,1,area32,10,,0,4,20,west-4,1,0,0,6
+alternating,38,risk,diviner,1,3,Fireball,1,area32,10,,0,4,20,west-4,1,0,0,6
+alternating,38,risk,fiend,1,3,Fireball,1,area32,10,,0,4,20,west-4,1,0,0,6
+alternating,38,edge,plain,0,3,Fireball,1,court-east-aim,10,,0,4,20,west-4,1,0,0,6
+alternating,38,edge,evoker,0,3,Fireball,1,court-east-aim,10,,0,4,20,west-4,1,0,0,6
+alternating,38,edge,diviner,0,3,Fireball,1,court-east-aim,10,,0,4,20,west-4,1,0,0,6
+alternating,38,edge,fiend,0,3,Fireball,1,court-east-aim,10,,0,4,20,west-4,1,0,0,6
+square,39,spare,plain,1,3,Scorching Ray,1,,15,,0,6,10,west-3,1,0,0,7
+square,39,spare,evoker,1,3,Scorching Ray,1,,15,,0,6,10,west-4,1,0,0,0
+square,39,spare,diviner,1,3,Scorching Ray,1,,15,,0,6,10,west-3,1,0,0,7
+square,39,spare,fiend,1,3,Scorching Ray,1,,15,,0,6,10,west-3,1,0,0,7
+square,39,risk,plain,1,3,Fireball,1,area32,15,15,1,0,0,west-3,0,1,1,26
+square,39,risk,evoker,1,3,Fireball,1,area32,15,15,1,0,0,west-4,0,1,0,0
+square,39,risk,diviner,1,3,Fireball,1,area32,15,15,1,0,0,west-3,0,1,1,26
+square,39,risk,fiend,1,3,Fireball,1,area32,15,15,1,0,0,west-3,0,1,1,26
+square,39,edge,plain,0,3,Fireball,1,court-east-aim,15,,0,10,19,west-3,1,0,0,7
+square,39,edge,evoker,0,3,Fireball,1,court-east-aim,15,,0,14,19,west-4,1,0,0,0
+square,39,edge,diviner,0,3,Fireball,1,court-east-aim,15,,0,10,19,west-3,1,0,0,7
+square,39,edge,fiend,0,3,Fireball,1,court-east-aim,15,,0,10,19,west-3,1,0,0,7
+alternating,39,spare,plain,1,3,Scorching Ray,1,,15,,0,6,10,west-3,1,0,0,7
+alternating,39,spare,evoker,1,3,Scorching Ray,1,,15,,0,6,10,west-4,1,0,0,0
+alternating,39,spare,diviner,1,3,Scorching Ray,1,,15,,0,6,10,west-3,1,0,0,7
+alternating,39,spare,fiend,1,3,Scorching Ray,1,,15,,0,6,10,west-3,1,0,0,7
+alternating,39,risk,plain,1,3,Fireball,1,area32,15,15,1,0,0,west-3,0,1,1,26
+alternating,39,risk,evoker,1,3,Fireball,1,area32,15,15,1,0,0,west-4,0,1,0,0
+alternating,39,risk,diviner,1,3,Fireball,1,area32,15,15,1,0,0,west-3,0,1,1,26
+alternating,39,risk,fiend,1,3,Fireball,1,area32,15,15,1,0,0,west-3,0,1,1,26
+alternating,39,edge,plain,0,3,Fireball,1,court-east-aim,15,,0,10,19,west-3,1,0,0,7
+alternating,39,edge,evoker,0,3,Fireball,1,court-east-aim,15,,0,14,19,west-4,1,0,0,0
+alternating,39,edge,diviner,0,3,Fireball,1,court-east-aim,15,,0,10,19,west-3,1,0,0,7
+alternating,39,edge,fiend,0,3,Fireball,1,court-east-aim,15,,0,10,19,west-3,1,0,0,7
+square,40,spare,plain,1,3,Scorching Ray,1,,11,,0,4,14,west-4,1,0,0,0
+square,40,spare,evoker,1,3,Scorching Ray,1,,11,,0,4,14,west-4,1,0,0,0
+square,40,spare,diviner,1,3,Scorching Ray,1,,11,,0,4,14,west-4,1,0,0,0
+square,40,spare,fiend,1,3,Scorching Ray,1,,11,,0,4,14,west-4,1,0,0,0
+square,40,risk,plain,1,3,Fireball,1,area32,11,,0,4,14,west-4,1,0,0,0
+square,40,risk,evoker,1,3,Fireball,1,area32,11,,0,4,14,west-4,1,0,0,0
+square,40,risk,diviner,1,3,Fireball,1,area32,11,,0,4,14,west-4,1,0,0,0
+square,40,risk,fiend,1,3,Fireball,1,area32,11,,0,4,14,west-4,1,0,0,0
+square,40,edge,plain,0,3,Fireball,1,court-east-aim,11,,0,4,14,west-4,1,0,0,0
+square,40,edge,evoker,0,3,Fireball,1,court-east-aim,11,,0,4,14,west-4,1,0,0,0
+square,40,edge,diviner,0,3,Fireball,1,court-east-aim,11,,0,4,14,west-4,1,0,0,0
+square,40,edge,fiend,0,3,Fireball,1,court-east-aim,11,,0,4,14,west-4,1,0,0,0
+alternating,40,spare,plain,1,3,Scorching Ray,1,,11,,0,4,14,west-4,1,0,0,0
+alternating,40,spare,evoker,1,3,Scorching Ray,1,,11,,0,4,14,west-4,1,0,0,0
+alternating,40,spare,diviner,1,3,Scorching Ray,1,,11,,0,4,14,west-4,1,0,0,0
+alternating,40,spare,fiend,1,3,Scorching Ray,1,,11,,0,4,14,west-4,1,0,0,0
+alternating,40,risk,plain,1,3,Fireball,1,area32,11,,0,4,14,west-4,1,0,0,0
+alternating,40,risk,evoker,1,3,Fireball,1,area32,11,,0,4,14,west-4,1,0,0,0
+alternating,40,risk,diviner,1,3,Fireball,1,area32,11,,0,4,14,west-4,1,0,0,0
+alternating,40,risk,fiend,1,3,Fireball,1,area32,11,,0,4,14,west-4,1,0,0,0
+alternating,40,edge,plain,0,3,Fireball,1,court-east-aim,11,,0,4,14,west-4,1,0,0,0
+alternating,40,edge,evoker,0,3,Fireball,1,court-east-aim,11,,0,4,14,west-4,1,0,0,0
+alternating,40,edge,diviner,0,3,Fireball,1,court-east-aim,11,,0,4,14,west-4,1,0,0,0
+alternating,40,edge,fiend,0,3,Fireball,1,court-east-aim,11,,0,4,14,west-4,1,0,0,0
+square,41,spare,plain,1,3,Scorching Ray,0,,17,,0,6,36,west-4,1,0,0,0
+square,41,spare,evoker,1,3,Scorching Ray,0,,17,,0,6,36,west-4,1,0,0,0
+square,41,spare,diviner,1,3,Scorching Ray,1,,17,,0,6,36,west-4,1,0,0,0
+square,41,spare,fiend,1,3,Scorching Ray,0,,17,,0,6,36,west-4,1,0,0,0
+square,41,risk,plain,1,3,Fireball,0,area32,17,17,0,6,36,west-4,1,0,0,0
+square,41,risk,evoker,1,3,Fireball,0,area32,17,17,0,6,36,west-4,1,0,0,0
+square,41,risk,diviner,1,3,Fireball,1,area32,17,,0,6,36,west-4,1,0,0,0
+square,41,risk,fiend,1,3,Fireball,0,area32,17,17,0,6,36,west-4,1,0,0,0
+square,41,edge,plain,0,3,Fireball,0,court-east-aim,17,,0,6,36,west-4,1,0,0,0
+square,41,edge,evoker,0,3,Fireball,0,court-east-aim,17,,0,6,36,west-4,1,0,0,0
+square,41,edge,diviner,0,3,Fireball,1,court-east-aim,17,,0,6,36,west-4,1,0,0,0
+square,41,edge,fiend,0,3,Fireball,0,court-east-aim,17,,0,6,36,west-4,1,0,0,0
+alternating,41,spare,plain,1,3,Scorching Ray,0,,17,,0,6,36,west-4,1,0,0,0
+alternating,41,spare,evoker,1,3,Scorching Ray,0,,17,,0,6,36,west-4,1,0,0,0
+alternating,41,spare,diviner,1,3,Scorching Ray,1,,17,,0,6,36,west-4,1,0,0,0
+alternating,41,spare,fiend,1,3,Scorching Ray,0,,17,,0,6,36,west-4,1,0,0,0
+alternating,41,risk,plain,1,3,Fireball,0,area32,17,17,0,6,36,west-4,1,0,0,0
+alternating,41,risk,evoker,1,3,Fireball,0,area32,17,17,0,6,36,west-4,1,0,0,0
+alternating,41,risk,diviner,1,3,Fireball,1,area32,17,,0,6,36,west-4,1,0,0,0
+alternating,41,risk,fiend,1,3,Fireball,0,area32,17,17,0,6,36,west-4,1,0,0,0
+alternating,41,edge,plain,0,3,Fireball,0,court-east-aim,17,,0,6,36,west-4,1,0,0,0
+alternating,41,edge,evoker,0,3,Fireball,0,court-east-aim,17,,0,6,36,west-4,1,0,0,0
+alternating,41,edge,diviner,0,3,Fireball,1,court-east-aim,17,,0,6,36,west-4,1,0,0,0
+alternating,41,edge,fiend,0,3,Fireball,0,court-east-aim,17,,0,6,36,west-4,1,0,0,0
+square,42,spare,plain,1,3,Scorching Ray,1,,15,,0,4,0,west-4,1,0,0,0
+square,42,spare,evoker,1,3,Scorching Ray,1,,15,,0,4,0,west-4,1,0,0,0
+square,42,spare,diviner,1,3,Scorching Ray,1,,15,,0,4,0,west-4,1,0,0,0
+square,42,spare,fiend,1,3,Scorching Ray,1,,15,,0,4,0,west-4,1,0,0,0
+square,42,risk,plain,1,3,Fireball,1,area32,15,15,1,0,0,west-4,0,1,1,27
+square,42,risk,evoker,1,3,Fireball,1,area32,15,15,1,0,0,west-4,0,1,1,27
+square,42,risk,diviner,1,3,Fireball,1,area32,15,15,1,0,0,west-4,0,1,1,27
+square,42,risk,fiend,1,3,Fireball,1,area32,15,15,1,0,0,west-4,0,1,1,27
+square,42,edge,plain,0,3,Fireball,1,court-east-aim,15,,0,11,12,west-4,1,0,0,0
+square,42,edge,evoker,0,3,Fireball,1,court-east-aim,15,,0,11,12,west-4,1,0,0,0
+square,42,edge,diviner,0,3,Fireball,1,court-east-aim,15,,0,11,12,west-4,1,0,0,0
+square,42,edge,fiend,0,3,Fireball,1,court-east-aim,15,,0,11,12,west-4,1,0,0,0
+alternating,42,spare,plain,1,3,Scorching Ray,1,,15,,0,4,0,west-4,1,0,0,0
+alternating,42,spare,evoker,1,3,Scorching Ray,1,,15,,0,4,0,west-4,1,0,0,0
+alternating,42,spare,diviner,1,3,Scorching Ray,1,,15,,0,4,0,west-4,1,0,0,0
+alternating,42,spare,fiend,1,3,Scorching Ray,1,,15,,0,4,0,west-4,1,0,0,0
+alternating,42,risk,plain,1,3,Fireball,1,area32,15,15,1,0,0,west-4,0,1,1,27
+alternating,42,risk,evoker,1,3,Fireball,1,area32,15,15,1,0,0,west-4,0,1,1,27
+alternating,42,risk,diviner,1,3,Fireball,1,area32,15,15,1,0,0,west-4,0,1,1,27
+alternating,42,risk,fiend,1,3,Fireball,1,area32,15,15,1,0,0,west-4,0,1,1,27
+alternating,42,edge,plain,0,3,Fireball,1,court-east-aim,15,,0,11,12,west-4,1,0,0,0
+alternating,42,edge,evoker,0,3,Fireball,1,court-east-aim,15,,0,11,12,west-4,1,0,0,0
+alternating,42,edge,diviner,0,3,Fireball,1,court-east-aim,15,,0,11,12,west-4,1,0,0,0
+alternating,42,edge,fiend,0,3,Fireball,1,court-east-aim,15,,0,11,12,west-4,1,0,0,0
+square,44,spare,plain,1,3,Scorching Ray,1,,17,,0,0,0,west-0,1,0,1,13
+square,44,spare,evoker,1,3,Scorching Ray,1,,17,,0,0,0,west-0,1,0,1,13
+square,44,spare,diviner,1,3,Scorching Ray,1,,17,,0,0,0,west-0,1,0,1,13
+square,44,spare,fiend,1,3,Scorching Ray,1,,17,,0,0,0,west-0,1,0,1,13
+square,44,risk,plain,1,3,Fireball,1,area32,17,,0,0,0,west-0,1,0,1,13
+square,44,risk,evoker,1,3,Fireball,1,area32,17,,0,0,0,west-0,1,0,1,13
+square,44,risk,diviner,1,3,Fireball,1,area32,17,,0,0,0,west-0,1,0,1,13
+square,44,risk,fiend,1,3,Fireball,1,area32,17,,0,0,0,west-0,1,0,1,13
+square,44,edge,plain,0,3,Fireball,1,court-east-aim,17,,0,0,0,west-0,1,0,1,13
+square,44,edge,evoker,0,3,Fireball,1,court-east-aim,17,,0,0,0,west-0,1,0,1,13
+square,44,edge,diviner,0,3,Fireball,1,court-east-aim,17,,0,0,0,west-0,1,0,1,13
+square,44,edge,fiend,0,3,Fireball,1,court-east-aim,17,,0,0,0,west-0,1,0,1,13
+alternating,44,spare,plain,1,3,Scorching Ray,1,,17,,0,0,0,west-0,1,0,1,13
+alternating,44,spare,evoker,1,3,Scorching Ray,1,,17,,0,0,0,west-0,1,0,1,13
+alternating,44,spare,diviner,1,3,Scorching Ray,1,,17,,0,0,0,west-0,1,0,1,13
+alternating,44,spare,fiend,1,3,Scorching Ray,1,,17,,0,0,0,west-0,1,0,1,13
+alternating,44,risk,plain,1,3,Fireball,1,area32,17,,0,0,0,west-0,1,0,1,13
+alternating,44,risk,evoker,1,3,Fireball,1,area32,17,,0,0,0,west-0,1,0,1,13
+alternating,44,risk,diviner,1,3,Fireball,1,area32,17,,0,0,0,west-0,1,0,1,13
+alternating,44,risk,fiend,1,3,Fireball,1,area32,17,,0,0,0,west-0,1,0,1,13
+alternating,44,edge,plain,0,3,Fireball,1,court-east-aim,17,,0,0,0,west-0,1,0,1,13
+alternating,44,edge,evoker,0,3,Fireball,1,court-east-aim,17,,0,0,0,west-0,1,0,1,13
+alternating,44,edge,diviner,0,3,Fireball,1,court-east-aim,17,,0,0,0,west-0,1,0,1,13
+alternating,44,edge,fiend,0,3,Fireball,1,court-east-aim,17,,0,0,0,west-0,1,0,1,13
+square,45,spare,plain,1,3,Scorching Ray,0,,10,,0,2,10,west-4,1,0,0,0
+square,45,spare,evoker,1,3,Scorching Ray,0,,10,,0,0,0,,,,,
+square,45,spare,diviner,1,3,Scorching Ray,1,,10,,0,2,10,west-4,1,0,0,0
+square,45,spare,fiend,1,3,Scorching Ray,0,,10,,0,2,10,west-4,1,0,0,0
+square,45,risk,plain,1,3,Fireball,0,area32,10,10,1,0,0,,,,,
+square,45,risk,evoker,1,3,Fireball,0,area32,10,10,1,0,0,,,,,
+square,45,risk,diviner,1,3,Fireball,1,area32,10,,0,2,10,west-4,1,0,0,0
+square,45,risk,fiend,1,3,Fireball,0,area32,10,10,1,0,0,,,,,
+square,45,edge,plain,0,3,Fireball,0,court-east-aim,10,,0,2,10,west-4,1,0,0,0
+square,45,edge,evoker,0,3,Fireball,0,court-east-aim,10,,0,0,0,,,,,
+square,45,edge,diviner,0,3,Fireball,1,court-east-aim,10,,0,2,10,west-4,1,0,0,0
+square,45,edge,fiend,0,3,Fireball,0,court-east-aim,10,,0,2,10,west-4,1,0,0,0
+alternating,45,spare,plain,1,3,Scorching Ray,0,,10,,0,2,10,west-4,1,0,0,0
+alternating,45,spare,evoker,1,3,Scorching Ray,0,,10,,0,0,0,,,,,
+alternating,45,spare,diviner,1,3,Scorching Ray,1,,10,,0,2,10,west-4,1,0,0,0
+alternating,45,spare,fiend,1,3,Scorching Ray,0,,10,,0,2,10,west-4,1,0,0,0
+alternating,45,risk,plain,1,3,Fireball,0,area32,10,10,1,0,0,,,,,
+alternating,45,risk,evoker,1,3,Fireball,0,area32,10,10,1,0,0,,,,,
+alternating,45,risk,diviner,1,3,Fireball,1,area32,10,,0,2,10,west-4,1,0,0,0
+alternating,45,risk,fiend,1,3,Fireball,0,area32,10,10,1,0,0,,,,,
+alternating,45,edge,plain,0,3,Fireball,0,court-east-aim,10,,0,2,10,west-4,1,0,0,0
+alternating,45,edge,evoker,0,3,Fireball,0,court-east-aim,10,,0,0,0,,,,,
+alternating,45,edge,diviner,0,3,Fireball,1,court-east-aim,10,,0,2,10,west-4,1,0,0,0
+alternating,45,edge,fiend,0,3,Fireball,0,court-east-aim,10,,0,2,10,west-4,1,0,0,0
+square,46,spare,plain,1,3,Scorching Ray,1,,14,,0,2,4,west-4,1,0,0,0
+square,46,spare,evoker,1,3,Scorching Ray,1,,14,,0,2,4,west-4,1,0,0,0
+square,46,spare,diviner,1,3,Scorching Ray,1,,14,,0,2,4,west-4,1,0,0,0
+square,46,spare,fiend,1,3,Scorching Ray,1,,14,,0,2,4,west-4,1,0,0,0
+square,46,risk,plain,1,3,Fireball,1,area32,14,14,1,0,0,west-4,0,1,0,0
+square,46,risk,evoker,1,3,Fireball,1,area32,14,14,1,0,0,west-4,0,1,0,0
+square,46,risk,diviner,1,3,Fireball,1,area32,14,14,1,0,0,west-4,0,1,0,0
+square,46,risk,fiend,1,3,Fireball,1,area32,14,14,1,0,0,west-4,0,1,0,0
+square,46,edge,plain,0,3,Fireball,1,court-east-aim,14,,0,8,22,west-4,1,0,0,0
+square,46,edge,evoker,0,3,Fireball,1,court-east-aim,14,,0,8,22,west-4,1,0,0,0
+square,46,edge,diviner,0,3,Fireball,1,court-east-aim,14,,0,8,22,west-4,1,0,0,0
+square,46,edge,fiend,0,3,Fireball,1,court-east-aim,14,,0,8,22,west-4,1,0,0,0
+alternating,46,spare,plain,1,3,Scorching Ray,1,,14,,0,2,4,west-4,1,0,0,0
+alternating,46,spare,evoker,1,3,Scorching Ray,1,,14,,0,2,4,west-4,1,0,0,0
+alternating,46,spare,diviner,1,3,Scorching Ray,1,,14,,0,2,4,west-4,1,0,0,0
+alternating,46,spare,fiend,1,3,Scorching Ray,1,,14,,0,2,4,west-4,1,0,0,0
+alternating,46,risk,plain,1,3,Fireball,1,area32,14,14,1,0,0,west-4,0,1,0,0
+alternating,46,risk,evoker,1,3,Fireball,1,area32,14,14,1,0,0,west-4,0,1,0,0
+alternating,46,risk,diviner,1,3,Fireball,1,area32,14,14,1,0,0,west-4,0,1,0,0
+alternating,46,risk,fiend,1,3,Fireball,1,area32,14,14,1,0,0,west-4,0,1,0,0
+alternating,46,edge,plain,0,3,Fireball,1,court-east-aim,14,,0,8,22,west-4,1,0,0,0
+alternating,46,edge,evoker,0,3,Fireball,1,court-east-aim,14,,0,8,22,west-4,1,0,0,0
+alternating,46,edge,diviner,0,3,Fireball,1,court-east-aim,14,,0,8,22,west-4,1,0,0,0
+alternating,46,edge,fiend,0,3,Fireball,1,court-east-aim,14,,0,8,22,west-4,1,0,0,0
+square,49,spare,plain,1,3,Scorching Ray,0,,11,,0,4,14,west-4,1,0,0,0
+square,49,spare,evoker,1,3,Scorching Ray,0,,11,,0,4,14,west-4,1,0,0,0
+square,49,spare,diviner,1,3,Scorching Ray,1,,11,,0,4,14,west-4,1,0,0,0
+square,49,spare,fiend,1,3,Scorching Ray,0,,11,,0,4,14,west-4,1,0,0,0
+square,49,risk,plain,1,3,Fireball,0,area32,11,11,1,0,0,west-4,0,1,1,30
+square,49,risk,evoker,1,3,Fireball,0,area32,11,11,1,0,0,west-4,0,1,1,30
+square,49,risk,diviner,1,3,Fireball,1,area32,11,,0,4,14,west-4,1,0,0,0
+square,49,risk,fiend,1,3,Fireball,0,area32,11,11,1,0,0,west-4,0,1,1,30
+square,49,edge,plain,0,3,Fireball,0,court-east-aim,11,,0,4,14,west-4,1,0,0,0
+square,49,edge,evoker,0,3,Fireball,0,court-east-aim,11,,0,4,14,west-4,1,0,0,0
+square,49,edge,diviner,0,3,Fireball,1,court-east-aim,11,,0,4,14,west-4,1,0,0,0
+square,49,edge,fiend,0,3,Fireball,0,court-east-aim,11,,0,4,14,west-4,1,0,0,0
+alternating,49,spare,plain,1,3,Scorching Ray,0,,11,,0,4,14,west-4,1,0,0,0
+alternating,49,spare,evoker,1,3,Scorching Ray,0,,11,,0,4,14,west-4,1,0,0,0
+alternating,49,spare,diviner,1,3,Scorching Ray,1,,11,,0,4,14,west-4,1,0,0,0
+alternating,49,spare,fiend,1,3,Scorching Ray,0,,11,,0,4,14,west-4,1,0,0,0
+alternating,49,risk,plain,1,3,Fireball,0,area32,11,11,1,0,0,west-4,0,1,1,30
+alternating,49,risk,evoker,1,3,Fireball,0,area32,11,11,1,0,0,west-4,0,1,1,30
+alternating,49,risk,diviner,1,3,Fireball,1,area32,11,,0,4,14,west-4,1,0,0,0
+alternating,49,risk,fiend,1,3,Fireball,0,area32,11,11,1,0,0,west-4,0,1,1,30
+alternating,49,edge,plain,0,3,Fireball,0,court-east-aim,11,,0,4,14,west-4,1,0,0,0
+alternating,49,edge,evoker,0,3,Fireball,0,court-east-aim,11,,0,4,14,west-4,1,0,0,0
+alternating,49,edge,diviner,0,3,Fireball,1,court-east-aim,11,,0,4,14,west-4,1,0,0,0
+alternating,49,edge,fiend,0,3,Fireball,0,court-east-aim,11,,0,4,14,west-4,1,0,0,0
+square,51,spare,plain,1,3,Scorching Ray,1,,15,,0,2,0,west-0,1,0,1,11
+square,51,spare,evoker,1,3,Scorching Ray,1,,15,,0,0,0,,,,,
+square,51,spare,diviner,1,3,Scorching Ray,1,,15,,0,2,0,west-0,1,0,1,11
+square,51,spare,fiend,1,3,Scorching Ray,1,,15,,0,2,0,west-0,1,0,1,11
+square,51,risk,plain,1,3,Fireball,1,area32,15,,0,2,0,west-0,1,0,1,11
+square,51,risk,evoker,1,3,Fireball,1,area32,15,,0,0,0,,,,,
+square,51,risk,diviner,1,3,Fireball,1,area32,15,,0,2,0,west-0,1,0,1,11
+square,51,risk,fiend,1,3,Fireball,1,area32,15,,0,2,0,west-0,1,0,1,11
+square,51,edge,plain,0,3,Fireball,1,court-east-aim,15,,0,2,0,west-0,1,0,1,11
+square,51,edge,evoker,0,3,Fireball,1,court-east-aim,15,,0,0,0,,,,,
+square,51,edge,diviner,0,3,Fireball,1,court-east-aim,15,,0,2,0,west-0,1,0,1,11
+square,51,edge,fiend,0,3,Fireball,1,court-east-aim,15,,0,2,0,west-0,1,0,1,11
+alternating,51,spare,plain,1,3,Scorching Ray,1,,15,,0,2,0,west-0,1,0,1,11
+alternating,51,spare,evoker,1,3,Scorching Ray,1,,15,,0,0,0,,,,,
+alternating,51,spare,diviner,1,3,Scorching Ray,1,,15,,0,2,0,west-0,1,0,1,11
+alternating,51,spare,fiend,1,3,Scorching Ray,1,,15,,0,2,0,west-0,1,0,1,11
+alternating,51,risk,plain,1,3,Fireball,1,area32,15,,0,2,0,west-0,1,0,1,11
+alternating,51,risk,evoker,1,3,Fireball,1,area32,15,,0,0,0,,,,,
+alternating,51,risk,diviner,1,3,Fireball,1,area32,15,,0,2,0,west-0,1,0,1,11
+alternating,51,risk,fiend,1,3,Fireball,1,area32,15,,0,2,0,west-0,1,0,1,11
+alternating,51,edge,plain,0,3,Fireball,1,court-east-aim,15,,0,2,0,west-0,1,0,1,11
+alternating,51,edge,evoker,0,3,Fireball,1,court-east-aim,15,,0,0,0,,,,,
+alternating,51,edge,diviner,0,3,Fireball,1,court-east-aim,15,,0,2,0,west-0,1,0,1,11
+alternating,51,edge,fiend,0,3,Fireball,1,court-east-aim,15,,0,2,0,west-0,1,0,1,11
+square,52,spare,plain,1,3,Scorching Ray,1,,13,,0,10,39,west-3,1,0,0,8
+square,52,spare,evoker,1,3,Scorching Ray,1,,13,,0,10,39,west-3,1,0,0,8
+square,52,spare,diviner,1,3,Scorching Ray,1,,13,,0,10,39,west-3,1,0,0,8
+square,52,spare,fiend,1,3,Scorching Ray,1,,13,,0,10,39,west-3,1,0,0,8
+square,52,risk,plain,1,3,Fireball,1,area32,13,13,1,0,0,west-2,0,1,0,0
+square,52,risk,evoker,1,3,Fireball,1,area32,13,13,1,0,0,west-2,0,1,0,0
+square,52,risk,diviner,1,3,Fireball,1,area32,13,13,1,0,0,west-2,0,1,0,0
+square,52,risk,fiend,1,3,Fireball,1,area32,13,13,1,0,0,west-2,0,1,0,0
+square,52,edge,plain,0,3,Fireball,1,court-east-aim,13,,0,4,14,west-2,1,0,0,0
+square,52,edge,evoker,0,3,Fireball,1,court-east-aim,13,,0,4,14,west-2,1,0,0,0
+square,52,edge,diviner,0,3,Fireball,1,court-east-aim,13,,0,4,14,west-2,1,0,0,0
+square,52,edge,fiend,0,3,Fireball,1,court-east-aim,13,,0,4,14,west-2,1,0,0,0
+alternating,52,spare,plain,1,3,Scorching Ray,1,,13,,0,10,39,west-3,1,0,0,8
+alternating,52,spare,evoker,1,3,Scorching Ray,1,,13,,0,10,39,west-3,1,0,0,8
+alternating,52,spare,diviner,1,3,Scorching Ray,1,,13,,0,10,39,west-3,1,0,0,8
+alternating,52,spare,fiend,1,3,Scorching Ray,1,,13,,0,10,39,west-3,1,0,0,8
+alternating,52,risk,plain,1,3,Fireball,1,area32,13,13,1,0,0,west-2,0,1,0,0
+alternating,52,risk,evoker,1,3,Fireball,1,area32,13,13,1,0,0,west-2,0,1,0,0
+alternating,52,risk,diviner,1,3,Fireball,1,area32,13,13,1,0,0,west-2,0,1,0,0
+alternating,52,risk,fiend,1,3,Fireball,1,area32,13,13,1,0,0,west-2,0,1,0,0
+alternating,52,edge,plain,0,3,Fireball,1,court-east-aim,13,,0,4,14,west-2,1,0,0,0
+alternating,52,edge,evoker,0,3,Fireball,1,court-east-aim,13,,0,4,14,west-2,1,0,0,0
+alternating,52,edge,diviner,0,3,Fireball,1,court-east-aim,13,,0,4,14,west-2,1,0,0,0
+alternating,52,edge,fiend,0,3,Fireball,1,court-east-aim,13,,0,4,14,west-2,1,0,0,0
+square,57,spare,plain,1,3,Scorching Ray,1,,13,,0,0,0,west-0,1,0,1,13
+square,57,spare,evoker,1,3,Scorching Ray,1,,13,,0,0,0,west-0,1,0,1,13
+square,57,spare,diviner,1,3,Scorching Ray,1,,13,,0,0,0,west-0,1,0,1,13
+square,57,spare,fiend,1,3,Scorching Ray,1,,13,,0,0,0,west-0,1,0,1,13
+square,57,risk,plain,1,3,Fireball,1,area32,13,,0,0,0,west-0,1,0,1,13
+square,57,risk,evoker,1,3,Fireball,1,area32,13,,0,0,0,west-0,1,0,1,13
+square,57,risk,diviner,1,3,Fireball,1,area32,13,,0,0,0,west-0,1,0,1,13
+square,57,risk,fiend,1,3,Fireball,1,area32,13,,0,0,0,west-0,1,0,1,13
+square,57,edge,plain,0,3,Fireball,1,court-east-aim,13,,0,0,0,west-0,1,0,1,13
+square,57,edge,evoker,0,3,Fireball,1,court-east-aim,13,,0,0,0,west-0,1,0,1,13
+square,57,edge,diviner,0,3,Fireball,1,court-east-aim,13,,0,0,0,west-0,1,0,1,13
+square,57,edge,fiend,0,3,Fireball,1,court-east-aim,13,,0,0,0,west-0,1,0,1,13
+alternating,57,spare,plain,1,3,Scorching Ray,1,,13,,0,0,0,west-0,1,0,1,13
+alternating,57,spare,evoker,1,3,Scorching Ray,1,,13,,0,0,0,west-0,1,0,1,13
+alternating,57,spare,diviner,1,3,Scorching Ray,1,,13,,0,0,0,west-0,1,0,1,13
+alternating,57,spare,fiend,1,3,Scorching Ray,1,,13,,0,0,0,west-0,1,0,1,13
+alternating,57,risk,plain,1,3,Fireball,1,area32,13,,0,0,0,west-0,1,0,1,13
+alternating,57,risk,evoker,1,3,Fireball,1,area32,13,,0,0,0,west-0,1,0,1,13
+alternating,57,risk,diviner,1,3,Fireball,1,area32,13,,0,0,0,west-0,1,0,1,13
+alternating,57,risk,fiend,1,3,Fireball,1,area32,13,,0,0,0,west-0,1,0,1,13
+alternating,57,edge,plain,0,3,Fireball,1,court-east-aim,13,,0,0,0,west-0,1,0,1,13
+alternating,57,edge,evoker,0,3,Fireball,1,court-east-aim,13,,0,0,0,west-0,1,0,1,13
+alternating,57,edge,diviner,0,3,Fireball,1,court-east-aim,13,,0,0,0,west-0,1,0,1,13
+alternating,57,edge,fiend,0,3,Fireball,1,court-east-aim,13,,0,0,0,west-0,1,0,1,13
+square,59,spare,plain,1,3,Scorching Ray,1,,25,,0,2,4,west-0,1,0,1,13
+square,59,spare,evoker,1,3,Scorching Ray,1,,25,,0,2,4,west-0,1,0,1,13
+square,59,spare,diviner,1,3,Scorching Ray,1,,25,,0,2,4,west-0,1,0,1,13
+square,59,spare,fiend,1,3,Scorching Ray,1,,25,,0,2,4,west-0,1,0,1,13
+square,59,risk,plain,1,3,Fireball,1,area32,25,,0,2,4,west-0,1,0,1,13
+square,59,risk,evoker,1,3,Fireball,1,area32,25,,0,2,4,west-0,1,0,1,13
+square,59,risk,diviner,1,3,Fireball,1,area32,25,,0,2,4,west-0,1,0,1,13
+square,59,risk,fiend,1,3,Fireball,1,area32,25,,0,2,4,west-0,1,0,1,13
+square,59,edge,plain,0,3,Fireball,1,court-east-aim,25,,0,2,4,west-0,1,0,1,13
+square,59,edge,evoker,0,3,Fireball,1,court-east-aim,25,,0,2,4,west-0,1,0,1,13
+square,59,edge,diviner,0,3,Fireball,1,court-east-aim,25,,0,2,4,west-0,1,0,1,13
+square,59,edge,fiend,0,3,Fireball,1,court-east-aim,25,,0,2,4,west-0,1,0,1,13
+alternating,59,spare,plain,1,3,Scorching Ray,1,,25,,0,2,4,west-0,1,0,1,13
+alternating,59,spare,evoker,1,3,Scorching Ray,1,,25,,0,2,4,west-0,1,0,1,13
+alternating,59,spare,diviner,1,3,Scorching Ray,1,,25,,0,2,4,west-0,1,0,1,13
+alternating,59,spare,fiend,1,3,Scorching Ray,1,,25,,0,2,4,west-0,1,0,1,13
+alternating,59,risk,plain,1,3,Fireball,1,area32,25,,0,2,4,west-0,1,0,1,13
+alternating,59,risk,evoker,1,3,Fireball,1,area32,25,,0,2,4,west-0,1,0,1,13
+alternating,59,risk,diviner,1,3,Fireball,1,area32,25,,0,2,4,west-0,1,0,1,13
+alternating,59,risk,fiend,1,3,Fireball,1,area32,25,,0,2,4,west-0,1,0,1,13
+alternating,59,edge,plain,0,3,Fireball,1,court-east-aim,25,,0,2,4,west-0,1,0,1,13
+alternating,59,edge,evoker,0,3,Fireball,1,court-east-aim,25,,0,2,4,west-0,1,0,1,13
+alternating,59,edge,diviner,0,3,Fireball,1,court-east-aim,25,,0,2,4,west-0,1,0,1,13
+alternating,59,edge,fiend,0,3,Fireball,1,court-east-aim,25,,0,2,4,west-0,1,0,1,13
+square,62,spare,plain,1,3,Scorching Ray,1,,14,,0,2,9,west-4,1,0,0,0
+square,62,spare,evoker,1,3,Scorching Ray,1,,14,,0,2,9,west-4,1,0,0,0
+square,62,spare,diviner,1,3,Scorching Ray,1,,14,,0,2,9,west-4,1,0,0,0
+square,62,spare,fiend,1,3,Scorching Ray,1,,14,,0,2,9,west-4,1,0,0,0
+square,62,risk,plain,1,3,Fireball,1,area32,14,,0,2,9,west-4,1,0,0,0
+square,62,risk,evoker,1,3,Fireball,1,area32,14,,0,2,9,west-4,1,0,0,0
+square,62,risk,diviner,1,3,Fireball,1,area32,14,,0,2,9,west-4,1,0,0,0
+square,62,risk,fiend,1,3,Fireball,1,area32,14,,0,2,9,west-4,1,0,0,0
+square,62,edge,plain,0,3,Fireball,1,court-east-aim,14,,0,2,9,west-4,1,0,0,0
+square,62,edge,evoker,0,3,Fireball,1,court-east-aim,14,,0,2,9,west-4,1,0,0,0
+square,62,edge,diviner,0,3,Fireball,1,court-east-aim,14,,0,2,9,west-4,1,0,0,0
+square,62,edge,fiend,0,3,Fireball,1,court-east-aim,14,,0,2,9,west-4,1,0,0,0
+alternating,62,spare,plain,1,3,Scorching Ray,1,,14,,0,2,9,west-4,1,0,0,0
+alternating,62,spare,evoker,1,3,Scorching Ray,1,,14,,0,2,9,west-4,1,0,0,0
+alternating,62,spare,diviner,1,3,Scorching Ray,1,,14,,0,2,9,west-4,1,0,0,0
+alternating,62,spare,fiend,1,3,Scorching Ray,1,,14,,0,2,9,west-4,1,0,0,0
+alternating,62,risk,plain,1,3,Fireball,1,area32,14,,0,2,9,west-4,1,0,0,0
+alternating,62,risk,evoker,1,3,Fireball,1,area32,14,,0,2,9,west-4,1,0,0,0
+alternating,62,risk,diviner,1,3,Fireball,1,area32,14,,0,2,9,west-4,1,0,0,0
+alternating,62,risk,fiend,1,3,Fireball,1,area32,14,,0,2,9,west-4,1,0,0,0
+alternating,62,edge,plain,0,3,Fireball,1,court-east-aim,14,,0,2,9,west-4,1,0,0,0
+alternating,62,edge,evoker,0,3,Fireball,1,court-east-aim,14,,0,2,9,west-4,1,0,0,0
+alternating,62,edge,diviner,0,3,Fireball,1,court-east-aim,14,,0,2,9,west-4,1,0,0,0
+alternating,62,edge,fiend,0,3,Fireball,1,court-east-aim,14,,0,2,9,west-4,1,0,0,0
+square,63,spare,plain,1,3,Scorching Ray,1,,16,,0,2,8,west-4,1,0,0,0
+square,63,spare,evoker,1,3,Scorching Ray,1,,16,,0,2,8,west-4,1,0,0,0
+square,63,spare,diviner,1,3,Scorching Ray,1,,16,,0,2,8,west-4,1,0,0,0
+square,63,spare,fiend,1,3,Scorching Ray,1,,16,,0,2,8,west-4,1,0,0,0
+square,63,risk,plain,1,3,Fireball,1,area32,16,16,1,0,0,west-3,0,1,1,26
+square,63,risk,evoker,1,3,Fireball,1,area32,16,16,1,0,0,west-3,0,1,1,26
+square,63,risk,diviner,1,3,Fireball,1,area32,16,16,1,0,0,west-3,0,1,1,26
+square,63,risk,fiend,1,3,Fireball,1,area32,16,16,1,0,0,west-3,0,1,1,26
+square,63,edge,plain,0,3,Fireball,1,court-east-aim,16,,0,8,26,west-3,1,0,0,7
+square,63,edge,evoker,0,3,Fireball,1,court-east-aim,16,,0,8,26,west-3,1,0,0,7
+square,63,edge,diviner,0,3,Fireball,1,court-east-aim,16,,0,8,26,west-3,1,0,0,7
+square,63,edge,fiend,0,3,Fireball,1,court-east-aim,16,,0,8,26,west-3,1,0,0,7
+alternating,63,spare,plain,1,3,Scorching Ray,1,,16,,0,2,8,west-4,1,0,0,0
+alternating,63,spare,evoker,1,3,Scorching Ray,1,,16,,0,2,8,west-4,1,0,0,0
+alternating,63,spare,diviner,1,3,Scorching Ray,1,,16,,0,2,8,west-4,1,0,0,0
+alternating,63,spare,fiend,1,3,Scorching Ray,1,,16,,0,2,8,west-4,1,0,0,0
+alternating,63,risk,plain,1,3,Fireball,1,area32,16,16,1,0,0,west-3,0,1,1,26
+alternating,63,risk,evoker,1,3,Fireball,1,area32,16,16,1,0,0,west-3,0,1,1,26
+alternating,63,risk,diviner,1,3,Fireball,1,area32,16,16,1,0,0,west-3,0,1,1,26
+alternating,63,risk,fiend,1,3,Fireball,1,area32,16,16,1,0,0,west-3,0,1,1,26
+alternating,63,edge,plain,0,3,Fireball,1,court-east-aim,16,,0,8,26,west-3,1,0,0,7
+alternating,63,edge,evoker,0,3,Fireball,1,court-east-aim,16,,0,8,26,west-3,1,0,0,7
+alternating,63,edge,diviner,0,3,Fireball,1,court-east-aim,16,,0,8,26,west-3,1,0,0,7
+alternating,63,edge,fiend,0,3,Fireball,1,court-east-aim,16,,0,8,26,west-3,1,0,0,7
+square,2,flank,plain,0,2,Fireball,0,court-north-aim,21,,0,8,26,west-3,1,0,0,6
+square,2,flank,evoker,0,2,Fireball,0,court-north-aim,21,,0,8,26,west-3,1,0,0,6
+square,2,flank,diviner,0,2,Fireball,1,court-north-aim,21,,0,8,24,west-3,1,0,0,6
+square,2,flank,fiend,0,2,Fireball,0,court-north-aim,21,,0,8,26,west-3,1,0,0,6
+alternating,2,flank,plain,0,2,Fireball,0,court-north-aim,21,,0,8,26,west-3,1,0,0,6
+alternating,2,flank,evoker,0,2,Fireball,0,court-north-aim,21,,0,8,26,west-3,1,0,0,6
+alternating,2,flank,diviner,0,2,Fireball,1,court-north-aim,21,,0,8,24,west-3,1,0,0,6
+alternating,2,flank,fiend,0,2,Fireball,0,court-north-aim,21,,0,8,26,west-3,1,0,0,6
+square,4,flank,plain,0,2,Fireball,1,court-north-aim,20,,0,4,28,west-3,1,0,0,9
+square,4,flank,evoker,0,2,Fireball,1,court-north-aim,20,,0,4,28,west-3,1,0,0,9
+square,4,flank,diviner,0,2,Fireball,1,court-north-aim,20,,0,4,28,west-3,1,0,0,9
+square,4,flank,fiend,0,2,Fireball,1,court-north-aim,20,,0,4,28,west-3,1,0,0,9
+alternating,4,flank,plain,0,2,Fireball,1,court-north-aim,20,,0,4,28,west-3,1,0,0,9
+alternating,4,flank,evoker,0,2,Fireball,1,court-north-aim,20,,0,4,28,west-3,1,0,0,9
+alternating,4,flank,diviner,0,2,Fireball,1,court-north-aim,20,,0,4,28,west-3,1,0,0,9
+alternating,4,flank,fiend,0,2,Fireball,1,court-north-aim,20,,0,4,28,west-3,1,0,0,9
+square,6,flank,plain,0,2,Fireball,1,court-north-aim,30,,0,2,17,west-0,1,0,1,14
+square,6,flank,evoker,0,2,Fireball,1,court-north-aim,30,,0,2,17,west-0,1,0,1,14
+square,6,flank,diviner,0,2,Fireball,1,court-north-aim,30,,0,2,17,west-0,1,0,1,14
+square,6,flank,fiend,0,2,Fireball,1,court-north-aim,30,,0,2,17,west-0,1,0,1,14
+alternating,6,flank,plain,0,2,Fireball,1,court-north-aim,30,,0,2,17,west-0,1,0,1,14
+alternating,6,flank,evoker,0,2,Fireball,1,court-north-aim,30,,0,2,17,west-0,1,0,1,14
+alternating,6,flank,diviner,0,2,Fireball,1,court-north-aim,30,,0,2,17,west-0,1,0,1,14
+alternating,6,flank,fiend,0,2,Fireball,1,court-north-aim,30,,0,2,17,west-0,1,0,1,14
+square,8,flank,plain,0,2,Fireball,1,court-north-aim,24,,0,4,25,west-3,1,0,0,15
+square,8,flank,evoker,0,2,Fireball,1,court-north-aim,24,,0,4,25,west-3,1,0,0,15
+square,8,flank,diviner,0,2,Fireball,1,court-north-aim,24,,0,4,25,west-3,1,0,0,15
+square,8,flank,fiend,0,2,Fireball,1,court-north-aim,24,,0,4,25,west-3,1,0,0,15
+alternating,8,flank,plain,0,2,Fireball,1,court-north-aim,24,,0,4,25,west-3,1,0,0,15
+alternating,8,flank,evoker,0,2,Fireball,1,court-north-aim,24,,0,4,25,west-3,1,0,0,15
+alternating,8,flank,diviner,0,2,Fireball,1,court-north-aim,24,,0,4,25,west-3,1,0,0,15
+alternating,8,flank,fiend,0,2,Fireball,1,court-north-aim,24,,0,4,25,west-3,1,0,0,15
+square,12,flank,plain,0,2,Fireball,1,court-north-aim,13,,0,0,0,west-0,1,0,1,10
+square,12,flank,evoker,0,2,Fireball,1,court-north-aim,13,,0,0,0,west-0,1,0,1,10
+square,12,flank,diviner,0,2,Fireball,1,court-north-aim,13,,0,0,0,west-0,1,0,1,10
+square,12,flank,fiend,0,2,Fireball,1,court-north-aim,13,,0,0,0,west-0,1,0,1,10
+alternating,12,flank,plain,0,2,Fireball,1,court-north-aim,13,,0,0,0,west-0,1,0,1,10
+alternating,12,flank,evoker,0,2,Fireball,1,court-north-aim,13,,0,0,0,west-0,1,0,1,10
+alternating,12,flank,diviner,0,2,Fireball,1,court-north-aim,13,,0,0,0,west-0,1,0,1,10
+alternating,12,flank,fiend,0,2,Fireball,1,court-north-aim,13,,0,0,0,west-0,1,0,1,10
+square,13,flank,plain,0,2,Fireball,1,court-north-aim,14,,0,2,3,west-4,1,0,0,9
+square,13,flank,evoker,0,2,Fireball,1,court-north-aim,14,,0,2,3,west-4,1,0,0,9
+square,13,flank,diviner,0,2,Fireball,1,court-north-aim,14,,0,2,3,west-4,1,0,0,9
+square,13,flank,fiend,0,2,Fireball,1,court-north-aim,14,,0,2,3,west-4,1,0,0,9
+alternating,13,flank,plain,0,2,Fireball,1,court-north-aim,14,,0,2,3,west-4,1,0,0,9
+alternating,13,flank,evoker,0,2,Fireball,1,court-north-aim,14,,0,2,3,west-4,1,0,0,9
+alternating,13,flank,diviner,0,2,Fireball,1,court-north-aim,14,,0,2,3,west-4,1,0,0,9
+alternating,13,flank,fiend,0,2,Fireball,1,court-north-aim,14,,0,2,3,west-4,1,0,0,9
+square,14,flank,plain,0,2,Fireball,1,court-north-aim,30,,0,4,0,west-4,1,0,0,8
+square,14,flank,evoker,0,2,Fireball,1,court-north-aim,30,,0,4,0,west-4,1,0,0,8
+square,14,flank,diviner,0,2,Fireball,1,court-north-aim,30,,0,4,0,west-4,1,0,0,8
+square,14,flank,fiend,0,2,Fireball,1,court-north-aim,30,,0,4,0,west-4,1,0,0,8
+alternating,14,flank,plain,0,2,Fireball,1,court-north-aim,30,,0,4,0,west-4,1,0,0,8
+alternating,14,flank,evoker,0,2,Fireball,1,court-north-aim,30,,0,4,0,west-4,1,0,0,8
+alternating,14,flank,diviner,0,2,Fireball,1,court-north-aim,30,,0,4,0,west-4,1,0,0,8
+alternating,14,flank,fiend,0,2,Fireball,1,court-north-aim,30,,0,4,0,west-4,1,0,0,8
+square,18,flank,plain,0,2,Fireball,1,court-north-aim,9,,0,2,6,west-4,1,0,0,10
+square,18,flank,evoker,0,2,Fireball,1,court-north-aim,9,,0,2,6,west-4,1,0,0,10
+square,18,flank,diviner,0,2,Fireball,1,court-north-aim,9,,0,2,6,west-4,1,0,0,10
+square,18,flank,fiend,0,2,Fireball,1,court-north-aim,9,,0,2,6,west-4,1,0,0,10
+alternating,18,flank,plain,0,2,Fireball,1,court-north-aim,9,,0,2,6,west-4,1,0,0,10
+alternating,18,flank,evoker,0,2,Fireball,1,court-north-aim,9,,0,2,6,west-4,1,0,0,10
+alternating,18,flank,diviner,0,2,Fireball,1,court-north-aim,9,,0,2,6,west-4,1,0,0,10
+alternating,18,flank,fiend,0,2,Fireball,1,court-north-aim,9,,0,2,6,west-4,1,0,0,10
+square,19,flank,plain,0,2,Fireball,0,court-north-aim,16,,0,4,6,west-4,1,0,0,0
+square,19,flank,evoker,0,2,Fireball,0,court-north-aim,16,,0,4,6,west-4,1,0,0,0
+square,19,flank,diviner,0,2,Fireball,1,court-north-aim,16,,0,4,8,west-4,1,0,0,0
+square,19,flank,fiend,0,2,Fireball,0,court-north-aim,16,,0,4,6,west-4,1,0,0,0
+alternating,19,flank,plain,0,2,Fireball,0,court-north-aim,16,,0,4,6,west-4,1,0,0,0
+alternating,19,flank,evoker,0,2,Fireball,0,court-north-aim,16,,0,4,6,west-4,1,0,0,0
+alternating,19,flank,diviner,0,2,Fireball,1,court-north-aim,16,,0,4,8,west-4,1,0,0,0
+alternating,19,flank,fiend,0,2,Fireball,0,court-north-aim,16,,0,4,6,west-4,1,0,0,0
+square,21,flank,plain,0,2,Fireball,1,court-north-aim,20,,0,4,23,west-4,1,0,0,8
+square,21,flank,evoker,0,2,Fireball,1,court-north-aim,20,,0,4,23,west-4,1,0,0,8
+square,21,flank,diviner,0,2,Fireball,1,court-north-aim,20,,0,4,23,west-4,1,0,0,8
+square,21,flank,fiend,0,2,Fireball,1,court-north-aim,20,,0,4,23,west-4,1,0,0,8
+alternating,21,flank,plain,0,2,Fireball,1,court-north-aim,20,,0,4,23,west-4,1,0,0,8
+alternating,21,flank,evoker,0,2,Fireball,1,court-north-aim,20,,0,4,23,west-4,1,0,0,8
+alternating,21,flank,diviner,0,2,Fireball,1,court-north-aim,20,,0,4,23,west-4,1,0,0,8
+alternating,21,flank,fiend,0,2,Fireball,1,court-north-aim,20,,0,4,23,west-4,1,0,0,8
+square,24,flank,plain,0,2,Fireball,1,court-north-aim,18,,0,10,32,west-2,1,0,0,10
+square,24,flank,evoker,0,2,Fireball,1,court-north-aim,18,,0,12,32,west-3,1,0,0,16
+square,24,flank,diviner,0,2,Fireball,1,court-north-aim,18,,0,10,32,west-2,1,0,0,10
+square,24,flank,fiend,0,2,Fireball,1,court-north-aim,18,,0,18,38,west-2,1,0,0,10
+alternating,24,flank,plain,0,2,Fireball,1,court-north-aim,18,,0,10,32,west-2,1,0,0,10
+alternating,24,flank,evoker,0,2,Fireball,1,court-north-aim,18,,0,12,32,west-3,1,0,0,16
+alternating,24,flank,diviner,0,2,Fireball,1,court-north-aim,18,,0,10,32,west-2,1,0,0,10
+alternating,24,flank,fiend,0,2,Fireball,1,court-north-aim,18,,0,18,38,west-2,1,0,0,10
+square,26,flank,plain,0,2,Fireball,0,court-north-aim,11,,0,0,0,west-0,1,0,1,11
+square,26,flank,evoker,0,2,Fireball,0,court-north-aim,11,,0,0,0,west-0,1,0,1,11
+square,26,flank,diviner,0,2,Fireball,1,court-north-aim,11,,0,0,0,west-0,1,0,1,11
+square,26,flank,fiend,0,2,Fireball,0,court-north-aim,11,,0,0,0,west-0,1,0,1,11
+alternating,26,flank,plain,0,2,Fireball,0,court-north-aim,11,,0,0,0,west-0,1,0,1,11
+alternating,26,flank,evoker,0,2,Fireball,0,court-north-aim,11,,0,0,0,west-0,1,0,1,11
+alternating,26,flank,diviner,0,2,Fireball,1,court-north-aim,11,,0,0,0,west-0,1,0,1,11
+alternating,26,flank,fiend,0,2,Fireball,0,court-north-aim,11,,0,0,0,west-0,1,0,1,11
+square,27,flank,plain,0,2,Fireball,0,court-north-aim,19,,0,2,6,west-4,1,0,0,11
+square,27,flank,evoker,0,2,Fireball,0,court-north-aim,19,,0,2,6,west-4,1,0,0,11
+square,27,flank,diviner,0,2,Fireball,1,court-north-aim,19,,0,2,6,west-4,1,0,0,11
+square,27,flank,fiend,0,2,Fireball,0,court-north-aim,19,,0,2,6,west-4,1,0,0,11
+alternating,27,flank,plain,0,2,Fireball,0,court-north-aim,19,,0,2,6,west-4,1,0,0,11
+alternating,27,flank,evoker,0,2,Fireball,0,court-north-aim,19,,0,2,6,west-4,1,0,0,11
+alternating,27,flank,diviner,0,2,Fireball,1,court-north-aim,19,,0,2,6,west-4,1,0,0,11
+alternating,27,flank,fiend,0,2,Fireball,0,court-north-aim,19,,0,2,6,west-4,1,0,0,11
+square,28,flank,plain,0,2,Fireball,0,court-north-aim,16,,0,5,27,west-3,1,0,0,10
+square,28,flank,evoker,0,2,Fireball,0,court-north-aim,16,,0,5,27,west-3,1,0,0,10
+square,28,flank,diviner,0,2,Fireball,1,court-north-aim,16,,0,2,12,west-4,1,0,0,11
+square,28,flank,fiend,0,2,Fireball,0,court-north-aim,16,,0,5,27,west-3,1,0,0,10
+alternating,28,flank,plain,0,2,Fireball,0,court-north-aim,16,,0,5,27,west-3,1,0,0,10
+alternating,28,flank,evoker,0,2,Fireball,0,court-north-aim,16,,0,5,27,west-3,1,0,0,10
+alternating,28,flank,diviner,0,2,Fireball,1,court-north-aim,16,,0,2,12,west-4,1,0,0,11
+alternating,28,flank,fiend,0,2,Fireball,0,court-north-aim,16,,0,5,27,west-3,1,0,0,10
+square,29,flank,plain,0,2,Fireball,1,court-north-aim,12,,0,0,0,west-0,1,0,1,13
+square,29,flank,evoker,0,2,Fireball,1,court-north-aim,12,,0,0,0,west-0,1,0,1,13
+square,29,flank,diviner,0,2,Fireball,1,court-north-aim,12,,0,0,0,west-0,1,0,1,13
+square,29,flank,fiend,0,2,Fireball,1,court-north-aim,12,,0,0,0,west-0,1,0,1,13
+alternating,29,flank,plain,0,2,Fireball,1,court-north-aim,12,,0,0,0,west-0,1,0,1,13
+alternating,29,flank,evoker,0,2,Fireball,1,court-north-aim,12,,0,0,0,west-0,1,0,1,13
+alternating,29,flank,diviner,0,2,Fireball,1,court-north-aim,12,,0,0,0,west-0,1,0,1,13
+alternating,29,flank,fiend,0,2,Fireball,1,court-north-aim,12,,0,0,0,west-0,1,0,1,13
+square,31,flank,plain,0,2,Fireball,1,court-north-aim,11,,0,2,3,west-4,1,0,0,9
+square,31,flank,evoker,0,2,Fireball,1,court-north-aim,11,,0,2,3,west-4,1,0,0,9
+square,31,flank,diviner,0,2,Fireball,1,court-north-aim,11,,0,2,3,west-4,1,0,0,9
+square,31,flank,fiend,0,2,Fireball,1,court-north-aim,11,,0,2,3,west-4,1,0,0,9
+alternating,31,flank,plain,0,2,Fireball,1,court-north-aim,11,,0,2,3,west-4,1,0,0,9
+alternating,31,flank,evoker,0,2,Fireball,1,court-north-aim,11,,0,2,3,west-4,1,0,0,9
+alternating,31,flank,diviner,0,2,Fireball,1,court-north-aim,11,,0,2,3,west-4,1,0,0,9
+alternating,31,flank,fiend,0,2,Fireball,1,court-north-aim,11,,0,2,3,west-4,1,0,0,9
+square,34,flank,plain,0,2,Fireball,1,court-north-aim,28,,0,6,22,west-3,1,0,0,10
+square,34,flank,evoker,0,2,Fireball,1,court-north-aim,28,,0,6,22,west-3,1,0,0,10
+square,34,flank,diviner,0,2,Fireball,1,court-north-aim,28,,0,6,22,west-3,1,0,0,10
+square,34,flank,fiend,0,2,Fireball,1,court-north-aim,28,,0,6,22,west-3,1,0,0,10
+alternating,34,flank,plain,0,2,Fireball,1,court-north-aim,28,,0,6,22,west-3,1,0,0,10
+alternating,34,flank,evoker,0,2,Fireball,1,court-north-aim,28,,0,6,22,west-3,1,0,0,10
+alternating,34,flank,diviner,0,2,Fireball,1,court-north-aim,28,,0,6,22,west-3,1,0,0,10
+alternating,34,flank,fiend,0,2,Fireball,1,court-north-aim,28,,0,6,22,west-3,1,0,0,10
+square,38,flank,plain,0,2,Fireball,1,court-north-aim,10,,0,4,20,west-4,1,0,0,6
+square,38,flank,evoker,0,2,Fireball,1,court-north-aim,10,,0,4,20,west-4,1,0,0,6
+square,38,flank,diviner,0,2,Fireball,1,court-north-aim,10,,0,4,20,west-4,1,0,0,6
+square,38,flank,fiend,0,2,Fireball,1,court-north-aim,10,,0,4,20,west-4,1,0,0,6
+alternating,38,flank,plain,0,2,Fireball,1,court-north-aim,10,,0,4,20,west-4,1,0,0,6
+alternating,38,flank,evoker,0,2,Fireball,1,court-north-aim,10,,0,4,20,west-4,1,0,0,6
+alternating,38,flank,diviner,0,2,Fireball,1,court-north-aim,10,,0,4,20,west-4,1,0,0,6
+alternating,38,flank,fiend,0,2,Fireball,1,court-north-aim,10,,0,4,20,west-4,1,0,0,6
+square,39,flank,plain,0,2,Fireball,1,court-north-aim,15,,0,10,19,west-3,1,0,0,7
+square,39,flank,evoker,0,2,Fireball,1,court-north-aim,15,,0,14,19,west-4,1,0,0,0
+square,39,flank,diviner,0,2,Fireball,1,court-north-aim,15,,0,10,19,west-3,1,0,0,7
+square,39,flank,fiend,0,2,Fireball,1,court-north-aim,15,,0,10,19,west-3,1,0,0,7
+alternating,39,flank,plain,0,2,Fireball,1,court-north-aim,15,,0,10,19,west-3,1,0,0,7
+alternating,39,flank,evoker,0,2,Fireball,1,court-north-aim,15,,0,14,19,west-4,1,0,0,0
+alternating,39,flank,diviner,0,2,Fireball,1,court-north-aim,15,,0,10,19,west-3,1,0,0,7
+alternating,39,flank,fiend,0,2,Fireball,1,court-north-aim,15,,0,10,19,west-3,1,0,0,7
+square,40,flank,plain,0,2,Fireball,1,court-north-aim,11,,0,4,14,west-4,1,0,0,0
+square,40,flank,evoker,0,2,Fireball,1,court-north-aim,11,,0,4,14,west-4,1,0,0,0
+square,40,flank,diviner,0,2,Fireball,1,court-north-aim,11,,0,4,14,west-4,1,0,0,0
+square,40,flank,fiend,0,2,Fireball,1,court-north-aim,11,,0,4,14,west-4,1,0,0,0
+alternating,40,flank,plain,0,2,Fireball,1,court-north-aim,11,,0,4,14,west-4,1,0,0,0
+alternating,40,flank,evoker,0,2,Fireball,1,court-north-aim,11,,0,4,14,west-4,1,0,0,0
+alternating,40,flank,diviner,0,2,Fireball,1,court-north-aim,11,,0,4,14,west-4,1,0,0,0
+alternating,40,flank,fiend,0,2,Fireball,1,court-north-aim,11,,0,4,14,west-4,1,0,0,0
+square,41,flank,plain,0,2,Fireball,0,court-north-aim,17,,0,6,36,west-4,1,0,0,0
+square,41,flank,evoker,0,2,Fireball,0,court-north-aim,17,,0,6,36,west-4,1,0,0,0
+square,41,flank,diviner,0,2,Fireball,1,court-north-aim,17,,0,6,36,west-4,1,0,0,0
+square,41,flank,fiend,0,2,Fireball,0,court-north-aim,17,,0,6,36,west-4,1,0,0,0
+alternating,41,flank,plain,0,2,Fireball,0,court-north-aim,17,,0,6,36,west-4,1,0,0,0
+alternating,41,flank,evoker,0,2,Fireball,0,court-north-aim,17,,0,6,36,west-4,1,0,0,0
+alternating,41,flank,diviner,0,2,Fireball,1,court-north-aim,17,,0,6,36,west-4,1,0,0,0
+alternating,41,flank,fiend,0,2,Fireball,0,court-north-aim,17,,0,6,36,west-4,1,0,0,0
+square,42,flank,plain,0,2,Fireball,1,court-north-aim,15,,0,14,25,west-4,1,0,0,0
+square,42,flank,evoker,0,2,Fireball,1,court-north-aim,15,,0,14,25,west-4,1,0,0,0
+square,42,flank,diviner,0,2,Fireball,1,court-north-aim,15,,0,14,25,west-4,1,0,0,0
+square,42,flank,fiend,0,2,Fireball,1,court-north-aim,15,,0,14,25,west-4,1,0,0,0
+alternating,42,flank,plain,0,2,Fireball,1,court-north-aim,15,,0,14,25,west-4,1,0,0,0
+alternating,42,flank,evoker,0,2,Fireball,1,court-north-aim,15,,0,14,25,west-4,1,0,0,0
+alternating,42,flank,diviner,0,2,Fireball,1,court-north-aim,15,,0,14,25,west-4,1,0,0,0
+alternating,42,flank,fiend,0,2,Fireball,1,court-north-aim,15,,0,14,25,west-4,1,0,0,0
+square,44,flank,plain,0,2,Fireball,1,court-north-aim,17,,0,0,0,west-0,1,0,1,13
+square,44,flank,evoker,0,2,Fireball,1,court-north-aim,17,,0,0,0,west-0,1,0,1,13
+square,44,flank,diviner,0,2,Fireball,1,court-north-aim,17,,0,0,0,west-0,1,0,1,13
+square,44,flank,fiend,0,2,Fireball,1,court-north-aim,17,,0,0,0,west-0,1,0,1,13
+alternating,44,flank,plain,0,2,Fireball,1,court-north-aim,17,,0,0,0,west-0,1,0,1,13
+alternating,44,flank,evoker,0,2,Fireball,1,court-north-aim,17,,0,0,0,west-0,1,0,1,13
+alternating,44,flank,diviner,0,2,Fireball,1,court-north-aim,17,,0,0,0,west-0,1,0,1,13
+alternating,44,flank,fiend,0,2,Fireball,1,court-north-aim,17,,0,0,0,west-0,1,0,1,13
+square,45,flank,plain,0,2,Fireball,0,court-north-aim,10,,0,2,10,west-4,1,0,0,0
+square,45,flank,evoker,0,2,Fireball,0,court-north-aim,10,,0,0,0,,,,,
+square,45,flank,diviner,0,2,Fireball,1,court-north-aim,10,,0,2,10,west-4,1,0,0,0
+square,45,flank,fiend,0,2,Fireball,0,court-north-aim,10,,0,2,10,west-4,1,0,0,0
+alternating,45,flank,plain,0,2,Fireball,0,court-north-aim,10,,0,2,10,west-4,1,0,0,0
+alternating,45,flank,evoker,0,2,Fireball,0,court-north-aim,10,,0,0,0,,,,,
+alternating,45,flank,diviner,0,2,Fireball,1,court-north-aim,10,,0,2,10,west-4,1,0,0,0
+alternating,45,flank,fiend,0,2,Fireball,0,court-north-aim,10,,0,2,10,west-4,1,0,0,0
+square,46,flank,plain,0,2,Fireball,1,court-north-aim,14,,0,8,22,west-4,1,0,0,0
+square,46,flank,evoker,0,2,Fireball,1,court-north-aim,14,,0,8,22,west-4,1,0,0,0
+square,46,flank,diviner,0,2,Fireball,1,court-north-aim,14,,0,8,22,west-4,1,0,0,0
+square,46,flank,fiend,0,2,Fireball,1,court-north-aim,14,,0,8,22,west-4,1,0,0,0
+alternating,46,flank,plain,0,2,Fireball,1,court-north-aim,14,,0,8,22,west-4,1,0,0,0
+alternating,46,flank,evoker,0,2,Fireball,1,court-north-aim,14,,0,8,22,west-4,1,0,0,0
+alternating,46,flank,diviner,0,2,Fireball,1,court-north-aim,14,,0,8,22,west-4,1,0,0,0
+alternating,46,flank,fiend,0,2,Fireball,1,court-north-aim,14,,0,8,22,west-4,1,0,0,0
+square,49,flank,plain,0,2,Fireball,0,court-north-aim,11,,0,4,14,west-4,1,0,0,0
+square,49,flank,evoker,0,2,Fireball,0,court-north-aim,11,,0,4,14,west-4,1,0,0,0
+square,49,flank,diviner,0,2,Fireball,1,court-north-aim,11,,0,4,14,west-4,1,0,0,0
+square,49,flank,fiend,0,2,Fireball,0,court-north-aim,11,,0,4,14,west-4,1,0,0,0
+alternating,49,flank,plain,0,2,Fireball,0,court-north-aim,11,,0,4,14,west-4,1,0,0,0
+alternating,49,flank,evoker,0,2,Fireball,0,court-north-aim,11,,0,4,14,west-4,1,0,0,0
+alternating,49,flank,diviner,0,2,Fireball,1,court-north-aim,11,,0,4,14,west-4,1,0,0,0
+alternating,49,flank,fiend,0,2,Fireball,0,court-north-aim,11,,0,4,14,west-4,1,0,0,0
+square,51,flank,plain,0,2,Fireball,1,court-north-aim,15,,0,2,0,west-0,1,0,1,11
+square,51,flank,evoker,0,2,Fireball,1,court-north-aim,15,,0,0,0,,,,,
+square,51,flank,diviner,0,2,Fireball,1,court-north-aim,15,,0,2,0,west-0,1,0,1,11
+square,51,flank,fiend,0,2,Fireball,1,court-north-aim,15,,0,2,0,west-0,1,0,1,11
+alternating,51,flank,plain,0,2,Fireball,1,court-north-aim,15,,0,2,0,west-0,1,0,1,11
+alternating,51,flank,evoker,0,2,Fireball,1,court-north-aim,15,,0,0,0,,,,,
+alternating,51,flank,diviner,0,2,Fireball,1,court-north-aim,15,,0,2,0,west-0,1,0,1,11
+alternating,51,flank,fiend,0,2,Fireball,1,court-north-aim,15,,0,2,0,west-0,1,0,1,11
+square,52,flank,plain,0,2,Fireball,1,court-north-aim,13,,0,4,14,west-2,1,0,0,0
+square,52,flank,evoker,0,2,Fireball,1,court-north-aim,13,,0,4,14,west-2,1,0,0,0
+square,52,flank,diviner,0,2,Fireball,1,court-north-aim,13,,0,4,14,west-2,1,0,0,0
+square,52,flank,fiend,0,2,Fireball,1,court-north-aim,13,,0,4,14,west-2,1,0,0,0
+alternating,52,flank,plain,0,2,Fireball,1,court-north-aim,13,,0,4,14,west-2,1,0,0,0
+alternating,52,flank,evoker,0,2,Fireball,1,court-north-aim,13,,0,4,14,west-2,1,0,0,0
+alternating,52,flank,diviner,0,2,Fireball,1,court-north-aim,13,,0,4,14,west-2,1,0,0,0
+alternating,52,flank,fiend,0,2,Fireball,1,court-north-aim,13,,0,4,14,west-2,1,0,0,0
+square,57,flank,plain,0,2,Fireball,1,court-north-aim,13,,0,0,0,west-0,1,0,1,13
+square,57,flank,evoker,0,2,Fireball,1,court-north-aim,13,,0,0,0,west-0,1,0,1,13
+square,57,flank,diviner,0,2,Fireball,1,court-north-aim,13,,0,0,0,west-0,1,0,1,13
+square,57,flank,fiend,0,2,Fireball,1,court-north-aim,13,,0,0,0,west-0,1,0,1,13
+alternating,57,flank,plain,0,2,Fireball,1,court-north-aim,13,,0,0,0,west-0,1,0,1,13
+alternating,57,flank,evoker,0,2,Fireball,1,court-north-aim,13,,0,0,0,west-0,1,0,1,13
+alternating,57,flank,diviner,0,2,Fireball,1,court-north-aim,13,,0,0,0,west-0,1,0,1,13
+alternating,57,flank,fiend,0,2,Fireball,1,court-north-aim,13,,0,0,0,west-0,1,0,1,13
+square,59,flank,plain,0,2,Fireball,1,court-north-aim,25,,0,2,4,west-0,1,0,1,13
+square,59,flank,evoker,0,2,Fireball,1,court-north-aim,25,,0,2,4,west-0,1,0,1,13
+square,59,flank,diviner,0,2,Fireball,1,court-north-aim,25,,0,2,4,west-0,1,0,1,13
+square,59,flank,fiend,0,2,Fireball,1,court-north-aim,25,,0,2,4,west-0,1,0,1,13
+alternating,59,flank,plain,0,2,Fireball,1,court-north-aim,25,,0,2,4,west-0,1,0,1,13
+alternating,59,flank,evoker,0,2,Fireball,1,court-north-aim,25,,0,2,4,west-0,1,0,1,13
+alternating,59,flank,diviner,0,2,Fireball,1,court-north-aim,25,,0,2,4,west-0,1,0,1,13
+alternating,59,flank,fiend,0,2,Fireball,1,court-north-aim,25,,0,2,4,west-0,1,0,1,13
+square,62,flank,plain,0,2,Fireball,1,court-north-aim,14,,0,2,9,west-4,1,0,0,0
+square,62,flank,evoker,0,2,Fireball,1,court-north-aim,14,,0,2,9,west-4,1,0,0,0
+square,62,flank,diviner,0,2,Fireball,1,court-north-aim,14,,0,2,9,west-4,1,0,0,0
+square,62,flank,fiend,0,2,Fireball,1,court-north-aim,14,,0,2,9,west-4,1,0,0,0
+alternating,62,flank,plain,0,2,Fireball,1,court-north-aim,14,,0,2,9,west-4,1,0,0,0
+alternating,62,flank,evoker,0,2,Fireball,1,court-north-aim,14,,0,2,9,west-4,1,0,0,0
+alternating,62,flank,diviner,0,2,Fireball,1,court-north-aim,14,,0,2,9,west-4,1,0,0,0
+alternating,62,flank,fiend,0,2,Fireball,1,court-north-aim,14,,0,2,9,west-4,1,0,0,0
+square,63,flank,plain,0,2,Fireball,1,court-north-aim,16,,0,8,26,west-3,1,0,0,7
+square,63,flank,evoker,0,2,Fireball,1,court-north-aim,16,,0,8,26,west-3,1,0,0,7
+square,63,flank,diviner,0,2,Fireball,1,court-north-aim,16,,0,8,26,west-3,1,0,0,7
+square,63,flank,fiend,0,2,Fireball,1,court-north-aim,16,,0,8,26,west-3,1,0,0,7
+alternating,63,flank,plain,0,2,Fireball,1,court-north-aim,16,,0,8,26,west-3,1,0,0,7
+alternating,63,flank,evoker,0,2,Fireball,1,court-north-aim,16,,0,8,26,west-3,1,0,0,7
+alternating,63,flank,diviner,0,2,Fireball,1,court-north-aim,16,,0,8,26,west-3,1,0,0,7
+alternating,63,flank,fiend,0,2,Fireball,1,court-north-aim,16,,0,8,26,west-3,1,0,0,7

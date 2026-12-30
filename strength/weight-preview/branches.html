@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>多跑一次，应该从哪里开始？ · 冒险日 1A</title>
+<style>
+:root{--ink:#153632;--muted:#48615c;--pine:#086352;--line:#cbd8cf;--paper:#fbfaf3;--rust:#974619}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.62 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{width:92%;max-width:972px;margin:auto;padding:18px 0 55px}
+nav{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px}
+nav,footer,.note,small{font-size:.92rem;color:var(--muted)}
+a{color:var(--pine);text-underline-offset:4px}p{margin:.52em 0}
+h1,h2,h3{font-family:serif;line-height:1.38;margin:0;text-wrap:balance}h1{font-size:clamp(1.73rem,5vw,2.5rem);margin:.62em 0 .2em}h2{font-size:1.36rem}h3{font-size:1.16rem;margin-top:1em}
+section{margin:18px 0;border:1px solid var(--line);background:white;padding:20px 23px;border-radius:9px}
+fieldset{margin:14px 0;border:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px;min-width:0}
+label{font-size:.92rem;font-weight:600;color:var(--pine);min-width:0}
+select{display:block;color:var(--ink);background:#fff;width:100%;font:inherit;font-weight:500;margin-top:4px;border:1px solid #9bb1a9;border-radius:5px;padding:9px 4px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.flow div{border-top:3px solid var(--pine);background:#edf4f0;padding:12px}
+.flow div:last-child{border-color:var(--rust);background:#fbf1e9}
+strong{display:block;color:var(--pine);font-weight:700;font-size:clamp(1.23rem,4.8vw,1.95rem)}.flow div:last-child strong{color:var(--rust)}
+#meaning{border-left:3px solid var(--rust);padding-left:12px}
+table{width:100%;border-collapse:collapse;font-size:.94rem;margin:.85em 0}
+td,th{text-align:right;padding:7px 4px;border-bottom:1px solid #e2e8e3}
+th:first-child{text-align:left}tbody th{font-weight:500}
+.bar{display:flex;height:16px;border-radius:3px;background:#dfe8e3;overflow:hidden}
+.bar i{background:#117463}.bar i+i{background:#9c651c}
+@media(max-width:620px){fieldset{gap:8px}fieldset label.wide{grid-column:1/-1}section{padding:13px}.flow{gap:5px}.flow div{padding:8px 5px}.flow small{font-size:.79rem}h2{font-size:1.2rem}table{font-size:.85rem}td,th{padding:6px 2px}label{font-size:.88rem}}
+footer a{white-space:nowrap}
+.smalltitle{letter-spacing:.04em;font-size:.88rem;color:var(--pine);font-weight:650}
+h2+p{color:var(--muted)}
+.numbers{display:inline-block;white-space:nowrap;font-size:1.08em;font-weight:650;color:var(--pine)}
+.panel{background:#eef5ef;border-radius:4px;padding:11px 14px}
+.line{position:relative;height:19px;margin:7px 0;background:linear-gradient(90deg,#ecede9 0%,#ecede9 49.8%,#565d58 49.8%,#565d58 50.2%,#ecede9 50.2%);border-radius:3px}
+.interval{position:absolute;height:100%;background:var(--pine);border-radius:3px}
+#outer{background:var(--rust)}
+.line::after{content:'';position:absolute;left:50%;top:0;height:100%;width:1px;background:#122c21}
+.axis{display:flex;justify-content:space-between;color:var(--muted);font-size:.83em}
+.choices{margin:20px 0 4px}
+label select{width:100%}
+.note{line-height:1.6}
+.decision{border-left:3px solid var(--rust);padding-left:13px}
+input,select{min-width:0}
+@media(max-width:580px){.flow div{padding:6px}.flow small{font-size:.84rem}.flow{gap:6px}td,th{padding:6px 2px}}
+@media(max-width:580px){
+ .orders{table-layout:fixed}
+ .orders th:first-child{width:32%}
+ .orders th:last-child{width:18%}
+ .orders td{vertical-align:middle}
+ .orders td:not(:last-child){white-space:pre-line;line-height:1.5}
+ .orders th,.orders td{font-size:.9rem}
+}
+</style>
+<main>
+<nav><b>冒险日 1A　取样对照</b><a href="custody.html">回看地精与战狼</a></nav>
+<h1>多跑一次，应该从哪里开始？</h1>
+<p>两队各自分工，谨慎涉水。签收一车补给占 75 分，希尔达活着回村占 25 分。净增按法师队减普通替补队计算，正值表示法师队领先。</p>
+<fieldset class="choices">
+<label>等级<select id="level"><option value="1">一级 · 原章</option><option value="2">二级 · 对照</option></select></label>
+<label>斜向移动<select id="grid"><option value="square">固定五尺</option><option value="alternating">五尺、十尺交替</option></select></label>
+</fieldset>
+<section>
+<div class="smalltitle">Ⅰ　保留同一批 64 对开局</div>
+<h2>分段重掷能减少多少波动？</h2>
+<fieldset>
+<label>第一次走到哪里<select id="site"><option value="post">H2 · 岗哨接敌</option><option value="west">H4 · 西路接战</option><option value="den" selected>H8 · 首领洞</option></select></label>
+<label>到达后总共跑几次<select id="copies"><option value="1">1 次，保留原骰</option><option value="2" selected>2 次</option><option value="4">4 次</option><option value="8">8 次</option></select></label></fieldset>
+<p id="arrival" class="panel"></p>
+<table><thead><tr><th>怎么用这批预算</th><th>开局对数</th><th>执行次数</th><th>标准误</th></tr></thead><tbody id="compare"></tbody></table>
+<p class="note">标准误按两队已确认分差计算，越小越稳定。执行次数包含调查人数的精确枚举。增加开局按预演估算的相近执行预算取整，所以实际次数可能有差别。</p>
+<p id="why" class="decision"></p>
+<p class="note">前段现在仍要从头执行。CPU 用时只计程序里的冒险过程，不含启动、导出和未来恢复现场的开销。</p>
+</section>
+<section>
+<div class="smalltitle">Ⅱ　另外 448 对开局，保持原来的每场一次</div>
+<h2>增加开局后，结论稳定了吗？</h2>
+<fieldset>
+<label>累计开局<select id="count"><option>64</option><option>128</option><option>256</option><option selected>448</option></select></label>
+<label>容许的单日误差<select id="tol"><option value="1">上下 1 分</option><option value="2" selected>上下 2 分</option><option value="5">上下 5 分</option></select></label>
+</fieldset>
+<div class="flow">
+<div><small>法师队已确认</small><strong id="full"></strong></div><div><small>替补队已确认</small><strong id="ref"></strong></div><div><small>净增</small><strong id="gap"></strong></div>
+</div>
+<div id="ranges" aria-live="polite">
+<p>已确认交付的取样范围　<span id="innerText" class="numbers"></span></p>
+<div class="line" aria-hidden="true"><i id="inner" class="interval"></i></div>
+<p>再计入任务未决的可能影响　<span id="outerText" class="numbers"></span></p>
+<div class="line" aria-hidden="true"><i id="outer" class="interval"></i></div>
+<div class="axis"><span id="left"></span><span>0</span><span id="right"></span></div>
+<p id="decision" class="panel"></p></div>
+<p class="note">范围假定不同开局独立、条件平均值不变，按单项 95% 置信序列计算。下条还把所有未确认签收和仍活着却没送回的人质放宽到两端，供查漏使用。它没有证明每条路都能走通。</p>
+<table><thead><tr><th>次数</th><th>法师队</th><th>替补队</th></tr></thead><tbody id="goals"></tbody></table>
+<p id="split" class="note"></p>
+</section>
+<section>
+<div class="smalltitle">Ⅲ　单独复验二级首领洞</div>
+<h2>把每次进洞改为两次</h2>
+<p>这里固定二级，沿用上方所选量距。两组均保留所有 448 对开局，已经取得的任务成果不会被重置。只有抵达首领洞的一方再跑一次。</p>
+<p id="valNote"></p>
+<table><thead><tr><th>二级</th><th>开局对数</th><th>已确认净增</th><th>标准误</th></tr></thead><tbody id="confirm"></tbody></table>
+<p id="actual" class="decision"></p>
+<p class="note">两次的结果先在原开局内平均。比较次数的方案选自 64 对预演，后两节共用同一批 448 对开局。</p>
+</section>
+<section>
+<div class="smalltitle">Ⅳ　另查折返时的行军决定</div>
+<h2>等同伴苏醒后，谁先过岩架？</h2>
+<p>这个对照跟随上方等级和量距。按另取的 448 对开局结算，只有实际离开再回来、没有再次交战的路线改变行军顺序。其余保留原结果。</p>
+<table class="orders"><thead><tr><th>返程队形</th><th>送回人质</th><th>确认死亡</th><th>净增</th></tr></thead><tbody id="west"></tbody></table>
+<p id="returns" class="note"></p>
+<p class="decision">重新掷先攻是压力对照。战斗外允许调整行军顺序。不同队形的结果分开展示，没有把它们平均成一个分数。</p>
+</section>
+<footer>仅作方法验证，未更新正式榜单。<a href="returns.html">后续的 512 对新开局</a> · <a href="duty.html">查岗与回访</a> · <a href="fork.html">队伍分工</a></footer></main>
+<script>
+const data=@@DATA@@;
+const $=id=>document.getElementById(id);
+const fmt=(v,d=2)=>String(Number(v.toFixed(d)));
+const delta=v=>(v>0?'+':'')+v.toFixed(2);
+const pct=v=>fmt(v*100,1)+'%';
+function row(...a){
+ const tr=document.createElement('tr');
+ a.forEach((value,i)=>{const td=document.createElement(i?'td':'th');td.textContent=value;if(!i)td.scope='row';tr.append(td)});
+ return tr;
+}
+function update(){
+ const lv=$('level').value,g=$('grid').value;
+ const p=lv+'/'+g+'/',node=p+$('site').value+'/',key=node+$('copies').value;
+ const one=data.pilot[node+'1'],sel=data.pilot[key],more=data.other[key];
+ $('arrival').textContent='64 对中，双方都有机会重掷的有 '+sel.both+' 对，只有一方有机会的有 '+sel.one+' 对，其余 '+(64-sel.eligible)+' 对保留原来的结局。';
+ $('compare').replaceChildren(row('每场一次',64,one.calls,fmt(one.se,3)),row('所选方案',64,sel.calls,fmt(sel.se,3)),row('增加开局',more.openings,more.calls,fmt(more.se,3)));
+ const meter=data.cpu[key];
+ $('why').textContent=meter?'用全部八次预演估计，同等执行预算下，所选方案的方差约为增加开局的 '+fmt(sel.ratio,2)+' 倍。若能直接恢复现场，追加一次约用原批次 '+pct(meter.mean)+' 的 CPU 时间。要比增加开局更省，需低于 '+pct(sel.limitRatio)+'。':'没有额外重掷。换成两次或更多次，可以比较如何使用相近预算。';
+ const h=data.base[p+'check'+$('count').value];
+ for(const s of ['full','ref'])$(s).textContent=fmt((75*h[s+'_cargo']+25*h[s+'_hostage'])/h.n);
+ $('gap').textContent=delta(h.confirmed);
+ const scale=Math.max(10,Math.ceil(Math.max(-h.csLow,h.csHigh)/10)*10);
+ for(const [id,a,b] of [['inner',h.observedLow,h.observedHigh],['outer',h.csLow,h.csHigh]]){
+   $(id).style.left=(50+a*50/scale)+'%';$(id).style.width=(b-a)*50/scale+'%';
+   $(id+'Text').textContent=delta(a)+' 到 '+delta(b);
+ }
+ $('left').textContent='−'+scale;$('right').textContent='+'+scale;
+ const tol=Number($('tol').value),enough=Math.max(h.observedHigh-h.confirmed,h.confirmed-h.observedLow)<=tol;
+ $('decision').textContent=(enough?'只看已确认交付，取样波动达到所选精度。':'只看已确认交付，取样波动还超过所选误差。')+(h.maxUnsettled>tol?'只算未决任务，最多也可能改变 '+fmt(h.maxUnsettled)+' 分，应先补路线。':'再按总范围判断能否停止。');
+ $('goals').replaceChildren(...[['官道伏击未通过','lost'],['货车签收','cargo'],['希尔达回村','hostage']].map(([lab,k])=>row(lab,fmt(h['full_'+k]),fmt(h['ref_'+k]))));
+ $('split').textContent='完整的两批各 224 对，已确认净增分别为 '+delta(data.base[p+'A'].confirmed)+' 和 '+delta(data.base[p+'B'].confirmed)+' 分。次数中的小数来自调查人数的等权枚举。';
+ const v=data.validation['2/'+g+'/all'];
+ const arrivals=data.returns[p+'march'];
+ const twin=(a,metric)=>fmt(a['full_'+metric])+' / '+fmt(a['ref_'+metric]);
+ $('west').replaceChildren(...[['沿用原顺序',null],['重掷先攻','reroll'],['按原行军队形','march'],['刚苏醒者压后','recovering-last']].map(([n,k])=>{
+   const x=k?data.returns[p+k]:data.base[p+'check448'];
+   const pair=metric=>twin(x,metric).replace(' / ',innerWidth<=580?'\n':' / ');
+   return row(n,pair('hostage'),pair('dead'),delta(k?x.gap:x.confirmed));
+ }));
+ $('returns').textContent='次数按法师队、替补队排列，窄屏分上下两行。两队实际折返机会各为 '+twin(arrivals,'opportunities')+' 次。净增仍含一车补给的签收分。';
+ $('valNote').textContent='双方都有机会进洞 '+v.both+' 对，只有一方有机会进洞 '+v.single+' 对。';
+ $('confirm').replaceChildren(row('每场一次',v.n,delta(v.before),fmt(v.beforeSE,3)),row('进洞两次',v.n,delta(v.confirmed),fmt(v.se,3)));
+ $('actual').textContent='重算前段时，执行次数从 '+v.base+' 增到 '+v.calls+'。复验后，只有追加一次的成本低于原批次的 '+pct(v.limitRatio)+' 才有预期收益。单算后段已用约 '+pct(v.meter)+'，尚未计入恢复现场的成本。';
+}
+$('grid').value=data.primary;
+window.matchMedia('(max-width:580px)').addEventListener('change',update);
+document.querySelectorAll('select').forEach(s=>s.onchange=update);update();
+</script></html>

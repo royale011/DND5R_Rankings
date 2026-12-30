@@ -1,0 +1,218 @@
+{
+  "rankingEligible": false,
+  "afterDoorAndRecoveryFixes": [
+    {
+      "cases": [
+        {
+          "allObserved": 10,
+          "conditions": {
+            "returnFixture": "expedition",
+            "variant": "card"
+          },
+          "fractions": {
+            "entry": 0.875,
+            "returned": 0.625
+          },
+          "gaps": 0,
+          "observedCounts": {
+            "entry": 14,
+            "returned": 10
+          },
+          "partition": "development",
+          "trialDigest": "0fe8f076809e27a1e1bd5a5b3a7e8e45c6e9c5ff0f0723ad89f48cb9860694d7",
+          "trials": 16
+        },
+        {
+          "allObserved": 7,
+          "conditions": {
+            "returnFixture": "expedition",
+            "variant": "early"
+          },
+          "fractions": {
+            "entry": 0.875,
+            "returned": 0.4375
+          },
+          "gaps": 0,
+          "observedCounts": {
+            "entry": 14,
+            "returned": 7
+          },
+          "partition": "confirmation",
+          "trialDigest": "a95cd8b8ef2fee01d6510a8d0499955aa240c177e83be9ba31358010f47d5dbb",
+          "trials": 16
+        },
+        {
+          "allObserved": 7,
+          "conditions": {
+            "returnFixture": "heavy",
+            "variant": "early"
+          },
+          "fractions": {
+            "entry": 0.875,
+            "returned": 0.4375
+          },
+          "gaps": 0,
+          "observedCounts": {
+            "entry": 14,
+            "returned": 7
+          },
+          "partition": "confirmation",
+          "trialDigest": "fcf682d2afd12c90e6c0272d17506534720597ba54a7d5313a3060caf65b3f55",
+          "trials": 16
+        }
+      ],
+      "edition": "23830673b448148e91cbb698520c13c6c5c715d8d59e6c7b990cd6da2ee67faf",
+      "firstSeed": 92321,
+      "purpose": "local condition comparisons",
+      "rankingEligible": false,
+      "runner": {
+        "route_trials.mjs": "11a9376e0294c59ee434f193c3ef5acc59414d389f73dbecee0e0303dd7ea861",
+        "route_trials.py": "7491b5847e164a8f90eb1dbe6dd0f01e65c3ecf29d9d4db39d928d1be47321b4"
+      },
+      "study": "1E",
+      "trialsPerWorld": 16
+    },
+    {
+      "cases": [
+        {
+          "allObserved": 7,
+          "conditions": {
+            "returnFixture": "expedition",
+            "variant": "card"
+          },
+          "fractions": {
+            "entry": 0.75,
+            "returned": 0.4375
+          },
+          "gaps": 0,
+          "observedCounts": {
+            "entry": 12,
+            "returned": 7
+          },
+          "partition": "development",
+          "trialDigest": "8da78aafa3270b67bc39d9bd5b95a327e2898c9f22f9a0c3d60a72fd9c332e35",
+          "trials": 16
+        },
+        {
+          "allObserved": 6,
+          "conditions": {
+            "returnFixture": "expedition",
+            "variant": "early"
+          },
+          "fractions": {
+            "entry": 0.6875,
+            "returned": 0.375
+          },
+          "gaps": 0,
+          "observedCounts": {
+            "entry": 11,
+            "returned": 6
+          },
+          "partition": "confirmation",
+          "trialDigest": "b7d642cd286b2f294c991956a70afab40fd589c1c6dab8c1d4df28f6326b66f7",
+          "trials": 16
+        },
+        {
+          "allObserved": 6,
+          "conditions": {
+            "returnFixture": "heavy",
+            "variant": "early"
+          },
+          "fractions": {
+            "entry": 0.6875,
+            "returned": 0.375
+          },
+          "gaps": 0,
+          "observedCounts": {
+            "entry": 11,
+            "returned": 6
+          },
+          "partition": "confirmation",
+          "trialDigest": "908086c76ab1f0a77aa4d0bcbc52d46bf2a9823a5d62f8fb20fe324dd466c1bf",
+          "trials": 16
+        }
+      ],
+      "edition": "23830673b448148e91cbb698520c13c6c5c715d8d59e6c7b990cd6da2ee67faf",
+      "firstSeed": 103711,
+      "purpose": "local condition comparisons",
+      "rankingEligible": false,
+      "runner": {
+        "route_trials.mjs": "11a9376e0294c59ee434f193c3ef5acc59414d389f73dbecee0e0303dd7ea861",
+        "route_trials.py": "7491b5847e164a8f90eb1dbe6dd0f01e65c3ecf29d9d4db39d928d1be47321b4"
+      },
+      "study": "1E",
+      "trialsPerWorld": 16
+    },
+    {
+      "cases": [
+        {
+          "allObserved": 14,
+          "conditions": {
+            "returnFixture": "expedition",
+            "variant": "card"
+          },
+          "fractions": {
+            "entry": 0.9375,
+            "returned": 0.875
+          },
+          "gaps": 0,
+          "observedCounts": {
+            "entry": 15,
+            "returned": 14
+          },
+          "partition": "development",
+          "trialDigest": "e0faf52ac79d333d036a74a8d88bc52c5ca9918a710734bc67ad88fbb9762058",
+          "trials": 16
+        },
+        {
+          "allObserved": 9,
+          "conditions": {
+            "returnFixture": "expedition",
+            "variant": "early"
+          },
+          "fractions": {
+            "entry": 0.875,
+            "returned": 0.5625
+          },
+          "gaps": 0,
+          "observedCounts": {
+            "entry": 14,
+            "returned": 9
+          },
+          "partition": "confirmation",
+          "trialDigest": "c9d0c0b606b300713c945acf8abe90e1af29ce23925d2fd8260652165fd998f6",
+          "trials": 16
+        },
+        {
+          "allObserved": 10,
+          "conditions": {
+            "returnFixture": "heavy",
+            "variant": "early"
+          },
+          "fractions": {
+            "entry": 0.9375,
+            "returned": 0.625
+          },
+          "gaps": 0,
+          "observedCounts": {
+            "entry": 15,
+            "returned": 10
+          },
+          "partition": "confirmation",
+          "trialDigest": "695a013acb37a892319bd20b96ee98785b90eb214d2e138924747a129f11e534",
+          "trials": 16
+        }
+      ],
+      "edition": "23830673b448148e91cbb698520c13c6c5c715d8d59e6c7b990cd6da2ee67faf",
+      "firstSeed": 230117,
+      "purpose": "local condition comparisons",
+      "rankingEligible": false,
+      "runner": {
+        "route_trials.mjs": "11a9376e0294c59ee434f193c3ef5acc59414d389f73dbecee0e0303dd7ea861",
+        "route_trials.py": "7491b5847e164a8f90eb1dbe6dd0f01e65c3ecf29d9d4db39d928d1be47321b4"
+      },
+      "study": "1E",
+      "trialsPerWorld": 16
+    }
+  ]
+}

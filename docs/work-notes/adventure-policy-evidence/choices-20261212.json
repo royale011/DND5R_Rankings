@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-12",
+  "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+  "scope": "十级法术准备对照、单人岗位派工和范围内的公开物品。",
+  "formalRatingsChanged": false,
+  "rankingEligible": false,
+  "completeAdventureCoverage": false,
+  "inputs": {
+    "strength/adventure/adventure_loot.md": "5b5ef242c6e53c450e91b036270d19455c1038c89d5e6960685f1bad6fb574e5",
+    "strength/adventure/adventure_loot.mjs": "7335bfb5b0107593c43464c3f4890acbef8f4a73bb169a6669a83ae8bdb2eb76",
+    "strength/adventure/adventure_loot.py": "e1fdf806103e50e71a1b25d5724d26cbffbcc025594b4710666d3d0a09c8a81d",
+    "strength/adventure/adventure_loot_sources.json": "9bbb31dc1812a96f4a7060c3d9da3ee8184d148c844d78ffee964f0e398651ce",
+    "strength/adventure/field.md": "abbfab0fab44a2c591385b5014fa505d128af664949e3fc5616100f7c808c2e9",
+    "strength/adventure/field_bridge.mjs": "320dbf9b83ec8f5e0290e7198d4055ed8679b770440ac76aaf03bc2d552a0c15",
+    "strength/adventure/field_edition.py": "64bbe7e2ce405f0d9d04c4da407e6373546d92dff23bd548e884f7784d494184",
+    "strength/adventure/field_policy.mjs": "c6bfac333f96b4c155e38213d5d6561fd79e75d7c0670fa43c79aef5a942013b",
+    "strength/adventure/field_rules.py": "98a6dfcc1db6cc6128bb3a319c89ad0baf0322b7329c60221f487cae9c779249",
+    "strength/adventure/preparation_study.md": "59c6d077bd9f2865a204c6b782a7dce2b29656710f99189ad16ca4e143abfa6a",
+    "strength/adventure/preparation_study.mjs": "1fbe77c6b26397579b2b6f185a98e521f7bd816275807825c56dfcffeb07412a",
+    "strength/adventure/preparation_study.py": "86882ce63ff96bfc0c21bb647e95a188fadde18efaa92f08e301a4c4169b5a50",
+    "tests/adventure_field.mjs": "3a430a28aa2647272ce6f4655d51f9b0b4d9db61995709b90685446aba1409f5",
+    "tests/adventure_loot.mjs": "fe91b7b65d5aaeb9a5184f8ecea391c7a02d052faf61758d61440f1975e5051b",
+    "tests/adventure_preparation_study.mjs": "4922d731bb435b87fddac525bc62ff981c6ea5c0ebcd5ec7f14374f0d5d25c75",
+    "tests/test_adventure_field.py": "8850f28b14f564a1ef913379013c7cfc59ed588e362a28d7adebabed76f6ef2d",
+    "tests/test_adventure_loot.py": "bdd092b858c6767aca8537ba2024f355365387e5033060146e4fb8aa96db5b6e",
+    "tests/test_adventure_preparation_study.py": "5a6ee938674f629ef30d70cdb1f6aa00d7af4601d1990575633284d9f57ab2ba"
+  },
+  "tests": [
+    {
+      "test": "tests/test_adventure_loot.py",
+      "testSha256": "bdd092b858c6767aca8537ba2024f355365387e5033060146e4fb8aa96db5b6e",
+      "python": 3,
+      "nodeTapPassCounts": [
+        11
+      ],
+      "exit": 0
+    },
+    {
+      "test": "tests/test_adventure_field.py",
+      "testSha256": "8850f28b14f564a1ef913379013c7cfc59ed588e362a28d7adebabed76f6ef2d",
+      "python": 1,
+      "nodeTapPassCounts": [],
+      "exit": 0
+    },
+    {
+      "test": "tests/test_adventure_preparation_study.py",
+      "testSha256": "5a6ee938674f629ef30d70cdb1f6aa00d7af4601d1990575633284d9f57ab2ba",
+      "python": 5,
+      "nodeTapPassCounts": [],
+      "exit": 0
+    },
+    {
+      "test": "tests/test_adventure_party_edition.py",
+      "testSha256": "911cdfff8d6b4af4032147fef3cae22ff21bbc5c402eabfa47d2347039ce5341",
+      "python": 1,
+      "nodeTapPassCounts": [],
+      "exit": 0
+    }
+  ],
+  "command": "python -B -m unittest discover -s tests -p <test filename> -v",
+  "runEnvironment": "Linux; single physical core per process, V8 and library pools limited to one; separate cold runs, read-only public snapshot and fresh writable scratch.",
+  "interpretation": "Nested Node counts are reported only where a TAP summary was printed. Repeated parent tests are not new measurements.",
+  "resolved": [
+    "专门同调时不自动耗用奥术回想，正常短休另验。"
+  ]
+}

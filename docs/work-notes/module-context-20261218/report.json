@@ -1,0 +1,81 @@
+{
+  "derived": {
+    "adjusted.csv": "f9dfdcf5eab1e990de569262707c1415c7162b385a72b8daf58900ef9c72a9e1",
+    "arms.csv": "9804158737d5b68947cb20b530e6d9793f2d5eb80c24c134c0e1860fce255ab0",
+    "costs.csv": "1b4eae4d5a5e42cf64d401a02caaf7082404dab931e12931ee97346891dfa45a",
+    "daily.csv": "111df38b3ec69e1704b9286fd1d63a964d297173a0d995bdf24d579ee72b15de",
+    "grid.csv": "86f2bfcb519ac149f756b365f5cb2e32bc7f0c10d6eef5532ab0ae5f7202ec50",
+    "levels.csv": "bd43990e365f14b6e86161c6092dba818599c3fbfa5e2ab821c78eb7dfa06a66",
+    "one.csv": "aa472fddbfdf6823a8981d0dc7f46bee7c19342b011d544f401bc8b8fa3aa5a6",
+    "pairs.csv": "6f686b4309a565542064390e50b5c7d2eeb2381b4cd6d4e2f9f67033596be6b2",
+    "routes.csv": "d2f11918b67f61aa131076872ceab4da24b4668829e132bd7441587879ffabf1",
+    "scores.csv": "51092acba1659fda2f700ff68d00afdbd125f2646deadde895dfba4a6f52856c",
+    "sensitivity.csv": "81347d4949e5d8cfe31d1eea9c77c6ad4ab176e7c527bdaf1d8802aab88d3df2",
+    "spells.csv": "c68857c35fcae84591ca6471b1cbe539e48e3353decaa8fa4da21c73824501de",
+    "wizard.csv": "52dc816783a6d40f8a9c11f4e53a76e4e568abb83bf3079679754dd2262ea148"
+  },
+  "engines": {
+    "named": "30df4a90abcadb68d7663441b1a72ffca35b4201a888e21d1c4d84c616bfd5d6",
+    "named:steel": "4d87fd00b5a9884b8b4c05cfe21ddf37938e71ffebe54b14627e64039c902bbc"
+  },
+  "material": {
+    "docs/work-notes/adventure-policy-evidence/module-loot-reviewed.json": "673989687d68fb532949c4537a5225118e1e57ccf73855c34657dd2a37e2b674",
+    "docs/work-notes/career-options-20261218/all.csv": "e65cf3b741e695fb104bde412758a7adb7804eda11f0539cc6f490c37a714aed",
+    "docs/work-notes/career-options-20261218/bard-levels.csv": "2fca21574ade6bffb2a3feef8492a76aaaf312c7fc27b2d7c3cfc7b2e5020bc1",
+    "docs/work-notes/career-options-20261218/paired.csv.gz": "7b4cd5c07a5b1a6079b6f97a6111423c7bcd46d03e8898b3b9b739e83d547d24",
+    "docs/work-notes/career-options-20261218/report.json": "cc56a8013b40f44716e4d99d1fd802633954c65c587cc1a28d9279dd0d8bb1ae",
+    "docs/work-notes/tier-adventure-days/cards.json": "cfcac7b6303d548721fbf113d8b6cb1acb270cee2ed8413bc35143107b35f565",
+    "docs/work-notes/wizard-options-20261218/histories.csv.gz": "90ae47690f2a129424608ac36fc3e5f84c5159d545405d107ca62e09d0ca4ac0",
+    "docs/work-notes/wizard-options-20261218/observations.json.gz": "111de151a13b65ae9629bbfd9a7b0389938940c6872d692b6b9d3d1905902a88",
+    "docs/work-notes/wizard-options-20261218/stages.csv": "70f56c5d6613cd9bf2f0c242486a535e60d1237a1de825f95e493a3e91a9d004"
+  },
+  "new": [
+    104532211,
+    709364591
+  ],
+  "node": "v26.15.0",
+  "original": [
+    61172147,
+    70513931
+  ],
+  "paymentsByFiller": {
+    "eye": {
+      "day/Arcane Eye": 795156,
+      "day/Knock": 0,
+      "field/Arcane Eye": 197478,
+      "field/Knock": 0
+    },
+    "legacy": {},
+    "lock": {
+      "day/Arcane Eye": 275685,
+      "day/Knock": 0,
+      "field/Arcane Eye": 68408,
+      "field/Knock": 0
+    }
+  },
+  "priorStudy": "6dd6edbc5c0b203349ce0af3dcc25655a92bb984",
+  "profiles": {
+    "added": 23,
+    "foci": 471,
+    "old": 400,
+    "profiles": 621,
+    "recovered": 200
+  },
+  "python": "3.14.10",
+  "rankEligible": false,
+  "raw": {
+    "books.json.gz": "c0a1765ad87ec74284c2c560915ed58c35e01157ea394ac3c6282765dc9c72b0",
+    "field.json.gz": "f5f241abd983dec9aeaa38943b0ed5148b9ae78725fc6a6f236f70c85c3562a1",
+    "filled.json.gz": "01c07dec4e02286a0d5ae4a63f881ded60c642774b03c214d8dea74526ee7bb9",
+    "focus.json.gz": "91f8ff60fc8e650b1f852fbf2cea32299a0753314b053257090f7dcf6f2360a8",
+    "panel.json.gz": "f8468f167731420d5880ddd1419093b2b06545ead796c238f88c884b213e6c98"
+  },
+  "scripts": {
+    "book_runs.py": "b6a5f808c43891365fc36df26fcbd5fb70184f0ec06c443dd0415e09712e4365",
+    "field_runs.py": "4958677298c070a7776bf8712448ffefc98963cf6c3cfcf03ec1366a4a4c6372",
+    "fill_runs.py": "7330ec27aaf82e06c62d095785acdabaa75c95e0e1d0260299462724169e6bf4",
+    "focus_runs.py": "bd852e9807f4d9f78fb49cd338589207c810bab8b30f4c2a9fa72a3c38b0d32a",
+    "measure.py": "e267f897327e2b6124263e4b0b434196c9b648a9239f8a316c4e9b54d80c2bf3",
+    "module_runs.py": "116c563e50bc6b5d0ba8d700fa5940b6e0286719dcbf10d60f577e05b376bc12"
+  }
+}

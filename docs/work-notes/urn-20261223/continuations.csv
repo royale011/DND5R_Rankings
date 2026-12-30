@@ -1,0 +1,16 @@
+﻿tactic,plan,seed,level,reason,at,resumed,received,dead
+chase,self,2,9,control,126,126,198,0
+chase,team,2,9,control,120,120,192,0
+chase,self,21,10,wait,132,144,204,0
+chase,team,21,10,wait,132,144,204,0
+chase,self,24,10,dust,132,132,198,1
+chase,team,24,10,dust,132,132,198,1
+defend-chase,self,2,9,control,126,126,198,0
+defend-chase,team,2,9,control,120,120,192,0
+defend-chase,self,310002,9,dust,150,150,216,1
+defend-chase,self,310007,9,dust,138,138,204,1
+defend-chase,team,310007,9,dust,138,138,204,1
+defend-chase,self,21,10,wait,138,150,210,0
+defend-chase,team,21,10,wait,138,150,210,0
+defend-chase,self,24,10,dust,132,132,198,1
+defend-chase,team,24,10,dust,132,132,198,1

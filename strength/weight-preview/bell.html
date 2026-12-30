@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>钟琴掉了，谁来接手？ · 冒险日 4E</title>
+<style>
+:root{--bg:#f4f1e8;--ink:#163739;--green:#086754;--soft:#e6eee6;--line:#ccd6cc;--quiet:#496665;--red:#914122}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:960px;margin:auto;padding:22px clamp(14px,4vw,34px) 54px}a{color:var(--green);text-underline-offset:4px}
+nav,footer{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:.92rem}header{margin:25px 0 15px}
+small,.quiet,caption{color:var(--quiet);font-size:.92rem}
+h1,h2,p{margin:.5em 0}h1{font-size:clamp(1.85rem,5vw,2.5rem);line-height:1.2;margin:.25em 0}h2{font-size:1.29rem}
+.tag{color:var(--red);letter-spacing:.08em;font-size:.9rem;font-weight:700}
+section{background:#fffefa;border:1px solid var(--line);border-radius:12px;margin:16px 0;padding:14px 20px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}
+label{font-weight:650}select{display:block;color:var(--ink);width:100%;min-width:0;background:white;padding:8px;border:1px solid #84988c;border-radius:6px;min-height:44px;font:inherit;margin:3px 0}
+select:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+#note{padding:10px 13px;background:var(--soft);border-radius:6px;margin-top:12px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:1em 0}.kpis div{border-top:2px solid var(--green);padding-top:6px}.kpis div:last-child{border-color:var(--red)}.kpis strong{display:block;font-size:clamp(1.3rem,3.7vw,1.85rem);line-height:1.44}
+table{width:100%;border-collapse:collapse;font-size:.95rem}td,th{border-bottom:1px solid var(--line);padding:.4em .48em;text-align:right}th:first-child{text-align:left}
+tbody th{font-weight:500}thead{color:var(--quiet)}caption{text-align:left;margin-bottom:.6em}tr.active{background:var(--soft)}
+td:last-child{font-weight:700}button{padding:5px 0;background:none;color:var(--green);text-decoration:underline;text-underline-offset:3px;text-align:left;font:inherit;border:0;cursor:pointer}
+details{margin:.8em 0}summary{cursor:pointer;color:var(--green);font-weight:630}footer{padding-top:8px}
+@media(max-width:620px){.fields{grid-template-columns:minmax(0,1fr)}section{padding:11px 12px}.kpis{gap:8px}th,td{padding:.42em .2em;font-size:.89rem}.kpis small{font-size:.82rem}}
+#causes th:first-child{width:80%} #mode{max-width:100%} @media(max-width:360px){select{font-size:.95rem}}
+</style>
+</head>
+<body><main>
+<nav><a href="attention.html">← 维克那看见了什么</a><a href="#fungi">菌洞</a><a href="#den">地精巢穴</a><a href="crag.html">停战之后 →</a><a href="../work-notes/2026-12-20-bell.md">证据与边界</a></nav>
+<header><span class="tag">4E　/　20 级决战　/　同场对照</span>
+<h1>钟琴掉了，谁来接手？</h1>
+<p>维克那有一只手，拿着匕首。即使打倒持钟人，也可能有其他人把钟琴捡起来。换一个攻击目标，会怎样改变任务和伤亡？</p></header>
+<section>
+<div class="fields">
+<label>敌人知道什么<select id="context">
+<option value="sight/both/rotten-fate">两件用途均已知 · 腐烂命运</option>
+<option value="sight/chime/rotten-fate">只预警钟琴 · 腐烂命运</option>
+<option value="sight/observe/rotten-fate">只依现场所见 · 腐烂命运</option>
+<option value="sight/both/dagger">两件用途均已知 · 只用匕首</option>
+<option value="change/both/rotten-fate">先耗抗性 · 已知两件用途</option>
+<option value="change/chime/rotten-fate">先耗抗性 · 只预警钟琴</option>
+<option value="change/both/dagger">先耗抗性 · 已知两件 · 匕首</option>
+</select></label>
+<label>换普通替补上场<select id="arm"><option value="Paladin">替换圣武士</option><option value="Bard">替换诗人</option><option value="Wizard">替换法师</option><option value="Rogue">替换游荡者</option></select></label>
+<label>开场批次<select id="part"><option value="all">两批合看</option><option value="a">第一批</option><option value="b">第二批</option></select></label>
+<label>敌方应对<select id="mode"></select></label></div>
+<p id="note"></p>
+<p id="lead" class="quiet"></p>
+</section>
+<section aria-live="polite">
+<h2>同一批进入决战的队伍</h2><p id="entry"></p>
+<div class="kpis"><div><small>原队完成</small><strong id="home"></strong></div><div><small>替补队完成</small><strong id="ref"></strong></div><div><small>原队净增</small><strong id="net"></strong></div></div>
+<p id="gains"></p>
+<table><thead><tr><th scope="col">决战记录</th><th scope="col">原队</th><th scope="col">替补队</th></tr></thead><tbody id="outcomes"></tbody></table>
+<p id="diff"></p>
+<details><summary>从出发算，或让传奇抗性生效呢？</summary><p id="start"></p><p id="strict"></p></details>
+</section>
+<section>
+<h2>换一个选敌策略</h2>
+<table><caption>下表只列实际比较过的选择。点击第一列查看详情。</caption>
+<thead><tr><th scope="col">维克那怎么做</th><th scope="col">原队</th><th scope="col">替补</th><th scope="col">净增</th></tr></thead><tbody id="allRows"></tbody></table>
+<p class="quiet">按原章完成任务不等于全员脱险。实际威胁、站位和物品归属会随战斗改变。预警与宽松裁定只作对照，不混入职业排名。</p>
+</section>
+<section id="fungi"><span class="tag">1B　/　二级菌洞</span>
+<h2>同样近的目标，龙兽朝谁吐息？</h2>
+<div class="fields">
+<label>法师日常准备<select id="spell"><option value="regular">魔法飞弹</option><option value="translation">通晓语言</option></select></label>
+<label>是否提前施法<select id="coat"><option value="0">未施放法师护甲</option><option value="1">已施放法师护甲</option></select></label>
+<label>火蛇如何对待倒地者<select id="snake"><option value="wait">停手</option><option value="fuel">不再受威胁时继续攻击</option></select></label>
+<label>开场配置<select id="panel"><option value="all">两批合看</option><option value="primary">原批</option><option value="repeat">复核批</option></select></label>
+</div>
+<table><caption id="denominator"></caption><thead><tr><th scope="col">敌方选择</th><th scope="col">法师队</th><th scope="col">替补</th><th scope="col">净增</th></tr></thead><tbody id="caveRows"></tbody></table>
+<p id="return"></p><p class="quiet">按现场重选时，龙兽在移动后比较朝不同目标吐息能覆盖的对手。火蛇第一击打倒一人后，再看身旁还有谁能出手。</p>
+</section>
+<section id="den"><span class="tag">1A　/　H6</span>
+<h2>什么时候还有机会谈判？</h2>
+<label>人物等级<select id="level"><option value="1">一级 · 原定起点</option><option value="2">二级 · 条件对照</option></select></label>
+<p id="story"></p>
+<table><caption>固定拒绝停战后，护送结果未决的原因</caption><tbody id="causes"></tbody></table>
+<p id="decision"></p>
+</section>
+<footer><a href="../work-notes/bell-20261220/paired.csv">4E 逐席比较</a><a href="../work-notes/bell-20261220/cave_pair.csv">菌洞对照</a><a href="../work-notes/bell-20261220/comparison.csv">跨题检查</a></footer>
+<script>
+const {party,cave,den}=@@DATA@@;
+const get=id=>document.getElementById(id),value=id=>get(id).value;
+function text(id,s){get(id).textContent=s}
+function option(k,s){return new Option(s,k)}
+function row(body,heading,list,select){
+ const tr=document.createElement('tr'),th=document.createElement('th');th.scope='row';
+ if(select){const b=document.createElement('button');b.textContent=heading;b.onclick=()=>{get('mode').value=select;paint();get('mode').focus()};
+  th.append(b);const active=value('mode')===select;b.setAttribute('aria-pressed',String(active));if(active)tr.className='active';
+ }else th.textContent=heading;
+ tr.append(th);
+ for(const v of list){const cell=document.createElement('td');cell.textContent=v;tr.append(cell)}
+ get(body).append(tr)
+}
+const signed=n=>n>0?'+'+n:String(n);
+const plans={
+ switch:['来不及拿就转攻','若其他冒险者能接近落点，维克那却难以当场拿到钟琴，他会优先攻击已知危险的持杖人。落地后仍尝试取得钟琴。'],
+ wait:['持钟人优先','若已知钟琴用途，优先攻击能看清的持钟人，不对落地物动手。'],
+ guard:['靠近落点','仍优先攻击已知的持钟人。有机会就靠近落点，没有自动阻拦拾取的能力。'],
+ take:['持钟人优先并拾取','按通常交互成本收起匕首、拿起钟琴。两步若在同一回合内进行，要再花一个动作。'],
+ ready:['先留出空手','开局匕首尚未出鞘，首次需要近战时才付出交互机会拔刀。'],
+ release:['允许免费松手','假定立即松开匕首不花交互机会。拿到钟琴的手不能继续挥刀。'],
+ focus:['只改选敌','看到其他队员可能接手时优先对付已知危险的持杖人，不拾取钟琴。'],
+ relay:['防备再次掉落','只要还能看到潜在接应者，就优先应对已知危险的持杖人。拿起后仍可能因昏迷松手。'],
+ cautious:['转攻并预留空手','来不及拿时允许转攻，开场先留出空手。'],
+ secure:['转攻且可免费松手','来不及拿时允许转攻。若认为可立即松开匕首，能当场拾取的机会就会增加。'],
+ 'take-near':['队友就近抢先拿','优先打持钟人并试图拾取。身旁队友在自己回合可以先取回钟琴。'],
+ 'switch-near':['转攻与就近接手','来不及拿时转攻危险持杖人。身旁队友也可以先取回钟琴。'],
+ 'relay-near':['防再掉落与就近接手','即使能拾取也考虑再次掉落的风险，身旁队友可在自己回合先取回钟琴。']
+};
+function paint(){
+ const base=[value('context'),value('part'),value('arm')].join('/')+'/';
+ const keys=Object.keys(plans).filter(k=>party[base+k]);
+ const prev=value('mode');get('mode').replaceChildren(...keys.map(k=>option(k,plans[k][0])));
+ get('mode').value=keys.includes(prev)?prev:keys[0];
+ const m=value('mode'),r=party[base+m];
+ text('note',plans[m][1]);
+ text('lead',(base.startsWith('sight')?'队伍提前施放预见术，近战留活口。':'队伍先尝试消耗抗性，再按目睹的法杖命中次数收手。')+(base.includes('/observe/')?'没有钟琴预警，敌方只根据所见行动。':'本项假定敌人事前获得了指定情报。'));
+ text('entry','原队有 '+r.original+' 场到达，替补队有 '+r.other+' 场到达。下表按双方都能到达的 '+r.both+' 场比较。');
+ text('home',r.wonFull+' / '+r.both);text('ref',r.wonRef+' / '+r.both);text('net',signed(r.wonNet));
+ text('gains','只有原队完成 '+r.gained+' 场，只有替补队完成 '+r.lost+' 场。');
+ get('outcomes').replaceChildren();
+ for(const [k,t] of [['took','维克那取得钟琴'],['release','钟琴从他手中掉落'],['relayed','由队友接手完成'],['death','有人死亡的场次'],['dead','死亡人次'],['timeout','观察到期仍未决']])row('outcomes',t,[r[k+'Full'],r[k+'Ref']]);
+ const x=party[base+'wait'];text('diff','与原先不处置掉落物的做法相比，原队完成数变化为 '+signed(r.wonFull-x.wonFull)+'，替补队为 '+signed(r.wonRef-x.wonRef)+'。');
+ text('start','每队出发 '+r.start+' 次，原队确认完成 '+r.fromStart+' 场，替补队 '+r.fromRef+' 场。尚未核实的其他路线不判失败。');
+ const ctrl=party[base+'switch'];
+ text('strict',ctrl.strictFull?'在来不及拾取就转攻的条件下，若仍须真正放逐，原队完成 '+ctrl.stricterFull+' 场，替补队完成 '+ctrl.stricterRef+' 场。':'这一组没有单独重放严格抗性。');
+ get('allRows').replaceChildren();
+ for(const k of keys){const a=party[base+k];row('allRows',plans[k][0],[a.wonFull,a.wonRef,signed(a.wonNet)],k)}
+}
+function cavePanel(){
+ const base=['spell','coat','snake','panel'].map(value).join('/')+'/';
+ const d=cave[base+'compare'];text('denominator','各 '+d.n+' 条配置中，次晨实际收到菌民赠礼的次数。');
+ get('caveRows').replaceChildren();
+ for(const [k,label] of [['order','旧目标顺序'],['draw','平手独立取骰'],['compare','按现场再选']]){
+  const v=cave[base+k];row('caveRows',label,[v.giftFull,v.giftRef,signed(v.giftNet)])
+ }
+ text('return','按现场重选后，法师队共 '+d.homeFull+' 人次回到神殿，替补队为 '+d.homeRef+' 人次。');
+}
+function custody(){
+ const r=den[value('level')+'/all'];
+ text('story',r.n+' 条路线里，'+r.answered+' 场有人可以回应停战要求。按全部拒绝的做法，确认送回希尔达 '+r.refusedWin+' 场，明确未完成 '+r.noWin+' 场，未决 '+r.open+' 场。');
+ get('causes').replaceChildren();
+ for(const [k,t] of [['hostageDead','希尔达已经死亡'],['deadParty','希尔达尚存，原队已全灭'],['noYeemik','希尔达与部分队员存活，叶米克已死'],['available','希尔达和叶米克尚在，队员有幸存者']])row('causes',t,[r[k]]);
+ text('decision','未决的 '+r.open+' 场中，'+r.replyInOpen+' 场在战败前有答复机会。答应谈判后，还要核对条件、代价和人质实际交付。');
+}
+for(const k of ['context','arm','part','mode'])get(k).onchange=paint;
+for(const k of ['spell','coat','snake','panel'])get(k).onchange=cavePanel;
+get('level').onchange=custody;paint();cavePanel();custody();
+</script></main></body></html>

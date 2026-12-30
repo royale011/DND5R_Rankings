@@ -1,0 +1,127 @@
+{
+  "scope": "original source payments, custody and completed rest; no target effects or ranking",
+  "rankEligible": false,
+  "rawTraceSha256": "ffccc5014a7a375e91c325ac089ae354898c7b44a0a99b3cd458c09edbb9c758",
+  "restStart": 24,
+  "restEnd": 28824,
+  "receipts": {
+    "wizardReceipt": {
+      "id": "rest-event-5",
+      "actorId": "Wizard",
+      "kind": "long-rest",
+      "at": 28824,
+      "origin": "physical-period",
+      "completed": true
+    },
+    "artificerReceipt": {
+      "id": "rest-event-7",
+      "actorId": "Artificer",
+      "kind": "long-rest",
+      "at": 28824,
+      "origin": "physical-period",
+      "completed": true
+    }
+  },
+  "actors": [
+    {
+      "id": "Wizard",
+      "selection": "adventure-initial-class-cantrips-v1:7592a301a851dc334ce372a79a1060b0df7a65fb587dc85f21aeb0a876ccdf0e#/profile",
+      "slots": [
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "ordinaryPreparedCount": 25
+    },
+    {
+      "id": "Artificer",
+      "selection": "adventure-initial-class-cantrips-v1:89293ff3053e2825b33bea4f877d8092610e1e2826e9d832a94e05b4a2730903#/profile",
+      "slots": [
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "ordinaryPreparedCount": 6
+    }
+  ],
+  "mastery": [
+    "Magic Missile|XPHB",
+    "Web|XPHB"
+  ],
+  "signature": [
+    {
+      "uid": "Fireball|XPHB",
+      "remaining": 0
+    },
+    {
+      "uid": "Glyph of Warding|XPHB",
+      "remaining": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "rmi:Artificer:1",
+      "uid": "Wand of Magic Missiles|XDMG",
+      "holder": "Artificer",
+      "held": true,
+      "alive": true,
+      "rmi": {
+        "creatorId": "Artificer",
+        "plan": "Wand of Magic Missiles|XDMG",
+        "order": 1,
+        "createdAt": 28824,
+        "restId": "rest-event-7",
+        "featureRef": {
+          "path": "5etools-src/data/class/class-artificer.json",
+          "pointer": "/classFeature/2",
+          "sha256": "7f26e424a66cf06b3671cdd2e3a05bfe334b33fa5ddce5a27f8885bd4c6a01d6",
+          "visibility": "public",
+          "sourceId": "EFA:5etools-src/data/class/class-artificer.json#/classFeature/2",
+          "name": "Replicate Magic Item"
+        },
+        "definitionRef": {
+          "path": "5etools-src/data/items.json",
+          "pointer": "/item/2500",
+          "sha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+          "visibility": "public",
+          "sourceId": "XDMG:5etools-src/data/items.json#/item/2500",
+          "name": "Wand of Magic Missiles"
+        },
+        "charges": 4,
+        "maximum": 7,
+        "focus": true,
+        "attunementRequired": false,
+        "effectBound": true,
+        "custodyRevision": 3,
+        "foreignCustody": true,
+        "knowledge": {
+          "Artificer": {
+            "min": 5,
+            "max": 5,
+            "at": 28848,
+            "custodyRevision": 1
+          },
+          "Wizard": {
+            "min": 0,
+            "max": 6,
+            "at": 28866,
+            "custodyRevision": 2
+          }
+        },
+        "expiresAt": null
+      }
+    }
+  ],
+  "sessionMechanismAssessment": {
+    "executionFaults": [],
+    "scorable": true
+  }
+}

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>这一发魔法飞弹，值得现在用吗？ · 冒险日</title>
+<style>
+:root{--green:#105d4d;--amber:#96401b;--pale:#edf6ee;--line:#cbdcd1;--muted:#48635e}
+*{box-sizing:border-box}
+body{margin:0;background:#faf9f2;color:#183835;font:16px/1.67 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(94%,1000px);margin:auto;padding:18px 0 40px}
+nav,footer{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;font-size:.92rem;color:var(--muted)}
+nav{border-bottom:1px solid var(--line);padding-bottom:12px}nav b{margin-right:auto}
+a{color:var(--green);text-underline-offset:4px}
+h1,h2{font-family:serif;line-height:1.36;margin:.46em 0;text-wrap:balance}
+h1{font-size:clamp(1.7rem,4.7vw,2.65rem)}
+h2{font-size:1.36rem;margin-top:0}
+p{margin:.55em 0}
+fieldset{display:flex;flex-wrap:wrap;padding:0;margin:16px 0;border:0;gap:10px 16px;min-width:0}
+label{display:block;font-size:.95rem;font-weight:650;color:var(--green);flex:1 1 210px}
+label:first-child{flex:2 1 310px}
+select{display:block;width:100%;max-width:100%;font:normal 1rem/1.4 system-ui;color:#183835;background:white;border:1px solid #85a399;border-radius:5px;padding:9px 6px;margin-top:4px}
+:focus-visible{outline:3px solid #a4430f;outline-offset:3px}
+[hidden]{display:none}
+#top{margin-top:6px;border-left:4px solid var(--green);padding-left:12px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.card{background:#e6f1e8;color:var(--green);border-top:3px solid currentColor;padding:12px 15px}
+.card:last-child{background:#faf0df;color:var(--amber)}
+.card b{display:block;font:600 1.94rem/1.34 system-ui;font-variant-numeric:tabular-nums}
+.card small{color:var(--muted)}
+section{background:white;border:1px solid var(--line);border-radius:9px;margin:17px 0;padding:17px 20px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:right;padding:7px 6px;border-bottom:1px solid #e0e9e2}
+th{font-size:.93rem;font-weight:570}th:first-child{text-align:left}
+.note{color:var(--muted);font-size:.92rem}
+.track{display:block;max-width:100%;height:6px;background:#e7eee8;margin-top:2px}
+.track i{display:block;height:100%;background:var(--green)}
+#extra{margin:8px 0 0}
+@media(max-width:700px){section{padding:14px 9px}body{font-size:15px}th,td{font-size:.86rem;padding:7px 3px}fieldset{gap:9px}label{min-width:0;flex-basis:40%}label:first-child{flex-basis:100%}.cards{gap:6px}.card{padding:9px}.card b{font-size:1.5rem}}
+@media(max-width:530px){.cards{grid-template-columns:1fr}.card{display:grid;grid-template-columns:1.3fr 1fr;align-items:center}.card b{text-align:right}.card small{grid-column:1/-1}nav b{flex:0 0 100%}#extra label{flex-basis:100%}select{font-size:.93rem}}
+</style>
+<main>
+<nav><b>冒险日　法术位与救援</b><a href="turns.html">急救时机</a><a href="scout.html">过溪侦察</a><a href="town.html">回村整备</a></nav>
+<h1>这一发魔法飞弹，值得现在用吗？</h1>
+<p>先看队友现在会不会倒下，再看任务结束时救回了谁。三题沿用各自的队伍与目标，生还另列。</p>
+<fieldset aria-label="比较条件">
+<label>冒险日<select id="day">
+<option value="road">1A　巨毒蛇与人质</option>
+<option value="cave">1B　菌洞排烟与赠礼</option>
+<option value="town">2A　城镇遇袭与遗物</option></select></label>
+<label id="measure">量距<select id="grid"><option value="square">固定五尺</option><option value="alternating">五尺、十尺交替</option></select></label>
+<label>开局批次<select id="part"><option value="all">两批合看</option><option value="A">第一批</option><option value="B">第二批</option></select></label>
+</fieldset>
+<fieldset id="extra" aria-label="菌洞条件" hidden>
+<label>排烟口位置<select id="reach"><option value="deep">远处 · 65 尺</option><option value="near">近处 · 35 尺</option></select></label>
+<label>小队分工<select id="route"><option value="rush">尽快开排烟口</option><option value="sweep">先处理守敌</option></select></label>
+<label>法师准备<select id="book"><option value="regular">备有魔法飞弹</option><option value="translation">改备通晓语言</option></select></label>
+<label>法师护甲<select id="ward"><option value="1">出发时使用</option><option value="0">不预先使用</option></select></label>
+</fieldset>
+<div aria-live="polite"><p id="top"></p><div id="cards" class="cards"></div></div>
+<section><h2 id="title"></h2><div id="mainTable"></div><p class="note" id="primary"></p></section>
+<section><h2 id="second"></h2><div id="more"></div><div id="detail"></div></section>
+<footer>诊断结果，未写入正式榜单。<a href="branches.html">复核开局和增援骰</a></footer>
+</main>
+<script>
+const book=@@SLOTS@@;
+const el=id=>document.getElementById(id),get=id=>el(id).value;
+el('grid').value=book.grid;
+const n=x=>String(+x.toFixed(2)),signed=x=>(x>0?'+':'')+n(x);
+const put=(id,value)=>el(id).textContent=value;
+function table(headers,rows,scale=0){
+ return '<table><thead><tr>'+headers.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(([k,...v])=>'<tr><th scope="row">'+k+(scale?'<span class="track" aria-hidden="true"><i style="width:'+Math.max(0,100*v[0]/scale)+'%"></i></span>':'')+'</th>'+v.map(x=>'<td>'+(typeof x==='string'?x:n(x))+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+}
+function panel(head,cards,title,body,note,second,more,detail){
+ put('top',head);put('title',title);put('primary',note);put('second',second);
+ el('mainTable').innerHTML=body;el('more').innerHTML=more;
+ el('cards').innerHTML=cards.map(([name,value,note])=>'<div class="card">'+name+'<b>'+value+'</b><small>'+note+'</small></div>').join('');
+ el('detail').innerHTML=detail.map(v=>'<p>'+v+'</p>').join('');
+}
+const baseLabels={bare:'旧反应条件',spend:'有机会就打',last:'留一次',two:'留两次',protect:'敌我都负伤',press:'队员负伤'};
+function show(){
+ const place=get('day'),part=get('part'),key=get('grid')+'/'+part+'/';
+ el('extra').hidden=place!=='cave';el('measure').hidden=place==='cave';
+ if(place==='road'){
+  const entry=k=>book['1A-summary'][key+k],a=entry('two'),b=entry('intervene'),o=entry('ordered');
+  const labels={last:'留一次',two:'留两次',protect:'两边都负伤',press:'队员负伤',front:'前排接敌',intervene:'前排负伤',ordered:'再看行动顺序'};
+  panel('二级法师队的 '+a.n+' 个开局。三人侦察成功，等齐四人再来。原车都已签收。下列差值对比「前排负伤」和「留两次」。',[
+  ['蛇咬倒地',signed(b.fallen-a.fallen),'只看巨毒蛇造成的倒地次数'],
+  ['救回希尔达',signed(b.hostage-a.hostage),'活着回到村庄才算'],
+  ['全队死亡人次',signed(b.dead-a.dead),'安危未决没有算成死亡']],
+  '蛇咬减少以后，送回了谁？',table(['策略','倒地','送回','脱险','死亡'],Object.entries(labels).map(([k,s])=>{const v=entry(k);return [s,v.fallen,v.hostage,v.safe,v.dead]})),
+  '增援人数按每个骰面的概率折算。前两项从岗哨保留到西侧通道，有合法戏法时才节省。中间两项在岗哨和通道都可为近身威胁动用预留。最后三项只改巨毒蛇交锋。',
+  '哪些时候会动用预留？',table(['触发条件','救急施法','入室前余位','未决人次'],['front','intervene','ordered'].map(k=>[labels[k],entry(k).guard,entry(k).denFirst,entry(k).unknown])),[
+  '「前排接敌」是宽松对照，也会在前排已倒下时攻击。「前排负伤」只在前排生命不超过一半且还站着时，额外动用一次法术位。',
+  '假定先攻顺序已公开时，法师还会查看队友是否有条件先于蛇出手。这个条件下动用预留 '+n(o.guard)+' 次。能尝试攻击的队友也可能失手。',
+  '「入室前余位」合计实际到达囚室入口的法师一环位。这里没有对应的普通替补分组，不能用这张表估计职业净增。']);
+ }else if(place==='cave'){
+  const site=[get('reach'),get('route'),get('book'),get('ward'),part].join('/')+'/';
+  const entry=k=>book['1B-summaries'][site+k],a=entry('two'),b=entry('press');
+  const data=Object.entries(baseLabels).map(([k,s])=>{const v=entry(k);return [s,v.team_gift,v.ref_gift,signed(v.gap_score),v.team_friendsDead]});
+  const opportunities=k=>book.seconds[part+'/press/'+k];
+  const t=opportunities('Fume Drake');
+  panel('二级四人队，'+a.n+' 对开局。替换法师，其余三人不变。菌洞使用连续距离。差值对比「队员负伤」和「留两次」。',[
+    ['收到赠礼',signed(b.team_gift-a.team_gift),'法师队的次数变化'],['队友死亡人次',signed(b.team_friendsDead-a.team_friendsDead),'不含法师本人'],['任务净增变化',signed(b.gap_score-a.gap_score),'已确认的分数差']],
+   '次晨能领到赠礼吗？',table(['策略','法师队','替补队','任务净增','队友死亡'],data,a.n),
+   '条形和前两列是收到赠礼的次数。任务净增还包含抵达排烟口和实际排烟。后两项允许为近身的受伤队员出手，前者还要求敌人也已负伤。没有准备魔法飞弹时，不能用这项攻击。旧反应条件未开放护盾术。',
+   '前六秒，伤害从哪里来？',table(['敌人和法术','击杀','挨打','爆炸','倒地'],[['Fire Snake','火蛇'],['Fume Drake','龙兽']].flatMap(([tag,s])=>['ray','missile'].map(k=>{const p=opportunities(tag);return [s+' · '+(k==='ray'?'射线':'飞弹'),p[k+'_kill'],p[k+'_allyHit'],p[k+'_allyBurst'],p[k+'_down']]}))),[
+   '下面这组只跟随批次。汇总备有魔法飞弹的各个入洞条件，同一开局可以出现多次。每条记录取从「留两次」改为「队员负伤」的首次实际分歧。',
+   '火蛇 '+opportunities('Fire Snake').n+' 条，烟雾龙兽 '+t.n+' 条。「挨打」和「爆炸」分别是三名队友因该目标的攻击和被当场击杀后的爆炸实际损失的生命值。倒地包含这段时间内其他敌人导致的后果。']);
+ }else{
+   const entry=k=>book['2A-summaries'][key+k],a=entry('spend');
+   const top=(side,k)=>book['2A-options'][key+side+'/'+k];
+   const k=top('team','regular');
+   const labels={...baseLabels,shelter:'远处先闪避',screen:'闪避可救急'};
+   panel('五级城镇防御，'+a.n+' 对开局。两队都有法师，换掉的是牧师。下面先看有牧师的队伍，再看同一策略下的替补。',[
+   ['居民抵达',n(a.team_arrived),'「有机会就打」下，最多 '+8*a.n+' 人次'],
+   ['保住遗物',n(a.team_kept),'确认袭击者已撤离或死亡'],
+   ['法师死前仍有三环位',n(k.expired),'同条件法师死亡 '+k.mageDead+' 次']],
+   '两队在街上做到了什么？',table(['法师行动','抵达','保物','队员死亡','未决人次'],Object.entries(labels).map(([p,name])=>{let v=entry(p);return [name,v.team_arrived,v.team_kept,v.team_dead,v.team_unknown]})),
+   '本表为有牧师的队伍。默认能用同一目标的戏法才节省。后两行允许射程不够时先闪避，仍付移动成本。未决人次只计玩家角色。局部接触未覆盖全镇，不合为冒险日总分。',
+   '提前用三环位攻击同一个目标',table(['策略','保物','被夺','脱险','死亡'],[['team','牧师'],['ref','替补']].flatMap(([side,role])=>Object.entries({regular:'低环起',first:'升一次',both:'升两次'}).map(([p,label])=>{let v=top(side,p);return [role+' · '+label,v.kept,v.escaped,v.safe,v.dead]}))),[
+   '只在原来已经选定火巨人且能支付时，提前用三环位施放魔法飞弹。其他队员仍能重新行动。被夺、保住与尚未查明去向分开。',
+   '法师有 '+k.fire+' 场能在攻击时支付火球术，'+k.pattern+' 场能支付催眠图纹。这只检查施法资格、当时的资源和基本距离，尚未结算范围、误伤、豁免与专注。']);
+ }
+}
+document.querySelectorAll('select').forEach(x=>x.addEventListener('change',show));show();
+</script>
+</html>

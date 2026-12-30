@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>两种委托顺序，怎么算一题？ · 冒险日 1A</title>
+<style>
+:root{--ink:#162e2c;--green:#086357;--gold:#ad501b;--line:#cbd9d2;--muted:#4b625c;--pale:#eef3ec;--paper:#faf9f3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.62 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(91%,1000px);margin:auto;padding:20px 0 45px}
+nav,header,.apart,.scale{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+nav,small,.hint,footer{font-size:.9rem;color:var(--muted)}
+nav{padding-bottom:15px;border-bottom:1px solid var(--line)}
+a{color:var(--green);text-underline-offset:4px}
+header{margin-top:22px}
+h1,h2{font-family:serif;line-height:1.3;text-wrap:balance;margin:.2em 0}
+h1{font-size:clamp(1.63rem,4.6vw,2.9rem)}
+h2{font-size:1.35rem}p{margin:.6em 0 1em;max-width:56em}
+fieldset{border:0;padding:0;margin:19px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;min-width:0}
+label{font-size:.88rem;font-weight:600;color:var(--green);min-width:0}
+select,button{font:inherit;font-size:.96rem;color:var(--ink);background:white;border:1px solid #96b1a9;border-radius:6px;padding:8px 9px}
+select{width:100%;margin-top:4px}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+section{margin:30px 0}
+.balance{background:white;border:1px solid var(--line);border-radius:10px;padding:20px;margin-top:10px}
+.apart label{font-size:1.08rem;color:var(--ink)}
+input{width:100%;margin:0;height:30px;accent-color:var(--green);cursor:pointer}
+.scale{margin-top:12px;color:var(--green);font-weight:600}.scale span:first-child{color:var(--gold)}
+.readout{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;border-top:1px solid var(--line);padding-top:16px;margin-top:6px;color:var(--muted)}
+.readout strong{display:block;font-size:clamp(1.4rem,4vw,2.25rem);color:var(--ink);line-height:1.4}
+.readout>div:last-child strong{color:var(--green)}
+.note{background:var(--pale);padding:12px 15px;margin-top:12px;border-left:3px solid var(--green)}
+table{border-collapse:collapse;width:100%;margin:14px 0}th,td{text-align:right;padding:9px 7px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+thead th{font-size:.89em;color:var(--muted)}tbody th{font-weight:550}
+tr.focus{background:var(--pale);color:var(--green);font-weight:700}
+details{margin-top:12px}summary{cursor:pointer;color:var(--green);font-weight:600}
+footer{border-top:1px solid var(--line);padding-top:14px}
+@media(max-width:760px){fieldset{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.balance{padding:14px}table{font-size:.9rem}.readout{font-size:.86rem}th,td{padding:8px 3px}}
+@media(max-width:450px){nav,small,.hint,footer{font-size:.82rem}header{gap:2px}.readout{font-size:.8rem;gap:2px}.scale{font-size:.89rem}table{font-size:.82rem}th,td{padding:7px 1px}select{font-size:.91rem;padding-inline:4px}h2{font-size:1.22rem}.balance{padding:12px}.apart label{font-size:1rem}.apart button{font-size:.84rem}.readout strong{font-size:1.23rem}}
+</style>
+<main>
+<nav><b>冒险日 1A　委托顺序</b><a href="convoy.html">一人赶车，三人救援 →</a><a href="junction.html">回到路口决策 →</a></nav>
+<header><h1>两种委托顺序，怎么算一题？</h1><small>条件试算 · 不计入榜单</small></header>
+<p>去凡达林的路上，一车货物等着交付，希尔达也等着人救。两队接到同样的要求，分别由法师和普通替补与牧师、魔契师、游荡者同行。每种安排都按巴森收货 75%、希尔达活着回村 25% 结算。</p>
+<fieldset aria-label="试算条件">
+<label>开场记录<select id="source"><option value="repeat">新开局</option><option value="archive">原开局</option></select></label>
+<label>批次<select id="part"><option value="all">两批合看</option><option value="first">第一批</option><option value="second">第二批</option></select></label>
+<label>等级<select id="level"><option value="1">一级 · 原章</option><option value="2">二级 · 对照</option></select></label>
+<label>量距<select id="grid"><option value="square">斜格五尺</option><option value="alternating">五尺十尺交替</option></select></label>
+</fieldset>
+<section class="balance">
+<div class="apart"><label for="share">当天先救人的份额</label><button type="button" id="reset">恢复等份</button></div>
+<div class="scale"><span id="goods"></span><span id="rescue"></span></div>
+<input type="range" id="share" min="0" max="100" step="1" value="50">
+<div class="readout" aria-live="polite">
+<div>法师队已确认<strong id="full"></strong></div>
+<div>替补队已确认<strong id="ref"></strong></div>
+<div>差额 · 百分点<strong id="net"></strong></div>
+</div>
+<div id="detail"></div>
+<div class="note" id="bounds"></div>
+</section>
+<section>
+<h2>固定要求，或让队伍自己选</h2>
+<p id="count" class="hint"></p>
+<table aria-label="各队已确认任务分"><thead><tr><th>怎么决定</th><th>法师队</th><th>替补队</th><th>相差百分点</th></tr></thead><tbody id="main"></tbody></table>
+<p id="explain"></p>
+<p class="hint">先交货的队伍在镇里长休再回访。先救人的队伍在路口短休，当天追踪，再设法回来取车。自主组依据当时的伤势和可用救治手段决定，也可以暂时留在路口休整。没有给救得早的队伍额外加分。</p>
+</section>
+<section>
+<h2>各自做成了什么</h2>
+<p class="hint">每格依次为法师队和替补队的次数。未决指目前还不能确定最终结果。队员脱险单独按人次记录。</p>
+<table aria-label="实际结果与还未确认的任务"><thead><tr><th>实际记录</th><th>先交货</th><th>先救人</th><th>各自选</th></tr></thead><tbody id="receipts"></tbody></table>
+<details><summary>哪种走法更常出现？</summary>
+<p class="hint">这些次数来自本次决策规则，无法推算真人玩家的偏好。</p><p id="path"></p></details>
+</section>
+<section>
+<h2>一人赶车，另外三人去救人呢？</h2>
+<p id="driver"></p>
+<p class="hint">单人交货试验保留相同的伏击和货物，魔契师亲自赶车，其他队员和搬运者停在路口。只核实签收。<a href="convoy.html">另看三人实际进洞的重放</a>。</p>
+</section>
+<section>
+<h2>再加一条走法会怎样？</h2>
+<p id="copies"></p>
+<p>路口先短休再过夜、直接过夜，都在检验休整。3B 的诊所与粮仓还可以分头去。同一个目标有多种走法时，保留每条走法的成效，题目份额不随走法增加。</p>
+</section>
+<footer>本轮沿用前五区已清理的条件。每次交货均须实际签收，按整次开场保留途中战败。使用的两批原开局和两批新开局都来自同一版场景。二级和交替量距仅供对照。<a href="wagon.html">查看送货与回访</a></footer>
+</main>
+<script>
+const data=@@DATA@@;
+const $=id=>document.getElementById(id), keys=['source','level','grid','part'];
+$('grid').value=data.primary;
+const modes=['deliver','pursue','regular-unknown'];
+const amount=x=>x.toFixed(2)+'%', signed=x=>(x>0?'+':'')+x.toFixed(2);
+function paint(){
+ const group=data.groups[keys.map(k=>$(k).value).join('/')];
+ const p=Number($('share').value)/100, stats=group.stress, free=group[modes[2]];
+ const mixed=Object.fromEntries(Object.keys(group.equal).map(k=>[k,(1-p)*group.deliver[k]+p*group.pursue[k]]));
+ const line=(id,msg)=>{$(id).textContent=msg;};
+ line('goods','先交货 '+Math.round(100*(1-p))+'%');line('rescue','先救人 '+$('share').value+'%');
+ $('share').setAttribute('aria-valuetext',$('rescue').textContent);
+ line('full',amount(mixed.full));line('ref',amount(mixed.ref));line('net',signed(mixed.net));
+ line('detail','货物贡献 '+signed(mixed.cargo)+'，人质贡献 '+signed(mixed.escort)+' 个百分点。');
+ line('bounds','如果未决任务后来有了结果，按最宽界限，差额在 '+signed(mixed.low)+' 至 '+signed(mixed.high)+' 个百分点之间。上下限只用于检查缺失结果的影响。');
+ line('count','本组有 '+stats.n+' 个配对开场，两种顺序在相同开场分别执行。滑块只调整两种要求在本题内的占比。');
+ $('main').innerHTML=[['先交货',group.deliver],['先救人',group.pursue],['当前比例',mixed],['各自选',free]].map(([label,v],i)=>
+  '<tr'+(i===2?' class="focus"':'')+'><th scope="row">'+label+'</th><td>'+amount(v.full)+'</td><td>'+amount(v.ref)+'</td><td>'+signed(v.net)+'</td></tr>').join('');
+ line('explain','有 '+stats.roadCases+' 个开场至少一队在官道败退。其余 '+stats.bothCases+' 个开场两队都到了路口。按当前比例，两部分分别贡献 '+signed(mixed.road)+' 和 '+signed(mixed.both)+' 个百分点，均按全部开场计算。');
+ const hits=k=>modes.map(m=>['full','ref'].map(s=>{
+  const x=group[m+'/'+s];
+  if(k==='cargoFail')return x.n-x.cargo-x.cargoUnknown;
+  if(k==='escortFail')return x.n-x.escort-x.open;
+  return x[k];
+ }).join(' / '));
+ const fields=[['cargo','交货'],['cargoFail','交货失败'],['cargoUnknown','货物未决'],['rescued8','八小时内救出'],['escort','活着送回'],['escortFail','护送失败'],['open','人质未决'],['seatSafe','本人脱险'],['otherSafe','队友脱险'],['dead','死亡'],['unknown','安危未决']];
+ $('receipts').innerHTML=fields.map(([key,label])=>'<tr><th scope="row">'+label+'</th>'+hits(key).map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('');
+ const show=k=>hits('chose_'+k)[2];
+ line('path','法师队和替补队分别有 '+show('deliver')+' 次先交货，'+show('pursue')+' 次先救人，'+show('regroup')+' 次在路口过夜，'+show('lost')+' 次在官道败退。');
+ const ship=data.shipments[keys.map(k=>$(k).value).join('/')];
+ if(ship){
+  const pair=i=>ship.full[i]+' / '+ship.ref[i];
+  line('driver','每队 '+ship.full[0]+' 个开场，单独赶车时两队分别签收 '+pair(1)+' 次。同样开场改走四人追踪路线，抵达 H6 都早于单人签收，魔契师有 '+pair(3)+' 场在 H6 出手或成为目标。两条路线的收益不能直接相加。');
+ }else line('driver','只在一级做过单人赶车对照，二级没有沿用一级结果。');
+ const original=data.groups[['archive',...keys.slice(1).map(k=>$(k).value)].join('/')].stress;
+ line('copies','以相同等级、量距和批次的原开局为例，两项要求等份时相差 '+signed(original.rescue50)+' 个百分点。把路口扎营也当成一项委托会变成 '+signed(original.falseVotes1)+'，再把扎营的另一种做法也算一份就会变成 '+signed(original.falseVotes2)+'。后两种算法均不采用。');
+}
+for(const k of keys)$(k).addEventListener('change',paint);
+$('share').addEventListener('input',paint);
+$('reset').addEventListener('click',()=>{$('share').value='50';paint();});
+paint();
+</script>
+</html>

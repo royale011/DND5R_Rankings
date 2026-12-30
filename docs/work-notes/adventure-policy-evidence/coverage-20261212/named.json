@@ -1,0 +1,2266 @@
+{
+  "authorization": {
+    "native_party_admitted": false,
+    "status": "unimplemented"
+  },
+  "identities": [
+    {
+      "identity": "build:制图师奇械师 ／ 盗贼：Dora 探险支援",
+      "manuscript": {
+        "path": "data/strength/inputs/build-manuscripts/4cfcd4dad1dc5cd538f7f641b9275519ae21809412fd06b11448a68a6d9eaf2d.md",
+        "published_path": "Rankings/构筑/制图师奇械师 ／ 盗贼：Dora 探险支援.md",
+        "sha256": "4cfcd4dad1dc5cd538f7f641b9275519ae21809412fd06b11448a68a6d9eaf2d"
+      },
+      "trajectories": [
+        {
+          "final_class_levels": {
+            "Artificer": 16,
+            "Rogue": 4
+          },
+          "levels": [
+            {
+              "added_class": "Artificer",
+              "card_sha256": "0816825e584fefd060cf91436449c5ac6db6d63f9e5b862963c84d5890748256",
+              "level": 1,
+              "progression_line": 45
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "ea33fdd60e2985834d90994ed5b7256685b9f56f4acec6ca8143dfaa2bbe6d80",
+              "level": 2,
+              "progression_line": 45
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "9243ce15bf482139275e1373534204fd99f43dc507eb418fe1be8172513fac0a",
+              "level": 3,
+              "progression_line": 45
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "bacaa14abede9db8ff0e7ba87502743f9989ae571558b55efe14a4addc764f79",
+              "level": 4,
+              "progression_line": 45
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "ac80122a9588c0b2e4ab8dfb3bcc67a5cfff50c921311a7c2a34d4898a54a149",
+              "level": 5,
+              "progression_line": 45
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "63e768f6cbe4f0611a0e984930874d173b8c7611456361b869aebf47e6e45e20",
+              "level": 6,
+              "progression_line": 45
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "2fb57b0f2010f790be89ee4376359ee9644311cca0569c21edf92d0bfbc83de8",
+              "level": 7,
+              "progression_line": 45
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "1bae71c8db0b52e28c08410352aa1a6f244648a06beebc3c9633a8ac6e370013",
+              "level": 8,
+              "progression_line": 45
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "f0030e02454846cb66af191804425bd015d3af7cd3f950788553b89d8c6a65b5",
+              "level": 9,
+              "progression_line": 45
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "fd8601f492b277baf12051be759620a0baa7818f0e7487a1b67b82ae2c39ba5b",
+              "level": 10,
+              "progression_line": 45
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "dffa546c727f2b421a7d228114dadf2ab44f87479137c2cf8e216929373ca6a3",
+              "level": 11,
+              "progression_line": 46
+            },
+            {
+              "added_class": "Rogue",
+              "card_sha256": "57f84589f73b5f2e3c67bdf6c014b2a504bd8a3bcc9814f799f0f1f6e2152072",
+              "level": 12,
+              "progression_line": 47
+            },
+            {
+              "added_class": "Rogue",
+              "card_sha256": "03b24a876cf4a8c3669be246107648f6a5624bb0fff41aac74bcdb8cfeb8db55",
+              "level": 13,
+              "progression_line": 47
+            },
+            {
+              "added_class": "Rogue",
+              "card_sha256": "85fd81aeb6f0ff22657ca466db7eb048669cc13da02f2e5ac27c9448aa7206ac",
+              "level": 14,
+              "progression_line": 48
+            },
+            {
+              "added_class": "Rogue",
+              "card_sha256": "7b6e10c0852d43557fd46de05aef0257d6573472eaaaf2271d861600461dbf75",
+              "level": 15,
+              "progression_line": 49
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "64262995e6628f238214b02a7992e4645ee377deecd7db19121827ccffef5f82",
+              "level": 16,
+              "progression_line": 50
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "270f1f5959f7b02bff06c1a22067ac9181923f749249200bdc5f854f02a99ff6",
+              "level": 17,
+              "progression_line": 51
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "2570a9ac9505c51ee96ff8b828d53bc14db1f9e4ad58fa3cba6eacb81d3f68be",
+              "level": 18,
+              "progression_line": 51
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "396e996d24cfcab0edfd8c20a3ca0a2b77d287aa1ae37d727fa5dc548ee51381",
+              "level": 19,
+              "progression_line": 52
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "b9c76273d3689a306a2a327f45e35376ce9e449dd90fc9a9f0ba65ec14c5760d",
+              "level": 20,
+              "progression_line": 52
+            }
+          ],
+          "variant": "default"
+        }
+      ]
+    },
+    {
+      "identity": "build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手",
+      "manuscript": {
+        "path": "data/strength/inputs/build-manuscripts/feef57c7f2fcebaad70ba51b42f23fff71bd40f7f172e3a1c8b46f8ca966abf5.md",
+        "published_path": "Rankings/构筑/勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手.md",
+        "sha256": "feef57c7f2fcebaad70ba51b42f23fff71bd40f7f172e3a1c8b46f8ca966abf5"
+      },
+      "trajectories": [
+        {
+          "final_class_levels": {
+            "Bard": 18,
+            "Warlock": 2
+          },
+          "levels": [
+            {
+              "added_class": "Warlock",
+              "card_sha256": "f68a3dc3ea429f029857982e3084f1af7801400d4b91135b68f2b691bc3f2a94",
+              "level": 1,
+              "progression_line": 47
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "9c6c4b68d3f32391f3bc8024222d5b9bf7a136b059b2457f3dd743e619c33cb3",
+              "level": 2,
+              "progression_line": 48
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "12db27076de81a22935a16d6ed2f0e1a071f6da3dd35d05169277b7350f0f4fe",
+              "level": 3,
+              "progression_line": 49
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "fd50bc03db7d03ef7080c395b06aa415ced44726b8cbe73be38bf4362a08f228",
+              "level": 4,
+              "progression_line": 49
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "5ddde982cf4e1d1cfb5e4a87b525f2ae443651340297dc1bce0d63d821f4babe",
+              "level": 5,
+              "progression_line": 50
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "3b2b41e6b2975aa4f8ae2c7ac879f5ad2ecd971f95374745ec19c845a967638a",
+              "level": 6,
+              "progression_line": 51
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "3da4a26de8fe9851513f81a3e2d58b3edcea9a26ba87effdc53dc5b3999d1d24",
+              "level": 7,
+              "progression_line": 51
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "36946755c8127b6df752ded764954168a4d06d55d203424416b6ac73239e2df7",
+              "level": 8,
+              "progression_line": 52
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "5a5f4ab423d8d42135a192af34f42df921c551bc3c03cd472920a454813aaabf",
+              "level": 9,
+              "progression_line": 53
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "ce985bf736b5572185ab35e020adbdd0429a9fba141ff398e66dd18e5fa2ef95",
+              "level": 10,
+              "progression_line": 53
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "d0ece34480d6527134f8be84273dfd83642d014a2be964d41cc323c3ef67aece",
+              "level": 11,
+              "progression_line": 53
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "5784a068259124631f99a2ac76ae450dd12bfb41abbbc226472812b419db90d2",
+              "level": 12,
+              "progression_line": 54
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "954c9b6d43708985178a48f80ae4b4a0d3854af6d0911b6b52cba4f89eb7254e",
+              "level": 13,
+              "progression_line": 55
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "a2fff28c1082f6a3ccd89b981a702778a005276af39026fecdcbe045a4327376",
+              "level": 14,
+              "progression_line": 55
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "d2691bf213008fe9b188b5601e5c81170cec259610be9593cc1c41b330b0f9ac",
+              "level": 15,
+              "progression_line": 55
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "3dec60537c14371ecd76b84bbfe3b8b87105bef12d50fc9682f7f5702844528f",
+              "level": 16,
+              "progression_line": 56
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "e703ecf59bd9c111c49ede4ead95f315a3cbc061b60a4e5492cacc483be6e155",
+              "level": 17,
+              "progression_line": 57
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "3d9d5eb7f4f824d2b0880d0c011a8c1cd878ff62b76a212308b65648b190d0c4",
+              "level": 18,
+              "progression_line": 57
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "4c51e575b7632b8e6d716f482545002dbe9903bc638470708bea1cd9810e3133",
+              "level": 19,
+              "progression_line": 58
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "e7487251fb3823fdcd3b72512edf829b002b8ba0a0f7f72e6e86ee00b34181e7",
+              "level": 20,
+              "progression_line": 58
+            }
+          ],
+          "variant": "default"
+        }
+      ]
+    },
+    {
+      "identity": "build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台",
+      "manuscript": {
+        "path": "data/strength/inputs/build-manuscripts/19289ff0899c0ecd3f9dfb0f450ddb1521c716415e6ad0b4828bab9c95793e48.md",
+        "published_path": "Rankings/构筑/勇气吟游诗人 ／ 魔契师：咒唤微元素炮台.md",
+        "sha256": "19289ff0899c0ecd3f9dfb0f450ddb1521c716415e6ad0b4828bab9c95793e48"
+      },
+      "trajectories": [
+        {
+          "final_class_levels": {
+            "Bard": 16,
+            "Fighter": 2,
+            "Warlock": 2
+          },
+          "levels": [
+            {
+              "added_class": "Fighter",
+              "card_sha256": "91485b494b1fb136d5559ed1d3ad473f216967016b62b21771275a276cb4e50a",
+              "level": 1,
+              "progression_line": 85
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "be172c137a394c5d2751c000abc94613dc38653024f8965712773f67d915e4a0",
+              "level": 2,
+              "progression_line": 85
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "cb065c1ba37d821f6a205d1061b4e959e9f5924bafb508b5ae33d27ee6626691",
+              "level": 3,
+              "progression_line": 85
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "30c84220a38ba307272ec0516cced62a7f83555b71103c737f76efadd0007b9e",
+              "level": 4,
+              "progression_line": 85
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "154701e62dfd0b789ffe87275cf9ab652d4aca96745841ca5ac6d44a43ed5ce7",
+              "level": 5,
+              "progression_line": 85
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "2671dbfb3a60d9f4612c4a56c9c91420b8d347b1c79ad55667fa421830e3e98a",
+              "level": 6,
+              "progression_line": 85
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "de75dbc312a173de16f96e63c76fe62d6ae8345aa947be9e3c5052f764e201fb",
+              "level": 7,
+              "progression_line": 85
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "65d96a18e27bf40a9ca46f849dd827da5fae77916c06faa9b30e95213241c071",
+              "level": 8,
+              "progression_line": 85
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "675ba7158898f9451286146d5454e9402d739318fd347a1bcb7b334c008878e3",
+              "level": 9,
+              "progression_line": 85
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "d5d3ec3fc7ff59264b4391073a7bb9c5c868495839493ef29f9d7a322c438734",
+              "level": 10,
+              "progression_line": 85
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "d1969967b4cf9855dbe1458b1238f6d911f751aeaa4e720cafc819ea2ae335d7",
+              "level": 11,
+              "progression_line": 85
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "87fce1fa29a7626729b0d64b4bfac419013920489f85fb26b16f3c97a7904c60",
+              "level": 12,
+              "progression_line": 85
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "ad56608ffc91fd5b3fe3d32ac415e5928111c505c99ad6aff58db56fe0344e45",
+              "level": 13,
+              "progression_line": 85
+            },
+            {
+              "added_class": "Fighter",
+              "card_sha256": "67efa6ba519b8d94d5f177357b032bd734c14bc09fcbc7b35278f242c54d51e4",
+              "level": 14,
+              "progression_line": 85
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "50cd5165133828d13d102d082fc38ccd4965c1349b412c907082165ada6356f1",
+              "level": 15,
+              "progression_line": 85
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "57691e495c75ac387b88ddfcc46685a8ed73af078b49471e57422e6ea07b75a0",
+              "level": 16,
+              "progression_line": 85
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "7f9f051b3c9ffa89c851378df93bfc12f0da8b9c7f4f7369a3ae84ba8e014064",
+              "level": 17,
+              "progression_line": 85
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "d13359154b6c4924b8e81c62a547eb6661755f5060feba9ce02278a2ec2a0815",
+              "level": 18,
+              "progression_line": 85
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "ccca91407c5661a3f7535ec7994bd4dec2990a47788628cfacf1551a0bf7487c",
+              "level": 19,
+              "progression_line": 85
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "87057a25466842d18f91872ea6a4328a78f8d07c9d975c03c51ae00be2085762",
+              "level": 20,
+              "progression_line": 85
+            }
+          ],
+          "variant": "Fighter2_turret"
+        },
+        {
+          "final_class_levels": {
+            "Bard": 18,
+            "Warlock": 2
+          },
+          "levels": [
+            {
+              "added_class": "Warlock",
+              "card_sha256": "a46e96ac10ce4e1f5351f7778f50d26957be64bcafec0a48929889304f9dac84",
+              "level": 1,
+              "progression_line": 46
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "ef2d86ddb0da9656ef2b9096d2ddaca1b1646cc9ef8e70b96e6e2c703eb94519",
+              "level": 2,
+              "progression_line": 46
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "09a2c513bfc8584ffbba80f79013ad9d3cc0bd7737d8e6c07ed751b058fc8fc2",
+              "level": 3,
+              "progression_line": 47
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "0c91fec69a22edc7476cd64c022e827a2884a56337ade12a96d3194b1b91cf63",
+              "level": 4,
+              "progression_line": 47
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "9ca73b46c9476e1fdb291efd6e31962cd137553bdb6b7a2ae0f44c5e62835795",
+              "level": 5,
+              "progression_line": 47
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "8ed2b5f08d75d0071513e2001bcce2103d4f3b8fc5eadf6ff9f9e305f54fc522",
+              "level": 6,
+              "progression_line": 47
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "f8d1453b1930e446dff08bca011844e9de0348bb5111944c4bc6dd608a38ae84",
+              "level": 7,
+              "progression_line": 47
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "a3879cd4f6ae0ac88ebbe174a072b65de83c765fb0ce1bce00c15ac0852a442e",
+              "level": 8,
+              "progression_line": 48
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "0b296a5d7e4c27c26affccfe9acd6322326ebc3fc1975f0ea248eda8d04143e8",
+              "level": 9,
+              "progression_line": 48
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "25024b539ea24cab5db5ec5b05e28a0015836f0275d3fc81c671b4d545a66620",
+              "level": 10,
+              "progression_line": 48
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "ac0cd112a402513dc8f81004a66ac004afec4dc44254ebf4c5a6b18a51cb63a4",
+              "level": 11,
+              "progression_line": 48
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "f2c11bcb6cee0ab1cb77abb3c6ebbc867ada258bd590bef7e18ca90a46d05669",
+              "level": 12,
+              "progression_line": 49
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "1fc8e1dabf3369154dec7b77856336124f70cde084c2652fc50e5351076e28b8",
+              "level": 13,
+              "progression_line": 50
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "f898f9b4fff79569fc9348b71b3058c6e97df7af13fb0be30d7da332415d0a1c",
+              "level": 14,
+              "progression_line": 50
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "b276048c978a60ad35cc7634d6c9e53b4b7a36e0f6e31875f65880dbfc27bc66",
+              "level": 15,
+              "progression_line": 50
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "7589be6862a2da86ec864d8a53cbe3b32db3443199866ca45c61537293084930",
+              "level": 16,
+              "progression_line": 51
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "ffda81636b1f8cdaed42d14faf597b85aa9c2d2ac0b50cd89f9a26c86d496e6f",
+              "level": 17,
+              "progression_line": 52
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "bf19024fc702a67fbe6a62cacbb4a9f1d0d87c7403c91c4b911f61ebc772f171",
+              "level": 18,
+              "progression_line": 52
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "53ba6b9c1b627b77e56b6285561a61fd7037a495bdaced550c172d3e69a4abee",
+              "level": 19,
+              "progression_line": 53
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "456a44362af72a34a680de55f38f2fa956bb6620fa0adb3c00092fddb9dff2ce",
+              "level": 20,
+              "progression_line": 53
+            }
+          ],
+          "variant": "default"
+        }
+      ]
+    },
+    {
+      "identity": "build:圣武士 ／ 吟游诗人：光环辅助施法者",
+      "manuscript": {
+        "path": "data/strength/inputs/build-manuscripts/b0e6e04ad45d71ac94e24368302d3b9ce1295304c31641d85f991be8cd391d22.md",
+        "published_path": "Rankings/构筑/圣武士 ／ 吟游诗人：光环辅助施法者.md",
+        "sha256": "b0e6e04ad45d71ac94e24368302d3b9ce1295304c31641d85f991be8cd391d22"
+      },
+      "trajectories": [
+        {
+          "final_class_levels": {
+            "Bard": 14,
+            "Paladin": 6
+          },
+          "levels": [
+            {
+              "added_class": "Paladin",
+              "card_sha256": "999d6553659f9ec18b0a2c90e7d6e52661abc0467a5650112528beec18fe4416",
+              "level": 1,
+              "progression_line": 46
+            },
+            {
+              "added_class": "Paladin",
+              "card_sha256": "225242b3055f58141a0595a48e3d70560dcbd7c18d39bbc456991061708535c4",
+              "level": 2,
+              "progression_line": 46
+            },
+            {
+              "added_class": "Paladin",
+              "card_sha256": "7d45045112f7ec6992f4907de3ba88722d27e7f65c4957636a2145db0bbc2ffa",
+              "level": 3,
+              "progression_line": 46
+            },
+            {
+              "added_class": "Paladin",
+              "card_sha256": "e78036aeebd378307c4288c3f02e938a10b9d5a14d7bdd03549cc3ea0f940109",
+              "level": 4,
+              "progression_line": 46
+            },
+            {
+              "added_class": "Paladin",
+              "card_sha256": "79f077446ec2c594b3c39526ea123bbaa5247f135952781e0213053b594a8692",
+              "level": 5,
+              "progression_line": 47
+            },
+            {
+              "added_class": "Paladin",
+              "card_sha256": "4f3aa1efa6f62a2dfb44f6868e2e76316c7ffaa091ce69dbca7ef2068a2cd326",
+              "level": 6,
+              "progression_line": 47
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "d9e1ada63a76ec7e1498928fbca1acfee46ef8c65bf43271d1b3bafaf6291602",
+              "level": 7,
+              "progression_line": 48
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "d7fa7e7f5956b970774c08b9c2e234dd1426ee5582d99094340aa8a2cfe13be3",
+              "level": 8,
+              "progression_line": 48
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "e23b6e8294ecd74b70305a4bbd5a5fe2a18c2cdb9e82ae04d7e87e36c4b8322d",
+              "level": 9,
+              "progression_line": 48
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "aaefb38d5c8c5b66f88cae76735bd61493c1b8d45fa5673fb4c19b1c75d465ee",
+              "level": 10,
+              "progression_line": 48
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "00ab1f1fb4db7093ac2e357ae20d633b08e35ccaf169d421beaa4041f7c7d029",
+              "level": 11,
+              "progression_line": 49
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "c722a0fe89679b4c5f218702b403e4086e1ed0c29227b9b10b9495670a01ffb5",
+              "level": 12,
+              "progression_line": 49
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "183d294db7f4b853ba46b9dcfda292608f4148308a74362aa9758a558a5516b4",
+              "level": 13,
+              "progression_line": 50
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "5f93a864b457eb79931a0e8c9aa51f6bcda6d280e4f21cc03cd2f7968c073370",
+              "level": 14,
+              "progression_line": 50
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "82dcecde2b7dbcb7f62f6484fa3a3e99e3f72c10fab3d402494a50181f8c0558",
+              "level": 15,
+              "progression_line": 50
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "acba5d5e1deb1262c56ffde199b3155115bd709c77a862cd3533a614b6189444",
+              "level": 16,
+              "progression_line": 50
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "f25c61ad966349f2f645fa48ab251f38793e0474e29fe1b6b4f5b4c6dce5834e",
+              "level": 17,
+              "progression_line": 51
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "95a037cfe2f71625e68cf4b1c6038e8c388088b1e90f8f2865a16f915c3ddbe7",
+              "level": 18,
+              "progression_line": 51
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "c2851b9020bbfd7a8c0e290d1bb69806b168f2331a8153aaf9ea52a111c3ce3c",
+              "level": 19,
+              "progression_line": 51
+            },
+            {
+              "added_class": "Bard",
+              "card_sha256": "8a156e889d262dce0d6cf2c2a10032c7b2d2bd6f06c2a1c77dab8ef3c1299b40",
+              "level": 20,
+              "progression_line": 51
+            }
+          ],
+          "variant": "default"
+        }
+      ]
+    },
+    {
+      "identity": "build:圣武士 ／ 魔契师：魅力武器前排",
+      "manuscript": {
+        "path": "data/strength/inputs/build-manuscripts/039922d2b1744e4b308c534c1d530c90c46825fb155738ffc8a8711fb0da3636.md",
+        "published_path": "Rankings/构筑/圣武士 ／ 魔契师：魅力武器前排.md",
+        "sha256": "039922d2b1744e4b308c534c1d530c90c46825fb155738ffc8a8711fb0da3636"
+      },
+      "trajectories": [
+        {
+          "final_class_levels": {
+            "Paladin": 6,
+            "Warlock": 14
+          },
+          "levels": [
+            {
+              "added_class": "Paladin",
+              "card_sha256": "57d5238271002316347271a01ce5196d6db5706e8c54be3b6b6e7b9d5c44e59f",
+              "level": 1,
+              "progression_line": 57
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "326720f9f0e25bab1979046a67a6adc582b19e3d1087c07bacf4cad62f3137a6",
+              "level": 2,
+              "progression_line": 58
+            },
+            {
+              "added_class": "Paladin",
+              "card_sha256": "73b6b6f7a861fd3d77f2c86a365ad6d95ae2cdd70b0c5800e3f6d25762ef8147",
+              "level": 3,
+              "progression_line": 59
+            },
+            {
+              "added_class": "Paladin",
+              "card_sha256": "2d5fa61be8ae0f42474cbc26f89a25e198c33d665bb5b09ebe6b98547ac8798f",
+              "level": 4,
+              "progression_line": 59
+            },
+            {
+              "added_class": "Paladin",
+              "card_sha256": "7837cf1a9f7481ee36ee35ffb02b07bdc5cab1f64ef454d61a2d4d9a2e725a5c",
+              "level": 5,
+              "progression_line": 60
+            },
+            {
+              "added_class": "Paladin",
+              "card_sha256": "e8578aed29753e5f1dc2b3ee2c2386cf79ed42b8786f2371460e68064336ef21",
+              "level": 6,
+              "progression_line": 60
+            },
+            {
+              "added_class": "Paladin",
+              "card_sha256": "3ba69fe8211bfb75d49fa7bc307ee5ad9af09b965b6aa151aec64d05eaa392f8",
+              "level": 7,
+              "progression_line": 60
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "961f9b674efb892ba8533b2d4a42959a9918d5340417c1184e5ead650e287ecf",
+              "level": 8,
+              "progression_line": 61
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "630aac61e3d1a27bf0f0751877c0f5b11f5efb168c8f2d8ef9a9dc85af8fe772",
+              "level": 9,
+              "progression_line": 61
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "624d7a27f07eeebe9a15557f2a35d29c0e67180f56473d4dce61a648a6e45d92",
+              "level": 10,
+              "progression_line": 61
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "d26506a030ffc0a5b568c2496739c7c130115e48a27ad8ebe934e846568f9379",
+              "level": 11,
+              "progression_line": 62
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "b49b9fd261173fb23c47391cb74b1820a9cbc20db1a9095d002015f42ff88bab",
+              "level": 12,
+              "progression_line": 62
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "4c24a327798a1a9345ad38a5d386bf7266ff959b0959be82cf5122f2b507a1ea",
+              "level": 13,
+              "progression_line": 62
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "fc714aa11547f7206f27b88454d2aca396660f1d7ae223b08dd401af8b4dbfb9",
+              "level": 14,
+              "progression_line": 62
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "0c012c33670616c6561945ee53420cf584295e69c9b067598384b2590e164d92",
+              "level": 15,
+              "progression_line": 63
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "bb565338b38c00b174ca027b2cdf56289e8a92a6ed24cb14c5ad2df7763e773b",
+              "level": 16,
+              "progression_line": 63
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "9ed6be89b0c9e450414b537b309354b94a91748a8768d95a59b4882de5c7d41f",
+              "level": 17,
+              "progression_line": 64
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "04cdbf8f4906cb08ca1b283be4257b208a5b891771d25a52b521a0f34c2f20fb",
+              "level": 18,
+              "progression_line": 64
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "50a3fba1fa1e91a4f0e6c58a6473738167d9c12e4e2621d2a2e61ff3fb39836a",
+              "level": 19,
+              "progression_line": 64
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "551fe8f70e34ee928730f35c791f1cf1cef9397482dfdcbd73a29571a2be43af",
+              "level": 20,
+              "progression_line": 64
+            }
+          ],
+          "variant": "default"
+        }
+      ]
+    },
+    {
+      "identity": "build:天界宗主魔契师：The Celestial Generalist（跨版本通才）",
+      "manuscript": {
+        "path": "data/strength/inputs/build-manuscripts/d276c1266d31bc281ffc7fd18b01f6d4c30959c00fc60014e8591d3905d6f8bf.md",
+        "published_path": "Rankings/构筑/天界宗主魔契师：The Celestial Generalist（跨版本通才）.md",
+        "sha256": "d276c1266d31bc281ffc7fd18b01f6d4c30959c00fc60014e8591d3905d6f8bf"
+      },
+      "trajectories": [
+        {
+          "final_class_levels": {
+            "Paladin": 1,
+            "Warlock": 19
+          },
+          "levels": [
+            {
+              "added_class": "Paladin",
+              "card_sha256": "6970a555ec011382740b3ef6935c7f4afcd4d3307eca6e104771f22d22af8ad3",
+              "level": 1,
+              "progression_line": 73
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "ad39d4ec5e46efc989a50a52c7c83193631c30ca8ce27ccb4ffd9f86a412af1b",
+              "level": 2,
+              "progression_line": 74
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "bc7b21e84714ca27e7e0fe6c7e6963f9c5d41ca6a65df0435c51c3ec7b617ebc",
+              "level": 3,
+              "progression_line": 75
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "c642c6715a39e0b434a1ffd2de63fa3548474d370eb334cbd1e04ff8ec6173a8",
+              "level": 4,
+              "progression_line": 76
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "18f89d1ea897f37c8d166d3d71f7442a0dfaea9d401405d2442857447684fea6",
+              "level": 5,
+              "progression_line": 77
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "ea2cac7c532c3cb0f5c5ea02517f062e3bba90a6f7ea8de97d2673c7c9f0bcec",
+              "level": 6,
+              "progression_line": 78
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "6810ff594c0ce7c7d018f037ffc5c8cf88d26c3c4f91d950ab8fe85c800ae2c3",
+              "level": 7,
+              "progression_line": 78
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "170e321568bfb14adfd7fd85122d83127a363944592e5ef3c1830cc05ddf4582",
+              "level": 8,
+              "progression_line": 79
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "c7196bce7d026ec06a51afb68c8606f53493567eaf6d92547e010452004fc4c2",
+              "level": 9,
+              "progression_line": 79
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "910314c7c5576fc237767b9d96d541f71e0d5a5598df5b9a6f022318a92e8712",
+              "level": 10,
+              "progression_line": 79
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "8ac41a838a4adc68a1290b25b2a2d92122c8b9ec58db6de126e43f3daf254f12",
+              "level": 11,
+              "progression_line": 80
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "42c86aeaa1f5f360a271b993423c717fc1445cf376448ae9d7274cf01c68db05",
+              "level": 12,
+              "progression_line": 80
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "c025e1d55e3fbf31c0eebb4a7d4ef2eebd4abca1d43f70f02666510ca27f1288",
+              "level": 13,
+              "progression_line": 80
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "0a881c5b8abea2e9426b6eca43e08180049b0b5717291c3c6de2f50061eaf17f",
+              "level": 14,
+              "progression_line": 81
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "7200851d9e2b9c11a2015743996edcd6d30706667ed8802527d128d42b3bd46e",
+              "level": 15,
+              "progression_line": 81
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "8eef892c2b00ec3a96e4a82a753b5eb629409f4814622ab2d3b847f99af3e1cf",
+              "level": 16,
+              "progression_line": 81
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "25b8e55fce072248adad750f9cc162d42ec411519905d394da25a4a707adb848",
+              "level": 17,
+              "progression_line": 82
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "d5cd7aeb69d5b92df0e886a8c1dfa7739db4b7d0ca75bc722eaa3f12431becd6",
+              "level": 18,
+              "progression_line": 82
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "ad9595bdbddbf199270f11f6299ced060f22c7c6af81efc2e7188acf88e06fd1",
+              "level": 19,
+              "progression_line": 83
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "92874026576a8c67b862b4bbc238a941a77834e194d51c95661138ff873738a1",
+              "level": 20,
+              "progression_line": 83
+            }
+          ],
+          "variant": "default"
+        }
+      ]
+    },
+    {
+      "identity": "build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探",
+      "manuscript": {
+        "path": "data/strength/inputs/build-manuscripts/b69f1daf4ae9b6fd3da2871d50e32c02759d75af55e2a4325e4a1da97fc50525.md",
+        "published_path": "Rankings/构筑/奇械师 1 ／ 预言师法师 X：塔拉什克侦探.md",
+        "sha256": "b69f1daf4ae9b6fd3da2871d50e32c02759d75af55e2a4325e4a1da97fc50525"
+      },
+      "trajectories": [
+        {
+          "final_class_levels": {
+            "Artificer": 1,
+            "Wizard": 19
+          },
+          "levels": [
+            {
+              "added_class": "Artificer",
+              "card_sha256": "87fb58f68d5e3d6b0f9dd2e87f57263175ef7533e3e97774ce6e9868fb2d407c",
+              "level": 1,
+              "progression_line": 87
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "9403e6db0b62bf0f7ec8b3b5adf0647c49d8cac7b5f36a9edd97b9c72e34ea2f",
+              "level": 2,
+              "progression_line": 88
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "caa38d9e2db77c88a59b049fe327d53b23ea1d10e5d7fbeeef21b5f2e81ab334",
+              "level": 3,
+              "progression_line": 89
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "431071e3c2381fae9a11ea13c46f29e6351a1d217b8b8555371b8d4c274b9064",
+              "level": 4,
+              "progression_line": 90
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "5f44de34f396997c806a11d9ff722832f7d4a94ac508024fb2359b8f69b4cb41",
+              "level": 5,
+              "progression_line": 91
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "103fadcf0d08708390db9b0adcd3b0a1af49187495559ab244d4531a71b88e00",
+              "level": 6,
+              "progression_line": 92
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "e45268f5bf2d40561125d392125f50d1487495760f9a281f38b39338859eb062",
+              "level": 7,
+              "progression_line": 93
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "9936b4733574412002f22edb9d55d097e1efe7260ed6ebd12e47ff96aab10d89",
+              "level": 8,
+              "progression_line": 94
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "8f98f972d7a41f913be0ebf09b8549801f476ce38d5d9ca2ac49d70dea023961",
+              "level": 9,
+              "progression_line": 95
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "a87cc14b13d3c23fce631e3c83cb19cb4b861b3867eabac9bad89cfff6632ed7",
+              "level": 10,
+              "progression_line": 96
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "1524c555f79437ca9b924a58375a13760351cc0f9bd47ffa55fbb6b56168bace",
+              "level": 11,
+              "progression_line": 97
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "fa1a65d6a20a3ff139edb57650ffc9a9e4fa1d47adab0a21b406c04182127746",
+              "level": 12,
+              "progression_line": 98
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "b1d037cccc09096905d31e9600bb7867d2f7ceb80b2ce4f51efe0c67ada0a0b2",
+              "level": 13,
+              "progression_line": 99
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "b1e390df280784882b3c61615a8bb879cebe5de9a0e2a6c908eda73a06ecb499",
+              "level": 14,
+              "progression_line": 100
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "32aa22653992ad51ef6f9258c66ed0153cd2945384c8b32f62b8ac4f4c8cbc42",
+              "level": 15,
+              "progression_line": 101
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "d917bbe79f11f97dc7a16647124ea687501602b1c70c90cce3bab021e232458c",
+              "level": 16,
+              "progression_line": 102
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "a34e6bda3a4caca9657d3b3fb7db6f9cd15fe6e91dd5162bee25ff94b2a986a6",
+              "level": 17,
+              "progression_line": 103
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "d64d7422a91b9eb14fd62d28edf8cf3a36284fae4e9916cef2d5709b154b0d7b",
+              "level": 18,
+              "progression_line": 104
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "97c81fabeb5910328292dcb1fa39ef953d0cd3bb73e74a26c533f9862cd04788",
+              "level": 19,
+              "progression_line": 105
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "7ad73376b17c45773f916a9572558254bc286bbb6941e3a6bf6849cb8eb0b64b",
+              "level": 20,
+              "progression_line": 106
+            }
+          ],
+          "variant": "default"
+        }
+      ]
+    },
+    {
+      "identity": "build:战士 1 ／ 法师 X：护甲法师",
+      "manuscript": {
+        "path": "data/strength/inputs/build-manuscripts/a2c7c41469304f641dbd3826d673df85c6f0a37462b5f0d899d1f9f902c6d57f.md",
+        "published_path": "Rankings/构筑/战士 1 ／ 法师 X：护甲法师.md",
+        "sha256": "a2c7c41469304f641dbd3826d673df85c6f0a37462b5f0d899d1f9f902c6d57f"
+      },
+      "trajectories": [
+        {
+          "final_class_levels": {
+            "Fighter": 1,
+            "Wizard": 19
+          },
+          "levels": [
+            {
+              "added_class": "Fighter",
+              "card_sha256": "b16f6c2cea46eae42c18d9b7891a7e9d113819fec19ff4cbffcafdd1a6457511",
+              "level": 1,
+              "progression_line": 105
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "f7f74a18264b17fae4c6f00fabf57808a6a416ec4140463b35cc83d5007fabd1",
+              "level": 2,
+              "progression_line": 106
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "548e054580520293709fb6940b87fed7e6f14077ea0ec76a2fbd68d156941b3a",
+              "level": 3,
+              "progression_line": 107
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "d21a4e232f18fecd21385c61615190ce4eb691d9fa1e77e3b647c6450158dd29",
+              "level": 4,
+              "progression_line": 108
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "f3e465dd2b83217df9c48f31b197a6f5d2c3b404b03ced2b9fcca2efa3c3e378",
+              "level": 5,
+              "progression_line": 109
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "aec6d798cb46904b156c7fc639882f87c02447994ac6124b1581f9dc5875cd41",
+              "level": 6,
+              "progression_line": 110
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "65dfb4260eb2e7235db8fb5dde22e43e60f34504d4a5219be87792657bc98d3f",
+              "level": 7,
+              "progression_line": 111
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "fb5d73e693ecb819db3a07562dbf73a4dcf317c53c0677ccc39da03426052134",
+              "level": 8,
+              "progression_line": 112
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "0fee72031d965bdde9e851fc734c5ebcaab217c7d93e79c3edb2369d3929ca6b",
+              "level": 9,
+              "progression_line": 113
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "423f9ebd5e4d0569c4bec8a93b2e09e5a0a556742974589c5912fa0ca5409d6c",
+              "level": 10,
+              "progression_line": 114
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "84c7e0cca56bb70531367857e7e0c0f00895c78a19a53347e32248547de6f03d",
+              "level": 11,
+              "progression_line": 115
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "63cb6b24ffce5a3653da4112f6e2db5876b45c14854ca2a2042def455efa2612",
+              "level": 12,
+              "progression_line": 116
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "4e39b25a9478f71a3b3c55ce575faffed50cde6a61bec0093271696c38d567f9",
+              "level": 13,
+              "progression_line": 117
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "25741578c244a4558b8ce154bc091e15df6c19cff4a652953a88d90f14f03855",
+              "level": 14,
+              "progression_line": 118
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "79e1a331c72498394abee0ef5a5029b01ffd320d30eafbcee10b96e301ce4d0d",
+              "level": 15,
+              "progression_line": 119
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "b74927c3f674995171fb52d6d78989a1f82a1b9e94fcd75db1a9638ed9631543",
+              "level": 16,
+              "progression_line": 120
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "e34770814fb573ccf0a1e75f7a1d37b576c8f489f58bb096d5d60d007e3f9d73",
+              "level": 17,
+              "progression_line": 121
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "24d85d34a6210ca4de8f37dce13f24dd0b22cdc4b8cb029489b2b0ae4a1f4269",
+              "level": 18,
+              "progression_line": 122
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "163056be63a5a30708448f23f499d0937a0422395d561bdc668dee19d700e3db",
+              "level": 19,
+              "progression_line": 123
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "c1e02c383c0173af0ec42d7c52dc82cbeeed68b6978bf2583ef947afa29ff6e9",
+              "level": 20,
+              "progression_line": 124
+            }
+          ],
+          "variant": "default"
+        }
+      ]
+    },
+    {
+      "identity": "build:战士 ／ 奇械师：魔法装备武器平台",
+      "manuscript": {
+        "path": "data/strength/inputs/build-manuscripts/b39ed296c736d8de73eae0f26975ec1c3b1ce47cbb80b215a4edd8806969cba9.md",
+        "published_path": "Rankings/构筑/战士 ／ 奇械师：魔法装备武器平台.md",
+        "sha256": "b39ed296c736d8de73eae0f26975ec1c3b1ce47cbb80b215a4edd8806969cba9"
+      },
+      "trajectories": [
+        {
+          "final_class_levels": {
+            "Artificer": 18,
+            "Fighter": 2
+          },
+          "levels": [
+            {
+              "added_class": "Artificer",
+              "card_sha256": "30f037200822ffdd6b71fb38f815b7cacb78ba30583bc737af94fc5c560db026",
+              "level": 1,
+              "progression_line": 107
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "832b59cc70e4967ec99d7f8cee2e79d20e3d33fcff61ea0358b2673ac438668e",
+              "level": 2,
+              "progression_line": 108
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "9f3cae3bf5ffa6bc85905a0a5d7a270adf33a461d37fac06bfba67d995cff3fe",
+              "level": 3,
+              "progression_line": 109
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "f5f78d055d89e2bcb6e3677bbe024c5f0620ddd8e65cc96f0f7ec4600a74aa36",
+              "level": 4,
+              "progression_line": 110
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "9f8c8117ae3747680f5ee89e86a30e3330576b35ce0c51d3801ce1a8ea3de2ce",
+              "level": 5,
+              "progression_line": 111
+            },
+            {
+              "added_class": "Fighter",
+              "card_sha256": "6f26d3adf5a883dc827d3b6ac642096750c06b283d7229cf89f340c2fc71a8ce",
+              "level": 6,
+              "progression_line": 112
+            },
+            {
+              "added_class": "Fighter",
+              "card_sha256": "be3e652af2d8262c778bc7054a069a5a6489ff6dd728dc109f28ffc1e7aa39f2",
+              "level": 7,
+              "progression_line": 113
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "777024d64ffc91a8d38e8d720eef2097a90d4f84bec7fbfce410e098a18e8717",
+              "level": 8,
+              "progression_line": 114
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "c79b25410200c22f1200cebd49393a75f640af812f80a4f0acfe794d2273c3af",
+              "level": 9,
+              "progression_line": 115
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "30c843a713eac9c6ce048dd8a05b76e71a6c68a572d73802d634ad0e2783c1cf",
+              "level": 10,
+              "progression_line": 116
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "ba9af952cd5338d62e283cf236c51351db34f25c5926928f79363fec8334ab99",
+              "level": 11,
+              "progression_line": 117
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "19ea8df10afb7bb990a8aaecd955cba8406edf5115343aba6bdf92ca198144a4",
+              "level": 12,
+              "progression_line": 118
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "c63b44cb4f3d3f8efab0fb1698270de22d67e8fbdfc409f90c9df7d8da895da8",
+              "level": 13,
+              "progression_line": 119
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "09800bc459ce1ffe7adf5e3214dc3aa4994e7bd65d4d45a309557de1240b6e57",
+              "level": 14,
+              "progression_line": 120
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "65fff32ed12958ccf1793bfa78a2cc41e3e70580d7fce5025f60f9166ed16ab1",
+              "level": 15,
+              "progression_line": 121
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "62ed65cd83f1d5d6e08ed3b9589b6ef5bd40902e46ba626a9c9c102e990af89c",
+              "level": 16,
+              "progression_line": 122
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "37c9e9565a1e50214a0ff1a20b881c99f4d29baea5a8b8035e48b0752e6765ef",
+              "level": 17,
+              "progression_line": 123
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "c326c9a8b6cca1ef6e59c33abee288f7a87561d8b3af3a3bc16334410296b52c",
+              "level": 18,
+              "progression_line": 124
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "d9b223d0270f6cd66a74447f0a7d794cc9b8c2a851a1497ab2ad8005fdd9e5ad",
+              "level": 19,
+              "progression_line": 125
+            },
+            {
+              "added_class": "Artificer",
+              "card_sha256": "37556c468103375675d0d07583f29f7d346f4912db05fe93beb99f9d5b41d590",
+              "level": 20,
+              "progression_line": 126
+            }
+          ],
+          "variant": "default"
+        }
+      ]
+    },
+    {
+      "identity": "build:战士 ／ 游侠：远程武器专家",
+      "manuscript": {
+        "path": "data/strength/inputs/build-manuscripts/5b72458f0b66ba753e8dc66d9a2f88b6fe6869ae633c0db4ee8fdf7648a215be.md",
+        "published_path": "Rankings/构筑/战士 ／ 游侠：远程武器专家.md",
+        "sha256": "5b72458f0b66ba753e8dc66d9a2f88b6fe6869ae633c0db4ee8fdf7648a215be"
+      },
+      "trajectories": [
+        {
+          "final_class_levels": {
+            "Fighter": 17,
+            "Ranger": 3
+          },
+          "levels": [
+            {
+              "added_class": "Fighter",
+              "card_sha256": "7b45fed7698c3adfd6d8062dec943f571481cfe81f8c654b15dbf04e1fd86b41",
+              "level": 1,
+              "progression_line": 109
+            },
+            {
+              "added_class": "Fighter",
+              "card_sha256": "79022e44557f6a8a899e4af2ea8ae516b5ced8f4388451e18672542645690786",
+              "level": 2,
+              "progression_line": 110
+            },
+            {
+              "added_class": "Fighter",
+              "card_sha256": "e49f6779d98cdfecc8d5197ff3e826d97901fae1af731eb282757b50a5fef003",
+              "level": 3,
+              "progression_line": 111
+            },
+            {
+              "added_class": "Fighter",
+              "card_sha256": "453268f7345426b7e1668c464bf5cd5d5ed28702e94dd94121cabdba4653c8c8",
+              "level": 4,
+              "progression_line": 112
+            },
+            {
+              "added_class": "Fighter",
+              "card_sha256": "650269e74caa3a919fea16cb64204e366930d0dd83623cf88cd7974eca57cbeb",
+              "level": 5,
+              "progression_line": 113
+            },
+            {
+              "added_class": "Ranger",
+              "card_sha256": "3c7844185391828339b0c05bb7bcd4cb3f19ab1a88f73fef4875987833a55055",
+              "level": 6,
+              "progression_line": 114
+            },
+            {
+              "added_class": "Ranger",
+              "card_sha256": "b9758650921c551eb6ce610c6dcfe96be6b35a61ba220f7905302f3d4f2e24c0",
+              "level": 7,
+              "progression_line": 115
+            },
+            {
+              "added_class": "Ranger",
+              "card_sha256": "c396586f0ae59d4a2da244fe9beeb9294667e5bbbf29506c28cdd2b244595a4c",
+              "level": 8,
+              "progression_line": 116
+            },
+            {
+              "added_class": "Fighter",
+              "card_sha256": "9c3ea8c53fd14bff00e17d0a8045887914232382995932ebeec6da2f798bedf2",
+              "level": 9,
+              "progression_line": 117
+            },
+            {
+              "added_class": "Fighter",
+              "card_sha256": "b139f5901c5c64a2bc438bf1dd9584f81a4fcd15522bac4c8f91d1614500b279",
+              "level": 10,
+              "progression_line": 118
+            },
+            {
+              "added_class": "Fighter",
+              "card_sha256": "cfd17f8410f10689e3501bd3f9b410657ecc4155b3fe5004da27def9a651f2df",
+              "level": 11,
+              "progression_line": 119
+            },
+            {
+              "added_class": "Fighter",
+              "card_sha256": "d3ef28c29f9f7e23072cd75261d059b71f49815b6862bffd52f5041ba1fc7789",
+              "level": 12,
+              "progression_line": 120
+            },
+            {
+              "added_class": "Fighter",
+              "card_sha256": "d1481165a6e6d09e24c8978a4eb1c070c44ed43a4f390421a0131a7fa2a8b431",
+              "level": 13,
+              "progression_line": 121
+            },
+            {
+              "added_class": "Fighter",
+              "card_sha256": "c6b68ebc965d2f8299fb7fb9186ef261564cfd07498ecad883cc65e00065da36",
+              "level": 14,
+              "progression_line": 122
+            },
+            {
+              "added_class": "Fighter",
+              "card_sha256": "9d4460eb8ef19224fabee8c9a11c349cc3eef703829fd0e4b197fec9487f6baf",
+              "level": 15,
+              "progression_line": 123
+            },
+            {
+              "added_class": "Fighter",
+              "card_sha256": "3b784f8e0f561606e12adc4467104efcd841dd64676dea15d94984f4776c81f2",
+              "level": 16,
+              "progression_line": 124
+            },
+            {
+              "added_class": "Fighter",
+              "card_sha256": "1557df42c703438bf636c4ea9304f1552ffbd9eb382ee19cffb2d6d2eb2626fb",
+              "level": 17,
+              "progression_line": 125
+            },
+            {
+              "added_class": "Fighter",
+              "card_sha256": "98fca1120b5da7f0d97377d95c38809e4be5fba2fb3dbbd8f6115a24f9530175",
+              "level": 18,
+              "progression_line": 126
+            },
+            {
+              "added_class": "Fighter",
+              "card_sha256": "1bb9578e0fce9cd0d2bf5aa2b5f7398737cf3a8966254e3d2c8b530d76c4c445",
+              "level": 19,
+              "progression_line": 127
+            },
+            {
+              "added_class": "Fighter",
+              "card_sha256": "41829d49271f2e4c2f6e2ec391bc99cd3bf45c4de733c6bf8e84e30b5b669948",
+              "level": 20,
+              "progression_line": 128
+            }
+          ],
+          "variant": "default"
+        }
+      ]
+    },
+    {
+      "identity": "build:月亮德鲁伊 ／ 武僧：形态防御游击",
+      "manuscript": {
+        "path": "data/strength/inputs/build-manuscripts/de92231b5af6da5e0d03547e0f84b7c37ca46b2c95a4f03a98340b9d90804d43.md",
+        "published_path": "Rankings/构筑/月亮德鲁伊 ／ 武僧：形态防御游击.md",
+        "sha256": "de92231b5af6da5e0d03547e0f84b7c37ca46b2c95a4f03a98340b9d90804d43"
+      },
+      "trajectories": [
+        {
+          "final_class_levels": {
+            "Druid": 18,
+            "Monk": 2
+          },
+          "levels": [
+            {
+              "added_class": "Druid",
+              "card_sha256": "95664e6ec302611b16f295d622ab573a7c61413fb85e9c07de6e3050adcc14e8",
+              "level": 1,
+              "progression_line": 85
+            },
+            {
+              "added_class": "Druid",
+              "card_sha256": "c3bf44c5cc41c435b31a219c82888bd5fd5b960d957dc4ccc430e370bf99266d",
+              "level": 2,
+              "progression_line": 86
+            },
+            {
+              "added_class": "Druid",
+              "card_sha256": "a960a37e99e68e088d1fa752b4946816729a8b3314d7df58c24034f3913e44d7",
+              "level": 3,
+              "progression_line": 87
+            },
+            {
+              "added_class": "Monk",
+              "card_sha256": "12853c5fd3d824a7cfb14a742a4b26f8d1d0f6336de7b1e99e2d4a867f6b6de8",
+              "level": 4,
+              "progression_line": 88
+            },
+            {
+              "added_class": "Monk",
+              "card_sha256": "c75a9aad6e05b3a6152740ec38c1e0040c567eaffa36ed71fa3108e57ed2db3c",
+              "level": 5,
+              "progression_line": 89
+            },
+            {
+              "added_class": "Druid",
+              "card_sha256": "454bb4585b0b2dbe29c267440c0b8906936273bf564b41adb3e7df4b91e4adc6",
+              "level": 6,
+              "progression_line": 90
+            },
+            {
+              "added_class": "Druid",
+              "card_sha256": "20e53fa067f6d4cdee98e5186af66ec28392357c309822e3eede9ec20ad56087",
+              "level": 7,
+              "progression_line": 91
+            },
+            {
+              "added_class": "Druid",
+              "card_sha256": "61e80b170f1bbc597a2835a9fe5efd5058eb8dbd485385a8ab024d44361d0bc6",
+              "level": 8,
+              "progression_line": 92
+            },
+            {
+              "added_class": "Druid",
+              "card_sha256": "381aeec683b89801e1d356e91fd9b3471bbd0fb6941d1b80a09d911f4d6a7ec1",
+              "level": 9,
+              "progression_line": 93
+            },
+            {
+              "added_class": "Druid",
+              "card_sha256": "71e3e809f519ce89891225b525b8d5a92afacda74b69def9523ab413cce87cfc",
+              "level": 10,
+              "progression_line": 94
+            },
+            {
+              "added_class": "Druid",
+              "card_sha256": "08819f44130fd13e1ff2969d8bf4f566291907a81e0d133e725e409aaa961619",
+              "level": 11,
+              "progression_line": 95
+            },
+            {
+              "added_class": "Druid",
+              "card_sha256": "3bcb73c578b7cfc048673607dbf0ffed6f9b8eefcf96b96bb956f95dce3a70cf",
+              "level": 12,
+              "progression_line": 96
+            },
+            {
+              "added_class": "Druid",
+              "card_sha256": "70e115f8efd6df66b2fad600deb64e579798a91be470fb3d48c6028867ece435",
+              "level": 13,
+              "progression_line": 97
+            },
+            {
+              "added_class": "Druid",
+              "card_sha256": "a27d229a282d85aef5440b6f2d93e80cb60ec2cd6139f23204c93f36dc181835",
+              "level": 14,
+              "progression_line": 98
+            },
+            {
+              "added_class": "Druid",
+              "card_sha256": "ae33c5f42d9ada829a449928eae880eea8c6c3ac7ed1197db7ff8276e6ec944c",
+              "level": 15,
+              "progression_line": 99
+            },
+            {
+              "added_class": "Druid",
+              "card_sha256": "d8c24ab81dbb0601c7773dd393155a206be5cec519aef259de084367030adc66",
+              "level": 16,
+              "progression_line": 100
+            },
+            {
+              "added_class": "Druid",
+              "card_sha256": "063e7bfe492e4e4ff7c75f2d26d8e872265b68b8bed137768a8e98066a442b20",
+              "level": 17,
+              "progression_line": 101
+            },
+            {
+              "added_class": "Druid",
+              "card_sha256": "796b8a607ee6321a4aecd427374deb621646f8458a58925fb9b61e0ea1ad9a30",
+              "level": 18,
+              "progression_line": 102
+            },
+            {
+              "added_class": "Druid",
+              "card_sha256": "7af8097429419780d3ccdb364d87738985bd00a9b60972215eabe637e6eb85c6",
+              "level": 19,
+              "progression_line": 103
+            },
+            {
+              "added_class": "Druid",
+              "card_sha256": "d55775a9609fef0f5c61871dd006ab046ee0831478a75a3c9e63cfd3461c43b3",
+              "level": 20,
+              "progression_line": 104
+            }
+          ],
+          "variant": "default"
+        }
+      ]
+    },
+    {
+      "identity": "build:术士 ／ 魔契师：Sorlock 爆发炮台",
+      "manuscript": {
+        "path": "data/strength/inputs/build-manuscripts/cebf2b7ea42f5b8322c719a2480dee76b19487959bcc151234a97eb5cfedf7b9.md",
+        "published_path": "Rankings/构筑/术士 ／ 魔契师：Sorlock 爆发炮台.md",
+        "sha256": "cebf2b7ea42f5b8322c719a2480dee76b19487959bcc151234a97eb5cfedf7b9"
+      },
+      "trajectories": [
+        {
+          "final_class_levels": {
+            "Sorcerer": 18,
+            "Warlock": 2
+          },
+          "levels": [
+            {
+              "added_class": "Sorcerer",
+              "card_sha256": "4c0ed294a105c8a0b28c708997af4a48c3ba0e014bf7c18f506ff25114965a0b",
+              "level": 1,
+              "progression_line": 86
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "6e57c4605a1a839dbecb4a5427874f40fcaddd0bef287d653c75aa5d92c01dcf",
+              "level": 2,
+              "progression_line": 87
+            },
+            {
+              "added_class": "Warlock",
+              "card_sha256": "900b1e82e9c7d7ba92337058f14c4fd3b739e7daaa171dd16933d82175dc9a38",
+              "level": 3,
+              "progression_line": 88
+            },
+            {
+              "added_class": "Sorcerer",
+              "card_sha256": "8943cc8cda90f6c458399b9ac7cafc8fbc23bdfd820e0c54b7ac15a486460a2c",
+              "level": 4,
+              "progression_line": 89
+            },
+            {
+              "added_class": "Sorcerer",
+              "card_sha256": "3c335add3660bffd65e72a5c8e90d365f65a9f97acd1dd179c68c91d2926ca90",
+              "level": 5,
+              "progression_line": 90
+            },
+            {
+              "added_class": "Sorcerer",
+              "card_sha256": "0ec85263015307fa4be67def2cee6474225c0293ba26496093ca07a02530e563",
+              "level": 6,
+              "progression_line": 91
+            },
+            {
+              "added_class": "Sorcerer",
+              "card_sha256": "d690bc613c4473470fe4aa2329e5c3903a3e0ce593a707e0d53732e8ab326a5e",
+              "level": 7,
+              "progression_line": 92
+            },
+            {
+              "added_class": "Sorcerer",
+              "card_sha256": "9b9273e3ecf06d269e8a18cef3e6fa1cad05ff266cf71a5f872ba0475c46c7eb",
+              "level": 8,
+              "progression_line": 93
+            },
+            {
+              "added_class": "Sorcerer",
+              "card_sha256": "7c664a248a27fc704167909c695e8e91445e0968ff767d1ad399456dceaa96d3",
+              "level": 9,
+              "progression_line": 94
+            },
+            {
+              "added_class": "Sorcerer",
+              "card_sha256": "6204323671187bd172a3d321c19abeee8de1222c18028de5252dea2b93a58436",
+              "level": 10,
+              "progression_line": 95
+            },
+            {
+              "added_class": "Sorcerer",
+              "card_sha256": "48dc38d34b989a6862cf289d1d422baf48a67a2d5f86565d94b02394beed4e4f",
+              "level": 11,
+              "progression_line": 96
+            },
+            {
+              "added_class": "Sorcerer",
+              "card_sha256": "736a57c35ed3b212b6eab6baf63b36480f874c2cfe5ba7cd05fccbcd23e0a78f",
+              "level": 12,
+              "progression_line": 97
+            },
+            {
+              "added_class": "Sorcerer",
+              "card_sha256": "6e2d3b67e2d79dbe91c55ca44d642cd3d7e2ceef4737c34699d44b98942896d7",
+              "level": 13,
+              "progression_line": 98
+            },
+            {
+              "added_class": "Sorcerer",
+              "card_sha256": "80ff159c8e2fca49663f6eec4e93b037de313d1ea089f1f135d44cf9bbabb59f",
+              "level": 14,
+              "progression_line": 99
+            },
+            {
+              "added_class": "Sorcerer",
+              "card_sha256": "7441db87e5b716d2e536ab8ea3f1ee0247fdf66dceed1c4a81cf2a351bf10449",
+              "level": 15,
+              "progression_line": 100
+            },
+            {
+              "added_class": "Sorcerer",
+              "card_sha256": "4a99b269b62351f9315dc7626cd2badab05d6d33522b48630c24b94f1bc358fd",
+              "level": 16,
+              "progression_line": 101
+            },
+            {
+              "added_class": "Sorcerer",
+              "card_sha256": "338dfe68c025bdda567756cc7b244deb9f673aead6a41efbccef045a54075b0f",
+              "level": 17,
+              "progression_line": 102
+            },
+            {
+              "added_class": "Sorcerer",
+              "card_sha256": "f929a743cd2ae2835c137103279c0ae30fb5d522f921d79dc66b64f0f4adec8f",
+              "level": 18,
+              "progression_line": 103
+            },
+            {
+              "added_class": "Sorcerer",
+              "card_sha256": "ba2d1e315a8c2469885c64c00dcd9555f12ea59f6c7bbed2a863170be9266ad1",
+              "level": 19,
+              "progression_line": 104
+            },
+            {
+              "added_class": "Sorcerer",
+              "card_sha256": "2224a9a2945f48bb836a45adda21a5134ca8cb269a96cdf813ad1caeec361804",
+              "level": 20,
+              "progression_line": 105
+            }
+          ],
+          "variant": "default"
+        }
+      ]
+    },
+    {
+      "identity": "build:武僧 ／ 游侠：高速多段攻击猎手",
+      "manuscript": {
+        "path": "data/strength/inputs/build-manuscripts/4d8a1ee3ccabc5e89ccc3cfb365c744dd54c838f2e6bcb3f6a3ab426a7d83894.md",
+        "published_path": "Rankings/构筑/武僧 ／ 游侠：高速多段攻击猎手.md",
+        "sha256": "4d8a1ee3ccabc5e89ccc3cfb365c744dd54c838f2e6bcb3f6a3ab426a7d83894"
+      },
+      "trajectories": [
+        {
+          "final_class_levels": {
+            "Monk": 19,
+            "Ranger": 1
+          },
+          "levels": [
+            {
+              "added_class": "Monk",
+              "card_sha256": "2df7ed67496a4c06df16e492470311cf0e79c813a6af58f35c115c709a4d9e3c",
+              "level": 1,
+              "progression_line": 81
+            },
+            {
+              "added_class": "Monk",
+              "card_sha256": "5cf563246b1de5cff0e7acf95bafdd1d1121ecfa40ca0989bef2bd9bf24b7195",
+              "level": 2,
+              "progression_line": 82
+            },
+            {
+              "added_class": "Monk",
+              "card_sha256": "b5020147326c91ddf58518d2e4c7d34a0ae595623ae3e24d24ef7b3f8794274c",
+              "level": 3,
+              "progression_line": 83
+            },
+            {
+              "added_class": "Monk",
+              "card_sha256": "798a962b0deb35d65fe972d221c0d80d33d928fe2b8416a08519a01a89c35153",
+              "level": 4,
+              "progression_line": 84
+            },
+            {
+              "added_class": "Monk",
+              "card_sha256": "85fdddff9d92aa66de3ee699ed35fca562db9b4bb015696fc0101b28cdda8fb1",
+              "level": 5,
+              "progression_line": 85
+            },
+            {
+              "added_class": "Ranger",
+              "card_sha256": "550aa8f85de78ae47448661301f8d1ac79816f81cb608fb10562f4a8aa0257fe",
+              "level": 6,
+              "progression_line": 86
+            },
+            {
+              "added_class": "Monk",
+              "card_sha256": "f89b32f52d16478617fbbc7e6d5e51bd549697e91f455eccd34a172deacab7df",
+              "level": 7,
+              "progression_line": 87
+            },
+            {
+              "added_class": "Monk",
+              "card_sha256": "25263ee45f6c0dd22c00885f3e3222d8718bf8745dbfddba4e9d99a093a33e99",
+              "level": 8,
+              "progression_line": 88
+            },
+            {
+              "added_class": "Monk",
+              "card_sha256": "bda6ea92556e26d123a9f85a14663555eeea029e28a7b0b1dd54c6e82323c49b",
+              "level": 9,
+              "progression_line": 89
+            },
+            {
+              "added_class": "Monk",
+              "card_sha256": "4482ebf1d6920b266adf13bf46710d7adcaa093e8e9bbc9126d817d17e173729",
+              "level": 10,
+              "progression_line": 90
+            },
+            {
+              "added_class": "Monk",
+              "card_sha256": "7729daf56e7211f86c1df239a754fdd33ff74567346d3dfa4b2425da89fd157f",
+              "level": 11,
+              "progression_line": 91
+            },
+            {
+              "added_class": "Monk",
+              "card_sha256": "f0c109929929662009c79fd26561d77d5d434b7b9aa4b93a75ee74b681a7e354",
+              "level": 12,
+              "progression_line": 92
+            },
+            {
+              "added_class": "Monk",
+              "card_sha256": "42ac443d641ce10726b69ec3b70513b610e3fabc143d1242e2364f6964315615",
+              "level": 13,
+              "progression_line": 93
+            },
+            {
+              "added_class": "Monk",
+              "card_sha256": "4b9055686ed15a7e0b100ff2f19cb66b14cb59418a8076ed3a9bbe92736d206b",
+              "level": 14,
+              "progression_line": 94
+            },
+            {
+              "added_class": "Monk",
+              "card_sha256": "2a1a842b338599068f1afb106a184ce847999e89f2c9acd0f791693171d9919e",
+              "level": 15,
+              "progression_line": 95
+            },
+            {
+              "added_class": "Monk",
+              "card_sha256": "29a5523a715d3c9918a818f8491eb9acb6ef51cab5710fa87f4642e81cad8af8",
+              "level": 16,
+              "progression_line": 96
+            },
+            {
+              "added_class": "Monk",
+              "card_sha256": "2ad0abd0f14735b722ca3b0bf04aefc60b270f8da832b92549f0bbd7f52dfcbb",
+              "level": 17,
+              "progression_line": 97
+            },
+            {
+              "added_class": "Monk",
+              "card_sha256": "d0e18fc9722884aea16a001101ae050ea42236f46ebbf4928b46e03eead2d6e5",
+              "level": 18,
+              "progression_line": 98
+            },
+            {
+              "added_class": "Monk",
+              "card_sha256": "912fdf86f9007a96fd27613e24294c4f9b055be4a45a34879f2b4996c80cab7f",
+              "level": 19,
+              "progression_line": 99
+            },
+            {
+              "added_class": "Monk",
+              "card_sha256": "cd5f6b25965fbd72bdaa8a30c3a9d4e4610f27905dc3d4ffcb7fb269f708f250",
+              "level": 20,
+              "progression_line": 100
+            }
+          ],
+          "variant": "default"
+        }
+      ]
+    },
+    {
+      "identity": "build:牧师 1 ／ 法师 X：神术装甲法师",
+      "manuscript": {
+        "path": "data/strength/inputs/build-manuscripts/e135eefb16fb0564ca1da04cebe0aaf304a4a069fc2111fc2fe38376756400ef.md",
+        "published_path": "Rankings/构筑/牧师 1 ／ 法师 X：神术装甲法师.md",
+        "sha256": "e135eefb16fb0564ca1da04cebe0aaf304a4a069fc2111fc2fe38376756400ef"
+      },
+      "trajectories": [
+        {
+          "final_class_levels": {
+            "Cleric": 1,
+            "Wizard": 19
+          },
+          "levels": [
+            {
+              "added_class": "Cleric",
+              "card_sha256": "cdb48d1cd755fca2b87a6d9f6f5373a4ce24b7816d36e8751b4400ef5dc9b96a",
+              "level": 1,
+              "progression_line": 105
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "015e01ebc4140bfb31cd3fab5e6a79242e46ba7e2987bc7fa68b12ef96374301",
+              "level": 2,
+              "progression_line": 106
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "591b881957dcef1e44b6f59c0e384b678633996058d2cc1bbdfd67f80f9daf57",
+              "level": 3,
+              "progression_line": 107
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "3bb768352b0dd48581cf59dd622dc0202bf87175ee30bbe773cb8f010c54a25f",
+              "level": 4,
+              "progression_line": 108
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "fecd49676943b176eeb30b1b32471daf0fa3025f98835effcce2623e9cc29006",
+              "level": 5,
+              "progression_line": 109
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "ea303b55c149acb6ad76fbb4517018505947fff49e9e45abef71887d89c767df",
+              "level": 6,
+              "progression_line": 110
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "644ee76d7c6bf43fbdbdf9a1e047b36b3c21bf4d2fb7f305488461300cc51268",
+              "level": 7,
+              "progression_line": 111
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "00face51e565371653932f337ea4c4545bd382a5f4d3622a62ddd08891fb818b",
+              "level": 8,
+              "progression_line": 54
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "d47e8c561914e9dfef69c3f689bb2497c2dfc64394ace1b33774b9b65e7e22a8",
+              "level": 9,
+              "progression_line": 54
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "c631baf2ac11763430424388e46f84b0cf6536144eeba92c48d93119d6b9ef1c",
+              "level": 10,
+              "progression_line": 54
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "892751b95c2a7c16db0cfb895a4723748d4df6efd8c4446ccc9410ec0a42bef1",
+              "level": 11,
+              "progression_line": 54
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "cf5db4ec8a9be79eba6a82947f215c0b44cfca9896ac23b65923a9b129590005",
+              "level": 12,
+              "progression_line": 54
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "ff04c243ab6a4db147c3439943b1aa4498ca597324dcf1cea903c9c6469f34c7",
+              "level": 13,
+              "progression_line": 54
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "1c67077fdf6c6e82fbeb9728fee435f0a66820a146e5ea7816b3c24b6b135d53",
+              "level": 14,
+              "progression_line": 54
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "465ff34ebba538ddbbcf89456312cafc089b0f58204923d8075249434a5e76fa",
+              "level": 15,
+              "progression_line": 54
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "ef8e10f67b18ba6ec6b259f786e604998b669289a5050d27cc5b3e6c95f495c2",
+              "level": 16,
+              "progression_line": 54
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "03648613a0911b8ffaab21310846c9b544d809426a5fe7d37435246bdd112284",
+              "level": 17,
+              "progression_line": 54
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "da9bc06d85299da1a98b1be9cad1dfff51d72f10943b85de6a54c0a669c405f8",
+              "level": 18,
+              "progression_line": 54
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "104a7cd899afbd1667ffe4342c1297a8ce6c420aab4bae06443dda8cd3b96e62",
+              "level": 19,
+              "progression_line": 115
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "14907ec3d330931dfa4de075aa31c5d144defbf67d3002be5c01b225bfb1635c",
+              "level": 20,
+              "progression_line": 116
+            }
+          ],
+          "variant": "default"
+        }
+      ]
+    },
+    {
+      "identity": "build:诡术师游荡者 ／ 法师：技能控制混合",
+      "manuscript": {
+        "path": "data/strength/inputs/build-manuscripts/ffcd50a5b5ff9031f87896302242bbdd188d977103ed31165f543676588890da.md",
+        "published_path": "Rankings/构筑/诡术师游荡者 ／ 法师：技能控制混合.md",
+        "sha256": "ffcd50a5b5ff9031f87896302242bbdd188d977103ed31165f543676588890da"
+      },
+      "trajectories": [
+        {
+          "final_class_levels": {
+            "Rogue": 9,
+            "Wizard": 11
+          },
+          "levels": [
+            {
+              "added_class": "Rogue",
+              "card_sha256": "b2c648a01c8ecd066a711b26e8bd121ca1de1d4543bf843747bd63554e940dd4",
+              "level": 1,
+              "progression_line": 122
+            },
+            {
+              "added_class": "Rogue",
+              "card_sha256": "dc1731be1b789dfd45692fda5670de7d814427b434c8bc23cc9495340a517a5c",
+              "level": 2,
+              "progression_line": 123
+            },
+            {
+              "added_class": "Rogue",
+              "card_sha256": "722b926cb4e4b9d732fbafad405442f71c3a19e7661f74ec325e867a909bf113",
+              "level": 3,
+              "progression_line": 124
+            },
+            {
+              "added_class": "Rogue",
+              "card_sha256": "08b90812ac9af2374efb9734e1ceded4e1ac60684710ff0347bf9468c2d24ee5",
+              "level": 4,
+              "progression_line": 125
+            },
+            {
+              "added_class": "Rogue",
+              "card_sha256": "a02802eab9f10859c439ae0c84168f7b84478aacf46388bda79ef9cf732b39cf",
+              "level": 5,
+              "progression_line": 126
+            },
+            {
+              "added_class": "Rogue",
+              "card_sha256": "aa09d8f1bd3ec287efa07d223a2534cf32ab850e82ca5db74136b42331a92dbf",
+              "level": 6,
+              "progression_line": 127
+            },
+            {
+              "added_class": "Rogue",
+              "card_sha256": "55d22e4f252159db518f9757fdb39ddaa46e3aab3ad2e0705470c8bd71e736de",
+              "level": 7,
+              "progression_line": 128
+            },
+            {
+              "added_class": "Rogue",
+              "card_sha256": "ab155488b2c75b110f20dc8d73f2b2ad9d0969b0a56b2813f799d119cd88c886",
+              "level": 8,
+              "progression_line": 129
+            },
+            {
+              "added_class": "Rogue",
+              "card_sha256": "4e2dcb7c9ecb5fec2451eb106f9f006488e71edbdcdfede708c1d6bcef307531",
+              "level": 9,
+              "progression_line": 130
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "03f862016fe056ae25cc24e51b6a8d305594f644ab25870526fe03929483e785",
+              "level": 10,
+              "progression_line": 131
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "b06da6d12475817cfc29b27730acd60ddc86d93b360234b342fbd1af6c88a484",
+              "level": 11,
+              "progression_line": 132
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "1ac9ce04d7c032df8ccca0852e83c420a13d709a41f4fb1e7bb68d98f9036c02",
+              "level": 12,
+              "progression_line": 133
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "e00ce53bcdefd07209893986f1afe47f4bf783fed447b099891181b4f5a2fb1f",
+              "level": 13,
+              "progression_line": 134
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "1a566f619e2b2665dc62d797a44cf9cab6a5c3a3cdc04f0845e4c86e20a325de",
+              "level": 14,
+              "progression_line": 135
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "dad1965cf1878b92998b02870c8a42554ace485d42856bc7000a32f6f059bfc9",
+              "level": 15,
+              "progression_line": 136
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "211ff1f8397f23281d65e25a21aa9b92e1c8aabb9ccdeb47458e5d2a5507cabf",
+              "level": 16,
+              "progression_line": 137
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "65b7278c2afe1ddf5723b16d9c50bf58fe38e11d2998f879b1c1c9c372aa724e",
+              "level": 17,
+              "progression_line": 138
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "8c1382e4ef7d264090bbd0e7cd56a5e17b90a8d38b0ab96ec82d384729e3ace3",
+              "level": 18,
+              "progression_line": 139
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "87eb6fdbb037072d2e1f61b1924a39cdfcac7664eeace1d249bddc52383b4430",
+              "level": 19,
+              "progression_line": 140
+            },
+            {
+              "added_class": "Wizard",
+              "card_sha256": "d8d12894af94e95ee5dab7bf8a8f4b2bcc34309d52a0a202345791c5b186a356",
+              "level": 20,
+              "progression_line": 141
+            }
+          ],
+          "variant": "default"
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "authority": {
+      "build_proof_sha256": "ee8837d4017dbadf268d3df7eeac66e203195207917dfe8ad8468c4602167971",
+      "formal_sha256": "d59f1b10ccddfa309247b1b14146f4903f26f70c1830db7e31c7c761a44e01b0",
+      "identity_registry_sha256": "42dfd7be73381ad6f64581f5abdfde91f1f70c7e1ad69caabe6049c2857f185f",
+      "published_scope_sha256": "9e52fbf67e11f37ca336710ebb451a87234f501cafc2947c7e66ba89b48bef37",
+      "release_sha256": "b2ee970b594dee6059a5d2bd71dd69ed3a18e7e476c1ea31ce06641a429c04d4",
+      "tables_sha256": "99f61b78e17dab66dc49dfb8521fd8f238cd179542dce2c10cb8dfbb38db4c0b"
+    },
+    "base": "4e48da25",
+    "edition": "v2.41.4-strength-1d3c266b34a63cca",
+    "index": {
+      "public-scope.csv": "9e52fbf67e11f37ca336710ebb451a87234f501cafc2947c7e66ba89b48bef37",
+      "resource-index.sqlite3": "1687362d26edaf53238789b1518ff4b06979da1837a1327715873fcc0d666f80",
+      "resource-manifest.json": "7141f8997f667c55699823d2489be1b2c9d7e97f6b667f694ad5e1a0f03f91f7"
+    },
+    "print_corpus_sha256": "37af121efea3117862a83a2e7eaeebacb6074fc7d5ad47bc4db8b88628f00886",
+    "producers": {
+      "dpr/published_sources.py": "39a94238db09d3355425224c1bc10a7ab21c21edd074230e6a135a4e9483f8f8",
+      "dpr/resource_matrix/model.py": "4023af42145c2031e3593819f1068a2bc71b98289318fcccf754a06e2028d178",
+      "strength/damage/named_cards.py": "06e3f438691daffa810aee8978b6b2abead6f98288faee653ceea80e02010f0f",
+      "strength/damage/named_features.py": "3fa6e31ef8eb335b70d5adb59c8cfdda720f23e2869736936b9406c790e45b82",
+      "strength/damage/named_rules.py": "e64a8c4447f415ad21395f4ea6fd12c5de12c73001f1a8e983293b36f592b786",
+      "strength/function/named_loadout.py": "97a25e93f5f82c188baf49a89438262b5676b90b9ca55a116be558c180fe9256",
+      "strength/function/named_profiles.py": "3dc0bfed52adcf81282c1944846313407e923eb2740674082077a204dffae06c",
+      "strength/function/named_runtime.mjs": "78ceec75f321f793f7d9ddd9e0f0c8a5b2de6813978a387a86d00b69749651b0",
+      "strength/reviews/builds.py": "03b8eeb538b39f01f106a5183dc570a9c8609998b94462d7d702243c6c37cf93",
+      "strength/reviews/index.py": "22dd9a07ab0ddd1ea35fbe9ac4f231ee5fe44fffb069ce274cd40115a163b3c5",
+      "strength/reviews/original.py": "5f2cea704e2d5bd197ba60b5f95e10ceeec8fdcfe73b3dad024b3be3fc04b94b"
+    },
+    "registries": {
+      "data/strength/inputs/build-manuscripts/sources.json": "dfece2a01967eb8bad3b6698721a29aa258d796c61f34ff85979ad698b6b1586",
+      "docs/work-notes/adventure-policy-evidence/reassessment-20261212/roster.json": "42abc0d13a07c3d741b106398fd1638c894017715604305e1fe830f747936f62"
+    }
+  },
+  "ranking_eligible": false,
+  "schema": 1,
+  "scope": "named-source-reconstruction",
+  "summary": {
+    "identities": 15,
+    "level_cards": 320,
+    "trajectories": 16
+  }
+}

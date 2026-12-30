@@ -1,0 +1,486 @@
+{
+  "verification": "conditional-branch-comparison",
+  "rankingEligible": false,
+  "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+  "node": "26.15.0",
+  "originalPC": {
+    "manifest": "75965afb79ae5ecbfb8fb6e1a2b3e1956fda9e4f308ef972f623f845b08f418f",
+    "physicalCores": 8,
+    "verifiedSingleCore": true,
+    "entries": [
+      {
+        "entry": "1E-confirmation-0",
+        "cpu": 10,
+        "exit": 0,
+        "nodeTap": null,
+        "pairedRows": 16
+      },
+      {
+        "entry": "1E-confirmation-1",
+        "cpu": 12,
+        "exit": 0,
+        "nodeTap": null,
+        "pairedRows": 16
+      },
+      {
+        "entry": "1E-development-0",
+        "cpu": 14,
+        "exit": 0,
+        "nodeTap": null,
+        "pairedRows": 8
+      },
+      {
+        "entry": "1E-development-1",
+        "cpu": 14,
+        "exit": 0,
+        "nodeTap": null,
+        "pairedRows": 8
+      },
+      {
+        "entry": "1e",
+        "cpu": 8,
+        "exit": 0,
+        "nodeTap": 10,
+        "pairedRows": 0
+      },
+      {
+        "entry": "3a-complete",
+        "cpu": 0,
+        "exit": 0,
+        "nodeTap": null,
+        "pairedRows": 0
+      },
+      {
+        "entry": "3a-fall",
+        "cpu": 2,
+        "exit": 0,
+        "nodeTap": null,
+        "pairedRows": 0
+      },
+      {
+        "entry": "3a-split",
+        "cpu": 6,
+        "exit": 0,
+        "nodeTap": null,
+        "pairedRows": 0
+      },
+      {
+        "entry": "3a-variants",
+        "cpu": 4,
+        "exit": 0,
+        "nodeTap": null,
+        "pairedRows": 0
+      },
+      {
+        "entry": "3d",
+        "cpu": 10,
+        "exit": 0,
+        "nodeTap": 13,
+        "pairedRows": 0
+      },
+      {
+        "entry": "4B-confirmation-0",
+        "cpu": 8,
+        "exit": 0,
+        "nodeTap": null,
+        "pairedRows": 24
+      },
+      {
+        "entry": "4B-confirmation-1",
+        "cpu": 14,
+        "exit": 0,
+        "nodeTap": null,
+        "pairedRows": 24
+      },
+      {
+        "entry": "4B-development-0",
+        "cpu": 14,
+        "exit": 0,
+        "nodeTap": null,
+        "pairedRows": 8
+      },
+      {
+        "entry": "4B-development-1",
+        "cpu": 4,
+        "exit": 0,
+        "nodeTap": null,
+        "pairedRows": 8
+      },
+      {
+        "entry": "4b",
+        "cpu": 12,
+        "exit": 0,
+        "nodeTap": 11,
+        "pairedRows": 0
+      }
+    ]
+  },
+  "identicalRows": 112,
+  "compared": [
+    "NERO-FLOW",
+    "NERO-PC"
+  ],
+  "firstSeed": 92321,
+  "beforeGuardChange": [
+    {
+      "study": "1E",
+      "partition": "confirmation",
+      "edition": "60d1f558b2af9cf7f5e59ae1ee23e8152fd407ceb77dea65a0c82c7bbc021249",
+      "conditions": {
+        "variant": "early",
+        "returnFixture": "expedition"
+      },
+      "trials": 16,
+      "gaps": 6,
+      "observedCounts": {
+        "entry": 9,
+        "returned": 6
+      },
+      "allObserved": 6,
+      "fractions": null,
+      "trialDigest": "4045ec756c1949a5106835177a5f0b8533bf836572307dda1df0f533ee1526da",
+      "gapReasons": {
+        "NPC projectile stock exhausted: resupply/alternate attack route is unbound": 6
+      }
+    },
+    {
+      "study": "1E",
+      "partition": "confirmation",
+      "edition": "60d1f558b2af9cf7f5e59ae1ee23e8152fd407ceb77dea65a0c82c7bbc021249",
+      "conditions": {
+        "variant": "early",
+        "returnFixture": "heavy"
+      },
+      "trials": 16,
+      "gaps": 2,
+      "observedCounts": {
+        "entry": 13,
+        "returned": 6
+      },
+      "allObserved": 6,
+      "fractions": null,
+      "trialDigest": "b9b95254daa8d1e5c4ece9789b4a1e583d54ff50cc2157a12cac797dc2e95b59",
+      "gapReasons": {
+        "NPC projectile stock exhausted: resupply/alternate attack route is unbound": 2
+      }
+    },
+    {
+      "study": "1E",
+      "partition": "development",
+      "edition": "60d1f558b2af9cf7f5e59ae1ee23e8152fd407ceb77dea65a0c82c7bbc021249",
+      "conditions": {
+        "variant": "card",
+        "returnFixture": "expedition"
+      },
+      "trials": 16,
+      "gaps": 2,
+      "observedCounts": {
+        "entry": 13,
+        "returned": 9
+      },
+      "allObserved": 9,
+      "fractions": null,
+      "trialDigest": "f9a6c6b6bebc79d1e65cafb385fe3240abfcecf92bf88bec63e1e604fb44a4e1",
+      "gapReasons": {
+        "NPC projectile stock exhausted: resupply/alternate attack route is unbound": 2
+      }
+    },
+    {
+      "study": "4B",
+      "partition": "confirmation",
+      "edition": "efebebc874988a806ccf18475f0e2f9c5e92f76178bb5efc615c7a530d1cd749",
+      "conditions": {
+        "office": "limited",
+        "release": "renege",
+        "border": "clear"
+      },
+      "trials": 16,
+      "gaps": 0,
+      "observedCounts": {
+        "trade": 0,
+        "hostage": 0,
+        "truce": 16
+      },
+      "allObserved": 0,
+      "fractions": {
+        "trade": 0.0,
+        "hostage": 0.0,
+        "truce": 1.0
+      },
+      "trialDigest": "e31a56e1159648ff085cf484c945d9da94e4b0c696628cd12513387e704c4f0b",
+      "gapReasons": {}
+    },
+    {
+      "study": "4B",
+      "partition": "confirmation",
+      "edition": "efebebc874988a806ccf18475f0e2f9c5e92f76178bb5efc615c7a530d1cd749",
+      "conditions": {
+        "office": "principal",
+        "release": "honor",
+        "border": "incursion"
+      },
+      "trials": 16,
+      "gaps": 0,
+      "observedCounts": {
+        "trade": 16,
+        "hostage": 16,
+        "truce": 0
+      },
+      "allObserved": 0,
+      "fractions": {
+        "trade": 1.0,
+        "hostage": 1.0,
+        "truce": 0.0
+      },
+      "trialDigest": "7e6c3fc15316cec7b2ef8f486048c6691acb33da657fd56952ef211b550e9942",
+      "gapReasons": {}
+    },
+    {
+      "study": "4B",
+      "partition": "confirmation",
+      "edition": "efebebc874988a806ccf18475f0e2f9c5e92f76178bb5efc615c7a530d1cd749",
+      "conditions": {
+        "office": "revoked",
+        "release": "honor",
+        "border": "outside",
+        "tradeTruce": "withdraw"
+      },
+      "trials": 16,
+      "gaps": 0,
+      "observedCounts": {
+        "trade": 0,
+        "hostage": 16,
+        "truce": 0
+      },
+      "allObserved": 0,
+      "fractions": {
+        "trade": 0.0,
+        "hostage": 1.0,
+        "truce": 0.0
+      },
+      "trialDigest": "f493ddee0b64ded3deeedace5558ce35de8d904aef3a7364a5bd8c45ffe80ef2",
+      "gapReasons": {}
+    },
+    {
+      "study": "4B",
+      "partition": "development",
+      "edition": "efebebc874988a806ccf18475f0e2f9c5e92f76178bb5efc615c7a530d1cd749",
+      "conditions": {
+        "office": "delegate",
+        "release": "honor",
+        "border": "clear"
+      },
+      "trials": 16,
+      "gaps": 0,
+      "observedCounts": {
+        "trade": 16,
+        "hostage": 16,
+        "truce": 16
+      },
+      "allObserved": 16,
+      "fractions": {
+        "trade": 1.0,
+        "hostage": 1.0,
+        "truce": 1.0
+      },
+      "trialDigest": "e994fdd099f1fb7f24128c599b9bdf4056016a9128bb9078a1e61b2e83b38f20",
+      "gapReasons": {}
+    }
+  ],
+  "afterGuardChange": [
+    {
+      "cases": [
+        {
+          "allObserved": 10,
+          "conditions": {
+            "returnFixture": "expedition",
+            "variant": "card"
+          },
+          "fractions": null,
+          "gaps": 1,
+          "observedCounts": {
+            "entry": 14,
+            "returned": 10
+          },
+          "partition": "development",
+          "trialDigest": "88c158087fbcd3df0d7228d2b2cfe789ddafea75d427e2a2e4da04a785998eb6",
+          "trials": 16
+        },
+        {
+          "allObserved": 7,
+          "conditions": {
+            "returnFixture": "expedition",
+            "variant": "early"
+          },
+          "fractions": null,
+          "gaps": 3,
+          "observedCounts": {
+            "entry": 12,
+            "returned": 7
+          },
+          "partition": "confirmation",
+          "trialDigest": "f684e6be06960bc17b96fcbbcd634e85460e569c564805e332cd430f06c7d0c7",
+          "trials": 16
+        },
+        {
+          "allObserved": 7,
+          "conditions": {
+            "returnFixture": "heavy",
+            "variant": "early"
+          },
+          "fractions": null,
+          "gaps": 1,
+          "observedCounts": {
+            "entry": 14,
+            "returned": 7
+          },
+          "partition": "confirmation",
+          "trialDigest": "b6627ed988e4a60f2665dad81a4f924b2ee9e8163f1703acaeb631e92760145e",
+          "trials": 16
+        }
+      ],
+      "edition": "8fab4537666bb07ab07db503e9a5bff07fb999bc080d3745caae8303dc8c64ee",
+      "firstSeed": 92321,
+      "purpose": "local condition comparisons",
+      "rankingEligible": false,
+      "runner": {
+        "route_trials.mjs": "11a9376e0294c59ee434f193c3ef5acc59414d389f73dbecee0e0303dd7ea861",
+        "route_trials.py": "7491b5847e164a8f90eb1dbe6dd0f01e65c3ecf29d9d4db39d928d1be47321b4"
+      },
+      "study": "1E",
+      "trialsPerWorld": 16
+    },
+    {
+      "cases": [
+        {
+          "allObserved": 7,
+          "conditions": {
+            "returnFixture": "expedition",
+            "variant": "card"
+          },
+          "fractions": null,
+          "gaps": 3,
+          "observedCounts": {
+            "entry": 12,
+            "returned": 7
+          },
+          "partition": "development",
+          "trialDigest": "978cc214266df105ffa2dcb9502051697674017318454b00d657353f87a41f46",
+          "trials": 16
+        },
+        {
+          "allObserved": 6,
+          "conditions": {
+            "returnFixture": "expedition",
+            "variant": "early"
+          },
+          "fractions": null,
+          "gaps": 5,
+          "observedCounts": {
+            "entry": 10,
+            "returned": 6
+          },
+          "partition": "confirmation",
+          "trialDigest": "a47238f4295e771104b28b5c6abd86e861e83e4ef5c7275534f189570ddc7344",
+          "trials": 16
+        },
+        {
+          "allObserved": 6,
+          "conditions": {
+            "returnFixture": "heavy",
+            "variant": "early"
+          },
+          "fractions": null,
+          "gaps": 5,
+          "observedCounts": {
+            "entry": 10,
+            "returned": 6
+          },
+          "partition": "confirmation",
+          "trialDigest": "c88443a1907df7ff3fd10e9a6dca3e6a153276d08467ca7dff9438c491de10bc",
+          "trials": 16
+        }
+      ],
+      "edition": "8fab4537666bb07ab07db503e9a5bff07fb999bc080d3745caae8303dc8c64ee",
+      "firstSeed": 103711,
+      "purpose": "local condition comparisons",
+      "rankingEligible": false,
+      "runner": {
+        "route_trials.mjs": "11a9376e0294c59ee434f193c3ef5acc59414d389f73dbecee0e0303dd7ea861",
+        "route_trials.py": "7491b5847e164a8f90eb1dbe6dd0f01e65c3ecf29d9d4db39d928d1be47321b4"
+      },
+      "study": "1E",
+      "trialsPerWorld": 16
+    }
+  ],
+  "steadingSmokeCases": {
+    "cases": [
+      {
+        "allObserved": 1,
+        "conditions": {
+          "arrowCount": 20,
+          "variant": "default"
+        },
+        "fractions": {
+          "first": 1.0,
+          "mapDelivered": 1.0,
+          "second": 1.0
+        },
+        "gaps": 0,
+        "observedCounts": {
+          "first": 1,
+          "mapDelivered": 1,
+          "second": 1
+        },
+        "partition": "development",
+        "trialDigest": "674b959f94aa5ca2ec9ec70c576f6028b1421fe7dc8190d5dbea1cb7ac37c7fc",
+        "trials": 1
+      },
+      {
+        "allObserved": 0,
+        "conditions": {
+          "arrowCount": 20,
+          "variant": "split"
+        },
+        "fractions": null,
+        "gaps": 1,
+        "observedCounts": {},
+        "partition": "confirmation",
+        "trialDigest": "9d449b076e3eee0738b7dc863e86898b4964f1c1f697f2171fff3ae3b32df797",
+        "trials": 1
+      },
+      {
+        "allObserved": 1,
+        "conditions": {
+          "arrowCount": 7,
+          "variant": "asymmetric"
+        },
+        "fractions": {
+          "first": 1.0,
+          "mapDelivered": 1.0,
+          "second": 1.0
+        },
+        "gaps": 0,
+        "observedCounts": {
+          "first": 1,
+          "mapDelivered": 1,
+          "second": 1
+        },
+        "partition": "confirmation",
+        "trialDigest": "f7d326d677a47edb17edb0988ae17b06e620c4c67fce12a8ddc4887abdbdfe9c",
+        "trials": 1
+      }
+    ],
+    "edition": "4318daadea022d178c9077caf22133176026568fef4290ee539d16179550c40f",
+    "firstSeed": 86241,
+    "purpose": "local condition comparisons",
+    "rankingEligible": false,
+    "runner": {
+      "route_trials.mjs": "11a9376e0294c59ee434f193c3ef5acc59414d389f73dbecee0e0303dd7ea861",
+      "route_trials.py": "7491b5847e164a8f90eb1dbe6dd0f01e65c3ecf29d9d4db39d928d1be47321b4"
+    },
+    "study": "3A",
+    "trialsPerWorld": 1
+  },
+  "interpretation": "Counts are observed by the checkpoint. Omitted fractions indicate incomplete resolution. Original two-machine replays precede the guard change. Subsequent runs used the Linux host."
+}

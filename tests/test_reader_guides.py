@@ -69,13 +69,13 @@ class PublishedReaderGuideTests(unittest.TestCase):
 
     def test_every_published_identity_and_tier_has_its_own_attested_guide(self):
         from strength.storage import ROOT
-        self.assertEqual(len(self.model['guides']), 574)
+        self.assertEqual(len(self.model['guides']), 568)
         for s, guide in zip(self.model['subjects'], self.model['guides'], strict=True):
             self.assertEqual(guide['capabilities'], capability_texts(self.notes[s[0]], list(range(1, len(s[6])+1))))
             path = ROOT / guide['path']
             self.assertTrue(path.is_file(), s[0])
             self.assertTrue(path.resolve().is_relative_to(ROOT / 'Rankings'))
-        self.assertEqual(sum(len(g['capabilities']) for g in self.model['guides']), 2252)
+        self.assertEqual(sum(len(g['capabilities']) for g in self.model['guides']), 2228)
 
     @unittest.skipUnless(shutil.which('node'), 'Node.js checks browser aggregation')
     def test_browser_cohorts_and_medians_match_independent_python_scores(self):

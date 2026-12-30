@@ -1,0 +1,136 @@
+{
+  "files": [
+    [
+      "landing.csv",
+      120,
+      "c088609389820eda122f378eed85e3bdccda12238040bef8c202de7bfe6c3f3e"
+    ],
+    [
+      "positions.csv.gz",
+      7680,
+      "60723400f8f39a8666062782cf23656b063cefb7037c25c669afe10bb8bba545"
+    ],
+    [
+      "gap.csv",
+      60,
+      "0a7a9ba40792d477fe134dd8d78be52b2038645bc1dadda54a7029b2a9ecc8e8"
+    ],
+    [
+      "history.csv",
+      200,
+      "e86d82ce68a311549e440b61f3ca6f69995db1f94182f3c7aedce32017400176"
+    ]
+  ],
+  "hashes": {
+    "lip-full-10-last": "7aa650edd6022ee03d352992e7ca2f827e6ce3d73b62483f1e1216d8ba18eea1",
+    "lip-full-10-second": "85584be9529bd33b2e6d43b71e1a9e956dad705654bafb741d2c256a83f4487c",
+    "lip-full-12-last": "c19dd6fda93068aab727a25e713c7ab322cd699b39a20de455541ccbc7e5da74",
+    "lip-full-12-second": "210711b183879f868c141e1c7322654b80ada724f2baf0e28287f3157ab23d67",
+    "lip-full-aware-last": "6ec5c6e1dd77b285aa8da4c3d1436f2fbc9f7cab6c27c109feb6738cc3d5693b",
+    "lip-full-aware-second": "1dbc313d7ae66793887520ff76ea88dc9a1f4a722f1396001e4a98b7dd77dbd3",
+    "lip-full-blind-last": "2d93f99f693284899da2957a0ab8cbe5ba50abb5e2b274f1c277002f8d8443f8",
+    "lip-full-blind-second": "36b13699bbe681fe89fcc5a8bb890340fe5598d98789124dc824ceccfd4a8b5c",
+    "lip-full-original-last": "97adda2ca32946834f0415554d47f48d158d01f81f5da45c46169abf2f9d418c",
+    "lip-full-original-second": "cddf2cf18d868098ff83946c22604d16dd2cfa44c39e91a05ba7d9c144c9be5f",
+    "lip-ref-10-last": "68434211a9be61887d5fbfcfbb7515f81f00a000dcdcdd2487749f4f23218a04",
+    "lip-ref-10-second": "3af2705a8961eac87ec4d321efb5beaade7025adfa1b4cd6668c6135496ecf91",
+    "lip-ref-12-last": "456193e56efc1b99e6b9ba919f214182ec5e532a29a6375e8398975dbaf8c9cc",
+    "lip-ref-12-second": "2fe83cc99eecf5dee3c1107352a16ec937f5812046380679f8f8a318d46359ac",
+    "lip-ref-aware-last": "9d7684224bb50a24807681ad912eb145edc811252f355feca85ee4b371a22485",
+    "lip-ref-aware-second": "f2ffb42e911d0e1649ff2728a48b2d113126996ca9b2e828f3905186e007911e",
+    "lip-ref-blind-last": "19a335d48e84167ad0a12806027ff5b470d6449f0460ed3a7379c1d9aa8c5782",
+    "lip-ref-blind-second": "972c3779a7500b5a9ce5dbf670fd027f065b76d4141c7e879ceda67a94a4ded1",
+    "lip-ref-original-last": "1dc2a73982ed5f65e9f8f00081e308b72de2943827b72015433283cda883f7f4",
+    "lip-ref-original-second": "85df1cc0f87aebad7617ff4fa30438dd093bc83ee425d2e54eecfe9fe855039d"
+  },
+  "primary": "square",
+  "ranges": {
+    "lip-full-10-last": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lip-full-10-second": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lip-full-12-last": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lip-full-12-second": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lip-full-aware-last": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lip-full-aware-second": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lip-full-blind-last": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lip-full-blind-second": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lip-full-original-last": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lip-full-original-second": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lip-ref-10-last": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lip-ref-10-second": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lip-ref-12-last": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lip-ref-12-second": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lip-ref-aware-last": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lip-ref-aware-second": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lip-ref-blind-last": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lip-ref-blind-second": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lip-ref-original-last": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "lip-ref-original-second": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "runs": 6144,
+  "sources": {
+    "audit.json": "9021317c88a92957184545fadf5df59c8fe70eacacf7008451fed41f56cf00d2",
+    "lip_draw.mjs": "391515fffb6ae3ac360fb42eb93697c01f88972e87521107c4fa6c36e7a722b9",
+    "lip_results.py": "159e715e1a3787aca5bcdd4730a29227fb079978a14266a18ed17a2954eaadc4",
+    "lip_test.py": "4766327a9c788a5a789f6e3fe3e1a3ae1d3fd1b6a8bf7bf90c051e4798758772"
+  }
+}

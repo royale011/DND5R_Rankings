@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>谁先用绳 · 十三级巨像撤离</title>
+<style>
+:root{color-scheme:light dark;--paper:#f4f4eb;--face:#fffef8;--ink:#183e36;--soft:#50645f;--line:#c7d5ca;--brand:#146653;--wash:#e1ede6;--rust:#973d20;--hot:#f2d3b4;--sub:#a0ada4}
+@media(prefers-color-scheme:dark){:root{--paper:#0f211f;--face:#172d27;--ink:#e2f2e3;--soft:#b4cec3;--line:#435d53;--brand:#9ed9be;--wash:#223f35;--rust:#f9ae88;--hot:#71381f;--sub:#7d9189}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1032px;padding:24px 4% 52px;margin:auto}nav{display:flex;flex-wrap:wrap;gap:5px 17px;align-items:center;font-size:.91rem}nav b{margin-right:auto}a{color:inherit;text-underline-offset:4px}header{margin:36px 0 20px}h1,h2{margin:6px 0 12px;font-family:serif;line-height:1.35;text-wrap:balance}h1{font-size:clamp(2rem,5vw,2.9rem)}h2{font-size:clamp(1.38rem,3.3vw,1.8rem)}p{margin:4px 0 12px}header p{max-width:48em}section{margin:18px 0;padding:22px 26px;border:1px solid var(--line);border-radius:12px;background:var(--face)}.cap{font-weight:680;font-size:.92rem;letter-spacing:.08em;color:var(--rust)}.soft,small,footer{display:block;color:var(--soft);font-size:.92rem}.pick{display:grid;gap:10px 14px;grid-template-columns:repeat(2,minmax(0,1fr));margin:16px 0}label{color:var(--soft);font-size:.9rem}select,button{display:block;min-height:44px;padding:5px 10px;color:var(--ink);font:inherit;font-size:1rem;background:var(--face);border:1px solid var(--line);border-radius:7px;cursor:pointer}select{width:100%;margin-top:4px}button{display:inline-block;font-size:.89rem}button:hover{background:var(--wash)}:focus-visible{outline:3px solid var(--rust);outline-offset:3px}.recap{margin:18px 0 12px;padding:13px 17px;border-left:4px solid var(--brand);background:var(--wash);font-weight:650}.bar{height:11px;display:flex;overflow:hidden;border-radius:4px;background:var(--line)}.bar i{background:var(--brand)}.bar b{background:var(--rust)}.bar span{background:repeating-linear-gradient(115deg,var(--sub),var(--sub) 2px,var(--line) 2px,var(--line) 5px)}.mini{display:grid;grid-template-columns:6.7em 1fr;gap:5px 14px;margin:14px 0;align-items:center}.mini strong{font-size:.94rem}.mini small{font-size:.86rem}.smallkey{width:8px;height:8px;display:inline-block;border-radius:50%;margin-right:5px;background:var(--brand)}.death{background:var(--rust)}table{width:100%;border-collapse:collapse;margin:10px 0 16px}th,td{text-align:right;padding:9px 6px;border-bottom:1px solid var(--line)}th:first-child{text-align:left}th{font-weight:500}thead{color:var(--soft);font-size:.91rem}.accent{font-weight:700;color:var(--brand)}tr.on{background:var(--wash)}.wrap{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;justify-content:space-between}summary{cursor:pointer;font-weight:650}details p{margin-top:10px;font-size:.94rem}footer{margin-top:24px} @media(max-width:620px){section{padding:18px 13px}main{padding-top:16px}.pick{grid-template-columns:minmax(0,1fr)}table{font-size:.86rem}th,td{padding:8px 3px}thead{font-size:.83rem}.mini{display:block;margin:16px 0}.bar{margin:4px 0}header{margin-top:24px}th{overflow-wrap:anywhere}.recap{font-size:.94rem}nav b{flex-basis:100%}}@media(max-width:365px){th,td{font-size:12.5px}.cardTitle{max-width:6.2em}h2{font-size:1.35rem}}
+</style></head><body><main>
+<nav><b>冒险日研究　十三级</b><a href="road.html">山路与巨像</a><a href="volunteers.html">民团委托</a><a href="index.html">权重预览</a></nav>
+<header><span class="cap">毁灭的巨像　 /　撤离对照</span><h1>一条绳先给谁？</h1>
+<p>碎片已经到手，守卫出动，巨像即将自毁。让更难攀爬的队员先走，还是先把碎片送下去？攀爬的人也可以试着抓稳井壁，腾出绳子。</p><small>两批新开局，每批轮换 286 组三名队友。这里看的是一次委托中已经确认的结果，尚未用于正式榜单。</small></header>
+<section><div class="wrap"><h2>换一种分工</h2><button id="reset" type="button">恢复示例</button></div>
+<div class="pick"><label>谁加入三人队<select id="role"></select></label><label>谁去取件<select id="job"><option value="same">原分工</option><option value="fast">优先选行动较快的人</option></select></label>
+<label>量距<select id="grid"><option value="square">斜格五尺</option><option value="alternating">斜格五尺、十尺交替</option></select></label>
+<label>开局<select id="wave"><option value="all">合看两批 · 572 场</option><option value="a">第一批 · 286 场</option><option value="b">第二批 · 286 场</option></select></label></div>
+<label style="display:block">爆炸后的现场<select id="recovery"><option value="lit">下层通道可走，计实际回援</option><option value="prior">原路线停下时</option></select></label>
+<div class="pick"><label>从哪种安排开始<select id="before"></select></label><label>改用哪种安排<select id="after"></select></label></div>
+<p class="recap" id="summary" aria-live="polite"></p><p class="soft" id="reason"></p>
+<p id="reprise" class="soft"></p>
+<table><thead><tr><th scope="col">实际交付</th><th scope="col">本队</th><th scope="col">替补队</th><th scope="col">净增</th></tr></thead><tbody id="net"></tbody></table>
+<small>前两列按交付次数，末列按百分点。替补队保留相同的三名队友，也采用对应的用绳规则，按自己的能力分工。分母包括没能走到井边的队伍。</small>
+</section>
+<section><h2>谁离开了爆炸范围</h2><p id="survival"></p>
+<div id="bars"></div>
+<table><thead><tr><th scope="col">确认脱险</th><th scope="col">本人</th><th scope="col">队友</th><th scope="col">合计</th></tr></thead><tbody id="people"></tbody></table>
+<small>每场查四个人，撤到外面且仍活着才算脱险。未确认不按死亡处理。这里没有给交付分附加生还权重。</small></section>
+<section><h2>四种安排各有什么代价</h2>
+<p id="front"></p>
+<table><thead><tr><th scope="col">安排</th><th scope="col">交付</th><th scope="col">脱险</th><th scope="col">死亡</th><th scope="col">未决</th></tr></thead><tbody id="allPlans"></tbody></table>
+<p id="checks"></p>
+<details><summary>怎么用绳，怎样比较</summary>
+<p>四种安排共用一条已经绑好的绳，没能系好就按实际情况继续。原分工先照顾较难自己攀爬的人。持件人优先只适用于确实拿着碎片、能够行动、需要绳子的人。</p>
+<p>允许让绳时，使用者已沿绳进入井道，并能看到井口还有需要绳子的同伴，才试抓凹槽。每人至多一次，运动 DC 12。成功还要看队友来不来得及接手，失败仍用原绳。每个人用自己的攀爬次数配对骰面。</p>
+<p>把交付、确认脱险、死亡三项分别比较。另一种安排如果三项都没有变差，至少一项更好，就可以在本轮观察中排除较差的那种。仍有取舍的安排都列出来，不把三项强行折成一个分数。</p>
+<p>下层回援这组假定通道仍可行走、能辨认碎片、暂时没有新威胁，且队员正在使用的绳子仍然牢固。只有实际带齐两件、补给够用并完成返程才补交付。这里没有追算所有爆炸后的救援。没能确认交付的上层路线仍待查。多次更换条件只是重看同一批人，不增加样本。</p></details></section>
+<footer>试算记录　·　<a href="road.html#sameKit">查看未决范围和战士配法</a></footer>
+<noscript>请启用 JavaScript 查看本地内嵌的试算数据。</noscript>
+</main><script>
+const {names,cases,extended,extra}=@@DATA@@;
+const by=s=>document.getElementById(s);
+const plans=['原顺序','原顺序＋让绳','持件人先','持件人先＋让绳'];
+for(const [k,v]of Object.entries(names))by('role').add(new Option(v,k));
+for(const k of ['before','after'])plans.forEach((v,i)=>by(k).add(new Option(v,String(i))));
+function sign(n,p=0){return (n>0?'+':'')+n.toFixed(p)}
+function delta(x,what,unit){return x===0?what+'不变':what+(x>0?'增加':'减少')+' '+Math.abs(x)+' '+unit}
+function tr(values,on=false){
+ const row=document.createElement('tr');
+ values.forEach((x,i)=>{const c=document.createElement(i?'td':'th');if(!i)c.scope='row';c.textContent=x;row.append(c)});
+ row.classList.toggle('on',on);return row;
+}
+function display(){
+ const [role,grid,job,batch]=['role','grid','job','wave'].map(k=>by(k).value);
+ const n=batch==='all'?572:286;
+ const a=+by('before').value,b=+by('after').value;
+ const path=k=>[k,grid,job,batch].join('/'),travel=by('recovery').value==='lit';
+ const casesFor=k=>(travel?extended:cases)[path(k)],hand=casesFor(role),ref=casesFor('Ref');
+ const memo=extra[path(role)][b],paid=hand[b][0]-cases[path(role)][b][0];
+ by('reprise').textContent=travel?'改后这组包含 '+paid+' 次后续交付，其中 '+memo[1]+' 次要靠正在使用的绳子继续下井。另有 '+memo[0]+' 场已取件、仍有碎片在上层，后续未决。'+(memo[2]?'还有 '+memo[2]+' 场虽然交付了，井里队友能否避开坠落还不明。':''):'只看原路线停止时已确认的结果，不含后来沿下层通道完成的交付。';
+ const x=hand[a],y=hand[b],r=ref[a][0],s=ref[b][0],d=y[0]-x[0],f=s-r,v=d-f;
+ const pp=z=>sign(z*100/n,2);
+ by('summary').textContent=(role==='Ref'?'普通替补':names[role]+'队')+'，'+n+' 场中'+delta(d,'交付','次')+'，'+delta(y[1]-x[1],'确认脱险','人次')+'，'+delta(y[2]-x[2],'死亡','人次')+'。';
+ by('reason').textContent=role==='Ref'?'本队就是普通替补，净增恒为零。':a===b?'两边选择相同。':('替补队交付变化 '+sign(f)+' 次。扣除这一变化，本队的净增变化为 '+pp(v)+' 个百分点。'+(d*v<0?'本队和净增方向相反，因为替补队在同一方向上变化更大。':''));
+ by('net').replaceChildren(tr(['原先',x[0],r,pp(x[0]-r)]),tr(['改后',y[0],s,pp(y[0]-s)]),tr(['变化',sign(d),sign(f),pp(v)],true));
+ by('survival').textContent='原队共 '+n*4+' 人次。安危未决变化  '+sign(y[3]-x[3])+' 人次，未决者仍可能获救。';
+ by('bars').replaceChildren();
+ for(const [slot,q]of [[a,x],[b,y]]){
+  const wrap=document.createElement('div');wrap.className='mini';
+  const label=document.createElement('strong');label.textContent=plans[slot];const body=document.createElement('div');
+  const bar=document.createElement('div');bar.className='bar';bar.setAttribute('aria-hidden','true');
+  ['i','b','span'].forEach((el,i)=>{const slice=document.createElement(el);slice.style.width=(q[i+1]*25/n)+'%';bar.append(slice)});
+  const info=document.createElement('small');info.innerHTML='<i class="smallkey"></i>脱险 '+q[1]+'　<i class="smallkey death"></i>死亡 '+q[2]+'　未决 '+q[3];body.append(bar,info);wrap.append(label,body);by('bars').append(wrap);
+ }
+ by('people').replaceChildren(tr(['原先',x[4],x[5],x[1]]),tr(['改后',y[4],y[5],y[1]]),tr(['变化',...([4,5,1].map(k=>sign(y[k]-x[k])))],true));
+ const compete=plans.filter((v,i)=>hand[i][8]);
+ by('front').textContent=compete.length===1?'按已确认的三项结果，只有「'+compete[0]+'」没有被其他安排超过。':'同时看交付、脱险和死亡，可保留'+compete.map(x=>'「'+x+'」').join('和')+'。';
+ by('allPlans').replaceChildren(...hand.map((z,i)=>tr([plans[i],z[0],z[1],z[2],z[3]],i===b)));
+ by('checks').textContent=[a,b].map(k=>plans[k]+(k%2?'，试抓 '+hand[k][6]+' 次，成功 '+hand[k][7]+' 次':'没有安排中途让绳')).join('。')+'。';
+}
+function reset(){for(const [k,v]of Object.entries({role:'Wizard',recovery:'lit',grid:'square',wave:'all',job:'same',before:'1',after:'3'}))by(k).value=v;display()}
+for(const node of document.querySelectorAll('select'))node.addEventListener('change',display);
+by('reset').addEventListener('click',reset);reset();
+</script></body></html>

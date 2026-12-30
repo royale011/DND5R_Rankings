@@ -1,0 +1,148 @@
+{
+  "checked": 6576,
+  "eligible": false,
+  "examples": [
+    62,
+    "4ea59492f918166f4514748272405eb74d2c9522127a1dc58f95f4d804e09300"
+  ],
+  "executed": 379328,
+  "fields": [
+    "road",
+    "pending",
+    "originalDead",
+    "stable",
+    "stopped",
+    "deployed",
+    "returned",
+    "lost",
+    "yard",
+    "only",
+    "both",
+    "alone",
+    "trail",
+    "continued",
+    "court",
+    "roof",
+    "joined",
+    "trailWindow",
+    "window",
+    "prayer",
+    "dead",
+    "dying",
+    "up",
+    "liveHero",
+    "deadHero",
+    "early",
+    "slots",
+    "ownSlots",
+    "legacy"
+  ],
+  "independent": 96480,
+  "independentRoutes": 35,
+  "inputs": 440,
+  "programs": {
+    "roles_actions.py": "490c249b5fa1cd4ec64ea13adebfbff7e53f207fcf1b727d58ca4e02a4305183",
+    "roles_chapter.py": "089722f83c182bfad0442088d12ae952880836347afffefb810168132d253933",
+    "roles_day.py": "f5799157f7ec14c15d53c063c38587a768a2d59d6e3671e3374ea750e9eabc75",
+    "roles_defence.py": "78e13a15c51c13c41aefbdacfc835a13bb6beac10cde939374c7b43195bd656b",
+    "roles_engine.py": "8093c8bd869ecd19067a85e6a1f0eef13286b942813abc27c6f70288c3366699",
+    "roles_evidence.py": "c26d8bc32b49f22565af927d7c1cbae01d6bb70a3381d39f41b848f101fb1230",
+    "roles_exit.py": "4d10e4cbd2cb3e1c026b5b6e4c7465d664dd1d14b67251aaf6afc66b8441d46e",
+    "roles_flight.py": "12d829b3383d1a6a7492d99db1d1e7b30201494c7508fbc2997f716233031898",
+    "roles_loadout.py": "b5d6e12d72ccaff6eabcece8d3882f15a345974cf99eafe3a62a9d4b276e7c0b",
+    "roles_mine.py": "a2737aefcb0cad216fb349b12e3f3194e15957e4a56ca3b224848eae17ac681a",
+    "roles_mouth.mjs": "368c782b338c85855af8b9430294987f0165b1f53a01a9c76757e95c0001b7a5",
+    "roles_report.py": "44855df4258f35869fe1da961a1058d70f42629bf86d8100b7d52fd9da21d83b",
+    "roles_rescue.py": "a8b9163510273bc9d7c6f45d47c0aa6d3e53f93213b30d67fba83cd34eea4d8a",
+    "roles_trials.py": "1e223c9a3c4a65880240c1fd8c785821772ac97fcdef815a89f5471edcff89c2"
+  },
+  "receipts": [
+    [
+      "abilities.csv.gz",
+      6587,
+      "71d2962279e91d8fe38e6c8d52df61e1b06be908890b3ca99b7bc6f0236e1ed2"
+    ],
+    [
+      "concentration.csv",
+      4,
+      "ea4c1256d5cbc7c7858760af175c043689ce03da6628a3f710357e3c9d59f9f7"
+    ],
+    [
+      "coverage.csv",
+      548,
+      "56c8a3be7c6648a19ba0ce422a3c85c11957b60cc3532d26d3a2d5324775c8d8"
+    ],
+    [
+      "engine.csv.gz",
+      1400,
+      "e59439981ddb056954a9811fd3d33f58247c5512d7c7473afba573ea83646641"
+    ],
+    [
+      "events.csv.gz",
+      2556,
+      "835177d4afabd424f01588c8113f4fe067c9273af8fd071bf071ce7bb9a6aa2a"
+    ],
+    [
+      "exposure.csv",
+      742,
+      "ce414f651e2ff36a984e767de292e29ebb09deabbaa85e56ed5fd3a04ea16fd3"
+    ],
+    [
+      "features.csv.gz",
+      3385,
+      "de123fbe86c1240be39c31984add99b3d24aad6623a5033e3af1c869d2e1e63b"
+    ],
+    [
+      "history.csv",
+      71,
+      "d3998c035b2cb1657f7b945b5cf52c2f705c00edb23f7f13ccc4369cd0d92acf"
+    ],
+    [
+      "mercy.csv",
+      128,
+      "f50df3f8cd33bb951615520318fd40862319cb79c8a05f16068eba7f0b771590"
+    ],
+    [
+      "mine.csv.gz",
+      6792,
+      "d888340fe12343be6c7ca0828190299c43f6f4b3dccc1922200af4c53226c1a3"
+    ],
+    [
+      "openings.csv",
+      1144,
+      "8d20675e251c43478d2a0d951c4e2694dee250e487fa23a71f0f2163e28f08cf"
+    ],
+    [
+      "opposite.csv.gz",
+      6842,
+      "d06223911b46d153f1f801865ae679516015a2027440dd87baba29626dd55cfd"
+    ],
+    [
+      "paired.csv.gz",
+      2696,
+      "28989cbb8e8a9a152b355817bc6d82e32fc659a9e4fda37860eacf403634f6ea"
+    ],
+    [
+      "passage.csv.gz",
+      19728,
+      "144c843de212a1ef880fe9e3fa357f1e38cd6c79c23e25f123979dfa11d589b7"
+    ],
+    [
+      "routes.csv",
+      1096,
+      "de7fe3202734bb30fc847e66e52df5a7b3caa52e85f942bf82323d3b651c3885"
+    ],
+    [
+      "stages.csv.gz",
+      2556,
+      "6257f6bc931752ea977362dff1808811bac3875d914354314cbb07e32f456260"
+    ]
+  ],
+  "records": 626912,
+  "routes": 548,
+  "selection": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "signatures": "959070975cd19d857124d332885d6a08bd3249300d0a5a503df41179b15e2fdb"
+}

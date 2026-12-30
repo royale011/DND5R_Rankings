@@ -1,0 +1,95 @@
+{
+  "basis": {
+    "captive_alarm.js.inc": "bb64b93c4e4d6414e49ffb424ba6cd658c6519200960865acf5aff1c126f9f3a",
+    "captive_alarm.py": "c74b2d7d1e11a3cfa9aed628bab6f5ec2fa26e53fb252dea0a43e0a581fe779e",
+    "captive_signal.py": "1b95c59a59fbc9035e708be186417fc98f225340739eb291fceb108775881906",
+    "proof.json": "4b5e57e132daadaacf32b726a2464934f7eef4026c6f06434404da1d2ff82285"
+  },
+  "executed": 2372,
+  "files": [
+    [
+      "runner.csv.gz",
+      2372,
+      "8e53597d2c44c34bc411dc8add7d36d8bca596e7d90bcf6bb593f26b1028e0a6"
+    ],
+    [
+      "runner-teams.csv",
+      144,
+      "65526409f8f7862b1646476829eff8e2bc2a6d885e8cb2cb9b2c597a4b1c604b"
+    ],
+    [
+      "runner-paired.csv",
+      72,
+      "a9cbe53324af22f9db7145bb7019cfd0dac797fc32bf88d06d50f3320cdc4b7e"
+    ],
+    [
+      "runner-effects.csv",
+      108,
+      "82a88f1a10f92d55d3fca04f8e471c61ea3267f605b55772fea06e3f94a0c0e1"
+    ],
+    [
+      "runner-history.csv",
+      237,
+      "6482c866d41b7fb6dac3866cf0868c5da78e23062863b785e304bbf9bf2d0f66"
+    ]
+  ],
+  "geometry": {
+    "full-chief": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "full-post": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ref-chief": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ref-post": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "inputs": {
+    "full-chief-fighting": [
+      292,
+      "ba96cd2a3f489cbad433e0540eadfb144a259993ba16d85688cf9b5836d62364"
+    ],
+    "full-chief-living": [
+      262,
+      "94c489738ad91159bb7fb47f3f7cf80ed87aee69a5e4095cf0cd77cbf56dbacc"
+    ],
+    "full-post-fighting": [
+      292,
+      "2cc40405816edfd2d68772135e18cb58fe5ef617b1522413dabea8a89c477fc8"
+    ],
+    "full-post-living": [
+      262,
+      "48572445e6a1b6710b6e56d9282bec494e3cf95b44e974f8b4871eba9d208910"
+    ],
+    "ref-chief-fighting": [
+      524,
+      "788ad661c56c946d8c3b77bdd69d092e4aa48ba2a62b67616d1782b9b7512e71"
+    ],
+    "ref-chief-living": [
+      108,
+      "6d01996d6f03f335c77d641f9250026860db54f2e3196e9f741299177bafd127"
+    ],
+    "ref-post-fighting": [
+      524,
+      "e0eb85ce60815373651b3d7846ed41c1d761f41f7629d42d2dd9a91a3c081161"
+    ],
+    "ref-post-living": [
+      108,
+      "795db684eb42865e2328e70c793fc92dd68c5fe0d6d012cf348dbb35211b2c06"
+    ]
+  },
+  "primary": "square",
+  "programs": {
+    "1": "bb71f0ade2c6300522bbee654815ed27462fbe26c8daec85a3dd1195d874d479",
+    "2": "c850d491723e8ca30773800ff40cbffd78f3926a1f2f62455755c4b944c8d790",
+    "main": "4a0f2642bd1b4cdb180c1d0d005ae8f051fa9913219a454463bcea3f4b16d0d9"
+  },
+  "rankEligible": false
+}

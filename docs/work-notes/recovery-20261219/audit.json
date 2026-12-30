@@ -1,0 +1,290 @@
+{
+  "both": 12377,
+  "code": {
+    "reclaim_compare.py": "9a6f6e4766c1e99ea5951bbcdd1b888652b2c36efca55066afd5d14bdd3d91ba",
+    "reclaim_duty.py": "3ee9630588693bad9fb84e7741f7a096cb5bfa916c6fea7211bf07f0f1291498",
+    "reclaim_life.py": "205b3615a285bc9a86412d004b244372cc455101e027e976c0f918df62e9ba83",
+    "reclaim_move.py": "58608a35aee56d804a35b10cffd603eae89dd99ce0fd1216a864e0d434122c4d",
+    "reclaim_packs.py": "f8fc642758875e4e423cd3add33eb6871c5951b85350458304edeab1cd68f552",
+    "reclaim_pause.py": "281d0de1052f7d2eabca6af8a5abd6bd6da8d1e843c24ef1e9334587baed306e",
+    "reclaim_report.py": "057d9f1292a6181444acf8fe77ea2e4752c417499464bcf9940b50ea7beb64da",
+    "reclaim_retry.py": "c1c7099daf1fabfe90626cb49e0e574a3cf57ce232fa93f5fce5873ca65e47c7",
+    "reclaim_scene.py": "6da692fe63c86237d8cd438fcea94df009c3db30c65944582c2994c3e5817a92",
+    "reclaim_split.py": "48a197b8ee93d3a7d157868369652d00882994c09dae1d04247b46f5ccfeb26d",
+    "reclaim_trials.py": "0e016c0db25aeb9018285bc223f3e171e63a7d34294822c337a6beaa6e78e6d0"
+  },
+  "comparisons": [
+    [
+      "continue",
+      "carry"
+    ],
+    [
+      "carry",
+      "safe"
+    ],
+    [
+      "safe",
+      "divine"
+    ],
+    [
+      "safe",
+      "stone"
+    ],
+    [
+      "divine",
+      "stone"
+    ],
+    [
+      "stone",
+      "large"
+    ],
+    [
+      "noHour",
+      "hour"
+    ],
+    [
+      "extract",
+      "stone"
+    ],
+    [
+      "stone",
+      "reserve"
+    ],
+    [
+      "safe",
+      "restOnly"
+    ],
+    [
+      "divine",
+      "restDivine"
+    ],
+    [
+      "restOnly",
+      "restDivine"
+    ],
+    [
+      "restDivine",
+      "restStone"
+    ],
+    [
+      "stone",
+      "restStone"
+    ],
+    [
+      "restStone",
+      "restLarge"
+    ],
+    [
+      "healers",
+      "prayer"
+    ],
+    [
+      "stone",
+      "healers"
+    ],
+    [
+      "prayer",
+      "restStone"
+    ],
+    [
+      "exhausted",
+      "restStone"
+    ],
+    [
+      "closedBook",
+      "restStone"
+    ],
+    [
+      "low",
+      "restStone"
+    ]
+  ],
+  "failed": 1854,
+  "files": [
+    [
+      "adjusted.csv.gz",
+      1920,
+      "515dd7c295fdc67e8019986eb80c81d53b682799b33d756b914a9558f9ba412d"
+    ],
+    [
+      "attempts.csv.gz",
+      1440,
+      "6d9fa77dd4b71ec922f7e0ffb32abea5559627dab69848073d95074898a75ab6"
+    ],
+    [
+      "belay.csv.gz",
+      24198,
+      "9c8cbf1252ce35742e5cc424a0a38a3601875291ad7926688022add35de7cd6d"
+    ],
+    [
+      "casts.csv.gz",
+      27972,
+      "1480a3b3ae2724764863c92430b7e59cb06fc7afc7ecc5f38eadd14093938bc7"
+    ],
+    [
+      "changes.csv.gz",
+      1008,
+      "d43935625ea1f2a174fc623723d2133a096ac5c7295c7184b8ba3ce68e2867d3"
+    ],
+    [
+      "clock.csv.gz",
+      24459,
+      "8a37f47c6620e84fed9a7fa21c26752f8aed28ab1fbe7a705b94ef1d3862ae1e"
+    ],
+    [
+      "duty.csv.gz",
+      1536,
+      "218fc9f358493ffcf884d3d63b1c44ce21293b2d4e4fde72f44921ab85950f70"
+    ],
+    [
+      "estimates.csv.gz",
+      2208,
+      "b23a7d5f1ed3899288cbfbab3d01a61f053342d93260cdc2ab7a6374b234d280"
+    ],
+    [
+      "exposure.csv.gz",
+      2496,
+      "b58ea9789f3447ec52a883a0a07e6a38fdfa1b0886e6f37f2720bd4e94eb9503"
+    ],
+    [
+      "growth.csv.gz",
+      220,
+      "65585f3b49bf8d1dab2b8b2a065f4d4a48d49e478496313c40ccdfbe9820c49d"
+    ],
+    [
+      "history.csv",
+      135,
+      "f518e4f879551ec293512004413b253d404f9b82d76746083ba7952c6b437c44"
+    ],
+    [
+      "net.csv.gz",
+      2184,
+      "4195687dd865e200e2566e03903aec7aa99285e911fe8f53fdc8568e7fbea626"
+    ],
+    [
+      "opposite.csv.gz",
+      31332,
+      "7c073dbfee978097a580f8895975cb20081b3c7cb7b375b3b454ae551d0da2bb"
+    ],
+    [
+      "orders.csv.gz",
+      1008,
+      "f14e0c40c44bbf985ab7c53496580e523d5dcb1d9b52e6a60a17646a2a18de98"
+    ],
+    [
+      "packs.csv",
+      336,
+      "6838802de72af0eb722c6a769ca44a8be707098c77c4593f7305bdd4cfa590c2"
+    ],
+    [
+      "panels.csv.gz",
+      5520,
+      "4831735ce813841d3f813c49d06c9776e76fae2927322b1b9ae24cddba3fabbd"
+    ],
+    [
+      "paths.csv.gz",
+      1104,
+      "943ccbb7343c9b05731bc086a3bccdbe07ef2f028d9f71b23bde139b1f275c7d"
+    ],
+    [
+      "return.csv.gz",
+      1344,
+      "db1f19a4480036edb68fc0357027e58d524f5a427322f35f36fb00c9b2769865"
+    ],
+    [
+      "score.csv.gz",
+      3520,
+      "de35a14c022394d0831fe3d4e106670b7715c38c76dcac45512de6fcc560254f"
+    ],
+    [
+      "split.csv.gz",
+      2464,
+      "fd56110fe109b9a3cf6f5e80ea743465788b05be8e64a0dc632f76d2e34295ba"
+    ],
+    [
+      "timing.csv.gz",
+      5,
+      "bc11c9faf1456d33ac127712f3938dc87db5c4209cb05dad8ba430057c814f1d"
+    ],
+    [
+      "touch.csv.gz",
+      16344,
+      "db6dfefa73cb00e279e1bba2c538d7f1b7aa46d19ccec0b63daf896ca189da7c"
+    ],
+    [
+      "trade.csv.gz",
+      1296,
+      "d769038f09a61238eea640656c206fee7fcf19360ba929f13f82b0ca4a6be35e"
+    ],
+    [
+      "trips.csv",
+      88,
+      "e2fb4fa30f92caeb6e5db26c3d73c4ac62bae8343f4ce7773b8932a1f2a8a68f"
+    ],
+    [
+      "weights.csv",
+      11,
+      "84e42fc9a40d000f2c904c98dc9f462db4b062625e91f59cf924aeb12dbb61dd"
+    ],
+    [
+      "whole.csv.gz",
+      1344,
+      "070bac10489033f2bf6dcef6f6703e36135a852e0fda7b4d824cb7cf2a2f7de4"
+    ]
+  ],
+  "formal": false,
+  "maps": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "names": [
+    "Ref",
+    "Bard/recover/cage",
+    "Bard/recover/travel",
+    "Bard/control/cage",
+    "Bard/control/travel",
+    "Bard/control/both",
+    "Wizard/pressure/cage",
+    "Wizard/pressure/travel",
+    "Wizard/damage/cage",
+    "Wizard/damage/travel",
+    "Wizard/safety/cage",
+    "Wizard/safety/travel"
+  ],
+  "openings": {
+    "mirror": 1144,
+    "rounds": 1716
+  },
+  "opposite": 31332,
+  "plans": [
+    "continue",
+    "carry",
+    "safe",
+    "divine",
+    "stone",
+    "large",
+    "spent",
+    "hour",
+    "noHour",
+    "reserve",
+    "extract",
+    "two",
+    "wear",
+    "heavy",
+    "restOnly",
+    "restDivine",
+    "restStone",
+    "restLarge",
+    "low",
+    "exhausted",
+    "closedBook",
+    "healers",
+    "prayer"
+  ],
+  "priorChecks": 24,
+  "reversalChecks": 162030,
+  "schema": 1,
+  "sources": "da1968cb5da12c232fa53e1c3cd0888631cb5aba4263b0b16083c2c6f816de93",
+  "split": 6588,
+  "weightChange": false
+}

@@ -1,0 +1,757 @@
+﻿grid,team,seat,plan,batch,arm,policy,n,alert,earlyDoor,lostAtPost,postDeaths,slots,reported,installed
+alternating,fixed,Druid,quiet,check,ordinary,aid,64,3,2,3,1,9,29,13
+alternating,fixed,Druid,quiet,check,ordinary,before,64,3,2,3,2,8,29,13
+alternating,fixed,Druid,quiet,check,ordinary,bend,64,3,2,3,2,8,29,13
+alternating,fixed,Druid,quiet,check,ordinary,corner,64,3,2,3,1,9,29,13
+alternating,fixed,Druid,quiet,check,ordinary,covered,64,3,2,3,1,9,29,13
+alternating,fixed,Druid,quiet,check,ordinary,pursue,64,3,2,3,1,9,29,13
+alternating,fixed,Druid,quiet,check,ordinary,ready,64,3,2,3,0,7,29,13
+alternating,fixed,Druid,quiet,check,ordinary,reserve,64,3,2,3,1,6,29,13
+alternating,fixed,Druid,quiet,check,ordinary,wall,64,3,2,3,2,8,29,13
+alternating,fixed,Druid,quiet,check,quiet,aid,64,0,0,0,0,0,32,14
+alternating,fixed,Druid,quiet,check,quiet,before,64,0,0,0,0,0,32,14
+alternating,fixed,Druid,quiet,check,quiet,bend,64,0,0,0,0,0,32,14
+alternating,fixed,Druid,quiet,check,quiet,corner,64,0,0,0,0,0,32,14
+alternating,fixed,Druid,quiet,check,quiet,covered,64,0,0,0,0,0,32,14
+alternating,fixed,Druid,quiet,check,quiet,pursue,64,0,0,0,0,0,32,14
+alternating,fixed,Druid,quiet,check,quiet,ready,64,0,0,0,0,0,32,14
+alternating,fixed,Druid,quiet,check,quiet,reserve,64,0,0,0,0,0,32,14
+alternating,fixed,Druid,quiet,check,quiet,wall,64,0,0,0,0,0,32,14
+alternating,fixed,Druid,quiet,prior,ordinary,aid,64,2,0,2,1,4,31,12
+alternating,fixed,Druid,quiet,prior,ordinary,before,64,2,0,2,1,4,31,12
+alternating,fixed,Druid,quiet,prior,ordinary,bend,64,2,0,2,1,4,31,12
+alternating,fixed,Druid,quiet,prior,ordinary,corner,64,2,0,2,1,5,31,12
+alternating,fixed,Druid,quiet,prior,ordinary,covered,64,2,0,2,1,5,31,12
+alternating,fixed,Druid,quiet,prior,ordinary,pursue,64,2,0,2,1,4,31,12
+alternating,fixed,Druid,quiet,prior,ordinary,ready,64,2,0,2,1,4,31,12
+alternating,fixed,Druid,quiet,prior,ordinary,reserve,64,2,0,2,1,4,31,12
+alternating,fixed,Druid,quiet,prior,ordinary,wall,64,2,0,2,1,4,31,12
+alternating,fixed,Druid,quiet,prior,quiet,aid,64,0,0,0,0,0,33,13
+alternating,fixed,Druid,quiet,prior,quiet,before,64,0,0,0,0,0,33,13
+alternating,fixed,Druid,quiet,prior,quiet,bend,64,0,0,0,0,0,33,13
+alternating,fixed,Druid,quiet,prior,quiet,corner,64,0,0,0,0,0,33,13
+alternating,fixed,Druid,quiet,prior,quiet,covered,64,0,0,0,0,0,33,13
+alternating,fixed,Druid,quiet,prior,quiet,pursue,64,0,0,0,0,0,33,13
+alternating,fixed,Druid,quiet,prior,quiet,ready,64,0,0,0,0,0,33,13
+alternating,fixed,Druid,quiet,prior,quiet,reserve,64,0,0,0,0,0,33,13
+alternating,fixed,Druid,quiet,prior,quiet,wall,64,0,0,0,0,0,33,13
+alternating,fixed,Druid,survey,check,first,aid,64,4,0,6,3,12,21,10
+alternating,fixed,Druid,survey,check,first,before,64,4,0,6,3,12,21,10
+alternating,fixed,Druid,survey,check,first,bend,64,4,0,6,3,12,21,10
+alternating,fixed,Druid,survey,check,first,corner,64,4,0,6,3,12,21,10
+alternating,fixed,Druid,survey,check,first,covered,64,4,0,6,3,12,21,10
+alternating,fixed,Druid,survey,check,first,pursue,64,4,0,6,3,12,21,10
+alternating,fixed,Druid,survey,check,first,ready,64,4,0,4,2,8,21,10
+alternating,fixed,Druid,survey,check,first,reserve,64,4,0,4,2,8,21,10
+alternating,fixed,Druid,survey,check,first,wall,64,4,0,6,3,12,21,10
+alternating,fixed,Druid,survey,check,open,aid,64,2,30,2,2,32,24,10
+alternating,fixed,Druid,survey,check,open,before,64,2,30,2,1,30,23,10
+alternating,fixed,Druid,survey,check,open,bend,64,2,30,2,1,30,23,10
+alternating,fixed,Druid,survey,check,open,corner,64,2,30,2,2,32,24,10
+alternating,fixed,Druid,survey,check,open,covered,64,2,30,2,2,32,24,10
+alternating,fixed,Druid,survey,check,open,pursue,64,2,30,2,2,32,24,10
+alternating,fixed,Druid,survey,check,open,ready,64,2,30,2,2,32,24,10
+alternating,fixed,Druid,survey,check,open,reserve,64,2,30,2,1,30,23,10
+alternating,fixed,Druid,survey,check,open,wall,64,2,30,2,1,30,23,10
+alternating,fixed,Druid,survey,check,open-first,aid,64,4,30,5,4,34,22,10
+alternating,fixed,Druid,survey,check,open-first,before,64,4,30,4,2,30,21,10
+alternating,fixed,Druid,survey,check,open-first,bend,64,4,30,4,2,30,21,10
+alternating,fixed,Druid,survey,check,open-first,corner,64,4,30,5,4,34,22,10
+alternating,fixed,Druid,survey,check,open-first,covered,64,4,30,5,4,34,22,10
+alternating,fixed,Druid,survey,check,open-first,pursue,64,4,30,5,4,34,22,10
+alternating,fixed,Druid,survey,check,open-first,ready,64,4,30,5,4,34,22,10
+alternating,fixed,Druid,survey,check,open-first,reserve,64,4,30,4,2,30,21,10
+alternating,fixed,Druid,survey,check,open-first,wall,64,4,30,4,2,30,21,10
+alternating,fixed,Druid,survey,check,ordinary,aid,64,2,0,3,1,6,23,10
+alternating,fixed,Druid,survey,check,ordinary,before,64,2,0,3,1,6,23,10
+alternating,fixed,Druid,survey,check,ordinary,bend,64,2,0,3,1,6,23,10
+alternating,fixed,Druid,survey,check,ordinary,corner,64,2,0,3,1,6,23,10
+alternating,fixed,Druid,survey,check,ordinary,covered,64,2,0,3,1,6,23,10
+alternating,fixed,Druid,survey,check,ordinary,pursue,64,2,0,3,1,6,23,10
+alternating,fixed,Druid,survey,check,ordinary,ready,64,2,0,2,1,4,23,10
+alternating,fixed,Druid,survey,check,ordinary,reserve,64,2,0,2,1,4,23,10
+alternating,fixed,Druid,survey,check,ordinary,wall,64,2,0,3,1,6,23,10
+alternating,fixed,Druid,survey,check,private,aid,64,2,0,3,2,3,23,10
+alternating,fixed,Druid,survey,check,private,before,64,2,0,3,2,3,23,10
+alternating,fixed,Druid,survey,check,private,bend,64,2,0,3,2,3,23,10
+alternating,fixed,Druid,survey,check,private,corner,64,2,0,2,1,2,23,10
+alternating,fixed,Druid,survey,check,private,covered,64,2,0,2,1,2,23,10
+alternating,fixed,Druid,survey,check,private,pursue,64,2,0,3,2,3,23,10
+alternating,fixed,Druid,survey,check,private,ready,64,2,0,2,1,2,23,10
+alternating,fixed,Druid,survey,check,private,reserve,64,2,0,2,1,2,23,10
+alternating,fixed,Druid,survey,check,private,wall,64,2,0,2,1,2,23,10
+alternating,fixed,Druid,survey,check,private-first,aid,64,4,0,6,4,5,21,10
+alternating,fixed,Druid,survey,check,private-first,before,64,4,0,6,4,5,21,10
+alternating,fixed,Druid,survey,check,private-first,bend,64,4,0,6,4,5,21,10
+alternating,fixed,Druid,survey,check,private-first,corner,64,4,0,4,2,3,21,10
+alternating,fixed,Druid,survey,check,private-first,covered,64,4,0,4,2,3,21,10
+alternating,fixed,Druid,survey,check,private-first,pursue,64,4,0,6,4,5,21,10
+alternating,fixed,Druid,survey,check,private-first,ready,64,4,0,4,2,3,21,10
+alternating,fixed,Druid,survey,check,private-first,reserve,64,4,0,4,2,3,21,10
+alternating,fixed,Druid,survey,check,private-first,wall,64,4,0,4,2,3,21,10
+alternating,fixed,Druid,survey,check,quiet,aid,64,1,0,2,1,3,24,10
+alternating,fixed,Druid,survey,check,quiet,before,64,1,0,2,1,3,24,10
+alternating,fixed,Druid,survey,check,quiet,bend,64,1,0,2,1,3,24,10
+alternating,fixed,Druid,survey,check,quiet,corner,64,1,0,2,1,3,24,10
+alternating,fixed,Druid,survey,check,quiet,covered,64,1,0,2,1,3,24,10
+alternating,fixed,Druid,survey,check,quiet,pursue,64,1,0,2,1,3,24,10
+alternating,fixed,Druid,survey,check,quiet,ready,64,1,0,1,1,2,24,10
+alternating,fixed,Druid,survey,check,quiet,reserve,64,1,0,1,1,2,24,10
+alternating,fixed,Druid,survey,check,quiet,wall,64,1,0,2,1,3,24,10
+alternating,fixed,Druid,survey,prior,first,aid,64,2,0,2,1,4,23,8
+alternating,fixed,Druid,survey,prior,first,before,64,2,0,2,1,4,23,8
+alternating,fixed,Druid,survey,prior,first,bend,64,2,0,2,1,4,23,8
+alternating,fixed,Druid,survey,prior,first,corner,64,2,0,2,1,5,23,8
+alternating,fixed,Druid,survey,prior,first,covered,64,2,0,2,1,5,23,8
+alternating,fixed,Druid,survey,prior,first,pursue,64,2,0,2,1,4,23,8
+alternating,fixed,Druid,survey,prior,first,ready,64,2,0,2,1,4,23,8
+alternating,fixed,Druid,survey,prior,first,reserve,64,2,0,2,1,4,23,8
+alternating,fixed,Druid,survey,prior,first,wall,64,2,0,2,1,4,23,8
+alternating,fixed,Druid,survey,prior,open,aid,64,2,34,3,1,36,23,8
+alternating,fixed,Druid,survey,prior,open,before,64,2,34,2,1,34,23,8
+alternating,fixed,Druid,survey,prior,open,bend,64,2,34,2,1,34,23,8
+alternating,fixed,Druid,survey,prior,open,corner,64,2,34,3,1,36,23,8
+alternating,fixed,Druid,survey,prior,open,covered,64,2,34,3,1,36,23,8
+alternating,fixed,Druid,survey,prior,open,pursue,64,2,34,3,1,36,23,8
+alternating,fixed,Druid,survey,prior,open,ready,64,2,34,3,1,36,23,8
+alternating,fixed,Druid,survey,prior,open,reserve,64,2,34,2,1,34,23,8
+alternating,fixed,Druid,survey,prior,open,wall,64,2,34,2,1,34,23,8
+alternating,fixed,Druid,survey,prior,open-first,aid,64,2,34,3,1,36,23,8
+alternating,fixed,Druid,survey,prior,open-first,before,64,2,34,2,1,34,23,8
+alternating,fixed,Druid,survey,prior,open-first,bend,64,2,34,2,1,34,23,8
+alternating,fixed,Druid,survey,prior,open-first,corner,64,2,34,3,1,36,23,8
+alternating,fixed,Druid,survey,prior,open-first,covered,64,2,34,3,1,36,23,8
+alternating,fixed,Druid,survey,prior,open-first,pursue,64,2,34,3,1,36,23,8
+alternating,fixed,Druid,survey,prior,open-first,ready,64,2,34,3,1,36,23,8
+alternating,fixed,Druid,survey,prior,open-first,reserve,64,2,34,2,1,34,23,8
+alternating,fixed,Druid,survey,prior,open-first,wall,64,2,34,2,1,34,23,8
+alternating,fixed,Druid,survey,prior,ordinary,aid,64,2,0,2,1,4,23,8
+alternating,fixed,Druid,survey,prior,ordinary,before,64,2,0,2,1,4,23,8
+alternating,fixed,Druid,survey,prior,ordinary,bend,64,2,0,2,1,4,23,8
+alternating,fixed,Druid,survey,prior,ordinary,corner,64,2,0,2,1,5,23,8
+alternating,fixed,Druid,survey,prior,ordinary,covered,64,2,0,2,1,5,23,8
+alternating,fixed,Druid,survey,prior,ordinary,pursue,64,2,0,2,1,4,23,8
+alternating,fixed,Druid,survey,prior,ordinary,ready,64,2,0,2,1,4,23,8
+alternating,fixed,Druid,survey,prior,ordinary,reserve,64,2,0,2,1,4,23,8
+alternating,fixed,Druid,survey,prior,ordinary,wall,64,2,0,2,1,4,23,8
+alternating,fixed,Druid,survey,prior,private,aid,64,2,0,2,1,3,23,8
+alternating,fixed,Druid,survey,prior,private,before,64,2,0,2,1,3,23,8
+alternating,fixed,Druid,survey,prior,private,bend,64,2,0,2,1,3,23,8
+alternating,fixed,Druid,survey,prior,private,corner,64,2,0,2,1,3,23,8
+alternating,fixed,Druid,survey,prior,private,covered,64,2,0,2,1,3,23,8
+alternating,fixed,Druid,survey,prior,private,pursue,64,2,0,2,1,3,23,8
+alternating,fixed,Druid,survey,prior,private,ready,64,2,0,2,1,3,23,8
+alternating,fixed,Druid,survey,prior,private,reserve,64,2,0,2,1,3,23,8
+alternating,fixed,Druid,survey,prior,private,wall,64,2,0,2,1,3,23,8
+alternating,fixed,Druid,survey,prior,private-first,aid,64,2,0,2,1,3,23,8
+alternating,fixed,Druid,survey,prior,private-first,before,64,2,0,2,1,3,23,8
+alternating,fixed,Druid,survey,prior,private-first,bend,64,2,0,2,1,3,23,8
+alternating,fixed,Druid,survey,prior,private-first,corner,64,2,0,2,1,3,23,8
+alternating,fixed,Druid,survey,prior,private-first,covered,64,2,0,2,1,3,23,8
+alternating,fixed,Druid,survey,prior,private-first,pursue,64,2,0,2,1,3,23,8
+alternating,fixed,Druid,survey,prior,private-first,ready,64,2,0,2,1,3,23,8
+alternating,fixed,Druid,survey,prior,private-first,reserve,64,2,0,2,1,3,23,8
+alternating,fixed,Druid,survey,prior,private-first,wall,64,2,0,2,1,3,23,8
+alternating,fixed,Druid,survey,prior,quiet,aid,64,1,0,1,1,2,24,8
+alternating,fixed,Druid,survey,prior,quiet,before,64,1,0,1,1,2,24,8
+alternating,fixed,Druid,survey,prior,quiet,bend,64,1,0,1,1,2,24,8
+alternating,fixed,Druid,survey,prior,quiet,corner,64,1,0,1,1,2,24,8
+alternating,fixed,Druid,survey,prior,quiet,covered,64,1,0,1,1,2,24,8
+alternating,fixed,Druid,survey,prior,quiet,pursue,64,1,0,1,1,2,24,8
+alternating,fixed,Druid,survey,prior,quiet,ready,64,1,0,1,1,2,24,8
+alternating,fixed,Druid,survey,prior,quiet,reserve,64,1,0,1,1,2,24,8
+alternating,fixed,Druid,survey,prior,quiet,wall,64,1,0,1,1,2,24,8
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,check,ordinary,aid,64,2,0,0,0,8,35,15
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,check,ordinary,before,64,2,0,0,0,8,35,15
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,check,ordinary,bend,64,2,0,0,0,8,35,15
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,check,ordinary,corner,64,2,0,1,0,4,34,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,check,ordinary,covered,64,2,0,1,0,4,34,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,check,ordinary,pursue,64,2,0,0,0,8,35,15
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,check,ordinary,ready,64,2,0,1,0,4,34,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,check,ordinary,reserve,64,2,0,1,0,4,34,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,check,ordinary,wall,64,2,0,0,0,8,35,15
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,check,quiet,aid,64,0,0,0,0,0,35,15
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,check,quiet,before,64,0,0,0,0,0,35,15
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,check,quiet,bend,64,0,0,0,0,0,35,15
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,check,quiet,corner,64,0,0,0,0,0,35,15
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,check,quiet,covered,64,0,0,0,0,0,35,15
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,check,quiet,pursue,64,0,0,0,0,0,35,15
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,check,quiet,ready,64,0,0,0,0,0,35,15
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,check,quiet,reserve,64,0,0,0,0,0,35,15
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,check,quiet,wall,64,0,0,0,0,0,35,15
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,ordinary,aid,64,1,0,0,0,0,40,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,ordinary,before,64,1,0,0,0,0,40,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,ordinary,bend,64,1,0,0,0,0,40,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,ordinary,corner,64,1,0,0,0,0,40,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,ordinary,covered,64,1,0,0,0,0,40,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,ordinary,pursue,64,1,0,0,0,0,40,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,ordinary,ready,64,1,0,0,0,0,40,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,ordinary,reserve,64,1,0,0,0,0,40,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,ordinary,wall,64,1,0,0,0,0,40,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,quiet,aid,64,0,0,0,0,0,40,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,quiet,before,64,0,0,0,0,0,40,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,quiet,bend,64,0,0,0,0,0,40,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,quiet,corner,64,0,0,0,0,0,40,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,quiet,covered,64,0,0,0,0,0,40,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,quiet,pursue,64,0,0,0,0,0,40,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,quiet,ready,64,0,0,0,0,0,40,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,quiet,reserve,64,0,0,0,0,0,40,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,quiet,wall,64,0,0,0,0,0,40,14
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,check,ordinary,aid,64,2,0,0,0,5,28,12
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,check,ordinary,before,64,2,0,0,0,5,28,12
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,check,ordinary,bend,64,2,0,0,0,5,28,12
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,check,ordinary,corner,64,2,0,0,0,3,28,12
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,check,ordinary,covered,64,2,0,0,0,3,28,12
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,check,ordinary,pursue,64,2,0,0,0,5,28,12
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,check,ordinary,ready,64,2,0,0,0,3,28,12
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,check,ordinary,reserve,64,2,0,0,0,3,28,12
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,check,ordinary,wall,64,2,0,0,0,5,28,12
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,check,quiet,aid,64,1,0,0,0,1,28,12
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,check,quiet,before,64,1,0,0,0,1,28,12
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,check,quiet,bend,64,1,0,0,0,1,28,12
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,check,quiet,corner,64,1,0,0,0,1,28,12
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,check,quiet,covered,64,1,0,0,0,1,28,12
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,check,quiet,pursue,64,1,0,0,0,1,28,12
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,check,quiet,ready,64,1,0,0,0,1,28,12
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,check,quiet,reserve,64,1,0,0,0,1,28,12
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,check,quiet,wall,64,1,0,0,0,1,28,12
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,prior,ordinary,aid,64,1,0,0,0,0,28,9
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,prior,ordinary,before,64,1,0,0,0,0,28,9
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,prior,ordinary,bend,64,1,0,0,0,0,28,9
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,prior,ordinary,corner,64,1,0,0,0,0,28,9
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,prior,ordinary,covered,64,1,0,0,0,0,28,9
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,prior,ordinary,pursue,64,1,0,0,0,0,28,9
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,prior,ordinary,ready,64,1,0,0,0,0,28,9
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,prior,ordinary,reserve,64,1,0,0,0,0,28,9
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,prior,ordinary,wall,64,1,0,0,0,0,28,9
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,prior,quiet,aid,64,1,0,0,0,0,28,9
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,prior,quiet,before,64,1,0,0,0,0,28,9
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,prior,quiet,bend,64,1,0,0,0,0,28,9
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,prior,quiet,corner,64,1,0,0,0,0,28,9
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,prior,quiet,covered,64,1,0,0,0,0,28,9
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,prior,quiet,pursue,64,1,0,0,0,0,28,9
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,prior,quiet,ready,64,1,0,0,0,0,28,9
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,prior,quiet,reserve,64,1,0,0,0,0,28,9
+alternating,fixed,Druid/Circle of the Moon/XPHB,survey,prior,quiet,wall,64,1,0,0,0,0,28,9
+alternating,mixed,Druid,aura,check,ordinary,aid,64,4,0,6,2,0,43,
+alternating,mixed,Druid,aura,check,ordinary,before,64,4,0,6,2,0,43,
+alternating,mixed,Druid,aura,check,ordinary,bend,64,4,0,6,2,0,43,
+alternating,mixed,Druid,aura,check,ordinary,corner,64,4,0,3,1,0,43,
+alternating,mixed,Druid,aura,check,ordinary,covered,64,4,0,3,1,0,43,
+alternating,mixed,Druid,aura,check,ordinary,pursue,64,4,0,6,2,0,43,
+alternating,mixed,Druid,aura,check,ordinary,ready,64,4,0,3,1,0,43,
+alternating,mixed,Druid,aura,check,ordinary,reserve,64,4,0,3,1,0,43,
+alternating,mixed,Druid,aura,check,ordinary,wall,64,4,0,3,1,0,43,
+alternating,mixed,Druid,aura,check,quiet,aid,64,1,0,0,0,0,46,
+alternating,mixed,Druid,aura,check,quiet,before,64,1,0,0,0,0,46,
+alternating,mixed,Druid,aura,check,quiet,bend,64,1,0,0,0,0,46,
+alternating,mixed,Druid,aura,check,quiet,corner,64,1,0,0,0,0,46,
+alternating,mixed,Druid,aura,check,quiet,covered,64,1,0,0,0,0,46,
+alternating,mixed,Druid,aura,check,quiet,pursue,64,1,0,0,0,0,46,
+alternating,mixed,Druid,aura,check,quiet,ready,64,1,0,0,0,0,46,
+alternating,mixed,Druid,aura,check,quiet,reserve,64,1,0,0,0,0,46,
+alternating,mixed,Druid,aura,check,quiet,wall,64,1,0,0,0,0,46,
+alternating,mixed,Druid,aura,prior,ordinary,aid,64,2,0,4,1,0,38,
+alternating,mixed,Druid,aura,prior,ordinary,before,64,2,0,4,1,0,38,
+alternating,mixed,Druid,aura,prior,ordinary,bend,64,2,0,4,1,0,38,
+alternating,mixed,Druid,aura,prior,ordinary,corner,64,2,0,2,0,0,38,
+alternating,mixed,Druid,aura,prior,ordinary,covered,64,2,0,2,0,0,38,
+alternating,mixed,Druid,aura,prior,ordinary,pursue,64,2,0,4,1,0,38,
+alternating,mixed,Druid,aura,prior,ordinary,ready,64,2,0,2,0,0,38,
+alternating,mixed,Druid,aura,prior,ordinary,reserve,64,2,0,2,0,0,38,
+alternating,mixed,Druid,aura,prior,ordinary,wall,64,2,0,2,0,0,38,
+alternating,mixed,Druid,aura,prior,quiet,aid,64,0,0,0,0,0,40,
+alternating,mixed,Druid,aura,prior,quiet,before,64,0,0,0,0,0,40,
+alternating,mixed,Druid,aura,prior,quiet,bend,64,0,0,0,0,0,40,
+alternating,mixed,Druid,aura,prior,quiet,corner,64,0,0,0,0,0,40,
+alternating,mixed,Druid,aura,prior,quiet,covered,64,0,0,0,0,0,40,
+alternating,mixed,Druid,aura,prior,quiet,pursue,64,0,0,0,0,0,40,
+alternating,mixed,Druid,aura,prior,quiet,ready,64,0,0,0,0,0,40,
+alternating,mixed,Druid,aura,prior,quiet,reserve,64,0,0,0,0,0,40,
+alternating,mixed,Druid,aura,prior,quiet,wall,64,0,0,0,0,0,40,
+alternating,mixed,Druid,plain,check,ordinary,aid,64,2,0,4,2,0,21,
+alternating,mixed,Druid,plain,check,ordinary,before,64,2,0,4,2,0,21,
+alternating,mixed,Druid,plain,check,ordinary,bend,64,2,0,4,2,0,21,
+alternating,mixed,Druid,plain,check,ordinary,corner,64,2,0,2,1,0,21,
+alternating,mixed,Druid,plain,check,ordinary,covered,64,2,0,2,1,0,21,
+alternating,mixed,Druid,plain,check,ordinary,pursue,64,2,0,4,2,0,21,
+alternating,mixed,Druid,plain,check,ordinary,ready,64,2,0,2,1,0,21,
+alternating,mixed,Druid,plain,check,ordinary,reserve,64,2,0,2,1,0,21,
+alternating,mixed,Druid,plain,check,ordinary,wall,64,2,0,2,1,0,21,
+alternating,mixed,Druid,plain,check,quiet,aid,64,1,0,2,1,0,22,
+alternating,mixed,Druid,plain,check,quiet,before,64,1,0,2,1,0,22,
+alternating,mixed,Druid,plain,check,quiet,bend,64,1,0,2,1,0,22,
+alternating,mixed,Druid,plain,check,quiet,corner,64,1,0,1,1,0,22,
+alternating,mixed,Druid,plain,check,quiet,covered,64,1,0,1,1,0,22,
+alternating,mixed,Druid,plain,check,quiet,pursue,64,1,0,2,1,0,22,
+alternating,mixed,Druid,plain,check,quiet,ready,64,1,0,1,1,0,22,
+alternating,mixed,Druid,plain,check,quiet,reserve,64,1,0,1,1,0,22,
+alternating,mixed,Druid,plain,check,quiet,wall,64,1,0,1,1,0,22,
+alternating,mixed,Druid,plain,prior,ordinary,aid,64,1,0,2,0,0,22,
+alternating,mixed,Druid,plain,prior,ordinary,before,64,1,0,2,0,0,22,
+alternating,mixed,Druid,plain,prior,ordinary,bend,64,1,0,2,0,0,22,
+alternating,mixed,Druid,plain,prior,ordinary,corner,64,1,0,1,0,0,22,
+alternating,mixed,Druid,plain,prior,ordinary,covered,64,1,0,1,0,0,22,
+alternating,mixed,Druid,plain,prior,ordinary,pursue,64,1,0,2,0,0,22,
+alternating,mixed,Druid,plain,prior,ordinary,ready,64,1,0,1,0,0,22,
+alternating,mixed,Druid,plain,prior,ordinary,reserve,64,1,0,1,0,0,22,
+alternating,mixed,Druid,plain,prior,ordinary,wall,64,1,0,1,0,0,22,
+alternating,mixed,Druid,plain,prior,quiet,aid,64,0,0,0,0,0,23,
+alternating,mixed,Druid,plain,prior,quiet,before,64,0,0,0,0,0,23,
+alternating,mixed,Druid,plain,prior,quiet,bend,64,0,0,0,0,0,23,
+alternating,mixed,Druid,plain,prior,quiet,corner,64,0,0,0,0,0,23,
+alternating,mixed,Druid,plain,prior,quiet,covered,64,0,0,0,0,0,23,
+alternating,mixed,Druid,plain,prior,quiet,pursue,64,0,0,0,0,0,23,
+alternating,mixed,Druid,plain,prior,quiet,ready,64,0,0,0,0,0,23,
+alternating,mixed,Druid,plain,prior,quiet,reserve,64,0,0,0,0,0,23,
+alternating,mixed,Druid,plain,prior,quiet,wall,64,0,0,0,0,0,23,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,check,ordinary,aid,64,3,0,0,0,0,51,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,check,ordinary,before,64,3,0,0,0,0,51,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,check,ordinary,bend,64,3,0,0,0,0,51,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,check,ordinary,corner,64,3,0,0,0,0,51,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,check,ordinary,covered,64,3,0,0,0,0,51,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,check,ordinary,pursue,64,3,0,0,0,0,51,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,check,ordinary,ready,64,3,0,0,0,0,51,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,check,ordinary,reserve,64,3,0,0,0,0,51,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,check,ordinary,wall,64,3,0,0,0,0,51,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,check,quiet,aid,64,1,0,0,0,0,52,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,check,quiet,before,64,1,0,0,0,0,52,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,check,quiet,bend,64,1,0,0,0,0,52,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,check,quiet,corner,64,1,0,0,0,0,52,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,check,quiet,covered,64,1,0,0,0,0,52,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,check,quiet,pursue,64,1,0,0,0,0,52,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,check,quiet,ready,64,1,0,0,0,0,52,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,check,quiet,reserve,64,1,0,0,0,0,52,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,check,quiet,wall,64,1,0,0,0,0,52,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,prior,ordinary,aid,64,1,0,0,0,0,47,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,prior,ordinary,before,64,1,0,0,0,0,47,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,prior,ordinary,bend,64,1,0,0,0,0,47,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,prior,ordinary,corner,64,1,0,0,0,0,47,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,prior,ordinary,covered,64,1,0,0,0,0,47,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,prior,ordinary,pursue,64,1,0,0,0,0,47,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,prior,ordinary,ready,64,1,0,0,0,0,47,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,prior,ordinary,reserve,64,1,0,0,0,0,47,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,prior,ordinary,wall,64,1,0,0,0,0,47,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,prior,quiet,aid,64,0,0,0,0,0,47,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,prior,quiet,before,64,0,0,0,0,0,47,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,prior,quiet,bend,64,0,0,0,0,0,47,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,prior,quiet,corner,64,0,0,0,0,0,47,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,prior,quiet,covered,64,0,0,0,0,0,47,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,prior,quiet,pursue,64,0,0,0,0,0,47,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,prior,quiet,ready,64,0,0,0,0,0,47,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,prior,quiet,reserve,64,0,0,0,0,0,47,
+alternating,mixed,Druid/Circle of the Moon/XPHB,aura,prior,quiet,wall,64,0,0,0,0,0,47,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,check,ordinary,aid,64,2,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,check,ordinary,before,64,2,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,check,ordinary,bend,64,2,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,check,ordinary,corner,64,2,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,check,ordinary,covered,64,2,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,check,ordinary,pursue,64,2,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,check,ordinary,ready,64,2,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,check,ordinary,reserve,64,2,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,check,ordinary,wall,64,2,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,check,quiet,aid,64,1,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,check,quiet,before,64,1,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,check,quiet,bend,64,1,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,check,quiet,corner,64,1,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,check,quiet,covered,64,1,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,check,quiet,pursue,64,1,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,check,quiet,ready,64,1,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,check,quiet,reserve,64,1,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,check,quiet,wall,64,1,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,prior,ordinary,aid,64,0,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,prior,ordinary,before,64,0,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,prior,ordinary,bend,64,0,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,prior,ordinary,corner,64,0,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,prior,ordinary,covered,64,0,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,prior,ordinary,pursue,64,0,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,prior,ordinary,ready,64,0,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,prior,ordinary,reserve,64,0,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,prior,ordinary,wall,64,0,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,prior,quiet,aid,64,0,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,prior,quiet,before,64,0,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,prior,quiet,bend,64,0,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,prior,quiet,corner,64,0,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,prior,quiet,covered,64,0,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,prior,quiet,pursue,64,0,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,prior,quiet,ready,64,0,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,prior,quiet,reserve,64,0,0,0,0,0,26,
+alternating,mixed,Druid/Circle of the Moon/XPHB,plain,prior,quiet,wall,64,0,0,0,0,0,26,
+square,fixed,Druid,quiet,check,ordinary,aid,64,4,6,4,1,15,30,7
+square,fixed,Druid,quiet,check,ordinary,before,64,4,6,4,2,14,30,7
+square,fixed,Druid,quiet,check,ordinary,bend,64,4,6,4,2,14,30,7
+square,fixed,Druid,quiet,check,ordinary,corner,64,4,6,3,0,17,31,8
+square,fixed,Druid,quiet,check,ordinary,covered,64,4,6,3,0,17,31,8
+square,fixed,Druid,quiet,check,ordinary,pursue,64,4,6,4,1,15,30,7
+square,fixed,Druid,quiet,check,ordinary,ready,64,4,6,4,1,13,30,7
+square,fixed,Druid,quiet,check,ordinary,reserve,64,4,6,4,1,13,30,7
+square,fixed,Druid,quiet,check,ordinary,wall,64,4,6,4,2,14,30,7
+square,fixed,Druid,quiet,check,quiet,aid,64,1,0,1,0,3,33,9
+square,fixed,Druid,quiet,check,quiet,before,64,1,0,1,0,3,33,9
+square,fixed,Druid,quiet,check,quiet,bend,64,1,0,1,0,3,33,9
+square,fixed,Druid,quiet,check,quiet,corner,64,1,0,1,0,3,33,9
+square,fixed,Druid,quiet,check,quiet,covered,64,1,0,1,0,3,33,9
+square,fixed,Druid,quiet,check,quiet,pursue,64,1,0,1,0,3,33,9
+square,fixed,Druid,quiet,check,quiet,ready,64,1,0,1,1,2,33,9
+square,fixed,Druid,quiet,check,quiet,reserve,64,1,0,1,1,2,33,9
+square,fixed,Druid,quiet,check,quiet,wall,64,1,0,1,0,3,33,9
+square,fixed,Druid,quiet,prior,ordinary,aid,64,5,2,3,0,12,31,10
+square,fixed,Druid,quiet,prior,ordinary,before,64,5,2,3,0,12,31,10
+square,fixed,Druid,quiet,prior,ordinary,bend,64,5,2,3,0,12,31,10
+square,fixed,Druid,quiet,prior,ordinary,corner,64,5,2,3,0,12,31,10
+square,fixed,Druid,quiet,prior,ordinary,covered,64,5,2,3,0,12,31,10
+square,fixed,Druid,quiet,prior,ordinary,pursue,64,5,2,3,0,12,31,10
+square,fixed,Druid,quiet,prior,ordinary,ready,64,5,2,3,0,10,31,10
+square,fixed,Druid,quiet,prior,ordinary,reserve,64,5,2,3,0,10,31,10
+square,fixed,Druid,quiet,prior,ordinary,wall,64,5,2,3,0,12,31,10
+square,fixed,Druid,quiet,prior,quiet,aid,64,1,0,1,0,3,33,11
+square,fixed,Druid,quiet,prior,quiet,before,64,1,0,1,0,3,33,11
+square,fixed,Druid,quiet,prior,quiet,bend,64,1,0,1,0,3,33,11
+square,fixed,Druid,quiet,prior,quiet,corner,64,1,0,1,0,3,33,11
+square,fixed,Druid,quiet,prior,quiet,covered,64,1,0,1,0,3,33,11
+square,fixed,Druid,quiet,prior,quiet,pursue,64,1,0,1,0,3,33,11
+square,fixed,Druid,quiet,prior,quiet,ready,64,1,0,1,0,2,33,11
+square,fixed,Druid,quiet,prior,quiet,reserve,64,1,0,1,0,2,33,11
+square,fixed,Druid,quiet,prior,quiet,wall,64,1,0,1,0,3,33,11
+square,fixed,Druid,survey,check,first,aid,64,5,0,2,1,14,24,6
+square,fixed,Druid,survey,check,first,before,64,5,0,2,1,14,24,6
+square,fixed,Druid,survey,check,first,bend,64,5,0,2,1,14,24,6
+square,fixed,Druid,survey,check,first,corner,64,5,0,1,0,16,25,7
+square,fixed,Druid,survey,check,first,covered,64,5,0,1,0,16,25,7
+square,fixed,Druid,survey,check,first,pursue,64,5,0,2,1,14,24,6
+square,fixed,Druid,survey,check,first,ready,64,5,0,4,3,10,22,5
+square,fixed,Druid,survey,check,first,reserve,64,5,0,4,3,10,22,5
+square,fixed,Druid,survey,check,first,wall,64,5,0,2,1,14,24,6
+square,fixed,Druid,survey,check,open,aid,64,3,29,1,0,32,25,7
+square,fixed,Druid,survey,check,open,before,64,3,29,3,2,29,23,5
+square,fixed,Druid,survey,check,open,bend,64,3,29,3,2,29,23,5
+square,fixed,Druid,survey,check,open,corner,64,3,29,1,0,32,25,7
+square,fixed,Druid,survey,check,open,covered,64,3,29,1,0,32,25,7
+square,fixed,Druid,survey,check,open,pursue,64,3,29,1,0,32,25,7
+square,fixed,Druid,survey,check,open,ready,64,3,29,1,0,32,25,7
+square,fixed,Druid,survey,check,open,reserve,64,3,29,1,0,32,25,7
+square,fixed,Druid,survey,check,open,wall,64,3,29,3,2,29,23,5
+square,fixed,Druid,survey,check,open-first,aid,64,5,29,1,0,34,25,7
+square,fixed,Druid,survey,check,open-first,before,64,5,29,4,3,29,22,5
+square,fixed,Druid,survey,check,open-first,bend,64,5,29,4,3,29,22,5
+square,fixed,Druid,survey,check,open-first,corner,64,5,29,1,0,34,25,7
+square,fixed,Druid,survey,check,open-first,covered,64,5,29,1,0,34,25,7
+square,fixed,Druid,survey,check,open-first,pursue,64,5,29,1,0,34,25,7
+square,fixed,Druid,survey,check,open-first,ready,64,5,29,1,0,34,25,7
+square,fixed,Druid,survey,check,open-first,reserve,64,5,29,1,0,34,25,7
+square,fixed,Druid,survey,check,open-first,wall,64,5,29,4,3,29,22,5
+square,fixed,Druid,survey,check,ordinary,aid,64,3,3,2,1,11,24,6
+square,fixed,Druid,survey,check,ordinary,before,64,3,3,2,1,11,24,6
+square,fixed,Druid,survey,check,ordinary,bend,64,3,3,2,1,11,24,6
+square,fixed,Druid,survey,check,ordinary,corner,64,3,3,1,0,13,25,7
+square,fixed,Druid,survey,check,ordinary,covered,64,3,3,1,0,13,25,7
+square,fixed,Druid,survey,check,ordinary,pursue,64,3,3,2,1,11,24,6
+square,fixed,Druid,survey,check,ordinary,ready,64,3,3,3,2,9,23,5
+square,fixed,Druid,survey,check,ordinary,reserve,64,3,3,3,2,9,23,5
+square,fixed,Druid,survey,check,ordinary,wall,64,3,3,2,1,11,24,6
+square,fixed,Druid,survey,check,private,aid,64,3,3,2,1,9,24,6
+square,fixed,Druid,survey,check,private,before,64,3,3,2,1,9,24,6
+square,fixed,Druid,survey,check,private,bend,64,3,3,2,1,9,24,6
+square,fixed,Druid,survey,check,private,corner,64,3,3,2,1,9,24,6
+square,fixed,Druid,survey,check,private,covered,64,3,3,2,1,9,24,6
+square,fixed,Druid,survey,check,private,pursue,64,3,3,2,1,9,24,6
+square,fixed,Druid,survey,check,private,ready,64,3,3,2,1,9,24,6
+square,fixed,Druid,survey,check,private,reserve,64,3,3,2,1,9,24,6
+square,fixed,Druid,survey,check,private,wall,64,3,3,3,2,6,23,5
+square,fixed,Druid,survey,check,private-first,aid,64,5,0,2,1,10,24,6
+square,fixed,Druid,survey,check,private-first,before,64,5,0,2,1,10,24,6
+square,fixed,Druid,survey,check,private-first,bend,64,5,0,2,1,10,24,6
+square,fixed,Druid,survey,check,private-first,corner,64,5,0,2,1,10,24,6
+square,fixed,Druid,survey,check,private-first,covered,64,5,0,2,1,10,24,6
+square,fixed,Druid,survey,check,private-first,pursue,64,5,0,2,1,10,24,6
+square,fixed,Druid,survey,check,private-first,ready,64,5,0,2,1,10,24,6
+square,fixed,Druid,survey,check,private-first,reserve,64,5,0,2,1,10,24,6
+square,fixed,Druid,survey,check,private-first,wall,64,5,0,4,3,5,22,5
+square,fixed,Druid,survey,check,quiet,aid,64,1,0,0,0,3,26,7
+square,fixed,Druid,survey,check,quiet,before,64,1,0,0,0,3,26,7
+square,fixed,Druid,survey,check,quiet,bend,64,1,0,0,0,3,26,7
+square,fixed,Druid,survey,check,quiet,corner,64,1,0,0,0,3,26,7
+square,fixed,Druid,survey,check,quiet,covered,64,1,0,0,0,3,26,7
+square,fixed,Druid,survey,check,quiet,pursue,64,1,0,0,0,3,26,7
+square,fixed,Druid,survey,check,quiet,ready,64,1,0,1,1,2,25,6
+square,fixed,Druid,survey,check,quiet,reserve,64,1,0,1,1,2,25,6
+square,fixed,Druid,survey,check,quiet,wall,64,1,0,0,0,3,26,7
+square,fixed,Druid,survey,prior,first,aid,64,7,0,5,1,20,22,7
+square,fixed,Druid,survey,prior,first,before,64,7,0,5,1,20,22,7
+square,fixed,Druid,survey,prior,first,bend,64,7,0,5,1,20,22,7
+square,fixed,Druid,survey,prior,first,corner,64,7,0,5,1,20,22,7
+square,fixed,Druid,survey,prior,first,covered,64,7,0,5,1,20,22,7
+square,fixed,Druid,survey,prior,first,pursue,64,7,0,5,1,20,22,7
+square,fixed,Druid,survey,prior,first,ready,64,7,0,5,1,18,22,7
+square,fixed,Druid,survey,prior,first,reserve,64,7,0,5,1,18,22,7
+square,fixed,Druid,survey,prior,first,wall,64,7,0,5,1,20,22,7
+square,fixed,Druid,survey,prior,open,aid,64,7,29,3,1,43,24,7
+square,fixed,Druid,survey,prior,open,before,64,7,29,5,1,39,22,7
+square,fixed,Druid,survey,prior,open,bend,64,7,29,5,1,39,22,7
+square,fixed,Druid,survey,prior,open,corner,64,7,29,3,1,43,24,7
+square,fixed,Druid,survey,prior,open,covered,64,7,29,3,1,43,24,7
+square,fixed,Druid,survey,prior,open,pursue,64,7,29,3,1,43,24,7
+square,fixed,Druid,survey,prior,open,ready,64,7,29,3,1,43,24,7
+square,fixed,Druid,survey,prior,open,reserve,64,7,29,3,1,43,24,7
+square,fixed,Druid,survey,prior,open,wall,64,7,29,5,1,39,22,7
+square,fixed,Druid,survey,prior,open-first,aid,64,7,29,3,1,43,24,7
+square,fixed,Druid,survey,prior,open-first,before,64,7,29,5,1,39,22,7
+square,fixed,Druid,survey,prior,open-first,bend,64,7,29,5,1,39,22,7
+square,fixed,Druid,survey,prior,open-first,corner,64,7,29,3,1,43,24,7
+square,fixed,Druid,survey,prior,open-first,covered,64,7,29,3,1,43,24,7
+square,fixed,Druid,survey,prior,open-first,pursue,64,7,29,3,1,43,24,7
+square,fixed,Druid,survey,prior,open-first,ready,64,7,29,3,1,43,24,7
+square,fixed,Druid,survey,prior,open-first,reserve,64,7,29,3,1,43,24,7
+square,fixed,Druid,survey,prior,open-first,wall,64,7,29,5,1,39,22,7
+square,fixed,Druid,survey,prior,ordinary,aid,64,7,1,5,1,21,22,7
+square,fixed,Druid,survey,prior,ordinary,before,64,7,1,5,1,21,22,7
+square,fixed,Druid,survey,prior,ordinary,bend,64,7,1,5,1,21,22,7
+square,fixed,Druid,survey,prior,ordinary,corner,64,7,1,5,1,21,22,7
+square,fixed,Druid,survey,prior,ordinary,covered,64,7,1,5,1,21,22,7
+square,fixed,Druid,survey,prior,ordinary,pursue,64,7,1,5,1,21,22,7
+square,fixed,Druid,survey,prior,ordinary,ready,64,7,1,5,1,19,22,7
+square,fixed,Druid,survey,prior,ordinary,reserve,64,7,1,5,1,19,22,7
+square,fixed,Druid,survey,prior,ordinary,wall,64,7,1,5,1,21,22,7
+square,fixed,Druid,survey,prior,private,aid,64,7,1,6,2,11,22,7
+square,fixed,Druid,survey,prior,private,before,64,7,1,5,1,19,22,7
+square,fixed,Druid,survey,prior,private,bend,64,7,1,6,2,11,22,7
+square,fixed,Druid,survey,prior,private,corner,64,7,1,6,2,11,22,7
+square,fixed,Druid,survey,prior,private,covered,64,7,1,6,2,11,22,7
+square,fixed,Druid,survey,prior,private,pursue,64,7,1,6,2,11,22,7
+square,fixed,Druid,survey,prior,private,ready,64,7,1,6,2,11,22,7
+square,fixed,Druid,survey,prior,private,reserve,64,7,1,6,2,11,22,7
+square,fixed,Druid,survey,prior,private,wall,64,7,1,6,2,7,22,7
+square,fixed,Druid,survey,prior,private-first,aid,64,7,0,6,2,10,22,7
+square,fixed,Druid,survey,prior,private-first,before,64,7,0,5,1,18,22,7
+square,fixed,Druid,survey,prior,private-first,bend,64,7,0,6,2,10,22,7
+square,fixed,Druid,survey,prior,private-first,corner,64,7,0,6,2,10,22,7
+square,fixed,Druid,survey,prior,private-first,covered,64,7,0,6,2,10,22,7
+square,fixed,Druid,survey,prior,private-first,pursue,64,7,0,6,2,10,22,7
+square,fixed,Druid,survey,prior,private-first,ready,64,7,0,6,2,10,22,7
+square,fixed,Druid,survey,prior,private-first,reserve,64,7,0,6,2,10,22,7
+square,fixed,Druid,survey,prior,private-first,wall,64,7,0,6,2,6,22,7
+square,fixed,Druid,survey,prior,quiet,aid,64,5,0,3,1,15,24,8
+square,fixed,Druid,survey,prior,quiet,before,64,5,0,3,1,15,24,8
+square,fixed,Druid,survey,prior,quiet,bend,64,5,0,3,1,15,24,8
+square,fixed,Druid,survey,prior,quiet,corner,64,5,0,3,1,15,24,8
+square,fixed,Druid,survey,prior,quiet,covered,64,5,0,3,1,15,24,8
+square,fixed,Druid,survey,prior,quiet,pursue,64,5,0,3,1,15,24,8
+square,fixed,Druid,survey,prior,quiet,ready,64,5,0,3,1,14,24,8
+square,fixed,Druid,survey,prior,quiet,reserve,64,5,0,3,1,14,24,8
+square,fixed,Druid,survey,prior,quiet,wall,64,5,0,3,1,15,24,8
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,check,ordinary,aid,64,2,1,0,0,4,36,9
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,check,ordinary,before,64,2,1,0,0,4,36,9
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,check,ordinary,bend,64,2,1,0,0,4,36,9
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,check,ordinary,corner,64,2,1,0,0,4,36,9
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,check,ordinary,covered,64,2,1,0,0,4,36,9
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,check,ordinary,pursue,64,2,1,0,0,4,36,9
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,check,ordinary,ready,64,2,1,0,0,4,36,9
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,check,ordinary,reserve,64,2,1,0,0,4,36,9
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,check,ordinary,wall,64,2,1,0,0,4,36,9
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,check,quiet,aid,64,1,0,0,0,1,36,9
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,check,quiet,before,64,1,0,0,0,1,36,9
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,check,quiet,bend,64,1,0,0,0,1,36,9
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,check,quiet,corner,64,1,0,0,0,1,36,9
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,check,quiet,covered,64,1,0,0,0,1,36,9
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,check,quiet,pursue,64,1,0,0,0,1,36,9
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,check,quiet,ready,64,1,0,0,0,1,36,9
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,check,quiet,reserve,64,1,0,0,0,1,36,9
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,check,quiet,wall,64,1,0,0,0,1,36,9
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,ordinary,aid,64,1,1,0,0,1,38,11
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,ordinary,before,64,1,1,0,0,1,38,11
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,ordinary,bend,64,1,1,0,0,1,38,11
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,ordinary,corner,64,1,1,0,0,1,38,11
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,ordinary,covered,64,1,1,0,0,1,38,11
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,ordinary,pursue,64,1,1,0,0,1,38,11
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,ordinary,ready,64,1,1,0,0,1,38,11
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,ordinary,reserve,64,1,1,0,0,1,38,11
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,ordinary,wall,64,1,1,0,0,1,38,11
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,quiet,aid,64,0,0,0,0,0,38,11
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,quiet,before,64,0,0,0,0,0,38,11
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,quiet,bend,64,0,0,0,0,0,38,11
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,quiet,corner,64,0,0,0,0,0,38,11
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,quiet,covered,64,0,0,0,0,0,38,11
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,quiet,pursue,64,0,0,0,0,0,38,11
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,quiet,ready,64,0,0,0,0,0,38,11
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,quiet,reserve,64,0,0,0,0,0,38,11
+square,fixed,Druid/Circle of the Moon/XPHB,quiet,prior,quiet,wall,64,0,0,0,0,0,38,11
+square,fixed,Druid/Circle of the Moon/XPHB,survey,check,ordinary,aid,64,2,0,0,0,3,27,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,check,ordinary,before,64,2,0,0,0,3,27,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,check,ordinary,bend,64,2,0,0,0,3,27,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,check,ordinary,corner,64,2,0,0,0,3,27,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,check,ordinary,covered,64,2,0,0,0,3,27,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,check,ordinary,pursue,64,2,0,0,0,3,27,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,check,ordinary,ready,64,2,0,0,0,3,27,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,check,ordinary,reserve,64,2,0,0,0,3,27,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,check,ordinary,wall,64,2,0,0,0,3,27,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,check,quiet,aid,64,1,0,0,0,1,27,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,check,quiet,before,64,1,0,0,0,1,27,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,check,quiet,bend,64,1,0,0,0,1,27,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,check,quiet,corner,64,1,0,0,0,1,27,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,check,quiet,covered,64,1,0,0,0,1,27,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,check,quiet,pursue,64,1,0,0,0,1,27,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,check,quiet,ready,64,1,0,0,0,1,27,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,check,quiet,reserve,64,1,0,0,0,1,27,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,check,quiet,wall,64,1,0,0,0,1,27,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,prior,ordinary,aid,64,6,0,2,0,14,24,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,prior,ordinary,before,64,6,0,2,0,14,24,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,prior,ordinary,bend,64,6,0,2,0,14,24,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,prior,ordinary,corner,64,6,0,3,1,12,24,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,prior,ordinary,covered,64,6,0,3,1,12,24,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,prior,ordinary,pursue,64,6,0,2,0,14,24,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,prior,ordinary,ready,64,6,0,3,1,10,24,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,prior,ordinary,reserve,64,6,0,3,1,10,24,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,prior,ordinary,wall,64,6,0,2,0,14,24,7
+square,fixed,Druid/Circle of the Moon/XPHB,survey,prior,quiet,aid,64,5,0,1,0,11,25,8
+square,fixed,Druid/Circle of the Moon/XPHB,survey,prior,quiet,before,64,5,0,1,0,11,25,8
+square,fixed,Druid/Circle of the Moon/XPHB,survey,prior,quiet,bend,64,5,0,1,0,11,25,8
+square,fixed,Druid/Circle of the Moon/XPHB,survey,prior,quiet,corner,64,5,0,2,1,9,25,8
+square,fixed,Druid/Circle of the Moon/XPHB,survey,prior,quiet,covered,64,5,0,2,1,9,25,8
+square,fixed,Druid/Circle of the Moon/XPHB,survey,prior,quiet,pursue,64,5,0,1,0,11,25,8
+square,fixed,Druid/Circle of the Moon/XPHB,survey,prior,quiet,ready,64,5,0,2,1,8,25,8
+square,fixed,Druid/Circle of the Moon/XPHB,survey,prior,quiet,reserve,64,5,0,2,1,8,25,8
+square,fixed,Druid/Circle of the Moon/XPHB,survey,prior,quiet,wall,64,5,0,1,0,11,25,8
+square,mixed,Druid,aura,check,ordinary,aid,64,4,0,7,2,0,35,
+square,mixed,Druid,aura,check,ordinary,before,64,4,0,7,2,0,35,
+square,mixed,Druid,aura,check,ordinary,bend,64,4,0,7,2,0,35,
+square,mixed,Druid,aura,check,ordinary,corner,64,4,0,4,2,0,35,
+square,mixed,Druid,aura,check,ordinary,covered,64,4,0,4,2,0,35,
+square,mixed,Druid,aura,check,ordinary,pursue,64,4,0,8,2,0,35,
+square,mixed,Druid,aura,check,ordinary,ready,64,4,0,4,2,0,35,
+square,mixed,Druid,aura,check,ordinary,reserve,64,4,0,4,2,0,35,
+square,mixed,Druid,aura,check,ordinary,wall,64,4,0,5,1,0,35,
+square,mixed,Druid,aura,check,quiet,aid,64,1,0,2,1,0,38,
+square,mixed,Druid,aura,check,quiet,before,64,1,0,2,1,0,38,
+square,mixed,Druid,aura,check,quiet,bend,64,1,0,2,1,0,38,
+square,mixed,Druid,aura,check,quiet,corner,64,1,0,1,1,0,38,
+square,mixed,Druid,aura,check,quiet,covered,64,1,0,1,1,0,38,
+square,mixed,Druid,aura,check,quiet,pursue,64,1,0,2,1,0,38,
+square,mixed,Druid,aura,check,quiet,ready,64,1,0,1,1,0,38,
+square,mixed,Druid,aura,check,quiet,reserve,64,1,0,1,1,0,38,
+square,mixed,Druid,aura,check,quiet,wall,64,1,0,1,1,0,38,
+square,mixed,Druid,aura,prior,ordinary,aid,64,5,0,8,1,0,34,
+square,mixed,Druid,aura,prior,ordinary,before,64,5,0,8,1,0,34,
+square,mixed,Druid,aura,prior,ordinary,bend,64,5,0,8,1,0,34,
+square,mixed,Druid,aura,prior,ordinary,corner,64,5,0,4,0,0,34,
+square,mixed,Druid,aura,prior,ordinary,covered,64,5,0,4,0,0,34,
+square,mixed,Druid,aura,prior,ordinary,pursue,64,5,0,8,1,0,34,
+square,mixed,Druid,aura,prior,ordinary,ready,64,5,0,4,0,0,34,
+square,mixed,Druid,aura,prior,ordinary,reserve,64,5,0,4,0,0,34,
+square,mixed,Druid,aura,prior,ordinary,wall,64,5,0,5,1,0,34,
+square,mixed,Druid,aura,prior,quiet,aid,64,1,0,2,0,0,37,
+square,mixed,Druid,aura,prior,quiet,before,64,1,0,2,0,0,37,
+square,mixed,Druid,aura,prior,quiet,bend,64,1,0,2,0,0,37,
+square,mixed,Druid,aura,prior,quiet,corner,64,1,0,1,0,0,37,
+square,mixed,Druid,aura,prior,quiet,covered,64,1,0,1,0,0,37,
+square,mixed,Druid,aura,prior,quiet,pursue,64,1,0,2,0,0,37,
+square,mixed,Druid,aura,prior,quiet,ready,64,1,0,1,0,0,37,
+square,mixed,Druid,aura,prior,quiet,reserve,64,1,0,1,0,0,37,
+square,mixed,Druid,aura,prior,quiet,wall,64,1,0,1,0,0,37,
+square,mixed,Druid,plain,check,ordinary,aid,64,3,0,6,2,0,18,
+square,mixed,Druid,plain,check,ordinary,before,64,3,0,6,2,0,18,
+square,mixed,Druid,plain,check,ordinary,bend,64,3,0,6,2,0,18,
+square,mixed,Druid,plain,check,ordinary,corner,64,3,0,3,2,0,18,
+square,mixed,Druid,plain,check,ordinary,covered,64,3,0,3,2,0,18,
+square,mixed,Druid,plain,check,ordinary,pursue,64,3,0,6,2,0,18,
+square,mixed,Druid,plain,check,ordinary,ready,64,3,0,3,2,0,18,
+square,mixed,Druid,plain,check,ordinary,reserve,64,3,0,3,2,0,18,
+square,mixed,Druid,plain,check,ordinary,wall,64,3,0,4,1,0,18,
+square,mixed,Druid,plain,check,quiet,aid,64,1,0,2,1,0,20,
+square,mixed,Druid,plain,check,quiet,before,64,1,0,2,1,0,20,
+square,mixed,Druid,plain,check,quiet,bend,64,1,0,2,1,0,20,
+square,mixed,Druid,plain,check,quiet,corner,64,1,0,1,1,0,20,
+square,mixed,Druid,plain,check,quiet,covered,64,1,0,1,1,0,20,
+square,mixed,Druid,plain,check,quiet,pursue,64,1,0,2,1,0,20,
+square,mixed,Druid,plain,check,quiet,ready,64,1,0,1,1,0,20,
+square,mixed,Druid,plain,check,quiet,reserve,64,1,0,1,1,0,20,
+square,mixed,Druid,plain,check,quiet,wall,64,1,0,1,1,0,20,
+square,mixed,Druid,plain,prior,ordinary,aid,64,5,0,8,2,0,18,
+square,mixed,Druid,plain,prior,ordinary,before,64,5,0,8,2,0,18,
+square,mixed,Druid,plain,prior,ordinary,bend,64,5,0,8,2,0,18,
+square,mixed,Druid,plain,prior,ordinary,corner,64,5,0,5,1,0,18,
+square,mixed,Druid,plain,prior,ordinary,covered,64,5,0,5,1,0,18,
+square,mixed,Druid,plain,prior,ordinary,pursue,64,5,0,8,2,0,18,
+square,mixed,Druid,plain,prior,ordinary,ready,64,5,0,5,1,0,18,
+square,mixed,Druid,plain,prior,ordinary,reserve,64,5,0,5,1,0,18,
+square,mixed,Druid,plain,prior,ordinary,wall,64,5,0,6,2,0,18,
+square,mixed,Druid,plain,prior,quiet,aid,64,3,0,4,1,0,20,
+square,mixed,Druid,plain,prior,quiet,before,64,3,0,4,1,0,20,
+square,mixed,Druid,plain,prior,quiet,bend,64,3,0,4,1,0,20,
+square,mixed,Druid,plain,prior,quiet,corner,64,3,0,3,1,0,20,
+square,mixed,Druid,plain,prior,quiet,covered,64,3,0,3,1,0,20,
+square,mixed,Druid,plain,prior,quiet,pursue,64,3,0,4,1,0,20,
+square,mixed,Druid,plain,prior,quiet,ready,64,3,0,3,1,0,20,
+square,mixed,Druid,plain,prior,quiet,reserve,64,3,0,3,1,0,20,
+square,mixed,Druid,plain,prior,quiet,wall,64,3,0,3,1,0,20,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,check,ordinary,aid,64,2,0,0,0,0,44,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,check,ordinary,before,64,2,0,0,0,0,44,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,check,ordinary,bend,64,2,0,0,0,0,44,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,check,ordinary,corner,64,2,0,0,0,0,44,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,check,ordinary,covered,64,2,0,0,0,0,44,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,check,ordinary,pursue,64,2,0,0,0,0,44,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,check,ordinary,ready,64,2,0,0,0,0,44,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,check,ordinary,reserve,64,2,0,0,0,0,44,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,check,ordinary,wall,64,2,0,0,0,0,44,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,check,quiet,aid,64,1,0,0,0,0,44,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,check,quiet,before,64,1,0,0,0,0,44,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,check,quiet,bend,64,1,0,0,0,0,44,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,check,quiet,corner,64,1,0,0,0,0,44,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,check,quiet,covered,64,1,0,0,0,0,44,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,check,quiet,pursue,64,1,0,0,0,0,44,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,check,quiet,ready,64,1,0,0,0,0,44,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,check,quiet,reserve,64,1,0,0,0,0,44,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,check,quiet,wall,64,1,0,0,0,0,44,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,prior,ordinary,aid,64,2,0,2,0,0,42,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,prior,ordinary,before,64,2,0,2,0,0,42,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,prior,ordinary,bend,64,2,0,2,0,0,42,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,prior,ordinary,corner,64,2,0,1,0,0,42,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,prior,ordinary,covered,64,2,0,1,0,0,42,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,prior,ordinary,pursue,64,2,0,2,0,0,42,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,prior,ordinary,ready,64,2,0,1,0,0,42,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,prior,ordinary,reserve,64,2,0,1,0,0,42,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,prior,ordinary,wall,64,2,0,1,0,0,42,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,prior,quiet,aid,64,0,0,0,0,0,43,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,prior,quiet,before,64,0,0,0,0,0,43,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,prior,quiet,bend,64,0,0,0,0,0,43,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,prior,quiet,corner,64,0,0,0,0,0,43,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,prior,quiet,covered,64,0,0,0,0,0,43,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,prior,quiet,pursue,64,0,0,0,0,0,43,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,prior,quiet,ready,64,0,0,0,0,0,43,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,prior,quiet,reserve,64,0,0,0,0,0,43,
+square,mixed,Druid/Circle of the Moon/XPHB,aura,prior,quiet,wall,64,0,0,0,0,0,43,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,check,ordinary,aid,64,2,0,0,0,0,22,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,check,ordinary,before,64,2,0,0,0,0,22,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,check,ordinary,bend,64,2,0,0,0,0,22,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,check,ordinary,corner,64,2,0,0,0,0,22,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,check,ordinary,covered,64,2,0,0,0,0,22,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,check,ordinary,pursue,64,2,0,0,0,0,22,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,check,ordinary,ready,64,2,0,0,0,0,22,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,check,ordinary,reserve,64,2,0,0,0,0,22,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,check,ordinary,wall,64,2,0,0,0,0,22,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,check,quiet,aid,64,1,0,0,0,0,22,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,check,quiet,before,64,1,0,0,0,0,22,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,check,quiet,bend,64,1,0,0,0,0,22,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,check,quiet,corner,64,1,0,0,0,0,22,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,check,quiet,covered,64,1,0,0,0,0,22,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,check,quiet,pursue,64,1,0,0,0,0,22,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,check,quiet,ready,64,1,0,0,0,0,22,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,check,quiet,reserve,64,1,0,0,0,0,22,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,check,quiet,wall,64,1,0,0,0,0,22,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,prior,ordinary,aid,64,4,0,5,1,0,20,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,prior,ordinary,before,64,4,0,5,1,0,20,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,prior,ordinary,bend,64,4,0,5,1,0,20,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,prior,ordinary,corner,64,4,0,3,1,0,20,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,prior,ordinary,covered,64,4,0,3,1,0,20,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,prior,ordinary,pursue,64,4,0,5,1,0,20,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,prior,ordinary,ready,64,4,0,3,1,0,20,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,prior,ordinary,reserve,64,4,0,3,1,0,20,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,prior,ordinary,wall,64,4,0,3,1,0,20,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,prior,quiet,aid,64,3,0,3,1,0,21,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,prior,quiet,before,64,3,0,3,1,0,21,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,prior,quiet,bend,64,3,0,3,1,0,21,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,prior,quiet,corner,64,3,0,2,1,0,21,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,prior,quiet,covered,64,3,0,2,1,0,21,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,prior,quiet,pursue,64,3,0,3,1,0,21,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,prior,quiet,ready,64,3,0,2,1,0,21,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,prior,quiet,reserve,64,3,0,2,1,0,21,
+square,mixed,Druid/Circle of the Moon/XPHB,plain,prior,quiet,wall,64,3,0,2,1,0,21,

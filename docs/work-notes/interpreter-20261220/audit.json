@@ -1,0 +1,202 @@
+{
+  "both": 337,
+  "cards": "846ba1e8463f79e33c9fbb73caedc0bb403c142035f58405858ae94d062b887e",
+  "code": {
+    "interpret_bank.py": "ff552382e1e3804a873b4dc55e8ba5b661b13a18f27647889a63cde19f4da9c8",
+    "interpret_banner.py": "e0fafd67d6fee23398248c64365f26dd2427b90b63cf3fb8f3449937290c04cb",
+    "interpret_cards.py": "20ae3ac0138e43f537248c78d22741b72d118f584fc471d86c7ccb3cee720d84",
+    "interpret_census.py": "495eb5880cb16859ad6b98adfa473ceef11f41200f9f8db6289145906957747f",
+    "interpret_checks.py": "b2ee8ef5fa6024e3ce85ebad709d7b0ac47217c50d8fee49bbf4fdf2837172a9",
+    "interpret_fight.py": "054ac6f3de65be9e482e1f617cbcb2bda92f2df56b9e00ce2976468304bda0a4",
+    "interpret_group.py": "fa862658835b4272156ba4e37dc0fc7b5d5141c9f68df33529ff86ec619f24f7",
+    "interpret_languages.py": "fa65e7fb8b98d3feb8e92c2ad537d9c118277e2a246f8a78d919a2dfb0f6055c",
+    "interpret_mix.py": "74324b2c2bb47d014ed03b6da1bffbef1d7790ec8136773082d23790611135bc",
+    "interpret_options.py": "aaadd77a7dd77b714f9064a740d281a6601386d14d39baf69a79577fece7f5ba",
+    "interpret_order.py": "45546e985940c130f6dd5f04c189632ebe657a3bce21ef11d6f4ab5202c77d8d",
+    "interpret_report.py": "857b4afee980731d88ab023fb7983b653adc4bde8863c41f22b612edaac3b334",
+    "interpret_results.py": "48b3b291395a6806571100a87098dd5c2c59ea883d34fa200848b83e614f70fd",
+    "interpret_trials.py": "9281b4e4f860c42dbe6a6e8dfc388a183013b6ac691b96e841aa61a3142c13f2"
+  },
+  "comparisons": 32186,
+  "field": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "files": [
+    [
+      "assignments.csv.gz",
+      1024,
+      "3080c911517e47f746c8699e8f26c49414f22c2a6594a6eba5539556f065bc9b"
+    ],
+    [
+      "availability.csv.gz",
+      548,
+      "e2f283941bde48304288aebde54a0e7273ea80f96477d001d51f90adfb3508d6"
+    ],
+    [
+      "batches.csv.gz",
+      7904,
+      "dfba5ecbfe9e9b4e5b943f13fea66108811e00b558d6d9d51f18145d920e3807"
+    ],
+    [
+      "comparisons.csv",
+      548,
+      "500949898c49a7b57116958d9cdfc063dfda8880773febd507deac7c94a79c2d"
+    ],
+    [
+      "cross.csv",
+      46,
+      "42a1e26a98ad41f3675b6b93288324d5d2bf660a0676b9ffaf9c0dc281c0f38e"
+    ],
+    [
+      "healing.csv.gz",
+      2408,
+      "37d09e34cfe939881cf70f29a7dbf57658294d7f3c56867abed3770ecc836436"
+    ],
+    [
+      "history.csv",
+      177,
+      "2f5424bb4d55c83f8b38e14813e59184e27f63f250c78692720216f2d2af95ae"
+    ],
+    [
+      "languages.csv",
+      512,
+      "9c6bacdd0b4804968fc69393ac50a067d035200634333de65dbd960936d131a7"
+    ],
+    [
+      "loss.csv.gz",
+      860,
+      "6c515581e37df88817dedfe71a64a958ad87b9591458458e3c2eb2152f87ae28"
+    ],
+    [
+      "opposite.csv.gz",
+      1848,
+      "bf9d42afbfbf79d14f4b25155b5301762d895819c33b9f6410da06d50f9f3f40"
+    ],
+    [
+      "overlap.csv.gz",
+      188,
+      "b28e4e8f514dd85deebf26a07d5a6ad8f345099d2be841321295585cd1b67b68"
+    ],
+    [
+      "path.csv.gz",
+      134704,
+      "efb92f5a3a49879ff52e05815f18e33f49ccb26a9381db36d110fb31609fa287"
+    ],
+    [
+      "random.csv",
+      64,
+      "fd7804efd5abdf1d662dac4ed5e8ffdcd45ae5f86dc9a906cab41f3327a29862"
+    ],
+    [
+      "recovery.csv",
+      16,
+      "02b088e452c92df2c8ac2728889c85cfe61062bd73eb6a503787123c7935c831"
+    ],
+    [
+      "registry.csv",
+      572,
+      "cdcc07bb2f58580e3f397d8a90a86690992273fdb52bf92b5565ec4554522a2d"
+    ],
+    [
+      "roster.csv.gz",
+      2192,
+      "62c967b2c8ffb02bc40ca5b27658447c28e9befa0dedad4e18165793acc80316"
+    ],
+    [
+      "tools.csv",
+      208,
+      "cc275f82ef88c7a2dcc148f9e9ecd45ff1dd3be01b71ef31e6ec94a1893c8095"
+    ]
+  ],
+  "primary": "square",
+  "rankEligible": false,
+  "reversed": 1848,
+  "source": "509a3e5af896535adf05b14f3d31c1e6ab0a8a8f8a0bea17f80db5b0d7ee65da",
+  "trials": {
+    "banner": {
+      "primary": {
+        "primary": "square",
+        "quarantined": {}
+      },
+      "source": "38a2e6cf93296d4ca7ce09c1c10c6e0ca918d6db2fefe51a8ce686516014cc87"
+    },
+    "communication": {
+      "exposed": 8419,
+      "negative": 106,
+      "ordering": "fbe15363feecbe1c58955bad5c0abcd7305855876240cd929883f79c9e3f1111",
+      "primary": {
+        "primary": "square",
+        "quarantined": {}
+      },
+      "source": "3dfe257d29346e63bfef28b790c41a61cde2808e9bb361c849278b19dcd3ab5e"
+    },
+    "languages": {
+      "perPlayer": "107/330",
+      "primary": {
+        "primary": "square",
+        "quarantined": {}
+      },
+      "source": "3886c2496089f09feab823a95a158849fbbb9f196615298328d371d2b20464e7",
+      "weights": [
+        "2472973441/11859210000",
+        "1186583669/11859210000",
+        "1186583669/11859210000",
+        "569347321/11859210000",
+        "1186583669/11859210000",
+        "569347321/11859210000",
+        "569347321/11859210000",
+        "273184589/11859210000",
+        "1186583669/11859210000",
+        "569347321/11859210000",
+        "569347321/11859210000",
+        "273184589/11859210000",
+        "569347321/11859210000",
+        "273184589/11859210000",
+        "273184589/11859210000",
+        "131079601/11859210000"
+      ]
+    },
+    "options": {
+      "primary": {
+        "primary": "square",
+        "quarantined": {}
+      },
+      "source": "c4114356c94fc47d41fb2441bae429883dde01efe731c50d4236e06766d5800a"
+    },
+    "roster": {
+      "affected": 5586,
+      "fields": [
+        "safe",
+        "dead",
+        "patrol",
+        "patrolDead",
+        "trip",
+        "actor",
+        "present",
+        "slots",
+        "cast",
+        "scroll",
+        "station",
+        "joined",
+        "laterSlot",
+        "laterScroll",
+        "roadClear"
+      ],
+      "groups": {
+        "mindDistinct": 2,
+        "mindPatterns": 395,
+        "mindSplit": 3,
+        "ordinaryDistinct": 2,
+        "ordinaryPatterns": 395,
+        "ordinarySplit": 3
+      },
+      "initial": 391912,
+      "primary": {
+        "primary": "square",
+        "quarantined": {}
+      },
+      "source": "fc5cc478a99ce4b84b4dee8ab5aff78b1008399415b630323106793cd9109fc8"
+    }
+  }
+}

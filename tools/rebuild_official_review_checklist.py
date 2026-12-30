@@ -945,6 +945,8 @@ def is_artificer_legacy_duplicate(row: Row) -> bool:
 def row_date(row: Row, dates: dict[str, str]) -> str:
     if row.source=="DnDBeyondDrops" and row.name_en=="Fighter - Sorrow Knight":
         return "2026-10-01"
+    if row.source=="DnDBeyondDrops" and row.name_en=="Druid - Circle of Vermin":
+        return "2026-12-03"
     return date_for_source(row.source, dates)
 
 
@@ -1248,6 +1250,13 @@ def main() -> None:
     text = CHECKLIST.read_text(encoding="utf-8")
     build_rows = parse_build_rows(text)
     parsed_rows = parse_rows(text)
+    if '--discover' in sys.argv[1:]:
+        if __package__:
+            from .ua_successors import candidates, audit_lines
+        else:
+            from ua_successors import candidates, audit_lines
+        for line in audit_lines(candidates(ROOT, parsed_rows)):
+            print(line)
     from dataclasses import replace
     parsed_rows = [replace(r,source=r.source.replace("UAWarlockAndWizard + ","UAWizardRevisited + ",1))
                    if r.name_en.startswith("Wizard - Theurgy - ") and r.source.startswith("UAWarlockAndWizard + ") else r for r in parsed_rows]
@@ -1264,7 +1273,7 @@ def main() -> None:
     current={(r.name_en,r.source):r for r in rows}
     for name,cn,source,_ in player_rows():
         if (name,source) not in current:
-            rows.append(Row("- [ ]",name,cn,source,"已核出版源，数值覆盖见全资源核算"))
+            rows.append(Row("- [ ]",name,cn,source,"已核出版源，待核适用规则、数值覆盖与本版评审"))
             current[name,source]=rows[-1]
         else:
             old = current[name,source]

@@ -142,7 +142,11 @@ def install(stage, raw):
         ),
     )
     batches(raw, stage, manifest, version)
+    from ..build_scope import admitted
+    eligible = admitted()
     for k, details in read(INPUTS / "sources.json").items():
+        if (k, 'default') not in eligible:
+            continue
         target = (ROOT / details["original_path"]).resolve()
         if not target.is_relative_to(ROOT / "Rankings" / "构筑"):
             raise ValueError(k)

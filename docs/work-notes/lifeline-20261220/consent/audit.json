@@ -1,0 +1,38 @@
+{
+  "both": 30,
+  "comparisons": 672,
+  "files": [
+    [
+      "consent.csv",
+      96,
+      "34ec8fc839acec5f5b78772f98957c5484d1320498be1769c0be45d333106b7f"
+    ],
+    [
+      "history.csv",
+      172,
+      "e524f7a4a8a81098d72d80c40a0d860c752f4b72a9e2ec088b0db923265f640a"
+    ],
+    [
+      "opposite.csv",
+      153,
+      "685ecb1556a6179b1551ccc49bbb0bae22dcf8945d10cc3932762b886f124afe"
+    ],
+    [
+      "replies.csv.gz",
+      25257,
+      "4c49ede1d810b239bce723b2dec460b7ca52a0de8594f35e3fa961aed9f58297"
+    ]
+  ],
+  "parent": "34c8bd96e80ed64f5dd56a11c33ffa2bc86ce328e663e7e2f9479aefe13e056c",
+  "primary": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "rankEligible": false,
+  "reversals": 153,
+  "scripts": {
+    "patrol_consent.py": "0f5cf7bfeacc756410f4eaa2944b8293bc6c1250c85a498f2479d80d16a44d8e",
+    "patrol_ruling.py": "a00f68a0230d16c2011f68c3745d70ba42bc19a4a772aac8c80227546595d673"
+  },
+  "source": "4a251cea16f84cc1e09817226b89191175a1bfc06a51b643a7a85e9ccb4d2657"
+}

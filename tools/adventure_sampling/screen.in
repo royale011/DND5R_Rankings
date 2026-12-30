@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>少算多少，哪些结论会改变？</title>
+<style>
+*{box-sizing:border-box}
+:root{font:16px/1.55 system-ui,sans-serif;color:#163447;background:#f4f4ef;font-variant-numeric:tabular-nums}
+body{margin:0}main{max-width:1090px;margin:auto;padding:36px 28px}
+h1{font:700 clamp(25px,4vw,39px)/1.24 serif;letter-spacing:.02em;margin:.6em 0 .45em}
+h2{font-size:1.23rem;margin:1.45em 0 .6em}
+.small{font-size:.86rem;color:#8d4915;letter-spacing:.09em;font-weight:650}
+p{color:#45606e;max-width:850px;margin:.4rem 0 1.15rem}
+.controls{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin:1.1rem 0}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+button,select{font:inherit;padding:7px 12px;border-radius:6px;background:white;color:#18384b;border:1px solid #a9bdc5;cursor:pointer}
+button[aria-pressed=true]{color:white;background:#173e52;border-color:#173e52}
+button:focus-visible,select:focus-visible{outline:3px solid #ca6927}
+#cards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+#cards>div{padding:17px;border-radius:9px;background:#fff;border:1px solid #d5dfdf;display:flex;flex-direction:column}
+#cards small{color:#496372;font-size:.87rem}
+#cards b{color:#06665d;font-size:1.72rem}#cards .notice b{color:#9a441a}
+.view{padding:16px;background:white;border:1px solid #d2dcdb;border-radius:10px}
+#graph{display:grid;gap:11px}.line{display:grid;align-items:center;grid-template-columns:minmax(8.3rem,22%) auto 5.3rem 5rem;gap:12px}
+.bar{height:14px;background:#eff1ed;overflow:hidden;border-radius:4px}
+.bar span{display:block;height:100%;background:#91b8b2}
+.line.active .bar span{background:#00726b}
+.line.active{font-weight:650;color:#06564f}
+.line>span{text-align:right}
+.line>span:last-child{color:#a23819}.line.head{font-size:.83rem;color:#4b6273}
+#hint{min-height:3.1em;color:#294e5e;margin:1rem 0 0}
+.items>div{display:grid;align-items:center;grid-template-columns:minmax(0,2.6fr) repeat(4,1fr);gap:.8rem;padding:.64rem 0;border-bottom:1px solid #e4e8e6}
+.items>div:last-child{border:0}
+.items b{overflow-wrap:anywhere}
+.items span{text-align:right}
+.items .alert{color:#a5391b;font-weight:bold}
+.muted{font-size:.9rem;color:#405e70}
+details{margin-top:1.1rem}summary{cursor:pointer}
+#proof{font-size:.92rem}
+@media(max-width:720px){
+ main{padding:22px 14px}
+ #cards{grid-template-columns:1fr 1fr}
+ #cards>div,.view{padding:12px}
+ nav button,select{font-size:.89rem;padding:7px 8px}
+ .line{grid-template-columns:7rem auto 3.7rem 2rem;gap:7px;font-size:.85rem}
+ .line.head{font-size:.78rem}
+ .items .muted{display:none}
+ .items>div{grid-template-columns:1fr 1fr;font-size:.93rem;gap:4px;padding:.9rem 0}
+ .items b{grid-column:span 2}
+ .items span{text-align:left}
+ .items span:before{content:attr(data-name)' ';color:#50707b;font-size:.77rem;font-weight:400}
+ #cards b{font-size:1.42rem}
+ select{max-width:73vw}
+}
+</style>
+<main>
+<div class="small">5R　／　__SCOPE__　·　不改正式排名</div>
+<h1>少算多少，哪些结论会改变？</h1>
+<p>以原二十个冒险日的全量重放为对照。每批 2,048 次，两批独立确认，沿用旧档线。选择一组角色和一种做法，查看需要重查的位置。</p>
+<div class="controls"><nav id="group"></nav><label>做法　<select id="method"></select></label></div>
+<div id="cards" aria-live="polite"></div>
+<h2>确认次数与跨档</h2>
+<div class="view"><div id="graph"></div><p id="hint"></p></div>
+<h2>差得最多的阶段</h2>
+<div class="view items" id="stages"></div>
+<p class="muted">按综合分偏差的绝对值取前八。分差为试算减全量。每个子职在四个阶段各计一次。变号指同级、同题、同一队友安排下，两批平均的净增从正到负或从负到正。变成零另记。</p>
+<h2>单篇实际重放用了多久？</h2>
+<div class="view" id="proof"></div>
+<details><summary>哪些结论仍需验证？</summary><p>样本波动只能提示风险。即使某个阶段没跨档，一道题的正负号仍可能错。重查单题属于另一轮探索，不包含在上方“连续两次稳定”的统计中。时间使用同一台机器，包含确认、选路、补算和启动。这里只测原日程数值计算，不含人物制作、其他评测项目和新版完整任务。</p></details>
+</main>
+<script>
+const report=__DATA__;
+const by=id=>document.getElementById(id);
+const labels={quarter:'固定四分之一',loose:'先看分数',guard:'保护档位',order:'再保护先后',repeat:'连续两次稳定','repeat-order':'两次稳定及先后',exact:'全量'};
+const notes={quarter:'两批各算前 512 次。只减确认次数，准备和策略预演照常进行。',loose:'从 256 次开始，每次加倍。整体净增与分数的波动降到试验界限时停止。',guard:'若估计范围涉及不同档位，继续计算。这个范围可能漏掉真实结果。',order:'再检查同阶角色之间的差距。涉及重叠的双方都继续算，已停下的也可以补算。',repeat:'相邻两次检查均通过分数和档位条件，且两次同档、净增同号，才提前停。','repeat-order':'先要求连续两次稳定，再检查同阶分数范围是否重叠。',exact:'两批各 2,048 次。这里只提供核对值，不能替代完整新版题位。'};
+let index=0;
+for(const [key,name]of Object.entries(labels))by('method').add(new Option(name,key));
+by('method').value='repeat';
+function element(root,tag,text,cls){
+ const node=document.createElement(tag);if(text!=null)node.textContent=text;
+ if(cls)node.className=cls; root.append(node);return node;
+}
+function refresh(){
+ const g=report[index],k=by('method').value,r=g.summary[k],n=g.summary.exact.confirm;
+ const rows=g.rows.filter(x=>x.policy===k); const stages=rows.length, size=stages/4;
+ const choices=by('group');choices.replaceChildren();
+ report.forEach(({group},i)=>{let b=element(choices,'button',group);b.type='button';b.setAttribute('aria-pressed',i===index);b.onclick=()=>{index=i;refresh();by('group').children[i].focus()}});
+ let cards=by('cards');cards.replaceChildren();
+ for(const [name,num,desc,notice]of [
+ ['少算的确认次数',((1-r.confirm/n)*100).toFixed(1)+'%',r.confirm.toLocaleString('zh')+' 次实际需求',false],
+ ['跨错档的阶段',r.gradeChanges+' / '+stages,'最大分差 '+r.maxScoreError.toFixed(3),r.gradeChanges],
+ ['先后相反',r.rankReversals+' / '+(2*size*(size-1)),'只在本组同阶比较',r.rankReversals],
+ ['逐日净增变号',r.opposite+' / '+r.daily,'最大幅度 '+r.largestOppositePP.toFixed(3)+' pp',r.opposite]]){
+  const c=element(cards,'div',null,notice?'notice':'');element(c,'small',name);element(c,'b',num);element(c,'small',desc);
+ }
+ let graph=by('graph');graph.replaceChildren();
+ let title=element(graph,'div',null,'line head');
+ ['做法','需要的确认次数','占比','错档'].forEach(s=>element(title,'span',s));title.firstChild.style.textAlign='left';
+ for(const [key,name]of Object.entries(labels)){
+  const d=g.summary[key];const x=d.confirm*100/n;
+  let line=element(graph,'div',null,'line'+(k===key?' active':''));
+  element(line,'div',name);const bar=element(line,'div',null,'bar');element(bar,'span').style.width=x+'%';
+  element(line,'span',x.toFixed(1)+'%');element(line,'span',d.gradeChanges);
+ }
+ by('hint').textContent=notes[k]+' 该组有 '+r.fullStages+' 个阶段跑完全部确认。另有 '+r.vanished+' 处原有的差额被估成零，'+r.spurious+' 处原来持平却估出了差额。';
+ let table=by('stages');table.replaceChildren();let head=element(table,'div',null,'muted');
+ const titles=['全量档','试算档','分差','每批次数'];element(head,'b','子职和阶段');titles.forEach(t=>element(head,'span',t));
+ rows.sort((a,b)=>Math.abs(b.scoreError)-Math.abs(a.scoreError)).slice(0,8).forEach(row=>{
+  let tr=element(table,'div');element(tr,'b',row.name+' · T'+row.tier);
+  [row.goal,row.estimate,(row.scoreError>0?'+':'')+row.scoreError.toFixed(3),row.n].forEach((x,i)=>{element(tr,'span',x,row.goal!==row.estimate&&i===1?'alert':'').dataset.name=titles[i]});
+ });
+ let detail=by('proof');detail.replaceChildren();
+ if(!g.clock.length)element(detail,'p','这批用于独立检验误差，未逐人测量时间。');
+ else{
+  element(detail,'p','以下为另测的单题补算方案，先检查两次稳定，再复核可能变号的单题。每人两次颠倒运行顺序，显示平均秒数。');
+  let rows=element(detail,'div',null,'items');const fields=['直接全算','追加复核','节时','少算次数'];let header=element(rows,'div',null,'muted');element(header,'b','子职');fields.forEach(v=>element(header,'span',v));
+  for(const a of g.clock){let tr=element(rows,'div');element(tr,'b',a.name);
+   [a.full.toFixed(2)+' 秒',a.risk.toFixed(2)+' 秒',(100*(1-a.risk/a.full)).toFixed(1)+'%',(100*(1-a.fraction)).toFixed(1)+'%'].forEach((v,j)=>element(tr,'span',v,j===2&&a.risk>a.full?'alert':'').dataset.name=fields[j]);}
+ }
+}
+by('method').onchange=refresh;refresh();
+</script></html>

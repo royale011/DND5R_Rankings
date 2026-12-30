@@ -1,0 +1,85 @@
+{
+  "scope": "Actual source Pact-slot payments and one-minute recovery; spell target effects and full adventure not claimed",
+  "rankEligible": false,
+  "rawTraceSha256": "f914ef8ff05086fd1327c5af7984fc568895d52d61f65cd434f2c91b08661c29",
+  "label": "two-expended-of-three-recovers-two",
+  "at": 72,
+  "resource": {
+    "feature": "Magical Cunning",
+    "featureRef": {
+      "name": "Magical Cunning",
+      "path": "5etools-src/data/class/class-warlock.json",
+      "pointer": "/classFeature/21",
+      "sha256": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4",
+      "sourceId": "XPHB:5etools-src/data/class/class-warlock.json#/classFeature/21",
+      "visibility": "public"
+    },
+    "masterRef": null,
+    "usage": "used",
+    "initialHistory": {
+      "usedSinceLastLongRest": false,
+      "sourceRef": "fixture:quiet-cunning-episode#explicit-initial-use"
+    },
+    "pending": null,
+    "durationSeconds": 60,
+    "pactRank": 5,
+    "maximumSlots": 3,
+    "slots": 3,
+    "exhaustion": 0,
+    "lifeRef": {
+      "name": "Exhaustion",
+      "path": "5etools-src/data/conditionsdiseases.json",
+      "pointer": "/condition/7",
+      "sha256": "c561fbf148e1dd2c9db7a93ec8892af5b7c4ebdd6b2de2fcc7882d2796d6bef3",
+      "sourceId": "XPHB:5etools-src/data/conditionsdiseases.json#/condition/7",
+      "visibility": "public"
+    },
+    "recoveryMaximum": 2,
+    "wouldRecover": 0,
+    "available": false,
+    "contextGaps": []
+  },
+  "events": [
+    {
+      "kind": "rite-start",
+      "actorId": "warlock-11",
+      "at": 12,
+      "actionId": "a3",
+      "sourceRef": {
+        "name": "Magical Cunning",
+        "path": "5etools-src/data/class/class-warlock.json",
+        "pointer": "/classFeature/21",
+        "sha256": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4",
+        "sourceId": "XPHB:5etools-src/data/class/class-warlock.json#/classFeature/21",
+        "visibility": "public"
+      }
+    },
+    {
+      "kind": "rite-completed",
+      "actorId": "warlock-11",
+      "at": 72,
+      "actionId": "a3",
+      "sourceRef": {
+        "name": "Magical Cunning",
+        "path": "5etools-src/data/class/class-warlock.json",
+        "pointer": "/classFeature/21",
+        "sha256": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4",
+        "sourceId": "XPHB:5etools-src/data/class/class-warlock.json#/classFeature/21",
+        "visibility": "public"
+      },
+      "masterRef": null,
+      "after": 3,
+      "before": 1,
+      "recovered": 2,
+      "slotTurn": true
+    }
+  ],
+  "translationCheck": {
+    "name": "秘法回流",
+    "level20Name": "魔能掌控",
+    "englishRule": "Regain expended Pact slots up to half the maximum, rounded up; level 20 restores all through the same use.",
+    "chmPath": "DND5e_chm/玩家手册2024/角色职业/魔契师/魔契师.htm",
+    "chmSha256": "899378d449d691caab2910a53674b68f1c355ca934b3fcccb9548669ced2a913",
+    "discrepancy": "CHM says half the expended slots. The pinned current English rule caps by half the maximum instead."
+  }
+}

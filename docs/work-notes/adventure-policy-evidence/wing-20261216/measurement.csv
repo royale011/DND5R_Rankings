@@ -1,0 +1,442 @@
+﻿grid,seat,plan,seed,saw,shortStop,surveyStop,shortHP,surveyHP,shortAt,surveyAt,relay,outcome
+square,Druid,survey,316412004,1,reported,reported,26,43,41234,41240,1,empty
+square,Druid,missing,316412004,1,reported,reported,26,43,41234,41240,0,reported
+square,Druid,quiet,316412004,1,reported,reported,26,43,41240,41246,1,empty
+square,Druid/Circle of the Moon/XPHB,survey,316412004,1,reported,reported,46,73,41234,41240,1,empty
+square,Druid/Circle of the Moon/XPHB,missing,316412004,1,reported,reported,46,73,41234,41240,0,reported
+square,Druid/Circle of the Moon/XPHB,quiet,316412004,1,reported,reported,46,73,41240,41246,1,empty
+square,Wizard/Transmuter/AU,survey,316412004,1,reported,reported,15,62,41192,41198,1,empty
+square,Wizard/Transmuter/AU,missing,316412004,1,reported,reported,15,62,41192,41198,0,reported
+square,Druid,survey,316412005,0,declined,declined,73,73,41132,41132,0,declined
+square,Druid,quiet,316412005,1,outside-cover,outside-cover,28,15,41192,41198,0,outside-cover
+square,Druid/Circle of the Moon/XPHB,survey,316412005,0,declined,declined,73,73,41132,41132,0,declined
+square,Druid/Circle of the Moon/XPHB,quiet,316412005,1,reported,reported,48,35,41228,41234,1,defer
+square,Wizard/Transmuter/AU,survey,316412005,0,declined,declined,62,62,41132,41132,0,declined
+square,Druid,survey,316412007,1,down,reported,0,33,41180,41240,1,lair
+square,Druid,quiet,316412007,1,down,reported,0,33,41186,41246,1,lair
+square,Druid/Circle of the Moon/XPHB,survey,316412007,1,reported,reported,23,53,41234,41240,1,lair
+square,Druid/Circle of the Moon/XPHB,quiet,316412007,1,reported,reported,23,53,41234,41246,1,lair
+square,Wizard/Transmuter/AU,survey,316412007,0,back-without-view,back-without-view,54,54,41168,41168,0,back-without-view
+square,Druid,survey,316412008,1,reported,reported,38,33,41234,41240,1,installed
+square,Druid,quiet,316412008,1,reported,reported,38,33,41234,41240,1,installed
+square,Druid/Circle of the Moon/XPHB,survey,316412008,1,reported,reported,58,65,41234,41240,1,installed
+square,Druid/Circle of the Moon/XPHB,quiet,316412008,1,reported,reported,58,65,41234,41240,1,installed
+square,Wizard/Transmuter/AU,survey,316412008,1,reported,reported,18,62,41192,41198,1,installed
+square,Druid,survey,316412009,1,seen-out-B6,seen-out-B6,32,17,41228,41234,0,seen-out-B6
+square,Druid,quiet,316412009,1,seen-out-B6,seen-out-B6,32,17,41234,41240,0,seen-out-B6
+square,Druid/Circle of the Moon/XPHB,survey,316412009,1,seen-out-B6,seen-out-B6,52,51,41228,41234,0,seen-out-B6
+square,Druid/Circle of the Moon/XPHB,quiet,316412009,1,seen-out-B6,reported,52,51,41234,41276,1,defer
+square,Wizard/Transmuter/AU,survey,316412009,0,back-without-view,back-without-view,39,39,41204,41204,0,back-without-view
+square,Druid,survey,316412010,1,reported,reported,31,42,41240,41246,1,lair
+square,Druid,quiet,316412010,1,reported,reported,31,42,41240,41246,1,lair
+square,Druid/Circle of the Moon/XPHB,survey,316412010,1,reported,reported,51,62,41240,41246,1,lair
+square,Druid/Circle of the Moon/XPHB,quiet,316412010,1,reported,reported,51,62,41240,41246,1,lair
+square,Wizard/Transmuter/AU,survey,316412010,1,reported,reported,11,62,41192,41198,1,lair
+square,Druid,survey,316412011,1,reported,reported,26,12,41228,41234,1,installed
+square,Druid,quiet,316412011,1,reported,reported,26,12,41228,41234,1,installed
+square,Druid/Circle of the Moon/XPHB,survey,316412011,1,reported,reported,46,32,41228,41234,1,installed
+square,Druid/Circle of the Moon/XPHB,quiet,316412011,1,reported,reported,46,32,41228,41234,1,installed
+square,Wizard/Transmuter/AU,survey,316412011,0,back-without-view,back-without-view,38,38,41168,41168,0,back-without-view
+square,Druid,survey,316412012,0,seen-in-B6,seen-in-B6,73,73,41174,41174,0,seen-in-B6
+square,Druid,quiet,316412012,1,outside-cover,outside-cover,18,53,41222,41228,0,outside-cover
+square,Druid/Circle of the Moon/XPHB,survey,316412012,0,seen-in-B6,seen-in-B6,73,73,41174,41174,0,seen-in-B6
+square,Druid/Circle of the Moon/XPHB,quiet,316412012,1,outside-cover,outside-cover,38,73,41222,41228,0,outside-cover
+square,Wizard/Transmuter/AU,survey,316412012,0,seen-in-B6,seen-in-B6,62,62,41174,41174,0,seen-in-B6
+square,Druid,survey,316412014,0,seen-in-B6,seen-in-B6,73,73,41144,41144,0,seen-in-B6
+square,Druid,quiet,316412014,1,reported,down,1,0,41228,41180,0,down
+square,Druid/Circle of the Moon/XPHB,survey,316412014,0,seen-in-B6,seen-in-B6,73,73,41144,41144,0,seen-in-B6
+square,Druid/Circle of the Moon/XPHB,quiet,316412014,1,reported,reported,37,6,41228,41234,1,lair
+square,Wizard/Transmuter/AU,survey,316412014,0,seen-in-B6,seen-in-B6,62,62,41144,41144,0,seen-in-B6
+square,Druid,survey,316412015,1,reported,reported,13,20,41234,41240,1,defer
+square,Druid,quiet,316412015,1,reported,reported,13,20,41240,41246,1,defer
+square,Druid/Circle of the Moon/XPHB,survey,316412015,1,reported,reported,33,40,41234,41240,1,defer
+square,Druid/Circle of the Moon/XPHB,quiet,316412015,1,reported,reported,33,40,41240,41246,1,defer
+square,Wizard/Transmuter/AU,survey,316412015,0,back-without-view,back-without-view,40,40,41174,41174,0,back-without-view
+square,Druid,survey,316412016,1,down,reported,0,22,41174,41228,1,defer
+square,Druid,quiet,316412016,1,down,reported,0,22,41180,41234,1,defer
+square,Druid/Circle of the Moon/XPHB,survey,316412016,1,reported,reported,30,53,41222,41228,1,defer
+square,Druid/Circle of the Moon/XPHB,quiet,316412016,1,reported,reported,30,53,41228,41234,1,defer
+square,Wizard/Transmuter/AU,survey,316412016,0,back-without-view,back-without-view,42,42,41162,41162,0,back-without-view
+square,Druid,survey,316412017,1,reported,reported,24,33,41222,41228,1,defer
+square,Druid,quiet,316412017,1,reported,reported,24,33,41228,41234,1,defer
+square,Druid/Circle of the Moon/XPHB,survey,316412017,1,reported,reported,44,53,41222,41228,1,defer
+square,Druid/Circle of the Moon/XPHB,quiet,316412017,1,reported,reported,44,53,41228,41234,1,defer
+square,Wizard/Transmuter/AU,survey,316412017,0,back-without-view,back-without-view,50,50,41162,41162,0,back-without-view
+square,Druid,survey,316412019,0,declined,declined,73,73,41150,41150,0,declined
+square,Druid,quiet,316412019,1,down,seen-out-B6,0,4,41198,41216,0,seen-out-B6
+square,Druid/Circle of the Moon/XPHB,survey,316412019,0,declined,declined,73,73,41150,41150,0,declined
+square,Druid/Circle of the Moon/XPHB,quiet,316412019,1,seen-out-B6,seen-out-B6,17,24,41210,41216,0,seen-out-B6
+square,Wizard/Transmuter/AU,survey,316412019,0,declined,declined,62,62,41150,41150,0,declined
+square,Druid,survey,316412020,0,declined,declined,73,73,41144,41144,0,declined
+square,Druid,quiet,316412020,1,reported,reported,13,31,41240,41246,1,defer
+square,Druid/Circle of the Moon/XPHB,survey,316412020,0,declined,declined,73,73,41144,41144,0,declined
+square,Druid/Circle of the Moon/XPHB,quiet,316412020,1,reported,reported,47,51,41240,41246,1,defer
+square,Wizard/Transmuter/AU,survey,316412020,0,declined,declined,62,62,41144,41144,0,declined
+square,Druid,survey,316412021,0,seen-in-B2,seen-in-B2,73,73,41138,41138,0,seen-in-B2
+square,Druid,quiet,316412021,1,reported,reported,18,14,41228,41234,1,installed
+square,Druid/Circle of the Moon/XPHB,survey,316412021,0,seen-in-B2,seen-in-B2,73,73,41138,41138,0,seen-in-B2
+square,Druid/Circle of the Moon/XPHB,quiet,316412021,1,reported,reported,38,34,41228,41234,1,installed
+square,Wizard/Transmuter/AU,survey,316412021,0,seen-in-B2,seen-in-B2,62,62,41138,41138,0,seen-in-B2
+square,Druid,survey,316412023,0,seen-in-B6,seen-in-B6,73,73,41144,41144,0,seen-in-B6
+square,Druid,quiet,316412023,1,reported,outside-cover,42,26,41228,41198,0,outside-cover
+square,Druid/Circle of the Moon/XPHB,survey,316412023,0,seen-in-B6,seen-in-B6,73,73,41144,41144,0,seen-in-B6
+square,Druid/Circle of the Moon/XPHB,quiet,316412023,1,reported,reported,62,62,41228,41234,1,defer
+square,Wizard/Transmuter/AU,survey,316412023,0,seen-in-B6,seen-in-B6,62,62,41144,41144,0,seen-in-B6
+square,Druid,survey,316412024,0,declined,declined,73,73,41138,41138,0,declined
+square,Druid,quiet,316412024,1,outside-cover,outside-cover,45,34,41198,41204,0,outside-cover
+square,Druid/Circle of the Moon/XPHB,survey,316412024,0,declined,declined,73,73,41138,41138,0,declined
+square,Druid/Circle of the Moon/XPHB,quiet,316412024,1,seen-out-B6,outside-cover,65,54,41198,41204,0,outside-cover
+square,Wizard/Transmuter/AU,survey,316412024,0,declined,declined,62,62,41138,41138,0,declined
+square,Druid,survey,316412025,1,reported,reported,45,41,41222,41228,1,stranded
+square,Druid,quiet,316412025,1,reported,reported,45,41,41228,41234,1,stranded
+square,Druid/Circle of the Moon/XPHB,survey,316412025,1,reported,reported,65,73,41222,41228,1,stranded
+square,Druid/Circle of the Moon/XPHB,quiet,316412025,1,reported,reported,65,73,41228,41234,1,stranded
+square,Wizard/Transmuter/AU,survey,316412025,0,back-without-view,back-without-view,50,50,41162,41162,0,back-without-view
+square,Druid,survey,316412026,1,reported,reported,2,21,41240,41246,1,installed
+square,Druid,quiet,316412026,1,reported,reported,2,21,41240,41246,1,installed
+square,Druid/Circle of the Moon/XPHB,survey,316412026,1,reported,reported,38,41,41240,41246,1,installed
+square,Druid/Circle of the Moon/XPHB,quiet,316412026,1,reported,reported,38,41,41240,41246,1,installed
+square,Wizard/Transmuter/AU,survey,316412026,0,back-without-view,back-without-view,41,41,41180,41180,0,back-without-view
+square,Druid,survey,316412029,0,seen-in-B6,seen-in-B6,73,73,41144,41144,0,seen-in-B6
+square,Druid,quiet,316412029,1,reported,seen-out-B6,56,16,41228,41198,0,seen-out-B6
+square,Druid/Circle of the Moon/XPHB,survey,316412029,0,seen-in-B6,seen-in-B6,73,73,41144,41144,0,seen-in-B6
+square,Druid/Circle of the Moon/XPHB,quiet,316412029,1,reported,reported,73,36,41228,41234,1,installed
+square,Wizard/Transmuter/AU,survey,316412029,0,seen-in-B6,seen-in-B6,62,62,41144,41144,0,seen-in-B6
+square,Druid,survey,326412002,1,reported,reported,36,37,41228,41234,1,stranded
+square,Druid,quiet,326412002,1,reported,reported,36,37,41228,41234,1,stranded
+square,Druid/Circle of the Moon/XPHB,survey,326412002,1,reported,reported,56,70,41228,41234,1,stranded
+square,Druid/Circle of the Moon/XPHB,quiet,326412002,1,reported,reported,56,70,41228,41234,1,stranded
+square,Wizard/Transmuter/AU,survey,326412002,1,reported,reported,16,62,41180,41186,1,installed
+square,Druid,survey,326412003,1,down,seen-out-B6,0,34,41180,41204,0,seen-out-B6
+square,Druid,quiet,326412003,1,down,seen-out-B6,0,34,41180,41204,0,seen-out-B6
+square,Druid/Circle of the Moon/XPHB,survey,326412003,1,seen-out-B6,seen-out-B6,42,54,41198,41204,0,seen-out-B6
+square,Druid/Circle of the Moon/XPHB,quiet,326412003,1,seen-out-B6,seen-out-B6,42,54,41192,41198,0,seen-out-B6
+square,Wizard/Transmuter/AU,survey,326412003,0,back-without-view,back-without-view,38,38,41168,41168,0,back-without-view
+square,Druid,survey,326412004,1,reported,down,11,0,41228,41186,0,down
+square,Druid,quiet,326412004,1,reported,down,11,0,41228,41186,0,down
+square,Druid/Circle of the Moon/XPHB,survey,326412004,1,reported,reported,57,32,41228,41234,1,defer
+square,Druid/Circle of the Moon/XPHB,quiet,326412004,1,reported,reported,57,32,41228,41234,1,defer
+square,Wizard/Transmuter/AU,survey,326412004,0,back-without-view,back-without-view,36,36,41168,41168,0,back-without-view
+square,Druid,survey,326412005,0,declined,declined,73,73,41138,41138,0,declined
+square,Druid,quiet,326412005,1,reported,reported,23,30,41234,41240,1,lair
+square,Druid/Circle of the Moon/XPHB,survey,326412005,0,declined,declined,73,73,41138,41138,0,declined
+square,Druid/Circle of the Moon/XPHB,quiet,326412005,1,reported,reported,43,50,41234,41240,1,lair
+square,Wizard/Transmuter/AU,survey,326412005,0,declined,declined,62,62,41138,41138,0,declined
+square,Druid,survey,326412007,1,outside-cover,down,18,0,41204,41198,0,down
+square,Druid,quiet,326412007,1,outside-cover,down,18,0,41204,41198,0,down
+square,Druid/Circle of the Moon/XPHB,survey,326412007,1,outside-cover,outside-cover,52,27,41204,41210,0,outside-cover
+square,Druid/Circle of the Moon/XPHB,quiet,326412007,1,outside-cover,outside-cover,52,27,41204,41210,0,outside-cover
+square,Wizard/Transmuter/AU,survey,326412007,0,back-without-view,back-without-view,41,41,41180,41180,0,back-without-view
+square,Druid,survey,326412008,0,declined,declined,73,73,41138,41138,0,declined
+square,Druid,quiet,326412008,1,reported,reported,36,55,41234,41240,1,installed
+square,Druid/Circle of the Moon/XPHB,survey,326412008,0,declined,declined,73,73,41138,41138,0,declined
+square,Druid/Circle of the Moon/XPHB,quiet,326412008,1,reported,reported,56,73,41234,41240,1,installed
+square,Wizard/Transmuter/AU,survey,326412008,0,declined,declined,62,62,41138,41138,0,declined
+square,Druid,survey,326412009,1,reported,reported,27,21,41234,41240,1,installed
+square,Druid,quiet,326412009,1,reported,reported,27,21,41240,41246,1,installed
+square,Druid/Circle of the Moon/XPHB,survey,326412009,1,reported,reported,47,57,41234,41240,1,installed
+square,Druid/Circle of the Moon/XPHB,quiet,326412009,1,reported,reported,47,57,41240,41246,1,installed
+square,Wizard/Transmuter/AU,survey,326412009,0,back-without-view,back-without-view,47,47,41168,41168,0,back-without-view
+square,Druid,survey,326412011,0,declined,declined,73,73,41132,41132,0,declined
+square,Druid,quiet,326412011,0,seen-in-B6,seen-in-B6,73,73,41150,41150,0,seen-in-B6
+square,Druid/Circle of the Moon/XPHB,survey,326412011,0,declined,declined,73,73,41132,41132,0,declined
+square,Druid/Circle of the Moon/XPHB,quiet,326412011,0,seen-in-B6,seen-in-B6,73,73,41150,41150,0,seen-in-B6
+square,Wizard/Transmuter/AU,survey,326412011,0,declined,declined,62,62,41132,41132,0,declined
+square,Druid,survey,326412012,1,reported,reported,27,37,41240,41246,1,defer
+square,Druid,quiet,326412012,1,reported,reported,27,37,41240,41246,1,defer
+square,Druid/Circle of the Moon/XPHB,survey,326412012,1,reported,reported,47,57,41240,41246,1,defer
+square,Druid/Circle of the Moon/XPHB,quiet,326412012,1,reported,reported,47,57,41240,41246,1,defer
+square,Wizard/Transmuter/AU,survey,326412012,1,reported,reported,7,62,41192,41198,1,empty
+square,Druid,survey,326412014,1,reported,reported,40,38,41234,41240,1,defer
+square,Druid,quiet,326412014,1,reported,reported,40,38,41240,41246,1,defer
+square,Druid/Circle of the Moon/XPHB,survey,326412014,1,reported,reported,71,58,41234,41240,1,defer
+square,Druid/Circle of the Moon/XPHB,quiet,326412014,1,reported,reported,71,58,41234,41240,1,defer
+square,Wizard/Transmuter/AU,survey,326412014,0,back-without-view,back-without-view,41,41,41168,41168,0,back-without-view
+square,Druid,survey,326412015,0,declined,declined,73,73,41132,41132,0,declined
+square,Druid,quiet,326412015,1,reported,reported,48,44,41234,41240,1,defer
+square,Druid/Circle of the Moon/XPHB,survey,326412015,0,declined,declined,73,73,41132,41132,0,declined
+square,Druid/Circle of the Moon/XPHB,quiet,326412015,1,reported,reported,68,64,41228,41240,1,defer
+square,Wizard/Transmuter/AU,survey,326412015,0,declined,declined,62,62,41132,41132,0,declined
+square,Druid,survey,326412016,1,reported,reported,13,28,41228,41234,1,defer
+square,Druid,quiet,326412016,1,reported,reported,13,28,41234,41240,1,defer
+square,Druid/Circle of the Moon/XPHB,survey,326412016,1,reported,reported,33,63,41228,41234,1,defer
+square,Druid/Circle of the Moon/XPHB,quiet,326412016,1,reported,reported,33,63,41234,41240,1,defer
+square,Wizard/Transmuter/AU,survey,326412016,1,reported,reported,19,62,41186,41192,1,empty
+square,Druid,survey,326412017,1,seen-out-B6,seen-out-B6,32,32,41222,41228,0,seen-out-B6
+square,Druid,quiet,326412017,1,seen-out-B6,seen-out-B6,32,32,41228,41234,0,seen-out-B6
+square,Druid/Circle of the Moon/XPHB,survey,326412017,1,seen-out-B6,seen-out-B6,63,73,41222,41228,0,seen-out-B6
+square,Druid/Circle of the Moon/XPHB,quiet,326412017,1,reported,reported,63,73,41258,41264,1,defer
+square,Wizard/Transmuter/AU,survey,326412017,1,reported,reported,23,62,41210,41216,1,installed
+square,Druid,survey,326412018,1,seen-out-B6,seen-out-B6,9,11,41192,41198,0,seen-out-B6
+square,Druid,quiet,326412018,1,seen-out-B6,seen-out-B6,9,11,41192,41198,0,seen-out-B6
+square,Druid/Circle of the Moon/XPHB,survey,326412018,1,seen-out-B6,seen-out-B6,29,31,41192,41198,0,seen-out-B6
+square,Druid/Circle of the Moon/XPHB,quiet,326412018,1,reported,reported,29,31,41228,41234,1,installed
+square,Wizard/Transmuter/AU,survey,326412018,1,reported,reported,27,62,41186,41192,1,installed
+square,Druid,survey,326412019,0,declined,declined,73,73,41138,41138,0,declined
+square,Druid,quiet,326412019,1,reported,reported,30,34,41234,41240,1,lair
+square,Druid/Circle of the Moon/XPHB,survey,326412019,0,declined,declined,73,73,41138,41138,0,declined
+square,Druid/Circle of the Moon/XPHB,quiet,326412019,1,reported,reported,73,67,41234,41240,1,lair
+square,Wizard/Transmuter/AU,survey,326412019,0,declined,declined,62,62,41138,41138,0,declined
+square,Druid,survey,326412020,0,seen-in-B6,seen-in-B6,73,73,41150,41150,0,seen-in-B6
+square,Druid,quiet,326412020,1,reported,reported,14,35,41228,41234,1,lair
+square,Druid/Circle of the Moon/XPHB,survey,326412020,0,seen-in-B6,seen-in-B6,73,73,41150,41150,0,seen-in-B6
+square,Druid/Circle of the Moon/XPHB,quiet,326412020,1,reported,reported,47,68,41228,41234,1,lair
+square,Wizard/Transmuter/AU,survey,326412020,0,seen-in-B6,seen-in-B6,62,62,41150,41150,0,seen-in-B6
+square,Druid,survey,326412021,1,outside-cover,down,4,0,41186,41180,0,down
+square,Druid,quiet,326412021,1,outside-cover,down,4,0,41192,41186,0,down
+square,Druid/Circle of the Moon/XPHB,survey,326412021,1,outside-cover,outside-cover,47,11,41186,41192,0,outside-cover
+square,Druid/Circle of the Moon/XPHB,quiet,326412021,1,outside-cover,outside-cover,47,11,41192,41198,0,outside-cover
+square,Wizard/Transmuter/AU,survey,326412021,0,back-without-view,back-without-view,28,28,41162,41162,0,back-without-view
+square,Druid,survey,326412024,0,seen-in-B2,seen-in-B2,73,73,41162,41162,0,seen-in-B2
+square,Druid,quiet,326412024,1,outside-cover,outside-cover,32,42,41216,41222,0,outside-cover
+square,Druid/Circle of the Moon/XPHB,survey,326412024,0,seen-in-B2,seen-in-B2,73,73,41162,41162,0,seen-in-B2
+square,Druid/Circle of the Moon/XPHB,quiet,326412024,1,reported,reported,66,62,41252,41258,1,defer
+square,Wizard/Transmuter/AU,survey,326412024,0,seen-in-B2,seen-in-B2,62,62,41162,41162,0,seen-in-B2
+square,Druid,survey,326412027,1,down,reported,0,10,41186,41240,1,installed
+square,Druid,quiet,326412027,1,down,reported,0,10,41186,41240,1,installed
+square,Druid/Circle of the Moon/XPHB,survey,326412027,1,reported,reported,3,30,41234,41240,1,installed
+square,Druid/Circle of the Moon/XPHB,quiet,326412027,1,reported,reported,3,30,41234,41240,1,installed
+square,Wizard/Transmuter/AU,survey,326412027,0,back-without-view,back-without-view,34,34,41174,41174,0,back-without-view
+square,Druid,survey,326412028,1,reported,reported,25,52,41246,41252,1,defer
+square,Druid,quiet,326412028,0,seen-in-B6,seen-in-B6,73,73,41168,41168,0,seen-in-B6
+square,Druid/Circle of the Moon/XPHB,survey,326412028,1,reported,reported,73,72,41246,41252,1,defer
+square,Druid/Circle of the Moon/XPHB,quiet,326412028,0,seen-in-B6,seen-in-B6,73,73,41168,41168,0,seen-in-B6
+square,Wizard/Transmuter/AU,survey,326412028,1,reported,reported,22,62,41204,41210,1,stranded
+square,Druid,survey,326412029,0,declined,declined,73,73,41144,41144,0,declined
+square,Druid,quiet,326412029,0,seen-in-B6,seen-in-B6,73,73,41162,41162,0,seen-in-B6
+square,Druid/Circle of the Moon/XPHB,survey,326412029,0,declined,declined,73,73,41144,41144,0,declined
+square,Druid/Circle of the Moon/XPHB,quiet,326412029,0,seen-in-B6,seen-in-B6,73,73,41162,41162,0,seen-in-B6
+square,Wizard/Transmuter/AU,survey,326412029,0,declined,declined,62,62,41144,41144,0,declined
+square,Druid,survey,326412031,1,down,reported,0,5,41186,41246,1,lair
+square,Druid,quiet,326412031,1,down,reported,0,5,41192,41252,1,lair
+square,Druid/Circle of the Moon/XPHB,survey,326412031,1,reported,reported,18,50,41240,41246,1,lair
+square,Druid/Circle of the Moon/XPHB,quiet,326412031,1,reported,reported,18,50,41246,41252,1,lair
+square,Wizard/Transmuter/AU,survey,326412031,1,reported,reported,7,62,41198,41204,1,lair
+alternating,Druid,survey,316412004,1,reported,reported,50,48,41264,41276,1,stranded
+alternating,Druid,missing,316412004,1,reported,reported,50,48,41264,41276,0,reported
+alternating,Druid,quiet,316412004,1,reported,reported,50,48,41270,41282,1,stranded
+alternating,Druid/Circle of the Moon/XPHB,survey,316412004,1,reported,reported,70,73,41264,41276,1,stranded
+alternating,Druid/Circle of the Moon/XPHB,missing,316412004,1,reported,reported,70,73,41264,41276,0,reported
+alternating,Druid/Circle of the Moon/XPHB,quiet,316412004,1,reported,reported,70,73,41270,41282,1,stranded
+alternating,Wizard/Transmuter/AU,survey,316412004,1,reported,reported,39,62,41216,41222,1,empty
+alternating,Wizard/Transmuter/AU,missing,316412004,1,reported,reported,39,62,41216,41222,0,reported
+alternating,Druid,survey,316412005,0,declined,declined,73,73,41156,41156,0,declined
+alternating,Druid,quiet,316412005,1,outside-cover,outside-cover,28,2,41216,41228,0,outside-cover
+alternating,Druid/Circle of the Moon/XPHB,survey,316412005,0,declined,declined,73,73,41156,41156,0,declined
+alternating,Druid/Circle of the Moon/XPHB,quiet,316412005,1,reported,outside-cover,48,22,41258,41228,0,outside-cover
+alternating,Wizard/Transmuter/AU,survey,316412005,0,declined,declined,62,62,41156,41156,0,declined
+alternating,Druid,survey,316412007,1,reported,reported,13,28,41264,41276,1,lair
+alternating,Druid,quiet,316412007,1,reported,reported,13,28,41270,41282,1,lair
+alternating,Druid/Circle of the Moon/XPHB,survey,316412007,1,reported,reported,50,71,41264,41276,1,lair
+alternating,Druid/Circle of the Moon/XPHB,quiet,316412007,1,reported,reported,50,71,41264,41276,1,lair
+alternating,Wizard/Transmuter/AU,survey,316412007,0,back-without-view,back-without-view,54,54,41192,41192,0,back-without-view
+alternating,Druid,survey,316412008,1,reported,reported,29,37,41264,41276,1,installed
+alternating,Druid,quiet,316412008,1,reported,reported,29,37,41264,41276,1,installed
+alternating,Druid/Circle of the Moon/XPHB,survey,316412008,1,reported,reported,61,57,41264,41276,1,installed
+alternating,Druid/Circle of the Moon/XPHB,quiet,316412008,1,reported,reported,61,57,41264,41276,1,installed
+alternating,Wizard/Transmuter/AU,survey,316412008,1,reported,reported,32,62,41216,41222,1,installed
+alternating,Druid,survey,316412009,1,seen-out-B6,down,32,0,41252,41246,0,down
+alternating,Druid,quiet,316412009,1,seen-out-B6,down,32,0,41258,41252,0,down
+alternating,Druid/Circle of the Moon/XPHB,survey,316412009,1,seen-out-B6,seen-out-B6,52,32,41252,41264,0,seen-out-B6
+alternating,Druid/Circle of the Moon/XPHB,quiet,316412009,1,seen-out-B6,seen-out-B6,52,32,41258,41270,0,seen-out-B6
+alternating,Wizard/Transmuter/AU,survey,316412009,0,back-without-view,back-without-view,39,39,41228,41228,0,back-without-view
+alternating,Druid,survey,316412010,1,reported,reported,14,43,41270,41282,1,lair
+alternating,Druid,quiet,316412010,1,reported,reported,14,43,41270,41282,1,lair
+alternating,Druid/Circle of the Moon/XPHB,survey,316412010,1,reported,reported,34,73,41270,41282,1,lair
+alternating,Druid/Circle of the Moon/XPHB,quiet,316412010,1,reported,reported,34,73,41270,41276,1,lair
+alternating,Wizard/Transmuter/AU,survey,316412010,1,reported,reported,35,62,41216,41222,1,lair
+alternating,Druid,survey,316412011,1,reported,down,31,0,41258,41210,0,down
+alternating,Druid,quiet,316412011,1,reported,down,31,0,41258,41210,0,down
+alternating,Druid/Circle of the Moon/XPHB,survey,316412011,1,reported,reported,51,35,41258,41270,1,installed
+alternating,Druid/Circle of the Moon/XPHB,quiet,316412011,1,reported,reported,51,35,41258,41270,1,installed
+alternating,Wizard/Transmuter/AU,survey,316412011,0,back-without-view,back-without-view,38,38,41192,41192,0,back-without-view
+alternating,Druid,survey,316412012,0,seen-in-B6,seen-in-B6,73,73,41204,41204,0,seen-in-B6
+alternating,Druid,quiet,316412012,1,outside-cover,outside-cover,33,43,41246,41258,0,outside-cover
+alternating,Druid/Circle of the Moon/XPHB,survey,316412012,0,seen-in-B6,seen-in-B6,73,73,41204,41204,0,seen-in-B6
+alternating,Druid/Circle of the Moon/XPHB,quiet,316412012,1,outside-cover,outside-cover,53,63,41246,41258,0,outside-cover
+alternating,Wizard/Transmuter/AU,survey,316412012,0,seen-in-B6,seen-in-B6,62,62,41204,41204,0,seen-in-B6
+alternating,Druid,survey,316412014,0,seen-in-B6,seen-in-B6,73,73,41174,41174,0,seen-in-B6
+alternating,Druid,quiet,316412014,1,down,reported,0,4,41204,41270,1,lair
+alternating,Druid/Circle of the Moon/XPHB,survey,316412014,0,seen-in-B6,seen-in-B6,73,73,41174,41174,0,seen-in-B6
+alternating,Druid/Circle of the Moon/XPHB,quiet,316412014,1,reported,reported,8,24,41258,41270,1,lair
+alternating,Wizard/Transmuter/AU,survey,316412014,0,seen-in-B6,seen-in-B6,62,62,41174,41174,0,seen-in-B6
+alternating,Druid,survey,316412015,1,down,reported,0,9,41210,41276,1,defer
+alternating,Druid,quiet,316412015,1,down,reported,0,9,41216,41282,1,defer
+alternating,Druid/Circle of the Moon/XPHB,survey,316412015,1,reported,reported,6,55,41264,41276,1,defer
+alternating,Druid/Circle of the Moon/XPHB,quiet,316412015,1,reported,reported,6,55,41270,41282,1,defer
+alternating,Wizard/Transmuter/AU,survey,316412015,0,back-without-view,back-without-view,40,40,41198,41198,0,back-without-view
+alternating,Druid,survey,316412016,1,down,reported,0,5,41198,41264,1,installed
+alternating,Druid,quiet,316412016,1,down,reported,0,5,41204,41270,1,installed
+alternating,Druid/Circle of the Moon/XPHB,survey,316412016,1,reported,reported,30,47,41252,41264,1,installed
+alternating,Druid/Circle of the Moon/XPHB,quiet,316412016,1,reported,reported,30,47,41258,41270,1,installed
+alternating,Wizard/Transmuter/AU,survey,316412016,0,back-without-view,back-without-view,42,42,41186,41186,0,back-without-view
+alternating,Druid,survey,316412017,1,reported,reported,24,29,41252,41264,1,defer
+alternating,Druid,quiet,316412017,1,reported,reported,24,29,41258,41270,1,defer
+alternating,Druid/Circle of the Moon/XPHB,survey,316412017,1,reported,reported,44,49,41252,41264,1,defer
+alternating,Druid/Circle of the Moon/XPHB,quiet,316412017,1,reported,reported,44,49,41258,41270,1,defer
+alternating,Wizard/Transmuter/AU,survey,316412017,0,back-without-view,back-without-view,50,50,41186,41186,0,back-without-view
+alternating,Druid,survey,316412019,0,declined,declined,73,73,41174,41174,0,declined
+alternating,Druid,quiet,316412019,1,down,down,0,0,41222,41228,0,down
+alternating,Druid/Circle of the Moon/XPHB,survey,316412019,0,declined,declined,73,73,41174,41174,0,declined
+alternating,Druid/Circle of the Moon/XPHB,quiet,316412019,1,seen-out-B6,seen-out-B6,17,24,41234,41246,0,seen-out-B6
+alternating,Wizard/Transmuter/AU,survey,316412019,0,declined,declined,62,62,41174,41174,0,declined
+alternating,Druid,survey,316412020,0,declined,declined,73,73,41168,41168,0,declined
+alternating,Druid,quiet,316412020,1,reported,reported,40,33,41270,41282,1,installed
+alternating,Druid/Circle of the Moon/XPHB,survey,316412020,0,declined,declined,73,73,41168,41168,0,declined
+alternating,Druid/Circle of the Moon/XPHB,quiet,316412020,1,reported,reported,60,65,41270,41282,1,installed
+alternating,Wizard/Transmuter/AU,survey,316412020,0,declined,declined,62,62,41168,41168,0,declined
+alternating,Druid,survey,316412021,0,seen-in-B2,seen-in-B2,73,73,41162,41162,0,seen-in-B2
+alternating,Druid,quiet,316412021,1,reported,reported,18,17,41258,41270,1,installed
+alternating,Druid/Circle of the Moon/XPHB,survey,316412021,0,seen-in-B2,seen-in-B2,73,73,41162,41162,0,seen-in-B2
+alternating,Druid/Circle of the Moon/XPHB,quiet,316412021,1,reported,reported,38,37,41258,41270,1,installed
+alternating,Wizard/Transmuter/AU,survey,316412021,0,seen-in-B2,seen-in-B2,62,62,41162,41162,0,seen-in-B2
+alternating,Druid,survey,316412023,0,seen-in-B6,seen-in-B6,73,73,41174,41174,0,seen-in-B6
+alternating,Druid,quiet,316412023,1,reported,reported,42,13,41258,41270,1,defer
+alternating,Druid/Circle of the Moon/XPHB,survey,316412023,0,seen-in-B6,seen-in-B6,73,73,41174,41174,0,seen-in-B6
+alternating,Druid/Circle of the Moon/XPHB,quiet,316412023,1,reported,reported,62,46,41258,41270,1,defer
+alternating,Wizard/Transmuter/AU,survey,316412023,0,seen-in-B6,seen-in-B6,62,62,41174,41174,0,seen-in-B6
+alternating,Druid,survey,316412024,0,declined,declined,73,73,41162,41162,0,declined
+alternating,Druid,quiet,316412024,1,outside-cover,seen-out-B6,45,44,41222,41234,0,seen-out-B6
+alternating,Druid/Circle of the Moon/XPHB,survey,316412024,0,declined,declined,73,73,41162,41162,0,declined
+alternating,Druid/Circle of the Moon/XPHB,quiet,316412024,1,seen-out-B6,seen-out-B6,65,73,41222,41234,0,seen-out-B6
+alternating,Wizard/Transmuter/AU,survey,316412024,0,declined,declined,62,62,41162,41162,0,declined
+alternating,Druid,survey,316412025,1,reported,reported,45,32,41252,41264,1,stranded
+alternating,Druid,quiet,316412025,1,reported,reported,45,32,41258,41270,1,stranded
+alternating,Druid/Circle of the Moon/XPHB,survey,316412025,1,reported,reported,65,71,41252,41264,1,stranded
+alternating,Druid/Circle of the Moon/XPHB,quiet,316412025,1,reported,reported,65,71,41258,41270,1,stranded
+alternating,Wizard/Transmuter/AU,survey,316412025,0,back-without-view,back-without-view,50,50,41186,41186,0,back-without-view
+alternating,Druid,survey,316412026,1,reported,reported,6,28,41270,41282,1,installed
+alternating,Druid,quiet,316412026,1,reported,reported,6,28,41270,41282,1,installed
+alternating,Druid/Circle of the Moon/XPHB,survey,316412026,1,reported,reported,26,57,41270,41282,1,installed
+alternating,Druid/Circle of the Moon/XPHB,quiet,316412026,1,reported,reported,26,57,41270,41282,1,installed
+alternating,Wizard/Transmuter/AU,survey,316412026,0,back-without-view,back-without-view,41,41,41204,41204,0,back-without-view
+alternating,Druid,survey,316412028,0,declined,declined,73,73,41162,41162,0,declined
+alternating,Druid,quiet,316412028,1,reported,reported,29,39,41264,41282,1,installed
+alternating,Druid/Circle of the Moon/XPHB,survey,316412028,0,declined,declined,73,73,41162,41162,0,declined
+alternating,Druid/Circle of the Moon/XPHB,quiet,316412028,1,reported,reported,49,59,41264,41276,1,installed
+alternating,Wizard/Transmuter/AU,survey,316412028,0,declined,declined,62,62,41162,41162,0,declined
+alternating,Druid,survey,316412029,0,seen-in-B6,seen-in-B6,73,73,41174,41174,0,seen-in-B6
+alternating,Druid,quiet,316412029,1,reported,seen-out-B6,56,16,41258,41228,0,seen-out-B6
+alternating,Druid/Circle of the Moon/XPHB,survey,316412029,0,seen-in-B6,seen-in-B6,73,73,41174,41174,0,seen-in-B6
+alternating,Druid/Circle of the Moon/XPHB,quiet,316412029,1,reported,reported,73,50,41258,41270,1,installed
+alternating,Wizard/Transmuter/AU,survey,316412029,0,seen-in-B6,seen-in-B6,62,62,41174,41174,0,seen-in-B6
+alternating,Druid,survey,326412002,1,reported,reported,37,21,41258,41270,1,stranded
+alternating,Druid,quiet,326412002,1,reported,reported,37,21,41258,41276,1,stranded
+alternating,Druid/Circle of the Moon/XPHB,survey,326412002,1,reported,reported,57,58,41258,41270,1,stranded
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412002,1,reported,reported,57,58,41258,41276,1,stranded
+alternating,Wizard/Transmuter/AU,survey,326412002,1,reported,reported,38,62,41204,41210,1,installed
+alternating,Druid,survey,326412003,1,seen-out-B6,down,7,0,41222,41210,0,down
+alternating,Druid,quiet,326412003,1,seen-out-B6,down,7,0,41222,41210,0,down
+alternating,Druid/Circle of the Moon/XPHB,survey,326412003,1,seen-out-B6,seen-out-B6,41,20,41222,41234,0,seen-out-B6
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412003,1,seen-out-B6,seen-out-B6,41,20,41216,41228,0,seen-out-B6
+alternating,Wizard/Transmuter/AU,survey,326412003,0,back-without-view,back-without-view,38,38,41192,41192,0,back-without-view
+alternating,Druid,survey,326412004,1,reported,reported,3,25,41258,41270,1,defer
+alternating,Druid,quiet,326412004,1,reported,reported,3,25,41258,41270,1,defer
+alternating,Druid/Circle of the Moon/XPHB,survey,326412004,1,reported,reported,49,59,41258,41270,1,defer
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412004,1,reported,reported,49,59,41258,41270,1,defer
+alternating,Wizard/Transmuter/AU,survey,326412004,0,back-without-view,back-without-view,36,36,41192,41192,0,back-without-view
+alternating,Druid,survey,326412005,0,declined,declined,73,73,41162,41162,0,declined
+alternating,Druid,quiet,326412005,1,reported,reported,38,40,41264,41276,1,lair
+alternating,Druid/Circle of the Moon/XPHB,survey,326412005,0,declined,declined,73,73,41162,41162,0,declined
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412005,1,reported,reported,58,60,41264,41276,1,lair
+alternating,Wizard/Transmuter/AU,survey,326412005,0,declined,declined,62,62,41162,41162,0,declined
+alternating,Druid,survey,326412006,1,outside-cover,outside-cover,42,37,41234,41246,0,outside-cover
+alternating,Druid,quiet,326412006,1,outside-cover,outside-cover,42,37,41240,41252,0,outside-cover
+alternating,Druid/Circle of the Moon/XPHB,survey,326412006,1,outside-cover,outside-cover,62,73,41234,41246,0,outside-cover
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412006,1,outside-cover,outside-cover,62,73,41240,41252,0,outside-cover
+alternating,Wizard/Transmuter/AU,survey,326412006,0,back-without-view,back-without-view,48,48,41210,41210,0,back-without-view
+alternating,Druid,survey,326412007,1,outside-cover,outside-cover,5,8,41228,41240,0,outside-cover
+alternating,Druid,quiet,326412007,1,outside-cover,outside-cover,5,8,41228,41240,0,outside-cover
+alternating,Druid/Circle of the Moon/XPHB,survey,326412007,1,outside-cover,outside-cover,54,42,41228,41240,0,outside-cover
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412007,1,outside-cover,outside-cover,54,42,41228,41240,0,outside-cover
+alternating,Wizard/Transmuter/AU,survey,326412007,0,back-without-view,back-without-view,41,41,41204,41204,0,back-without-view
+alternating,Druid,survey,326412008,0,declined,declined,73,73,41162,41162,0,declined
+alternating,Druid,quiet,326412008,1,reported,reported,36,55,41264,41276,1,installed
+alternating,Druid/Circle of the Moon/XPHB,survey,326412008,0,declined,declined,73,73,41162,41162,0,declined
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412008,1,reported,reported,56,73,41264,41276,1,installed
+alternating,Wizard/Transmuter/AU,survey,326412008,0,declined,declined,62,62,41162,41162,0,declined
+alternating,Druid,survey,326412009,1,reported,reported,27,25,41264,41276,1,installed
+alternating,Druid,quiet,326412009,1,reported,reported,27,25,41270,41282,1,installed
+alternating,Druid/Circle of the Moon/XPHB,survey,326412009,1,reported,reported,47,60,41264,41276,1,installed
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412009,1,reported,reported,47,60,41270,41276,1,installed
+alternating,Wizard/Transmuter/AU,survey,326412009,0,back-without-view,back-without-view,47,47,41192,41192,0,back-without-view
+alternating,Druid,survey,326412011,0,declined,declined,73,73,41156,41156,0,declined
+alternating,Druid,quiet,326412011,0,seen-in-B6,seen-in-B6,73,73,41180,41180,0,seen-in-B6
+alternating,Druid/Circle of the Moon/XPHB,survey,326412011,0,declined,declined,73,73,41156,41156,0,declined
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412011,0,seen-in-B6,seen-in-B6,73,73,41180,41180,0,seen-in-B6
+alternating,Wizard/Transmuter/AU,survey,326412011,0,declined,declined,62,62,41156,41156,0,declined
+alternating,Druid,survey,326412012,1,reported,reported,31,17,41270,41282,1,defer
+alternating,Druid,quiet,326412012,1,reported,reported,31,17,41270,41282,1,defer
+alternating,Druid/Circle of the Moon/XPHB,survey,326412012,1,reported,reported,51,55,41270,41282,1,defer
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412012,1,reported,reported,51,55,41270,41282,1,defer
+alternating,Wizard/Transmuter/AU,survey,326412012,1,reported,reported,36,62,41216,41222,1,stranded
+alternating,Druid,survey,326412013,1,reported,reported,13,6,41264,41276,1,defer
+alternating,Druid,quiet,326412013,1,reported,reported,13,6,41264,41276,1,defer
+alternating,Druid/Circle of the Moon/XPHB,survey,326412013,1,reported,reported,33,26,41264,41276,1,defer
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412013,1,reported,reported,33,26,41264,41276,1,defer
+alternating,Wizard/Transmuter/AU,survey,326412013,0,back-without-view,back-without-view,47,47,41198,41198,0,back-without-view
+alternating,Druid,survey,326412014,1,reported,reported,40,28,41264,41276,1,defer
+alternating,Druid,quiet,326412014,1,reported,reported,40,28,41270,41282,1,defer
+alternating,Druid/Circle of the Moon/XPHB,survey,326412014,1,reported,reported,71,48,41264,41276,1,defer
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412014,1,reported,reported,71,48,41264,41276,1,defer
+alternating,Wizard/Transmuter/AU,survey,326412014,0,back-without-view,back-without-view,41,41,41192,41192,0,back-without-view
+alternating,Druid,survey,326412015,0,declined,declined,73,73,41156,41156,0,declined
+alternating,Druid,quiet,326412015,1,reported,reported,34,39,41264,41276,1,defer
+alternating,Druid/Circle of the Moon/XPHB,survey,326412015,0,declined,declined,73,73,41156,41156,0,declined
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412015,1,reported,reported,54,59,41264,41276,1,defer
+alternating,Wizard/Transmuter/AU,survey,326412015,0,declined,declined,62,62,41156,41156,0,declined
+alternating,Druid,survey,326412016,1,reported,reported,14,41,41258,41270,1,defer
+alternating,Druid,quiet,326412016,1,reported,reported,14,41,41264,41276,1,defer
+alternating,Druid/Circle of the Moon/XPHB,survey,326412016,1,reported,reported,49,61,41258,41270,1,defer
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412016,1,reported,reported,49,61,41264,41276,1,defer
+alternating,Wizard/Transmuter/AU,survey,326412016,1,reported,reported,49,62,41210,41216,1,empty
+alternating,Druid,survey,326412017,1,seen-out-B6,seen-out-B6,35,31,41246,41258,0,seen-out-B6
+alternating,Druid,quiet,326412017,1,seen-out-B6,reported,35,31,41252,41300,1,defer
+alternating,Druid/Circle of the Moon/XPHB,survey,326412017,1,seen-out-B6,seen-out-B6,73,62,41246,41258,0,seen-out-B6
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412017,1,reported,reported,73,62,41288,41300,1,defer
+alternating,Wizard/Transmuter/AU,survey,326412017,1,reported,reported,41,62,41234,41240,1,stranded
+alternating,Druid,survey,326412018,1,seen-out-B6,seen-out-B6,21,53,41216,41228,0,seen-out-B6
+alternating,Druid,quiet,326412018,1,seen-out-B6,reported,21,53,41216,41270,1,installed
+alternating,Druid/Circle of the Moon/XPHB,survey,326412018,1,seen-out-B6,seen-out-B6,41,73,41216,41228,0,seen-out-B6
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412018,1,reported,reported,41,73,41258,41270,1,installed
+alternating,Wizard/Transmuter/AU,survey,326412018,1,reported,reported,39,62,41210,41216,1,installed
+alternating,Druid,survey,326412019,0,declined,declined,73,73,41162,41162,0,declined
+alternating,Druid,quiet,326412019,1,reported,reported,30,44,41264,41276,1,lair
+alternating,Druid/Circle of the Moon/XPHB,survey,326412019,0,declined,declined,73,73,41162,41162,0,declined
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412019,1,reported,reported,73,73,41264,41276,1,lair
+alternating,Wizard/Transmuter/AU,survey,326412019,0,declined,declined,62,62,41162,41162,0,declined
+alternating,Druid,survey,326412020,0,seen-in-B6,seen-in-B6,73,73,41180,41180,0,seen-in-B6
+alternating,Druid,quiet,326412020,1,reported,reported,24,59,41258,41270,1,lair
+alternating,Druid/Circle of the Moon/XPHB,survey,326412020,0,seen-in-B6,seen-in-B6,73,73,41180,41180,0,seen-in-B6
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412020,1,reported,reported,57,73,41258,41270,1,lair
+alternating,Wizard/Transmuter/AU,survey,326412020,0,seen-in-B6,seen-in-B6,62,62,41180,41180,0,seen-in-B6
+alternating,Druid,survey,326412021,1,down,down,0,0,41198,41204,0,down
+alternating,Druid,quiet,326412021,1,down,down,0,0,41204,41210,0,down
+alternating,Druid/Circle of the Moon/XPHB,survey,326412021,1,outside-cover,outside-cover,43,2,41210,41222,0,outside-cover
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412021,1,outside-cover,outside-cover,43,2,41216,41228,0,outside-cover
+alternating,Wizard/Transmuter/AU,survey,326412021,0,back-without-view,back-without-view,28,28,41186,41186,0,back-without-view
+alternating,Druid,survey,326412024,0,seen-in-B2,seen-in-B2,73,73,41186,41186,0,seen-in-B2
+alternating,Druid,quiet,326412024,1,outside-cover,outside-cover,32,48,41240,41252,0,outside-cover
+alternating,Druid/Circle of the Moon/XPHB,survey,326412024,0,seen-in-B2,seen-in-B2,73,73,41186,41186,0,seen-in-B2
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412024,1,reported,reported,66,68,41282,41294,1,defer
+alternating,Wizard/Transmuter/AU,survey,326412024,0,seen-in-B2,seen-in-B2,62,62,41186,41186,0,seen-in-B2
+alternating,Druid,survey,326412027,1,down,down,0,0,41210,41216,0,down
+alternating,Druid,quiet,326412027,1,down,down,0,0,41210,41216,0,down
+alternating,Druid/Circle of the Moon/XPHB,survey,326412027,1,down,reported,0,8,41210,41276,1,installed
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412027,1,down,reported,0,8,41210,41276,1,installed
+alternating,Wizard/Transmuter/AU,survey,326412027,0,back-without-view,back-without-view,34,34,41198,41198,0,back-without-view
+alternating,Druid,survey,326412028,1,reported,reported,34,24,41276,41288,1,defer
+alternating,Druid,quiet,326412028,0,seen-in-B6,seen-in-B6,73,73,41198,41198,0,seen-in-B6
+alternating,Druid/Circle of the Moon/XPHB,survey,326412028,1,reported,reported,71,44,41276,41288,1,defer
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412028,0,seen-in-B6,seen-in-B6,73,73,41198,41198,0,seen-in-B6
+alternating,Wizard/Transmuter/AU,survey,326412028,1,reported,reported,30,62,41228,41234,1,empty
+alternating,Druid,survey,326412029,0,declined,declined,73,73,41168,41168,0,declined
+alternating,Druid,quiet,326412029,0,seen-in-B6,seen-in-B6,73,73,41192,41192,0,seen-in-B6
+alternating,Druid/Circle of the Moon/XPHB,survey,326412029,0,declined,declined,73,73,41168,41168,0,declined
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412029,0,seen-in-B6,seen-in-B6,73,73,41192,41192,0,seen-in-B6
+alternating,Wizard/Transmuter/AU,survey,326412029,0,declined,declined,62,62,41168,41168,0,declined
+alternating,Druid,survey,326412031,1,reported,reported,23,34,41270,41282,1,lair
+alternating,Druid,quiet,326412031,1,reported,reported,23,34,41276,41288,1,lair
+alternating,Druid/Circle of the Moon/XPHB,survey,326412031,1,reported,reported,43,66,41270,41282,1,lair
+alternating,Druid/Circle of the Moon/XPHB,quiet,326412031,1,reported,reported,43,66,41276,41288,1,lair
+alternating,Wizard/Transmuter/AU,survey,326412031,1,reported,reported,32,62,41222,41228,1,lair

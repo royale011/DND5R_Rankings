@@ -2,14 +2,13 @@
 import argparse
 import json
 import math
-import os
-import shutil
 from collections import defaultdict
 from pathlib import Path
 from parity_inputs import WORK
 from library import CORE,TMP,write,write_bytes
 from prepare import readzip,writezip
 from run_trial import digest
+from strength.storage import copy_snapshot
 from parity_obligations import expected as expected_jobs,verify_source_parent,source_manifest,has_residual_rules
 
 
@@ -24,14 +23,9 @@ def unchanged_row(r):
     return {k:v for k,v in r.items() if k!="inherit"} if isinstance(r,dict) else r
 
 
-def link(path,to):
-    to.parent.mkdir(exist_ok=True,parents=True)
-    if to.exists():
-        if digest(path)==digest(to):return
-        # Never edit linked predecessor bytes in place.
-        write_bytes(to,path.read_bytes());return
-    try:os.link(path,to)
-    except OSError:shutil.copyfile(path,to)
+def copy_unchanged(path,to,expected=None):
+    # Unmodified results, receipts and engine.json must outlive complete/ independently.
+    copy_snapshot(path,to,expected if expected is not None else digest(path))
 
 
 def signed_sources(manifests):
@@ -119,8 +113,8 @@ def compose(root,group,affected,label="resolved",joint="published",levels=None):
         if proof["result"]!=digest(path):raise ValueError(("predecessor encounter receipt",path))
         patches=affected.get((group,stage,lv,task),{})
         if not patches and (not joint or task.startswith("harm")):
-            link(path,dest)
-            link(source_receipt,dest.with_name(source_receipt.name))
+            copy_unchanged(path,dest,proof["result"])
+            copy_unchanged(source_receipt,dest.with_name(source_receipt.name))
             continue
         a=readzip(path)
         slot,owner,coord=slots(a)
@@ -157,7 +151,7 @@ def compose(root,group,affected,label="resolved",joint="published",levels=None):
         full,history=resolved_rows(group,stage,lv,task,old|replacement,joint)
         replacement.update(full)
         if not replacement:
-            link(path,dest);link(source_receipt,dest.with_name(source_receipt.name));continue
+            copy_unchanged(path,dest,proof["result"]);copy_unchanged(source_receipt,dest.with_name(source_receipt.name));continue
         a[slot]=[replacement.get(coord(r),r) for r in a[slot]]
         a[slot].extend(replacement[k] for k in sorted(replacement.keys()-old.keys()))
         writezip(dest,a)
@@ -169,9 +163,10 @@ def compose(root,group,affected,label="resolved",joint="published",levels=None):
     expected={key for key,vs in affected.items() if key[0]==group and vs and (key[1],key[3],key[2]) in due}
     if not expected<=used:raise ValueError(("unmerged verified encounters",expected-used))
     if completed!=due:raise ValueError(("incomplete confirmed settings",group,due-completed))
-    link(original/"engine.json",target/"engine.json")
+    engine=digest(original/"engine.json")
+    copy_unchanged(original/"engine.json",target/"engine.json",engine)
     marker="coverage.json" if levels is None else "subset-coverage.json"
-    write_bytes(target/marker,json.dumps({"coordinates":len(completed),"engine":digest(original/"engine.json"),
+    write_bytes(target/marker,json.dumps({"coordinates":len(completed),"engine":engine,
                 "amended":len(used),"newResults":[r[-1] for r in receipts]},sort_keys=True).encode())
     return receipts
 

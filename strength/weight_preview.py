@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import base64
+from contextlib import closing
 import csv
 import gzip
 import json
@@ -36,7 +37,7 @@ def dataset(folder):
     roster,refs=approved(); eligible=public_keys(folder)
     with (folder/'public-scope.csv').open(encoding='utf-8-sig',newline='') as f:
         sources={r['identity']:r for r in csv.DictReader(f) if r['status']=='included'}
-    with read_only(folder/'review-index.sqlite3') as d:
+    with closing(read_only(folder/'review-index.sqlite3')) as d:
         documents={r['identity']:dict(r) for r in d.execute('SELECT identity,title,path FROM document')}
     from .formal_assessments import notes
     annotations=notes();subjects=[];guides=[]
@@ -110,12 +111,33 @@ def compact(data):
 
 
 def page(data):
+    from .career_view import dataset as career_observations
+    from .choice_view import dataset as path_observations
+    from .recovery_view import dataset as recovery_observations
+    from .rally_view import dataset as rally_observations
+    from .egress_view import dataset as egress_observations
+    from .table_preview import dataset as table_observations
+    from .signs_preview import dataset as sign_observations
     raw=compact(data)
     packed=gzip.compress(raw,compresslevel=9,mtime=0)
     # The gzip OS byte differs between Python/zlib platforms but does not describe the data.
     packed=packed[:9]+b'\xff'+packed[10:]
     out=(ASSETS/'page.html').read_text('utf8')
     for token,value in (
+        ('@@COVEJSON@@',compact(table_observations()).decode('utf-8').replace('<',r'\u003c')),
+        ('@@SIGNDATA@@',compact(sign_observations()).decode('utf-8').replace('<',r'\u003c')),
+        ('@@SIGNUI@@',(ASSETS/'signs.js').read_text('utf8')),
+        ('@@CHOICEDATA@@',compact(path_observations()).decode('utf-8').replace('<',r'\u003c')),
+        ('@@CHOICEUI@@',(ASSETS/'choices.js').read_text('utf8')),
+        ('@@RECOVERYDATA@@',compact(recovery_observations()).decode('utf-8').replace('<',r'\u003c')),
+        ('@@RALLYDATA@@',compact(rally_observations()).decode('utf-8').replace('<',r'\u003c')),
+        ('@@EGRESSDATA@@',compact(egress_observations()).decode('utf-8').replace('<',r'\u003c')),
+        ('@@RECOVERYUI@@',(ASSETS/'recovery.js').read_text('utf8')),
+        ('@@RALLYUI@@',(ASSETS/'rally.js').read_text('utf8')),
+        ('@@EGRESSUI@@',(ASSETS/'egress.js').read_text('utf8')),
+        ('@@CAREERS@@',compact(career_observations()).decode('utf-8').replace('<',r'\u003c')),
+        ('@@CAREERUI@@',(ASSETS/'career.js').read_text('utf8')),
+        ('@@COVEUI@@',(ASSETS/'tabletop.js').read_text('utf8')),
         ('@@ENGINE@@',(ASSETS/'engine.js').read_text('utf8')),
         ('@@UI@@',(ASSETS/'ui.js').read_text('utf8')),
         ('@@DATA@@',base64.b64encode(packed).decode('ascii'))):

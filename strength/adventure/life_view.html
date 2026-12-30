@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>谁活了下来 · 5R 冒险日试算</title>
+<style>
+:root{color-scheme:light dark;--bg:#f2f3ed;--fg:#1b322f;--sub:#48615d;--card:#fff;--bar:#0b6259;--line:#d1ded8;--hi:#e1f3eb;--bad:#a33c21;--hint:#f6ebd8}
+@media(prefers-color-scheme:dark){:root{--bg:#101d1b;--card:#182a27;--fg:#effaf3;--sub:#b4d2ca;--bar:#81dfc4;--line:#35504b;--hi:#25483f;--bad:#ffaf97;--hint:#3a3021}}
+*{box-sizing:border-box}body{max-width:1150px;margin:auto;padding:clamp(12px,3vw,34px);background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+h1,h2,p{margin:0}h1{font-size:clamp(1.7rem,4vw,2.25rem)}h2{font-size:1.15rem}p{color:var(--sub)}strong,a,.pos{color:var(--bar)}.neg{color:var(--bad)}
+header{margin-bottom:1em}section{border:1px solid var(--line);background:var(--card);border-radius:14px;margin:14px 0;padding:clamp(12px,2vw,22px)}.kicker{letter-spacing:1px;color:var(--bar);font-weight:700;font-size:.82rem}.controls,.switch{display:flex;flex-wrap:wrap;gap:9px;align-items:flex-end}
+button,select{background:var(--card);border:1px solid var(--line);border-radius:7px;color:var(--fg);font:inherit;padding:7px 12px;cursor:pointer;max-width:100%}button[aria-pressed=true]{background:var(--bar);color:var(--card);border-color:var(--bar)}
+select{display:block;width:100%;font-weight:600;margin-top:3px}label{flex:1;min-width:min(220px,100%);font-size:.9rem;color:var(--sub)}label.wide{flex:2;min-width:min(350px,100%)}:focus-visible{outline:3px solid var(--bar);outline-offset:2px}
+.controls{margin-top:12px}.scroll{overflow:auto;margin:12px 0}table{width:100%;border-collapse:separate;border-spacing:0;white-space:nowrap;font-size:.935rem;font-variant-numeric:tabular-nums}
+td,th{padding:10px 9px;text-align:right;border-bottom:1px solid var(--line)}th{font-weight:600}thead th{color:var(--sub)}tbody th,thead th:first-child{text-align:left;position:sticky;left:0;background:var(--card)}tr:hover>*{background:var(--bg)}.chosen{background:var(--hi);font-weight:700}.callout{background:var(--hint);padding:.6em .8em;margin-top:14px;font-size:.93rem;border-radius:7px;color:var(--fg)}
+small{font-size:.84rem;color:var(--sub)}[hidden]{display:none!important}details{margin-top:.9em}summary{cursor:pointer;color:var(--bar)}#legend{margin-top:.75em}
+@media(max-width:670px){button{font-size:.88rem;padding:.45em .65em}table{font-size:.86rem}td,th{padding:9px 7px}#result thead{display:none}#result,#result tbody{display:block}#result tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:7px 0;border-bottom:1px solid var(--line);text-align:center}#result th{grid-column:1/-1;border:0;font-size:1rem;padding:5px 0}#result td{padding:.3em .1em;border:0;text-align:center;white-space:normal;font-size:.8rem;overflow-wrap:anywhere}#result td:before{display:block;content:attr(data-label);color:var(--sub);font-size:.76rem}#result td:nth-child(5){grid-column:1/-1}#result td:nth-child(5):before{display:inline;margin-right:.6em}}
+</style></head>
+<body>
+<header><div class="kicker">DND 5R　/　冒险日　/　权重试算</div>
+<h1>换一个人，谁能活着回来？</h1>
+<p>每次只换队里一个位置，另三人不变。比较双方完成的任务和原队四人的结局。这里的选择不会改变正式评分。</p></header>
+<section>
+<div class="switch" aria-label="比较样本">
+<button data-set="fresh-net">工坊 · 512 个新开场</button>
+<button data-set="net">工坊 · 128 个开场</button>
+<button data-set="screen">旧版 · 四阶筛查</button>
+</div>
+<div class="controls">
+<label class="wide" id="scenario">选择已跑过的条件<select id="plan"></select></label>
+<label id="tierLabel" hidden>阶段<select id="tier"><option value="1">T1 · 1–4 级</option><option value="2">T2 · 5–10 级</option><option value="3">T3 · 11–16 级</option><option value="4">T4 · 17–20 级</option><option value="1-20">1–20 级等权观察</option></select></label>
+<label id="teamLabel" hidden>队伍<select id="team"><option value="both">两队等权</option><option value="mixed">混合队</option><option value="bard">固定诗人队</option></select></label>
+</div>
+<p class="callout" id="condition"></p>
+</section>
+<section><h2>相对普通替补的净增</h2>
+<p id="sample"></p>
+<div class="scroll"><table id="result" aria-label="五个本职的净增和权重试算"></table></div>
+<p id="legend"><strong>本人、队友、四人</strong>分别看本人、其余三人的平均、原队四人的平均，单位为生还率百分点。任务和三档试算均为该题或所选阶段的冒险日分差。</p>
+<details><summary>怎样算，怎样读区间</summary>
+<p>每个开场先算两队各自的成果，再求差。试算 10% 时，任务分差乘 90%，四人的平均生还率之差乘 10%，相加。四人里每人占四分之一。本人和队友两栏只解释来源。</p>
+<p>旧版中，遇到倒地后没继续观察等情况，最低值按本队未决者全部死亡、替补队未决者全部生还计算，最高值反过来。这个范围表示证据缺口。不同开场之间的随机误差另算。</p>
+</details></section>
+<section id="raw"><h2>两边分别做成了什么</h2><p>每行都是完整的一组。停柱、按时通过和阻止本体各看成功场次。死亡按人次统计。通过安全线后仍可能死亡。</p>
+<div class="scroll"><table id="arms" aria-label="双方原始结果"></table></div>
+<small>第二个位置依次换上五个本职或普通替补。固定队友是法师、魔契师和游荡者。选法师时，队里有两名独立施法的法师。</small>
+</section>
+<section id="clock"><h2>同一名圣武士，为什么更早停柱可能伤到队友？</h2>
+<p>初始分工下，13 室的法师先行动。停掉法柱会让敌人回到 11c 的本体，那里只有游荡者。下表沿用 512 个开场的原救援顺序。先回避时，法师首轮用动作回避，其他人照常行动。</p>
+<div class="scroll"><table id="timing" aria-label="开场时机与游荡者生还"></table></div>
+<small>“只留本人加值”用来追查灵光给同伴加值的影响。玩家不能主动用这种方式关闭灵光。这组独立对照不随上面的选项改变。</small></section>
+<footer><small>PR #4 · 仅供比较当前做法。工坊从队伍已抵达两个房间开始，五轮内按实际完成的停柱、通过和压制本体计分，伤亡另跟到本地结局。没有为未选择的路线补发退路分。</small></footer>
+<script>
+const data=/*LIFE_DATA*/null;
+const $=id=>document.getElementById(id),names={Cleric:'牧师',Paladin:'圣武士',Wizard:'法师',Fighter:'战士',Barbarian:'野蛮人',Ref:'普通替补'};
+const rules={
+first:['原分工','原通道试验只计伤员负重。法术可用时先施法。'],
+blade:['相邻法柱，配发刺剑','开场就能接触西柱，参评位置可获一把普通刺剑。原本无法解除魔法的角色按约定持剑攻击。'],
+retry:['安全后继续急救','搬出伤员后，知道急救失败可以再试。每次仍花动作。'],
+walk:['先走，再判断是否疾走','搬人时先走完正常移动。剩余路程确实需要疾走时才用动作疾走。'],
+surge:['动作如潮，先救后搬','沿用先走再疾走的办法。只计伤员负重，战士可在搬人前花动作如潮急救。'],
+breast:['护甲计重 · 替补穿胸甲','替补穿 20 磅胸甲，战士穿 13 磅镶钉皮甲。遇到原速带不动的伤员时，优先原地急救。'],
+scale:['护甲计重 · 替补穿鳞甲','替补换成 45 磅鳞甲，AC 仍为 16，其他条件同胸甲组。'],
+'grip-breast':['擒抱移动 · 替补穿胸甲','原搬运者连同护甲超重时，另试擒抱同体型伤员。每移动一尺消耗两尺，不再叠加超重限速。'],
+'grip-scale':['擒抱移动 · 替补穿鳞甲','沿用擒抱移动裁定，替补穿 45 磅鳞甲。'],
+'rush-breast':['擒抱并疾走 · 替补穿胸甲','沿用擒抱移动裁定，战士可额外用动作如潮疾走。这个对照能检验任务成果相同、生还人数不同的情况。']};
+const rowKeys=Object.keys(names).slice(0,5),labels=['任务','本人','另外三人','四人','生还 5%','生还 10%','生还 15%'];
+let chosen='fresh-net';
+function put(id,head,body){
+ const t=$(id);t.replaceChildren();
+ const hr=t.createTHead().insertRow(),tbody=t.createTBody();
+ function add(r,v,th,label,style){
+   const el=document.createElement(th?'th':'td');el.textContent=v;
+   if(th)el.scope=r===hr?'col':'row';if(label)el.dataset.label=label;if(style)el.className=style;r.append(el)
+ }
+ head.forEach(v=>add(hr,v,true));
+ body.forEach(items=>{const r=tbody.insertRow();items.forEach((item,i)=>{let v=item,style='';
+   if(Array.isArray(v)){
+     const [a,b]=v;
+     const sign=x=>Number(x.toFixed(3))===0?'0':(x>0?'+':'−')+Math.abs(x).toFixed(3);
+     v=a===b?sign(a):sign(a)+' 至 '+sign(b);
+     style=(a>0?'pos':b<0?'neg':'');
+   }
+   add(r,v,!i,head[i],style)
+ })})
+}
+function change(){
+ const legacy=chosen==='screen';
+ const k=legacy?$('tier').value+'/'+$('team').value:$('plan').value, rows=data[chosen][k];
+ $('sample').textContent='每个本职 '+rows.Cleric[0].toLocaleString('zh-CN')+' 对记录。'+(legacy?'各等级的五道题等权。':'17 级，双方沿用相同开场。负值表示低于替补。');
+ put('result',['本职',...labels],rowKeys.map(n=>[names[n],...rows[n].slice(1)]));
+ if(legacy){
+   $('condition').textContent='旧程序停表时的观察。倒地未决保留区间。山门和裂口已有撤回目标，取证、结盟和停战三题没有直接伤害环节，这五题保持原配比。';
+   return
+ }
+ const [study,order,layout,focus]=k.split('/');
+ $('condition').textContent=rules[study][1]+' '+(order==='mass'?'优先群体医疗，能直接搬走时先搬。':'优先救醒或稳定，再考虑搬运。')+(layout==='apart'?'参评位置陪游荡者去 11c。':'参评位置和固定法师同在 13 室。铁魔像挥剑时，优先攻击'+(focus==='first'?'固定法师。':'参评位置。'));
+ const side=data[chosen.replace('net','arms')][k];
+ put('arms',['队伍','场次','停柱','按时通过','压制本体','本人死亡','同伴死亡','搬起伤员','圣疗','击破法柱'],Object.keys(names).map(n=>[names[n],...side[n]]));
+}
+function choose(key){
+ chosen=key;
+ const old=key==='screen';
+ document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.set===key)));
+ $('scenario').hidden=$('raw').hidden=old;$('tierLabel').hidden=$('teamLabel').hidden=!old;
+ if(!old){
+  $('plan').replaceChildren();
+  Object.keys(data[key]).sort((a,b)=>Object.keys(rules).indexOf(a.split('/')[0])-Object.keys(rules).indexOf(b.split('/')[0])).forEach(k=>{
+    const [study,order,layout,focus]=k.split('/');
+    $('plan').add(new Option(rules[study][0]+(key==='net'?' · '+(order==='mass'?'先搬':'先救')+' · '+(layout==='apart'?'分室':focus==='first'?'攻击法师':'攻击参评者'):''),k))
+  });
+  $('plan').value=key==='net'?'first/care/near/first':'rush-breast/mass/near/first'
+ }
+ change();
+}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>choose(b.dataset.set));
+for (const id of ['plan','team','tier']) $(id).onchange=change;
+put('timing',['法师首轮','第二人','停柱次数','游荡者阵亡','任务均分','任务净增','生还净增'],Object.entries(data.timing).map(([k,[pillar,dead,task,delta,s]])=>[k.startsWith('wait')?'回避':'解除魔法',k.endsWith('self')?'只留本人加值':k.endsWith('normal')?'圣武士':'普通替补',pillar,dead,task.toFixed(2),[delta,delta],[s,s]]));
+choose(chosen);
+</script></body></html>

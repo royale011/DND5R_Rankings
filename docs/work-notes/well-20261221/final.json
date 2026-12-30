@@ -1,0 +1,45 @@
+{
+  "files": [
+    [
+      "wait.csv",
+      12,
+      "b420243021d74e524452c2c7cc869a3cd74ecc6e80d639310abab951dd22903d"
+    ],
+    [
+      "teams-final.csv",
+      384,
+      "0da879d1e1e3bcd8667194f1df760de39e4d1d62f1adfb5dc8732b49e93b4922"
+    ],
+    [
+      "paired-final.csv",
+      192,
+      "a2455f30da6fa06cd971eb64c79e866a9fc26352808d5f4dfe4ec4ac6360cbf4"
+    ],
+    [
+      "policy-final.csv",
+      168,
+      "2dbc0b77474e8903f9e83ab0ad83e085db5355ddc7bef66b343e980322fb99c6"
+    ],
+    [
+      "directions.csv",
+      221,
+      "59ee85e684030893e188704ec34c91f6106f9f8f381af3c79e07459f5330dfe9"
+    ]
+  ],
+  "geometry": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "links": {
+    "1": "959361ec83ccc28fdaf94fae7fd9afb822de0ea546c4c4ed007b0203b5b916cf",
+    "2": "c696027fce9fe3646482de7f07d2e910fa34ae3fb2ceac294cfec731873b9619",
+    "main": "32f1173c471efb849bcea6cd3950779979bc34422c3fcd9e100760676e45f58b"
+  },
+  "primary": "square",
+  "rankEligible": false,
+  "sources": {
+    "scope.json": "3a44c0705e10d77dea003b5812e0241c3669e25681d33f45204ba11b9ce88ea4",
+    "well_wait.py": "971d1ae1a1cba5db8931f598929dde299bab8fc71500cc0386571af0d3043a3e"
+  },
+  "trials": 84
+}

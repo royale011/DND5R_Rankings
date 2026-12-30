@@ -1,0 +1,23 @@
+[
+ {"source":"VEoR","path":"5etools-src/data/adventure/adventure-veor.json","sha256":"cbaa5a706ac4035b74f0cc7b2df97dbbea8f3d6247c95c4bacc6714904ac5d40","prefix":"/adventureData/0/data","rows":[
+ ["029","/0/entries/11/entries/3","bdb772da29a605510ced88e8f741f205156af42a7646d6c49d76f93732421df6"],
+ ["0dc","/2/entries/5/entries/4/entries/4/entries/2","8daa5e1d0feb57be6411ca1373a079c88b6cb623fd1a6e6319d78f146e0f46fb"],
+ ["0f4","/2/entries/8/entries/5","84119c5848849dfa1d53efa348f2d9abe7e06d8cab322eac26aae609e6de1954"],
+ ["464","/9/entries/3/entries/3","e95fe583ea84cda60be0082d680658745287056fa71bf684a4cca3ceb7f59ddc"],
+ ["46d","/9/entries/5","dea79cdf9dddf00c564876247c767761a5af4e3512f0febd0faae67e62451a6b"],
+ ["471","/9/entries/5/entries/4/entries/6","9d261834675542d6992ca18d0666a01d1dd6ee1ad2c1792194fe1c89cb43753c"],
+ ["472","/9/entries/5/entries/4/entries/7","7a174b3560b90e31a71aeba18083e81b1381d4d919e0711f826d76fd0a339f50"],
+ ["474","/9/entries/5/entries/4/entries/8/entries/1","87490b22e4205d7ae3d14daf065f4b1f0cf3ca4fa550f95639e0dcbc218eb8fe"],
+ ["475","/9/entries/6","f52e23727f6d82e469d09f0c092a07394acb7b0da72e63e8fc0697941706d5a0"],
+ ["52e","/9/entries/6/entries/1/images/0","1f3de2eae388f1a316d48eff2d57c3cc7fd0c38f0d44e4a35aa25eb3d39afe6b"],
+ ["476","/9/entries/6/entries/2","48a5e1c8e09b40073a8043e53c1d14e47f0c5314d549fa524c82c07bb3dc92ca"],
+ ["478","/9/entries/6/entries/3/entries/1","b1cd205b4384bf1a028704f65fc381c51247ad313d51145c4d7a3e027dcbadc4"],
+ ["479","/9/entries/6/entries/3/entries/2","f62deb0963cb13ad0c3bf34491f1cbc8435523e5a9b85751de429fc8a9b2ee6f"],
+ ["47a","/9/entries/6/entries/3/entries/3","edd7b9179dbd4b7f3cb589e029da992b60f6384fe5e5ed41fe43ff319ae03ff6"],
+ ["47b","/9/entries/6/entries/3/entries/4","f6faa07c31b6d8dd0a45877995f307b30ba8a078f49a167191aeb6dd197be40f"],
+ ["47c","/9/entries/6/entries/3/entries/5","0a3da1284d28e7e286cd6adaedcc129cdeab71d8de9835c945cd1588b5718926"],
+ ["47d","/9/entries/6/entries/4","b7cfe43cfea70a7caa397f7e85757ff70876e8429561e43fc449dcc6edf2150c"]]},
+ {"source":"XPHB","path":"5etools-src/data/variantrules.json","sha256":"497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c","prefix":"/variantrule/","rows":[["short-rest","195","3d5bd4a9cef1c5f5969b0678efc54ee84ec456d4865da3eb2b0a764ea4a824cd"]]},
+ {"source":"PHB","path":"5etools-src/data/items.json","sha256":"044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155","prefix":"/item/","rows":[["torch","2415","14366dbeee03abdff9a5dd317cbc8750f2576bc0a634863ccc9eecd07f539880"]]},
+ {"source":"PHB","path":"5etools-src/data/spells/spells-phb.json","sha256":"41731ecfc0b4da49315e65e7999181b276a1cb40ee3136f75b4051e6ba115dd3","prefix":"/spell/","rows":[["continual-flame","73","2a8559c7cc6b11fe6d897da7da73b438714009bdb0aab435a7cf3cecbea55143"]]}
+]

@@ -1,0 +1,211 @@
+﻿case,access,available,window,arrived,time,calls,restored,steps,rankEligible
+one,off,False,12,False,,,False,,False
+one,off,False,24,False,,,False,,False
+one,off,False,30,False,,,False,,False
+one,off,False,36,False,,,False,,False
+one,off,False,60,False,,,False,,False
+one,off,False,90,False,,,False,,False
+one,off,False,96,False,,,False,,False
+one,off,True,12,False,,,False,,False
+one,off,True,24,False,,,False,,False
+one,off,True,30,False,,,False,,False
+one,off,True,36,False,,,False,,False
+one,off,True,60,False,,,False,,False
+one,off,True,90,False,,,False,,False
+one,off,True,96,False,,,False,,False
+one,individual,False,12,False,,,False,,False
+one,individual,False,24,False,,,False,,False
+one,individual,False,30,False,,,False,,False
+one,individual,False,36,False,,,False,,False
+one,individual,False,60,False,,,False,,False
+one,individual,False,90,False,,,False,,False
+one,individual,False,96,False,,,False,,False
+one,individual,True,12,False,,,False,,False
+one,individual,True,24,False,,,False,,False
+one,individual,True,30,False,,,False,,False
+one,individual,True,36,False,,,False,,False
+one,individual,True,60,False,,,False,,False
+one,individual,True,90,False,,,False,,False
+one,individual,True,96,False,,,False,,False
+one,shared,False,12,False,,,False,,False
+one,shared,False,24,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one,shared,False,30,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one,shared,False,36,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one,shared,False,60,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one,shared,False,90,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one,shared,False,96,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one,shared,True,12,False,,,False,,False
+one,shared,True,24,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one,shared,True,30,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one,shared,True,36,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one,shared,True,60,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one,shared,True,90,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one,shared,True,96,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+pair,off,False,12,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,off,False,24,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,off,False,30,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,off,False,36,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,off,False,60,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,off,False,90,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,off,False,96,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,off,True,12,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,off,True,24,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,off,True,30,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,off,True,36,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,off,True,60,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,off,True,90,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,off,True,96,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,individual,False,12,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,individual,False,24,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,individual,False,30,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,individual,False,36,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,individual,False,60,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,individual,False,90,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,individual,False,96,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,individual,True,12,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,individual,True,24,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,individual,True,30,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,individual,True,36,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,individual,True,60,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,individual,True,90,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,individual,True,96,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,shared,False,12,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,shared,False,24,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+pair,shared,False,30,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+pair,shared,False,36,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+pair,shared,False,60,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+pair,shared,False,90,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+pair,shared,False,96,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+pair,shared,True,12,True,12,2,False,"((6, 'out', 0, 2), (12, 'out', 1, 3))",False
+pair,shared,True,24,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+pair,shared,True,30,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+pair,shared,True,36,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+pair,shared,True,60,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+pair,shared,True,90,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+pair,shared,True,96,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+warlock,off,False,12,False,,,False,,False
+warlock,off,False,24,False,,,False,,False
+warlock,off,False,30,False,,,False,,False
+warlock,off,False,36,False,,,False,,False
+warlock,off,False,60,False,,,False,,False
+warlock,off,False,90,False,,,False,,False
+warlock,off,False,96,False,,,False,,False
+warlock,off,True,12,False,,,False,,False
+warlock,off,True,24,False,,,False,,False
+warlock,off,True,30,False,,,False,,False
+warlock,off,True,36,False,,,False,,False
+warlock,off,True,60,False,,,False,,False
+warlock,off,True,90,True,90,5,True,"((6, 'out', 0, 1), (12, 'back', 0, None), (72, 'rite', 0, None), (78, 'out', 0, 2), (84, 'back', 0, None), (90, 'out', 0, 3))",False
+warlock,off,True,96,True,90,5,True,"((6, 'out', 0, 1), (12, 'back', 0, None), (72, 'rite', 0, None), (78, 'out', 0, 2), (84, 'back', 0, None), (90, 'out', 0, 3))",False
+warlock,individual,False,12,False,,,False,,False
+warlock,individual,False,24,False,,,False,,False
+warlock,individual,False,30,False,,,False,,False
+warlock,individual,False,36,True,36,3,False,"((6, 'activate', 0, None), (12, 'out', 0, 1), (18, 'ride', 0, None), (24, 'out', 0, 2), (30, 'ride', 0, None), (36, 'out', 0, 3))",False
+warlock,individual,False,60,True,36,3,False,"((6, 'activate', 0, None), (12, 'out', 0, 1), (18, 'ride', 0, None), (24, 'out', 0, 2), (30, 'ride', 0, None), (36, 'out', 0, 3))",False
+warlock,individual,False,90,True,36,3,False,"((6, 'activate', 0, None), (12, 'out', 0, 1), (18, 'ride', 0, None), (24, 'out', 0, 2), (30, 'ride', 0, None), (36, 'out', 0, 3))",False
+warlock,individual,False,96,True,36,3,False,"((6, 'activate', 0, None), (12, 'out', 0, 1), (18, 'ride', 0, None), (24, 'out', 0, 2), (30, 'ride', 0, None), (36, 'out', 0, 3))",False
+warlock,individual,True,12,False,,,False,,False
+warlock,individual,True,24,False,,,False,,False
+warlock,individual,True,30,False,,,False,,False
+warlock,individual,True,36,True,36,3,False,"((6, 'activate', 0, None), (12, 'out', 0, 1), (18, 'ride', 0, None), (24, 'out', 0, 2), (30, 'ride', 0, None), (36, 'out', 0, 3))",False
+warlock,individual,True,60,True,36,3,False,"((6, 'activate', 0, None), (12, 'out', 0, 1), (18, 'ride', 0, None), (24, 'out', 0, 2), (30, 'ride', 0, None), (36, 'out', 0, 3))",False
+warlock,individual,True,90,True,36,3,False,"((6, 'activate', 0, None), (12, 'out', 0, 1), (18, 'ride', 0, None), (24, 'out', 0, 2), (30, 'ride', 0, None), (36, 'out', 0, 3))",False
+warlock,individual,True,96,True,36,3,False,"((6, 'activate', 0, None), (12, 'out', 0, 1), (18, 'ride', 0, None), (24, 'out', 0, 2), (30, 'ride', 0, None), (36, 'out', 0, 3))",False
+warlock,shared,False,12,False,,,False,,False
+warlock,shared,False,24,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+warlock,shared,False,30,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+warlock,shared,False,36,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+warlock,shared,False,60,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+warlock,shared,False,90,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+warlock,shared,False,96,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+warlock,shared,True,12,False,,,False,,False
+warlock,shared,True,24,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+warlock,shared,True,30,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+warlock,shared,True,36,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+warlock,shared,True,60,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+warlock,shared,True,90,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+warlock,shared,True,96,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one-used,off,False,12,False,,,False,,False
+one-used,off,False,24,False,,,False,,False
+one-used,off,False,30,False,,,False,,False
+one-used,off,False,36,False,,,False,,False
+one-used,off,False,60,False,,,False,,False
+one-used,off,False,90,False,,,False,,False
+one-used,off,False,96,False,,,False,,False
+one-used,off,True,12,False,,,False,,False
+one-used,off,True,24,False,,,False,,False
+one-used,off,True,30,False,,,False,,False
+one-used,off,True,36,False,,,False,,False
+one-used,off,True,60,False,,,False,,False
+one-used,off,True,90,False,,,False,,False
+one-used,off,True,96,False,,,False,,False
+one-used,individual,False,12,False,,,False,,False
+one-used,individual,False,24,False,,,False,,False
+one-used,individual,False,30,False,,,False,,False
+one-used,individual,False,36,False,,,False,,False
+one-used,individual,False,60,False,,,False,,False
+one-used,individual,False,90,False,,,False,,False
+one-used,individual,False,96,False,,,False,,False
+one-used,individual,True,12,False,,,False,,False
+one-used,individual,True,24,False,,,False,,False
+one-used,individual,True,30,False,,,False,,False
+one-used,individual,True,36,False,,,False,,False
+one-used,individual,True,60,False,,,False,,False
+one-used,individual,True,90,False,,,False,,False
+one-used,individual,True,96,True,96,3,True,"((60, 'rite', 0, None), (66, 'activate', 0, None), (72, 'out', 0, 1), (78, 'ride', 0, None), (84, 'out', 0, 2), (90, 'ride', 0, None), (96, 'out', 0, 3))",False
+one-used,shared,False,12,False,,,False,,False
+one-used,shared,False,24,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one-used,shared,False,30,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one-used,shared,False,36,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one-used,shared,False,60,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one-used,shared,False,90,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one-used,shared,False,96,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one-used,shared,True,12,False,,,False,,False
+one-used,shared,True,24,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one-used,shared,True,30,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one-used,shared,True,36,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one-used,shared,True,60,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one-used,shared,True,90,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+one-used,shared,True,96,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+two-used,off,False,12,False,,,False,,False
+two-used,off,False,24,False,,,False,,False
+two-used,off,False,30,False,,,False,,False
+two-used,off,False,36,False,,,False,,False
+two-used,off,False,60,False,,,False,,False
+two-used,off,False,90,False,,,False,,False
+two-used,off,False,96,False,,,False,,False
+two-used,off,True,12,False,,,False,,False
+two-used,off,True,24,False,,,False,,False
+two-used,off,True,30,False,,,False,,False
+two-used,off,True,36,False,,,False,,False
+two-used,off,True,60,False,,,False,,False
+two-used,off,True,90,False,,,False,,False
+two-used,off,True,96,False,,,False,,False
+two-used,individual,False,12,False,,,False,,False
+two-used,individual,False,24,False,,,False,,False
+two-used,individual,False,30,False,,,False,,False
+two-used,individual,False,36,False,,,False,,False
+two-used,individual,False,60,False,,,False,,False
+two-used,individual,False,90,False,,,False,,False
+two-used,individual,False,96,False,,,False,,False
+two-used,individual,True,12,False,,,False,,False
+two-used,individual,True,24,False,,,False,,False
+two-used,individual,True,30,False,,,False,,False
+two-used,individual,True,36,False,,,False,,False
+two-used,individual,True,60,False,,,False,,False
+two-used,individual,True,90,False,,,False,,False
+two-used,individual,True,96,True,96,3,True,"((60, 'rite', 0, None), (66, 'activate', 0, None), (72, 'out', 0, 1), (78, 'ride', 0, None), (84, 'out', 0, 2), (90, 'ride', 0, None), (96, 'out', 0, 3))",False
+two-used,shared,False,12,False,,,False,,False
+two-used,shared,False,24,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+two-used,shared,False,30,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+two-used,shared,False,36,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+two-used,shared,False,60,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+two-used,shared,False,90,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+two-used,shared,False,96,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+two-used,shared,True,12,False,,,False,,False
+two-used,shared,True,24,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+two-used,shared,True,30,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+two-used,shared,True,36,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+two-used,shared,True,60,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+two-used,shared,True,90,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False
+two-used,shared,True,96,True,24,1,False,"((6, 'out', 0, 1), (12, 'activate', 0, None), (18, 'ride', 2, None), (24, 'ride', 3, None))",False

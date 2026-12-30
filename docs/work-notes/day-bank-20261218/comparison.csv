@@ -1,0 +1,571 @@
+﻿cohort,team,batch,left,right,old,byTask,byLevel,selection,aggregation,net
+routes,bard,0,Battle Master / archer,Battle Master / single,0.3267822265625018,0.39861505681818166,0.5474853515624991,False,False,False
+routes,bard,0,Battle Master / archer,Battle Master / twin,0.4654541015625018,0.45365767045454497,0.638631184895833,False,False,False
+routes,bard,0,Battle Master / archer,build:制图师奇械师 ／ 盗贼：Dora 探险支援,-0.005267578125032202,-4.148009588068202,-4.032176513671892,False,False,False
+routes,bard,0,Battle Master / archer,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,-3.705708984375063,-5.047361505681847,-4.402881673177109,False,False,False
+routes,bard,0,Battle Master / archer,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-5.197896484375049,-7.721367187500013,-6.7238452148437595,False,False,False
+routes,bard,0,Battle Master / archer,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-9.108946289062521,-10.4375017755682,-8.914877522786472,False,False,False
+routes,bard,0,Battle Master / archer,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-3.3245859375000233,-1.0415163352272927,-0.8283471679687668,False,False,False
+routes,bard,0,Battle Master / archer,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,2.978958984374911,-3.3751331676136704,-3.5899353027344034,True,False,True
+routes,bard,0,Battle Master / archer,build:战士 ／ 奇械师：魔法装备武器平台,-10.595312500000025,-11.972682883522749,-11.74847208658856,False,False,False
+routes,bard,0,Battle Master / archer,build:战士 ／ 游侠：远程武器专家,-2.6401367187500018,-3.6683238636363615,-3.6393229166666643,False,False,False
+routes,bard,0,Battle Master / archer,build:月亮德鲁伊 ／ 武僧：形态防御游击,5.06274414062495,-0.6702769886363829,-1.7421468098958446,True,False,True
+routes,bard,0,Battle Master / archer,build:诡术师游荡者 ／ 法师：技能控制混合,4.729613281249989,1.4762393465909014,1.2667862955729108,False,False,False
+routes,bard,0,Battle Master / single,Battle Master / twin,0.138671875,0.05504261363636331,0.09114583333333393,False,False,False
+routes,bard,0,Battle Master / single,build:制图师奇械师 ／ 盗贼：Dora 探险支援,-0.332049804687534,-4.546624644886384,-4.5796618652343914,False,False,False
+routes,bard,0,Battle Master / single,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,-4.032491210937565,-5.445976562500029,-4.9503670247396085,False,False,False
+routes,bard,0,Battle Master / single,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-5.52467871093755,-8.119982244318194,-7.271330566406259,False,False,False
+routes,bard,0,Battle Master / single,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-9.435728515625023,-10.83611683238638,-9.462362874348972,False,False,False
+routes,bard,0,Battle Master / single,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-3.651368164062525,-1.4401313920454744,-1.375832519531266,False,False,False
+routes,bard,0,Battle Master / single,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,2.652176757812409,-3.773748224431852,-4.1374206542969025,True,False,True
+routes,bard,0,Battle Master / single,build:战士 ／ 奇械师：魔法装备武器平台,-10.922094726562527,-12.37129794034093,-12.29595743815106,False,False,False
+routes,bard,0,Battle Master / single,build:战士 ／ 游侠：远程武器专家,-2.9669189453125036,-4.066938920454543,-4.186808268229163,False,False,False
+routes,bard,0,Battle Master / single,build:月亮德鲁伊 ／ 武僧：形态防御游击,4.7359619140624485,-1.0688920454545645,-2.2896321614583437,True,False,True
+routes,bard,0,Battle Master / single,build:诡术师游荡者 ／ 法师：技能控制混合,4.402831054687487,1.0776242897727197,0.7193009440104117,False,False,False
+routes,bard,0,Battle Master / twin,build:制图师奇械师 ／ 盗贼：Dora 探险支援,-0.470721679687534,-4.601667258522747,-4.670807698567725,False,False,False
+routes,bard,0,Battle Master / twin,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,-4.171163085937565,-5.501019176136392,-5.0415128580729425,False,False,False
+routes,bard,0,Battle Master / twin,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-5.66335058593755,-8.175024857954558,-7.362476399739593,False,False,False
+routes,bard,0,Battle Master / twin,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-9.574400390625023,-10.891159446022744,-9.553508707682305,False,False,False
+routes,bard,0,Battle Master / twin,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-3.790040039062525,-1.4951740056818377,-1.4669783528645999,False,False,False
+routes,bard,0,Battle Master / twin,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,2.513504882812409,-3.8287908380682154,-4.2285664876302365,True,False,True
+routes,bard,0,Battle Master / twin,build:战士 ／ 奇械师：魔法装备武器平台,-11.060766601562527,-12.426340553977294,-12.387103271484392,False,False,False
+routes,bard,0,Battle Master / twin,build:战士 ／ 游侠：远程武器专家,-3.1055908203125036,-4.1219815340909065,-4.277954101562497,False,False,False
+routes,bard,0,Battle Master / twin,build:月亮德鲁伊 ／ 武僧：形态防御游击,4.5972900390624485,-1.1239346590909278,-2.3807779947916776,True,False,True
+routes,bard,0,Battle Master / twin,build:诡术师游荡者 ／ 法师：技能控制混合,4.264159179687487,1.0225816761363564,0.6281551106770777,False,False,False
+routes,bard,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,-3.7004414062500306,-0.8993519176136449,-0.3707051595052171,False,False,False
+routes,bard,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-5.192628906250016,-3.5733575994318105,-2.691668701171867,False,False,False
+routes,bard,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-9.103678710937489,-6.289492187499997,-4.88270100911458,False,False,False
+routes,bard,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-3.319318359374991,3.1064932528409095,3.2038293457031255,True,False,True
+routes,bard,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,2.984226562499943,0.7728764204545318,0.4422412109374889,False,False,False
+routes,bard,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:战士 ／ 奇械师：魔法装备武器平台,-10.590044921874993,-7.824673295454547,-7.716295572916668,False,False,False
+routes,bard,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:战士 ／ 游侠：远程武器专家,-2.6348691406249696,0.47968572443184065,0.39285359700522804,True,False,True
+routes,bard,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:月亮德鲁伊 ／ 武僧：形态防御游击,5.0680117187499825,3.4777325994318193,2.2900297037760478,False,False,False
+routes,bard,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:诡术师游荡者 ／ 法师：技能控制混合,4.734880859375021,5.624248934659104,5.298962809244803,False,False,False
+routes,bard,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-1.4921874999999858,-2.6740056818181657,-2.32096354166665,False,False,False
+routes,bard,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-5.403237304687458,-5.390140269886352,-4.511995849609363,False,False,False
+routes,bard,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,0.3811230468750395,4.005845170454554,3.5745345052083426,False,False,False
+routes,bard,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,6.684667968749974,1.6722283380681766,0.812946370442706,False,False,False
+routes,bard,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:战士 ／ 奇械师：魔法装备武器平台,-6.889603515624962,-6.925321377840902,-7.3455904134114505,False,False,False
+routes,bard,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:战士 ／ 游侠：远程武器专家,1.065572265625061,1.3790376420454855,0.7635587565104451,False,False,False
+routes,bard,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:月亮德鲁伊 ／ 武僧：形态防御游击,8.768453125000013,4.377084517045464,2.660734863281265,False,False,False
+routes,bard,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:诡术师游荡者 ／ 法师：技能控制混合,8.435322265625052,6.523600852272748,5.66966796875002,False,False,False
+routes,bard,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-3.9110498046874724,-2.7161345880681864,-2.191032307942713,False,False,False
+routes,bard,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,1.8733105468750253,6.67985085227272,5.895498046874993,False,False,False
+routes,bard,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,8.17685546874996,4.346234019886342,3.133909912109356,False,False,False
+routes,bard,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:战士 ／ 奇械师：魔法装备武器平台,-5.397416015624977,-4.251315696022736,-5.0246268717448,False,False,False
+routes,bard,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:战士 ／ 游侠：远程武器专家,2.557759765625047,4.053043323863651,3.0845222981770952,False,False,False
+routes,bard,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:月亮德鲁伊 ／ 武僧：形态防御游击,10.260640624999999,7.05109019886363,4.981698404947915,False,False,False
+routes,bard,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:诡术师游荡者 ／ 法师：技能控制混合,9.927509765625038,9.197606534090914,7.99063151041667,False,False,False
+routes,bard,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,5.784360351562498,9.395985440340906,8.086530354817706,False,False,False
+routes,bard,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,12.087905273437432,7.062368607954529,5.324942220052069,False,False,False
+routes,bard,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:战士 ／ 奇械师：魔法装备武器平台,-1.4863662109375042,-1.5351811079545499,-2.8335945638020874,False,False,False
+routes,bard,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:战士 ／ 游侠：远程武器专家,6.468809570312519,6.769177911931838,5.275554606119808,False,False,False
+routes,bard,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:月亮德鲁伊 ／ 武僧：形态防御游击,14.171690429687471,9.767224786931816,7.172730712890628,False,False,False
+routes,bard,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:诡术师游荡者 ／ 法师：技能控制混合,13.83855957031251,11.9137411221591,10.181663818359382,False,False,False
+routes,bard,0,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,6.303544921874934,-2.3336168323863777,-2.7615881347656366,True,False,True
+routes,bard,0,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:战士 ／ 奇械师：魔法装备武器平台,-7.270726562500002,-10.931166548295456,-10.920124918619793,False,False,False
+routes,bard,0,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:战士 ／ 游侠：远程武器专家,0.6844492187500215,-2.626807528409069,-2.8109757486978975,True,False,True
+routes,bard,0,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:月亮德鲁伊 ／ 武僧：形态防御游击,8.387330078124974,0.37123934659090985,-0.9137996419270777,False,True,True
+routes,bard,0,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:诡术师游荡者 ／ 法师：技能控制混合,8.054199218750012,2.517755681818194,2.0951334635416776,False,False,False
+routes,bard,0,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,build:战士 ／ 奇械师：魔法装备武器平台,-13.574271484374936,-8.597549715909079,-8.158536783854156,False,False,False
+routes,bard,0,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,build:战士 ／ 游侠：远程武器专家,-5.619095703124913,-0.2931906960226911,-0.049387613932260876,False,False,False
+routes,bard,0,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,build:月亮德鲁伊 ／ 武僧：形态防御游击,2.0837851562500393,2.7048561789772876,1.8477884928385588,False,False,False
+routes,bard,0,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,build:诡术师游荡者 ／ 法师：技能控制混合,1.7506542968750782,4.851372514204572,4.856721598307314,False,False,False
+routes,bard,0,build:战士 ／ 奇械师：魔法装备武器平台,build:战士 ／ 游侠：远程武器专家,7.9551757812500234,8.304359019886387,8.109149169921896,False,False,False
+routes,bard,0,build:战士 ／ 奇械师：魔法装备武器平台,build:月亮德鲁伊 ／ 武僧：形态防御游击,15.658056640624975,11.302405894886366,10.006325276692715,False,False,False
+routes,bard,0,build:战士 ／ 奇械师：魔法装备武器平台,build:诡术师游荡者 ／ 法师：技能控制混合,15.324925781250014,13.44892223011365,13.01525838216147,False,False,False
+routes,bard,0,build:战士 ／ 游侠：远程武器专家,build:月亮德鲁伊 ／ 武僧：形态防御游击,7.702880859374952,2.9980468749999787,1.8971761067708197,False,False,False
+routes,bard,0,build:战士 ／ 游侠：远程武器专家,build:诡术师游荡者 ／ 法师：技能控制混合,7.369749999999991,5.144563210227263,4.906109212239575,False,False,False
+routes,bard,0,build:月亮德鲁伊 ／ 武僧：形态防御游击,build:诡术师游荡者 ／ 法师：技能控制混合,-0.3331308593749611,2.1465163352272842,3.0089331054687554,True,False,True
+routes,both,0,Battle Master / archer,Battle Master / single,0.20245361328125,0.2844238281249982,0.3646087646484357,False,False,False
+routes,both,0,Battle Master / archer,Battle Master / twin,0.31817626953125,0.3962846235795432,0.5047861735026018,False,False,False
+routes,both,0,Battle Master / archer,build:制图师奇械师 ／ 盗贼：Dora 探险支援,1.4408476562499803,0.056787997159073456,-0.5819909667968872,False,True,True
+routes,both,0,Battle Master / archer,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,-2.760843750000042,-2.9807785866477516,-2.678456013997417,False,False,False
+routes,both,0,Battle Master / archer,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-5.123148437500031,-7.449883700284094,-6.6165460205078155,False,False,False
+routes,both,0,Battle Master / archer,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-8.653289062500019,-10.310858487215917,-8.788849487304695,False,False,False
+routes,both,0,Battle Master / archer,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-2.5894414062500246,0.3775683593749726,0.10576965332029076,True,False,True
+routes,both,0,Battle Master / archer,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,1.7544106445311858,0.4370117187499716,-0.5058288574218999,False,True,True
+routes,both,0,Battle Master / archer,build:战士 ／ 奇械师：魔法装备武器平台,-9.922534179687531,-8.509534801136397,-8.791487630208362,False,False,False
+routes,both,0,Battle Master / archer,build:战士 ／ 游侠：远程武器专家,-1.8792724609374982,-2.8488991477272663,-2.951863606770827,False,False,False
+routes,both,0,Battle Master / archer,build:月亮德鲁伊 ／ 武僧：形态防御游击,4.261962890624957,3.78040660511361,2.7448018391926894,False,False,False
+routes,both,0,Battle Master / archer,build:诡术师游荡者 ／ 法师：技能控制混合,4.825011718749989,4.529290660511351,3.806229451497388,False,False,False
+routes,both,0,Battle Master / single,Battle Master / twin,0.11572265625,0.11186079545454497,0.14017740885416607,False,False,False
+routes,both,0,Battle Master / single,build:制图师奇械师 ／ 盗贼：Dora 探险支援,1.2383940429687303,-0.22763583096592477,-0.946599731445323,True,False,True
+routes,both,0,Battle Master / single,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,-2.963297363281292,-3.26520241477275,-3.043064778645853,False,False,False
+routes,both,0,Battle Master / single,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-5.325602050781281,-7.734307528409092,-6.981154785156251,False,False,False
+routes,both,0,Battle Master / single,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-8.855742675781269,-10.595282315340915,-9.153458251953131,False,False,False
+routes,both,0,Battle Master / single,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-2.7918950195312746,0.09314453124997435,-0.25883911132814497,True,True,False
+routes,both,0,Battle Master / single,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,1.5519570312499358,0.15258789062497335,-0.8704376220703356,False,True,True
+routes,both,0,Battle Master / single,build:战士 ／ 奇械师：魔法装备武器平台,-10.124987792968781,-8.793958629261395,-9.156096394856798,False,False,False
+routes,both,0,Battle Master / single,build:战士 ／ 游侠：远程武器专家,-2.0817260742187482,-3.1333229758522645,-3.3164723714192625,False,False,False
+routes,both,0,Battle Master / single,build:月亮德鲁伊 ／ 武僧：形态防御游击,4.059509277343707,3.495982776988612,2.3801930745442537,False,False,False
+routes,both,0,Battle Master / single,build:诡术师游荡者 ／ 法师：技能控制混合,4.622558105468739,4.244866832386353,3.4416206868489523,False,False,False
+routes,both,0,Battle Master / twin,build:制图师奇械师 ／ 盗贼：Dora 探险支援,1.1226713867187303,-0.33949662642046974,-1.086777140299489,True,False,True
+routes,both,0,Battle Master / twin,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,-3.079020019531292,-3.377063210227295,-3.183242187500019,False,False,False
+routes,both,0,Battle Master / twin,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-5.441324707031281,-7.846168323863637,-7.121332194010417,False,False,False
+routes,both,0,Battle Master / twin,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-8.971465332031269,-10.70714311079546,-9.293635660807297,False,False,False
+routes,both,0,Battle Master / twin,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-2.9076176757812746,-0.01871626420457062,-0.39901652018231104,False,False,False
+routes,both,0,Battle Master / twin,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,1.4362343749999358,0.040727095170428385,-1.0106150309245017,False,True,True
+routes,both,0,Battle Master / twin,build:战士 ／ 奇械师：魔法装备武器平台,-10.240710449218781,-8.90581942471594,-9.296273803710964,False,False,False
+routes,both,0,Battle Master / twin,build:战士 ／ 游侠：远程武器专家,-2.1974487304687482,-3.2451837713068095,-3.4566497802734286,False,False,False
+routes,both,0,Battle Master / twin,build:月亮德鲁伊 ／ 武僧：形态防御游击,3.9437866210937074,3.384121981534067,2.2400156656900876,False,False,False
+routes,both,0,Battle Master / twin,build:诡术师游荡者 ／ 法师：技能控制混合,4.506835449218739,4.133006036931808,3.301443277994786,False,False,False
+routes,both,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,-4.201691406250022,-3.037566583806825,-2.09646504720053,False,False,False
+routes,both,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-6.563996093750012,-7.506671697443167,-6.034555053710928,False,False,False
+routes,both,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-10.094136718749999,-10.36764648437499,-8.206858520507808,False,False,False
+routes,both,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-4.030289062500005,0.3207803622158991,0.687760620117178,True,False,True
+routes,both,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,0.31356298828120543,0.3802237215908981,0.07616210937498735,False,False,False
+routes,both,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:战士 ／ 奇械师：魔法装备武器平台,-11.363381835937512,-8.56632279829547,-8.209496663411475,False,False,False
+routes,both,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:战士 ／ 游侠：远程武器专家,-3.3201201171874786,-2.9056871448863397,-2.3698726399739396,False,False,False
+routes,both,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:月亮德鲁伊 ／ 武僧：形态防御游击,2.821115234374977,3.7236186079545366,3.3267928059895766,False,False,False
+routes,both,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:诡术师游荡者 ／ 法师：技能控制混合,3.384164062500009,4.4725026633522775,4.388220418294275,False,False,False
+routes,both,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-2.3623046874999893,-4.469105113636342,-3.9380900065103983,False,False,False
+routes,both,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-5.8924453124999765,-7.330079900568165,-6.110393473307278,False,False,False
+routes,both,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,0.1714023437500174,3.358346946022724,2.784225667317708,False,False,False
+routes,both,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,4.515254394531228,3.417790305397723,2.1726271565755173,False,False,False
+routes,both,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:战士 ／ 奇械师：魔法装备武器平台,-7.161690429687489,-5.528756214488645,-6.113031616210945,False,False,False
+routes,both,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:战士 ／ 游侠：远程武器专家,0.8815712890625438,0.13187943892048537,-0.27340759277340965,False,True,True
+routes,both,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:月亮德鲁伊 ／ 武僧：形态防御游击,7.022806640624999,6.761185191761362,5.423257853190107,False,False,False
+routes,both,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:诡术师游荡者 ／ 法师：技能控制混合,7.585855468750031,7.510069247159103,6.484685465494805,False,False,False
+routes,both,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-3.530140624999987,-2.8609747869318234,-2.1723034667968797,False,False,False
+routes,both,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,2.5337070312500067,7.827452059659066,6.722315673828106,False,False,False
+routes,both,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,6.877559082031217,7.886895419034065,6.110717163085916,False,False,False
+routes,both,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:战士 ／ 奇械师：魔法装备武器平台,-4.7993857421875,-1.059651100852303,-2.1749416097005465,False,False,False
+routes,both,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:战士 ／ 游侠：远程武器专家,3.243875976562533,4.600984552556827,3.6646824137369887,False,False,False
+routes,both,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:月亮德鲁伊 ／ 武僧：形态防御游击,9.385111328124989,11.230290305397704,9.361347859700505,False,False,False
+routes,both,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:诡术师游荡者 ／ 法师：技能控制混合,9.94816015625002,11.979174360795444,10.422775472005203,False,False,False
+routes,both,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,6.063847656249994,10.68842684659089,8.894619140624986,False,False,False
+routes,both,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,10.407699707031204,10.747870205965889,8.283020629882795,False,False,False
+routes,both,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:战士 ／ 奇械师：魔法装备武器平台,-1.2692451171875128,1.8013236860795203,-0.002638142903666818,True,True,False
+routes,both,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:战士 ／ 游侠：远程武器专家,6.77401660156252,7.461959339488651,5.836985880533868,False,False,False
+routes,both,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:月亮德鲁伊 ／ 武僧：形态防御游击,12.915251953124976,14.091265092329527,11.533651326497385,False,False,False
+routes,both,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:诡术师游荡者 ／ 法师：技能控制混合,13.478300781250008,14.840149147727267,12.595078938802082,False,False,False
+routes,both,0,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,4.34385205078121,0.059443359374999005,-0.6115985107421906,False,True,True
+routes,both,0,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:战士 ／ 奇械师：魔法装备武器平台,-7.333092773437507,-8.88710316051137,-8.897257283528653,False,False,False
+routes,both,0,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:战士 ／ 游侠：远程武器专家,0.7101689453125264,-3.226467507102239,-3.0576332600911176,True,False,True
+routes,both,0,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:月亮德鲁伊 ／ 武僧：形态防御游击,6.851404296874982,3.4028382457386375,2.6390321858723986,False,False,False
+routes,both,0,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:诡术师游荡者 ／ 法师：技能控制混合,7.414453125000014,4.151722301136378,3.7004597981770972,False,False,False
+routes,both,0,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,build:战士 ／ 奇械师：魔法装备武器平台,-11.676944824218717,-8.946546519886368,-8.285658772786462,False,False,False
+routes,both,0,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,build:战士 ／ 游侠：远程武器专家,-3.633683105468684,-3.285910866477238,-2.446034749348927,False,False,False
+routes,both,0,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,build:月亮德鲁伊 ／ 武僧：形态防御游击,2.5075522460937716,3.3433948863636385,3.2506306966145893,False,False,False
+routes,both,0,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,build:诡术师游荡者 ／ 法师：技能控制混合,3.0706010742188035,4.092278941761379,4.312058308919288,False,False,False
+routes,both,0,build:战士 ／ 奇械师：魔法装备武器平台,build:战士 ／ 游侠：远程武器专家,8.043261718750033,5.66063565340913,5.839624023437535,False,False,False
+routes,both,0,build:战士 ／ 奇械师：魔法装备武器平台,build:月亮德鲁伊 ／ 武僧：形态防御游击,14.184497070312489,12.289941406250007,11.536289469401051,False,False,False
+routes,both,0,build:战士 ／ 奇械师：魔法装备武器平台,build:诡术师游荡者 ／ 法师：技能控制混合,14.74754589843752,13.038825461647747,12.597717081705749,False,False,False
+routes,both,0,build:战士 ／ 游侠：远程武器专家,build:月亮德鲁伊 ／ 武僧：形态防御游击,6.141235351562456,6.629305752840876,5.696665445963516,False,False,False
+routes,both,0,build:战士 ／ 游侠：远程武器专家,build:诡术师游荡者 ／ 法师：技能控制混合,6.7042841796874875,7.378189808238617,6.758093058268215,False,False,False
+routes,both,0,build:月亮德鲁伊 ／ 武僧：形态防御游击,build:诡术师游荡者 ／ 法师：技能控制混合,0.5630488281250319,0.7488840553977409,1.0614276123046986,False,False,False
+routes,both,1,Battle Master / archer,Battle Master / single,0.14953613281249822,0.2119584517045432,0.2844746907552054,False,False,False
+routes,both,1,Battle Master / archer,Battle Master / twin,0.22570800781249822,0.2767666903409065,0.3845723470052054,False,False,False
+routes,both,1,Battle Master / archer,build:制图师奇械师 ／ 盗贼：Dora 探险支援,1.3870146484374803,-0.014362571022743964,-0.6165637207031356,True,False,True
+routes,both,1,Battle Master / archer,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,-2.8801201171875412,-3.232645596590931,-2.970938313802103,False,False,False
+routes,both,1,Battle Master / archer,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-5.137932617187527,-7.468263494318187,-6.695303548177085,False,False,False
+routes,both,1,Battle Master / archer,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-8.515915039062516,-10.03826349431819,-8.521993001302087,False,False,False
+routes,both,1,Battle Master / archer,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-2.459763671875022,0.4800142045454283,0.1267626953124772,True,False,True
+routes,both,1,Battle Master / archer,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,1.9966591796874358,0.43346058238633667,-0.6026713053385659,False,True,True
+routes,both,1,Battle Master / archer,build:战士 ／ 奇械师：魔法装备武器平台,-9.912155273437534,-8.299893465909125,-8.581136067708362,False,False,False
+routes,both,1,Battle Master / archer,build:战士 ／ 游侠：远程武器专家,-1.8635253906249982,-2.9430042613636296,-3.0802408854166607,False,False,False
+routes,both,1,Battle Master / archer,build:月亮德鲁伊 ／ 武僧：形态防御游击,4.232666015624961,3.460582386363612,2.450968424479149,False,False,False
+routes,both,1,Battle Master / archer,build:诡术师游荡者 ／ 法师：技能控制混合,4.905470703124991,4.633734019886353,3.829613037109368,False,False,False
+routes,both,1,Battle Master / single,Battle Master / twin,0.076171875,0.06480823863636331,0.10009765625,False,False,False
+routes,both,1,Battle Master / single,build:制图师奇械师 ／ 盗贼：Dora 探险支援,1.2374785156249821,-0.22632102272728716,-0.901038411458341,True,False,True
+routes,both,1,Battle Master / single,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,-3.0296562500000395,-3.4446040482954743,-3.255413004557308,False,False,False
+routes,both,1,Battle Master / single,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-5.287468750000025,-7.68022194602273,-6.97977823893229,False,False,False
+routes,both,1,Battle Master / single,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-8.665451171875015,-10.250221946022734,-8.806467692057293,False,False,False
+routes,both,1,Battle Master / single,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-2.60929980468752,0.2680557528408851,-0.15771199544272818,True,True,False
+routes,both,1,Battle Master / single,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,1.8471230468749376,0.22150213068179347,-0.8871459960937713,False,True,True
+routes,both,1,Battle Master / single,build:战士 ／ 奇械师：魔法装备武器平台,-10.061691406250032,-8.511851917613669,-8.865610758463568,False,False,False
+routes,both,1,Battle Master / single,build:战士 ／ 游侠：远程武器专家,-2.0130615234374964,-3.1549627130681728,-3.364715576171866,False,False,False
+routes,both,1,Battle Master / single,build:月亮德鲁伊 ／ 武僧：形态防御游击,4.083129882812463,3.2486239346590686,2.166493733723944,False,False,False
+routes,both,1,Battle Master / single,build:诡术师游荡者 ／ 法师：技能控制混合,4.755934570312493,4.421775568181809,3.545138346354163,False,False,False
+routes,both,1,Battle Master / twin,build:制图师奇械师 ／ 盗贼：Dora 探险支援,1.1613066406249821,-0.29112926136365047,-1.001136067708341,True,False,True
+routes,both,1,Battle Master / twin,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,-3.1058281250000395,-3.5094122869318376,-3.355510660807308,False,False,False
+routes,both,1,Battle Master / twin,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-5.363640625000025,-7.745030184659093,-7.07987589518229,False,False,False
+routes,both,1,Battle Master / twin,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-8.741623046875015,-10.315030184659097,-8.906565348307293,False,False,False
+routes,both,1,Battle Master / twin,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-2.68547167968752,0.2032475142045218,-0.2578096516927282,True,True,False
+routes,both,1,Battle Master / twin,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,1.7709511718749376,0.15669389204543016,-0.9872436523437713,False,True,True
+routes,both,1,Battle Master / twin,build:战士 ／ 奇械师：魔法装备武器平台,-10.137863281250032,-8.576660156250032,-8.965708414713568,False,False,False
+routes,both,1,Battle Master / twin,build:战士 ／ 游侠：远程武器专家,-2.0892333984374964,-3.219770951704536,-3.464813232421866,False,False,False
+routes,both,1,Battle Master / twin,build:月亮德鲁伊 ／ 武僧：形态防御游击,4.006958007812463,3.1838156960227053,2.066396077473944,False,False,False
+routes,both,1,Battle Master / twin,build:诡术师游荡者 ／ 法师：技能控制混合,4.679762695312493,4.356967329545446,3.445040690104163,False,False,False
+routes,both,1,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,-4.267134765625022,-3.218283025568187,-2.3543745930989672,False,False,False
+routes,both,1,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-6.524947265625007,-7.453900923295443,-6.0787398274739495,False,False,False
+routes,both,1,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-9.902929687499997,-10.023900923295447,-7.905429280598952,False,False,False
+routes,both,1,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-3.8467783203125023,0.4943767755681723,0.7433264160156128,True,False,True
+routes,both,1,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,0.6096445312499554,0.44782315340908063,0.013892415364569644,False,False,False
+routes,both,1,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:战士 ／ 奇械师：魔法装备武器平台,-11.299169921875015,-8.285530894886382,-7.964572347005227,False,False,False
+routes,both,1,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:战士 ／ 游侠：远程武器专家,-3.2505400390624786,-2.9286416903408856,-2.463677164713525,False,False,False
+routes,both,1,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:月亮德鲁伊 ／ 武僧：形态防御游击,2.8456513671874806,3.474944957386356,3.067532145182285,False,False,False
+routes,both,1,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:诡术师游荡者 ／ 法师：技能控制混合,3.518456054687511,4.6480965909090965,4.446176757812504,False,False,False
+routes,both,1,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-2.257812499999986,-4.235617897727256,-3.7243652343749822,False,False,False
+routes,both,1,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-5.635794921874975,-6.8056178977272594,-5.551054687499985,False,False,False
+routes,both,1,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,0.42035644531251926,3.7126598011363594,3.09770100911458,False,False,False
+routes,both,1,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,4.876779296874977,3.6661061789772678,2.368267008463537,False,False,False
+routes,both,1,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:战士 ／ 奇械师：魔法装备武器平台,-7.032035156249993,-5.067247869318194,-5.6101977539062595,False,False,False
+routes,both,1,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:战士 ／ 游侠：远程武器专家,1.016594726562543,0.2896413352273015,-0.10930257161455792,False,True,True
+routes,both,1,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:月亮德鲁伊 ／ 武僧：形态防御游击,7.112786132812502,6.693227982954543,5.421906738281252,False,False,False
+routes,both,1,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:诡术师游荡者 ／ 法师：技能控制混合,7.785590820312533,7.866379616477284,6.800551350911471,False,False,False
+routes,both,1,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-3.3779824218749894,-2.570000000000004,-1.8266894531250024,False,False,False
+routes,both,1,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,2.678168945312505,7.948277698863615,6.822066243489562,False,False,False
+routes,both,1,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,7.134591796874963,7.901724076704523,6.092632242838519,False,False,False
+routes,both,1,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:战士 ／ 奇械师：魔法装备武器平台,-4.774222656250007,-0.8316299715909388,-1.8858325195312773,False,False,False
+routes,both,1,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:战士 ／ 游侠：远程武器专家,3.274407226562529,4.525259232954557,3.6150626627604243,False,False,False
+routes,both,1,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:月亮德鲁伊 ／ 武僧：形态防御游击,9.370598632812488,10.928845880681799,9.146271972656233,False,False,False
+routes,both,1,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:诡术师游荡者 ／ 法师：技能控制混合,10.043403320312517,12.10199751420454,10.524916585286453,False,False,False
+routes,both,1,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,6.0561513671874945,10.518277698863619,8.648755696614565,False,False,False
+routes,both,1,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,10.512574218749952,10.471724076704527,7.9193216959635215,False,False,False
+routes,both,1,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:战士 ／ 奇械师：魔法装备武器平台,-1.3962402343750178,1.738370028409065,-0.05914306640627487,True,True,False
+routes,both,1,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:战士 ／ 游侠：远程武器专家,6.652389648437518,7.095259232954561,5.441752115885427,False,False,False
+routes,both,1,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:月亮德鲁伊 ／ 武僧：形态防御游击,12.748581054687477,13.498845880681802,10.972961425781236,False,False,False
+routes,both,1,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:诡术师游荡者 ／ 法师：技能控制混合,13.421385742187507,14.671997514204543,12.351606038411456,False,False,False
+routes,both,1,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,4.456422851562458,-0.046553622159091645,-0.7294340006510431,True,False,True
+routes,both,1,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:战士 ／ 奇械师：魔法装备武器平台,-7.452391601562512,-8.779907670454554,-8.70789876302084,False,False,False
+routes,both,1,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:战士 ／ 游侠：远程武器专家,0.5962382812500238,-3.423018465909058,-3.207003580729138,True,False,True
+routes,both,1,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:月亮德鲁伊 ／ 武僧：形态防御游击,6.692429687499983,2.9805681818181835,2.324205729166672,False,False,False
+routes,both,1,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:诡术师游荡者 ／ 法师：技能控制混合,7.365234375000013,4.153719815340924,3.702850341796891,False,False,False
+routes,both,1,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,build:战士 ／ 奇械师：魔法装备武器平台,-11.90881445312497,-8.733354048295462,-7.978464762369796,False,False,False
+routes,both,1,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,build:战士 ／ 游侠：远程武器专家,-3.860184570312434,-3.3764648437499662,-2.477569580078095,False,False,False
+routes,both,1,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,build:月亮德鲁伊 ／ 武僧：形态防御游击,2.236006835937525,3.027121803977275,3.053639729817715,False,False,False
+routes,both,1,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,build:诡术师游荡者 ／ 法师：技能控制混合,2.9088115234375556,4.200273437500016,4.432284342447934,False,False,False
+routes,both,1,build:战士 ／ 奇械师：魔法装备武器平台,build:战士 ／ 游侠：远程武器专家,8.048629882812536,5.356889204545496,5.500895182291702,False,False,False
+routes,both,1,build:战士 ／ 奇械师：魔法装备武器平台,build:月亮德鲁伊 ／ 武僧：形态防御游击,14.144821289062495,11.760475852272737,11.03210449218751,False,False,False
+routes,both,1,build:战士 ／ 奇械师：魔法装备武器平台,build:诡术师游荡者 ／ 法师：技能控制混合,14.817625976562525,12.933627485795478,12.41074910481773,False,False,False
+routes,both,1,build:战士 ／ 游侠：远程武器专家,build:月亮德鲁伊 ／ 武僧：形态防御游击,6.096191406249959,6.403586647727241,5.53120930989581,False,False,False
+routes,both,1,build:战士 ／ 游侠：远程武器专家,build:诡术师游荡者 ／ 法师：技能控制混合,6.76899609374999,7.576738281249982,6.909853922526029,False,False,False
+routes,both,1,build:月亮德鲁伊 ／ 武僧：形态防御游击,build:诡术师游荡者 ／ 法师：技能控制混合,0.6728046875000304,1.1731516335227408,1.378644612630219,False,False,False
+routes,both,2,Battle Master / archer,Battle Master / single,0.25537109375,0.35688920454545325,0.4447428385416661,False,False,False
+routes,both,2,Battle Master / archer,Battle Master / twin,0.41064453125,0.5158025568181799,0.6249999999999982,False,False,False
+routes,both,2,Battle Master / archer,build:制图师奇械师 ／ 盗贼：Dora 探险支援,1.4946806640624786,0.12793856534089088,-0.5474182128906371,False,True,True
+routes,both,2,Battle Master / archer,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,-2.6415673828125428,-2.7289115767045704,-2.3859737141927297,False,False,False
+routes,both,2,Battle Master / archer,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-5.108364257812532,-7.431503906250004,-6.537788492838546,False,False,False
+routes,both,2,Battle Master / archer,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-8.79066308593752,-10.583453480113647,-9.0557059733073,False,False,False
+routes,both,2,Battle Master / archer,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-2.7191191406250255,0.2751225142045186,0.08477661132810255,True,False,True
+routes,both,2,Battle Master / archer,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,1.512162109374934,0.4405628551136065,-0.4089864095052338,False,True,True
+routes,both,2,Battle Master / archer,build:战士 ／ 奇械师：魔法装备武器平台,-9.932913085937532,-8.719176136363672,-9.001839192708358,False,False,False
+routes,both,2,Battle Master / archer,build:战士 ／ 游侠：远程武器专家,-1.89501953125,-2.754794034090903,-2.8234863281249947,False,False,False
+routes,both,2,Battle Master / archer,build:月亮德鲁伊 ／ 武僧：形态防御游击,4.291259765624954,4.100230823863607,3.0386352539062287,False,False,False
+routes,both,2,Battle Master / archer,build:诡术师游荡者 ／ 法师：技能控制混合,4.744552734374986,4.424847301136349,3.782845865885407,False,False,False
+routes,both,2,Battle Master / single,Battle Master / twin,0.1552734375,0.15891335227272663,0.18025716145833215,False,False,False
+routes,both,2,Battle Master / single,build:制图师奇械师 ／ 盗贼：Dora 探险支援,1.2393095703124786,-0.22895063920456238,-0.9921610514323032,True,False,True
+routes,both,2,Battle Master / single,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,-2.8969384765625428,-3.0858007812500237,-2.830716552734396,False,False,False
+routes,both,2,Battle Master / single,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-5.363735351562532,-7.788393110795457,-6.982531331380212,False,False,False
+routes,both,2,Battle Master / single,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-9.04603417968752,-10.9403426846591,-9.500448811848965,False,False,False
+routes,both,2,Battle Master / single,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-2.9744902343750255,-0.08176669034093464,-0.3599662272135635,False,False,False
+routes,both,2,Battle Master / single,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,1.256791015624934,0.08367365056815323,-0.8537292480468999,False,True,True
+routes,both,2,Battle Master / single,build:战士 ／ 奇械师：魔法装备武器平台,-10.188284179687532,-9.076065340909125,-9.446582031250024,False,False,False
+routes,both,2,Battle Master / single,build:战士 ／ 游侠：远程武器专家,-2.150390625,-3.111683238636356,-3.2682291666666607,False,False,False
+routes,both,2,Battle Master / single,build:月亮德鲁伊 ／ 武僧：形态防御游击,4.035888671874954,3.743341619318154,2.5938924153645626,False,False,False
+routes,both,2,Battle Master / single,build:诡术师游荡者 ／ 法师：技能控制混合,4.489181640624986,4.067958096590896,3.338103027343741,False,False,False
+routes,both,2,Battle Master / twin,build:制图师奇械师 ／ 盗贼：Dora 探险支援,1.0840361328124786,-0.387863991477289,-1.1724182128906353,True,False,True
+routes,both,2,Battle Master / twin,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,-3.0522119140625428,-3.2447141335227503,-3.010973714192728,False,False,False
+routes,both,2,Battle Master / twin,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-5.519008789062532,-7.947306463068184,-7.162788492838544,False,False,False
+routes,both,2,Battle Master / twin,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-9.20130761718752,-11.099256036931827,-9.680705973307298,False,False,False
+routes,both,2,Battle Master / twin,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-3.1297636718750255,-0.24068004261366127,-0.5402233886718957,False,False,False
+routes,both,2,Battle Master / twin,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,1.101517578124934,-0.07523970170457339,-1.033986409505232,True,False,True
+routes,both,2,Battle Master / twin,build:战士 ／ 奇械师：魔法装备武器平台,-10.343557617187532,-9.234978693181851,-9.626839192708356,False,False,False
+routes,both,2,Battle Master / twin,build:战士 ／ 游侠：远程武器专家,-2.3056640625,-3.270596590909083,-3.448486328124993,False,False,False
+routes,both,2,Battle Master / twin,build:月亮德鲁伊 ／ 武僧：形态防御游击,3.880615234374954,3.5844282670454275,2.4136352539062305,False,False,False
+routes,both,2,Battle Master / twin,build:诡术师游荡者 ／ 法师：技能控制混合,4.333908203124986,3.9090447443181695,3.1578458658854087,False,False,False
+routes,both,2,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,-4.136248046875021,-2.8568501420454613,-1.8385555013020927,False,False,False
+routes,both,2,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-6.603044921875011,-7.559442471590895,-5.990370279947909,False,False,False
+routes,both,2,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-10.28534375,-10.711392045454538,-8.508287760416662,False,False,False
+routes,both,2,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-4.213799804687504,0.14718394886362773,0.6321948242187396,True,False,True
+routes,both,2,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,0.017481445312455435,0.3126242897727156,0.13843180338540328,False,False,False
+routes,both,2,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:战士 ／ 奇械师：魔法装备武器平台,-11.42759375000001,-8.847114701704562,-8.454420979817721,False,False,False
+routes,both,2,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:战士 ／ 游侠：远程武器专家,-3.3897001953124786,-2.882732599431794,-2.2760681152343576,False,False,False
+routes,both,2,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:月亮德鲁伊 ／ 武僧：形态防御游击,2.7965791015624752,3.9722922585227165,3.5860534667968658,False,False,False
+routes,both,2,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:诡术师游荡者 ／ 法师：技能控制混合,3.2498720703125077,4.2969087357954585,4.330264078776044,False,False,False
+routes,both,2,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-2.4667968749999893,-4.702592329545434,-4.151814778645816,False,False,False
+routes,both,2,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-6.149095703124978,-7.854541903409077,-6.66973225911457,False,False,False
+routes,both,2,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-0.07755175781248269,3.004034090909089,2.4707503255208323,True,False,True
+routes,both,2,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,4.153729492187477,3.169474431818177,1.976987304687496,False,False,False
+routes,both,2,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:战士 ／ 奇械师：魔法装备武器平台,-7.291345703124989,-5.990264559659101,-6.615865478515628,False,False,False
+routes,both,2,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:战士 ／ 游侠：远程武器专家,0.7465478515625428,-0.025882457386332547,-0.4375126139322649,True,False,True
+routes,both,2,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:月亮德鲁伊 ／ 武僧：形态防御游击,6.932827148437497,6.829142400568178,5.424608968098958,False,False,False
+routes,both,2,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:诡术师游荡者 ／ 法师：技能控制混合,7.386120117187529,7.15375887784092,6.168819580078137,False,False,False
+routes,both,2,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-3.6822988281249884,-3.151949573863643,-2.5179174804687534,False,False,False
+routes,both,2,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,2.3892451171875067,7.706626420454523,6.6225651041666485,False,False,False
+routes,both,2,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,6.620526367187466,7.872066761363611,6.128802083333312,False,False,False
+routes,both,2,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:战士 ／ 奇械师：魔法装备武器平台,-4.824548828125,-1.2876722301136674,-2.464050699869812,False,False,False
+routes,both,2,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:战士 ／ 游侠：远程武器专家,3.213344726562532,4.676709872159101,3.7143021647135512,False,False,False
+routes,both,2,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:月亮德鲁伊 ／ 武僧：形态防御游击,9.399624023437486,11.531734730113612,9.576423746744775,False,False,False
+routes,both,2,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:诡术师游荡者 ／ 法师：技能控制混合,9.852916992187518,11.856351207386354,10.320634358723954,False,False,False
+routes,both,2,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,6.071543945312495,10.858575994318166,9.140482584635402,False,False,False
+routes,both,2,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,10.302825195312455,11.024016335227254,8.646719563802066,False,False,False
+routes,both,2,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:战士 ／ 奇械师：魔法装备武器平台,-1.1422500000000113,1.8642773437499756,0.05386678059894123,True,False,True
+routes,both,2,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:战士 ／ 游侠：远程武器专家,6.8956435546875205,7.828659446022744,6.232219645182305,False,False,False
+routes,both,2,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:月亮德鲁伊 ／ 武僧：形态防御游击,13.081922851562474,14.683684303977255,12.094341227213528,False,False,False
+routes,both,2,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:诡术师游荡者 ／ 法师：技能控制混合,13.535215820312507,15.008300781249996,12.838551839192707,False,False,False
+routes,both,2,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,4.2312812499999595,0.16544034090908788,-0.49376302083333634,False,True,True
+routes,both,2,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:战士 ／ 奇械师：魔法装备武器平台,-7.213793945312506,-8.99429865056819,-9.08661580403646,False,False,False
+routes,both,2,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:战士 ／ 游侠：远程武器专家,0.8240996093750255,-3.0299165482954216,-2.908262939453097,True,False,True
+routes,both,2,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:月亮德鲁伊 ／ 武僧：形态防御游击,7.010378906249979,3.8251083096590888,2.953858642578126,False,False,False
+routes,both,2,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:诡术师游荡者 ／ 法师：技能控制混合,7.463671875000012,4.149724786931831,3.6980692545573044,False,False,False
+routes,both,2,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,build:战士 ／ 奇械师：魔法装备武器平台,-11.445075195312466,-9.159738991477278,-8.592852783203124,False,False,False
+routes,both,2,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,build:战士 ／ 游侠：远程武器专家,-3.407181640624934,-3.1953568892045094,-2.414499918619761,False,False,False
+routes,both,2,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,build:月亮德鲁伊 ／ 武僧：形态防御游击,2.77909765625002,3.659667968750001,3.4476216634114625,False,False,False
+routes,both,2,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,build:诡术师游荡者 ／ 法师：技能控制混合,3.2323906250000523,3.984284446022743,4.191832275390641,False,False,False
+routes,both,2,build:战士 ／ 奇械师：魔法装备武器平台,build:战士 ／ 游侠：远程武器专家,8.037893554687532,5.9643821022727685,6.178352864583363,False,False,False
+routes,both,2,build:战士 ／ 奇械师：魔法装备武器平台,build:月亮德鲁伊 ／ 武僧：形态防御游击,14.224172851562486,12.81940696022728,12.040474446614587,False,False,False
+routes,both,2,build:战士 ／ 奇械师：魔法装备武器平台,build:诡术师游荡者 ／ 法师：技能控制混合,14.677465820312518,13.144023437500021,12.784685058593766,False,False,False
+routes,both,2,build:战士 ／ 游侠：远程武器专家,build:月亮德鲁伊 ／ 武僧：形态防御游击,6.186279296874954,6.85502485795451,5.862121582031223,False,False,False
+routes,both,2,build:战士 ／ 游侠：远程武器专家,build:诡术师游荡者 ／ 法师：技能控制混合,6.639572265624986,7.179641335227252,6.606332194010402,False,False,False
+routes,both,2,build:月亮德鲁伊 ／ 武僧：形态防御游击,build:诡术师游荡者 ／ 法师：技能控制混合,0.45329296875003244,0.324616477272742,0.7442106119791783,False,False,False
+routes,mixed,0,Battle Master / archer,Battle Master / single,0.07812499999999645,0.17023259943181301,0.18173217773436967,False,False,False
+routes,mixed,0,Battle Master / archer,Battle Master / twin,0.17089843749999645,0.3389115767045414,0.37094116210936967,False,False,False
+routes,mixed,0,Battle Master / archer,build:制图师奇械师 ／ 盗贼：Dora 探险支援,2.886962890624993,4.261585582386349,2.868194580078118,False,False,False
+routes,mixed,0,Battle Master / archer,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,-1.8159785156250212,-0.9141956676136545,-0.9540303548177249,False,False,False
+routes,mixed,0,Battle Master / archer,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-5.048400390625011,-7.178400213068182,-6.509246826171877,False,False,False
+routes,mixed,0,Battle Master / archer,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-8.197631835937512,-10.184215198863638,-8.66282145182292,False,False,False
+routes,mixed,0,Battle Master / archer,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-1.8542968750000242,1.7966530539772396,1.0398864746093466,True,False,True
+routes,mixed,0,Battle Master / archer,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,0.5298623046874589,4.249156605113612,2.578277587890602,False,False,False
+routes,mixed,0,Battle Master / archer,build:战士 ／ 奇械师：魔法装备武器平台,-9.24975585937504,-5.046386718750044,-5.834503173828162,False,False,False
+routes,mixed,0,Battle Master / archer,build:战士 ／ 游侠：远程武器专家,-1.1184082031249947,-2.029474431818171,-2.264404296874991,False,False,False
+routes,mixed,0,Battle Master / archer,build:月亮德鲁伊 ／ 武僧：形态防御游击,3.4611816406249645,8.231090198863601,7.231750488281221,False,False,False
+routes,mixed,0,Battle Master / archer,build:诡术师游荡者 ／ 法师：技能控制混合,4.9204101562499885,7.582341974431801,6.345672607421863,False,False,False
+routes,mixed,0,Battle Master / single,Battle Master / twin,0.0927734375,0.1686789772727284,0.189208984375,False,False,False
+routes,mixed,0,Battle Master / single,build:制图师奇械师 ／ 盗贼：Dora 探险支援,2.8088378906249964,4.091352982954536,2.6864624023437482,False,False,False
+routes,mixed,0,Battle Master / single,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,-1.8941035156250177,-1.0844282670454675,-1.1357625325520946,False,False,False
+routes,mixed,0,Battle Master / single,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-5.126525390625007,-7.348632812499995,-6.6909790039062464,False,False,False
+routes,mixed,0,Battle Master / single,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-8.275756835937509,-10.354447798295451,-8.84455362955729,False,False,False
+routes,mixed,0,Battle Master / single,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-1.9324218750000206,1.6264204545454266,0.8581542968749769,True,False,True
+routes,mixed,0,Battle Master / single,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,0.4517373046874624,4.078924005681799,2.3965454101562322,False,False,False
+routes,mixed,0,Battle Master / single,build:战士 ／ 奇械师：魔法装备武器平台,-9.327880859375037,-5.216619318181857,-6.016235351562532,False,False,False
+routes,mixed,0,Battle Master / single,build:战士 ／ 游侠：远程武器专家,-1.1965332031249911,-2.199707031249984,-2.446136474609361,False,False,False
+routes,mixed,0,Battle Master / single,build:月亮德鲁伊 ／ 武僧：形态防御游击,3.383056640624968,8.060857599431788,7.050018310546851,False,False,False
+routes,mixed,0,Battle Master / single,build:诡术师游荡者 ／ 法师：技能控制混合,4.842285156249992,7.412109374999988,6.163940429687493,False,False,False
+routes,mixed,0,Battle Master / twin,build:制图师奇械师 ／ 盗贼：Dora 探险支援,2.7160644531249964,3.9226740056818077,2.4972534179687482,False,False,False
+routes,mixed,0,Battle Master / twin,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,-1.9868769531250177,-1.2531072443181959,-1.3249715169270946,False,False,False
+routes,mixed,0,Battle Master / twin,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-5.219298828125007,-7.517311789772723,-6.8801879882812464,False,False,False
+routes,mixed,0,Battle Master / twin,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-8.368530273437509,-10.52312677556818,-9.03376261393229,False,False,False
+routes,mixed,0,Battle Master / twin,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-2.0251953125000206,1.4577414772726982,0.6689453124999769,True,False,True
+routes,mixed,0,Battle Master / twin,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,0.3589638671874624,3.9102450284090704,2.2073364257812322,False,False,False
+routes,mixed,0,Battle Master / twin,build:战士 ／ 奇械师：魔法装备武器平台,-9.420654296875037,-5.385298295454586,-6.205444335937532,False,False,False
+routes,mixed,0,Battle Master / twin,build:战士 ／ 游侠：远程武器专家,-1.2893066406249911,-2.3683860085227124,-2.635345458984361,False,False,False
+routes,mixed,0,Battle Master / twin,build:月亮德鲁伊 ／ 武僧：形态防御游击,3.290283203124968,7.892178622159061,6.860809326171851,False,False,False
+routes,mixed,0,Battle Master / twin,build:诡术师游荡者 ／ 法师：技能控制混合,4.749511718749992,7.243430397727259,5.974731445312493,False,False,False
+routes,mixed,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,-4.702941406250014,-5.1757812500000036,-3.822224934895843,False,False,False
+routes,mixed,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-7.9353632812500035,-11.43998579545453,-9.377441406249995,False,False,False
+routes,mixed,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-11.084594726562505,-14.445800781249988,-11.531016031901038,False,False,False
+routes,mixed,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-4.741259765625017,-2.4649325284091095,-1.8283081054687713,False,False,False
+routes,mixed,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,-2.357100585937534,-0.012428977272737285,-0.289916992187516,False,False,False
+routes,mixed,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:战士 ／ 奇械师：魔法装备武器平台,-12.136718750000034,-9.307972301136394,-8.70269775390628,False,False,False
+routes,mixed,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:战士 ／ 游侠：远程武器专家,-4.005371093749988,-6.29106001420452,-5.132598876953109,False,False,False
+routes,mixed,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:月亮德鲁伊 ／ 武僧：形态防御游击,0.5742187499999716,3.969504616477253,4.363555908203103,False,False,False
+routes,mixed,0,build:制图师奇械师 ／ 盗贼：Dora 探险支援,build:诡术师游荡者 ／ 法师：技能控制混合,2.0334472656249956,3.3207563920454515,3.4774780273437447,False,False,False
+routes,mixed,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,-3.2324218749999893,-6.264204545454527,-5.555216471354152,False,False,False
+routes,mixed,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-6.381653320312491,-9.270019531249984,-7.708791097005195,False,False,False
+routes,mixed,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,-0.03831835937500294,2.710848721590894,1.9939168294270715,True,False,True
+routes,mixed,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,2.34584082031248,5.163352272727266,3.532307942708327,False,False,False
+routes,mixed,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:战士 ／ 奇械师：魔法装备武器平台,-7.43377734375002,-4.13219105113639,-4.880472819010437,False,False,False
+routes,mixed,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:战士 ／ 游侠：远程武器专家,0.6975703125000265,-1.1152787642045165,-1.3103739420572662,True,False,True
+routes,mixed,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:月亮德鲁伊 ／ 武僧：形态防御游击,5.277160156249986,9.145285866477256,8.185780843098946,False,False,False
+routes,mixed,0,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,build:诡术师游荡者 ／ 法师：技能控制混合,6.73638867187501,8.496537642045455,7.2997029622395875,False,False,False
+routes,mixed,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,-3.149231445312502,-3.005814985795457,-2.153574625651043,False,False,False
+routes,mixed,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,3.1941035156249864,8.975053267045421,7.549133300781223,False,False,False
+routes,mixed,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,5.578262695312469,11.427556818181793,9.087524414062479,False,False,False
+routes,mixed,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:战士 ／ 奇械师：魔法装备武器平台,-4.20135546875003,2.1320134943181372,0.6747436523437145,True,False,True
+routes,mixed,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:战士 ／ 游侠：远程武器专家,3.929992187500016,5.148925781250011,4.244842529296886,False,False,False
+routes,mixed,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:月亮德鲁伊 ／ 武僧：形态防御游击,8.509582031249975,15.409490411931785,13.740997314453097,False,False,False
+routes,mixed,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,build:诡术师游荡者 ／ 法师：技能控制混合,9.968810546874998,14.760742187499982,12.85491943359374,False,False,False
+routes,mixed,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,6.343334960937488,11.980868252840878,9.702707926432266,False,False,False
+routes,mixed,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,8.727494140624971,14.43337180397725,11.241099039713522,False,False,False
+routes,mixed,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:战士 ／ 奇械师：魔法装备武器平台,-1.0521240234375284,5.137828480113594,2.8283182779947573,True,False,True
+routes,mixed,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:战士 ／ 游侠：远程武器专家,7.079223632812518,8.154740767045467,6.3984171549479285,False,False,False
+routes,mixed,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:月亮德鲁伊 ／ 武僧：形态防御游击,11.658813476562477,18.41530539772724,15.89457194010414,False,False,False
+routes,mixed,0,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台 / Fighter2_turret,build:诡术师游荡者 ／ 法师：技能控制混合,13.1180419921875,17.76655717329544,15.008494059244782,False,False,False
+routes,mixed,0,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,2.384159179687483,2.452503551136372,1.5383911132812553,False,False,False
+routes,mixed,0,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:战士 ／ 奇械师：魔法装备武器平台,-7.395458984375017,-6.843039772727284,-6.874389648437509,False,False,False
+routes,mixed,0,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:战士 ／ 游侠：远程武器专家,0.7358886718750295,-3.8261274857954106,-3.3042907714843377,True,False,True
+routes,mixed,0,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:月亮德鲁伊 ／ 武僧：形态防御游击,5.315478515624989,6.434437144886362,6.191864013671874,False,False,False
+routes,mixed,0,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,build:诡术师游荡者 ／ 法师：技能控制混合,6.774707031250013,5.785688920454561,5.305786132812516,False,False,False
+routes,mixed,0,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,build:战士 ／ 奇械师：魔法装备武器平台,-9.7796181640625,-9.295543323863656,-8.412780761718764,False,False,False
+routes,mixed,0,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,build:战士 ／ 游侠：远程武器专家,-1.6482705078124535,-6.278631036931783,-4.842681884765593,False,False,False
+routes,mixed,0,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,build:月亮德鲁伊 ／ 武僧：形态防御游击,2.9313193359375056,3.9819335937499902,4.653472900390619,False,False,False
+routes,mixed,0,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,build:诡术师游荡者 ／ 法师：技能控制混合,4.39054785156253,3.3331853693181888,3.7673950195312607,False,False,False
+routes,mixed,0,build:战士 ／ 奇械师：魔法装备武器平台,build:战士 ／ 游侠：远程武器专家,8.131347656250046,3.0169122869318734,3.570098876953171,False,False,False
+routes,mixed,0,build:战士 ／ 奇械师：魔法装备武器平台,build:月亮德鲁伊 ／ 武僧：形态防御游击,12.710937500000005,13.277476917613647,13.066253662109382,False,False,False
+routes,mixed,0,build:战士 ／ 奇械师：魔法装备武器平台,build:诡术师游荡者 ／ 法师：技能控制混合,14.170166015625028,12.628728693181845,12.180175781250025,False,False,False
+routes,mixed,0,build:战士 ／ 游侠：远程武器专家,build:月亮德鲁伊 ／ 武僧：形态防御游击,4.579589843749959,10.260564630681774,9.496154785156211,False,False,False
+routes,mixed,0,build:战士 ／ 游侠：远程武器专家,build:诡术师游荡者 ／ 法师：技能控制混合,6.038818359374983,9.611816406249972,8.610076904296854,False,False,False
+routes,mixed,0,build:月亮德鲁伊 ／ 武僧：形态防御游击,build:诡术师游荡者 ／ 法师：技能控制混合,1.459228515625024,-0.6487482244318015,-0.8860778808593581,True,False,True
+wizard,bard,0,Wizard/Abjurer/XPHB,Wizard/Bladesinger/FRHoF,0.8684897460937551,0.6596715198863645,0.7147871907552092,False,False,False
+wizard,bard,0,Wizard/Abjurer/XPHB,Wizard/Conjurer/AU,0.6111972656250044,0.674435369318183,0.6840397135416678,False,False,False
+wizard,bard,0,Wizard/Abjurer/XPHB,Wizard/Diviner/XPHB,-2.1655131835937382,-4.094805575284081,-3.102791748046867,False,False,False
+wizard,bard,0,Wizard/Abjurer/XPHB,Wizard/Enchanter/AU,-7.0523574218749925,-4.066083096590907,-2.540472005208331,False,False,False
+wizard,bard,0,Wizard/Abjurer/XPHB,Wizard/Evoker/XPHB,0.6490000000000045,0.5075719105113645,0.5272973632812503,False,False,False
+wizard,bard,0,Wizard/Abjurer/XPHB,Wizard/Illusionist/XPHB,0.6111972656250044,0.674435369318183,0.6840397135416678,False,False,False
+wizard,bard,0,Wizard/Abjurer/XPHB,Wizard/Necromancer/AU,0.6111972656250044,0.674435369318183,0.6840397135416678,False,False,False
+wizard,bard,0,Wizard/Abjurer/XPHB,Wizard/Transmuter/AU,0.8913950195312541,0.7831134588068194,0.8164982096354176,False,False,False
+wizard,bard,0,Wizard/Bladesinger/FRHoF,Wizard/Conjurer/AU,-0.25729248046875064,0.014763849431818521,-0.03074747721354143,True,True,False
+wizard,bard,0,Wizard/Bladesinger/FRHoF,Wizard/Diviner/XPHB,-3.0340029296874933,-4.754477095170445,-3.817578938802076,False,False,False
+wizard,bard,0,Wizard/Bladesinger/FRHoF,Wizard/Enchanter/AU,-7.9208471679687475,-4.725754616477271,-3.25525919596354,False,False,False
+wizard,bard,0,Wizard/Bladesinger/FRHoF,Wizard/Evoker/XPHB,-0.2194897460937506,-0.152099609375,-0.18748982747395893,False,False,False
+wizard,bard,0,Wizard/Bladesinger/FRHoF,Wizard/Illusionist/XPHB,-0.25729248046875064,0.014763849431818521,-0.03074747721354143,True,True,False
+wizard,bard,0,Wizard/Bladesinger/FRHoF,Wizard/Necromancer/AU,-0.25729248046875064,0.014763849431818521,-0.03074747721354143,True,True,False
+wizard,bard,0,Wizard/Bladesinger/FRHoF,Wizard/Transmuter/AU,0.02290527343749904,0.12344193892045485,0.10171101888020839,False,False,False
+wizard,bard,0,Wizard/Conjurer/AU,Wizard/Diviner/XPHB,-2.7767104492187427,-4.769240944602264,-3.786831461588535,False,False,False
+wizard,bard,0,Wizard/Conjurer/AU,Wizard/Enchanter/AU,-7.663554687499997,-4.74051846590909,-3.2245117187499988,False,False,False
+wizard,bard,0,Wizard/Conjurer/AU,Wizard/Evoker/XPHB,0.037802734375000036,-0.16686345880681852,-0.1567423502604175,True,False,True
+wizard,bard,0,Wizard/Conjurer/AU,Wizard/Illusionist/XPHB,0.0,0.0,0.0,False,False,False
+wizard,bard,0,Wizard/Conjurer/AU,Wizard/Necromancer/AU,0.0,0.0,0.0,False,False,False
+wizard,bard,0,Wizard/Conjurer/AU,Wizard/Transmuter/AU,0.2801977539062497,0.10867808948863633,0.13245849609374982,False,False,False
+wizard,bard,0,Wizard/Diviner/XPHB,Wizard/Enchanter/AU,-4.886844238281254,0.028722478693174125,0.562319742838536,True,False,True
+wizard,bard,0,Wizard/Diviner/XPHB,Wizard/Evoker/XPHB,2.8145131835937427,4.602377485795445,3.6300891113281173,False,False,False
+wizard,bard,0,Wizard/Diviner/XPHB,Wizard/Illusionist/XPHB,2.7767104492187427,4.769240944602264,3.786831461588535,False,False,False
+wizard,bard,0,Wizard/Diviner/XPHB,Wizard/Necromancer/AU,2.7767104492187427,4.769240944602264,3.786831461588535,False,False,False
+wizard,bard,0,Wizard/Diviner/XPHB,Wizard/Transmuter/AU,3.0569082031249923,4.8779190340909,3.9192899576822846,False,False,False
+wizard,bard,0,Wizard/Enchanter/AU,Wizard/Evoker/XPHB,7.701357421874997,4.573655007102271,3.0677693684895813,False,False,False
+wizard,bard,0,Wizard/Enchanter/AU,Wizard/Illusionist/XPHB,7.663554687499997,4.74051846590909,3.2245117187499988,False,False,False
+wizard,bard,0,Wizard/Enchanter/AU,Wizard/Necromancer/AU,7.663554687499997,4.74051846590909,3.2245117187499988,False,False,False
+wizard,bard,0,Wizard/Enchanter/AU,Wizard/Transmuter/AU,7.943752441406247,4.849196555397726,3.3569702148437486,False,False,False
+wizard,bard,0,Wizard/Evoker/XPHB,Wizard/Illusionist/XPHB,-0.037802734375000036,0.16686345880681852,0.1567423502604175,True,False,True
+wizard,bard,0,Wizard/Evoker/XPHB,Wizard/Necromancer/AU,-0.037802734375000036,0.16686345880681852,0.1567423502604175,True,False,True
+wizard,bard,0,Wizard/Evoker/XPHB,Wizard/Transmuter/AU,0.24239501953124964,0.27554154829545485,0.2892008463541673,False,False,False
+wizard,bard,0,Wizard/Illusionist/XPHB,Wizard/Necromancer/AU,0.0,0.0,0.0,False,False,False
+wizard,bard,0,Wizard/Illusionist/XPHB,Wizard/Transmuter/AU,0.2801977539062497,0.10867808948863633,0.13245849609374982,False,False,False
+wizard,bard,0,Wizard/Necromancer/AU,Wizard/Transmuter/AU,0.2801977539062497,0.10867808948863633,0.13245849609374982,False,False,False
+wizard,both,0,Wizard/Abjurer/XPHB,Wizard/Bladesinger/FRHoF,0.4608757324218775,0.37825550426136445,0.41867289225260507,False,False,False
+wizard,both,0,Wizard/Abjurer/XPHB,Wizard/Conjurer/AU,0.34073535156250223,0.4011026278409098,0.424563802083334,False,False,False
+wizard,both,0,Wizard/Abjurer/XPHB,Wizard/Diviner/XPHB,-1.9868244628906249,-3.16580921519886,-2.7396392822265563,False,False,False
+wizard,both,0,Wizard/Abjurer/XPHB,Wizard/Enchanter/AU,-6.474726074218754,-4.721222922585228,-3.3401288859049467,False,False,False
+wizard,both,0,Wizard/Abjurer/XPHB,Wizard/Evoker/XPHB,0.3491948242187526,0.2986856356534089,0.3211132812500006,False,False,False
+wizard,both,0,Wizard/Abjurer/XPHB,Wizard/Illusionist/XPHB,0.34073535156250223,0.4011026278409098,0.424563802083334,False,False,False
+wizard,both,0,Wizard/Abjurer/XPHB,Wizard/Necromancer/AU,0.34073535156250223,0.4011026278409098,0.424563802083334,False,False,False
+wizard,both,0,Wizard/Abjurer/XPHB,Wizard/Transmuter/AU,0.4714836425781268,0.43844060724431877,0.46741658528645846,False,False,False
+wizard,both,0,Wizard/Bladesinger/FRHoF,Wizard/Conjurer/AU,-0.12014038085937528,0.022847123579545325,0.00589090983072893,True,False,True
+wizard,both,0,Wizard/Bladesinger/FRHoF,Wizard/Diviner/XPHB,-2.4477001953125024,-3.5440647194602244,-3.1583121744791613,False,False,False
+wizard,both,0,Wizard/Bladesinger/FRHoF,Wizard/Enchanter/AU,-6.935601806640632,-5.099478426846592,-3.758801778157552,False,False,False
+wizard,both,0,Wizard/Bladesinger/FRHoF,Wizard/Evoker/XPHB,-0.11168090820312493,-0.07956986860795556,-0.09755961100260446,False,False,False
+wizard,both,0,Wizard/Bladesinger/FRHoF,Wizard/Illusionist/XPHB,-0.12014038085937528,0.022847123579545325,0.00589090983072893,True,False,True
+wizard,both,0,Wizard/Bladesinger/FRHoF,Wizard/Necromancer/AU,-0.12014038085937528,0.022847123579545325,0.00589090983072893,True,False,True
+wizard,both,0,Wizard/Bladesinger/FRHoF,Wizard/Transmuter/AU,0.01060791015624929,0.06018510298295432,0.0487436930338534,False,False,False
+wizard,both,0,Wizard/Conjurer/AU,Wizard/Diviner/XPHB,-2.327559814453127,-3.5669118430397697,-3.1642030843098903,False,False,False
+wizard,both,0,Wizard/Conjurer/AU,Wizard/Enchanter/AU,-6.8154614257812565,-5.122325550426138,-3.7646926879882807,False,False,False
+wizard,both,0,Wizard/Conjurer/AU,Wizard/Evoker/XPHB,0.008459472656250355,-0.10241699218750089,-0.10345052083333339,True,False,True
+wizard,both,0,Wizard/Conjurer/AU,Wizard/Illusionist/XPHB,0.0,0.0,0.0,False,False,False
+wizard,both,0,Wizard/Conjurer/AU,Wizard/Necromancer/AU,0.0,0.0,0.0,False,False,False
+wizard,both,0,Wizard/Conjurer/AU,Wizard/Transmuter/AU,0.13074829101562457,0.037337979403408994,0.04285278320312447,False,False,False
+wizard,both,0,Wizard/Diviner/XPHB,Wizard/Enchanter/AU,-4.487901611328129,-1.5554137073863679,-0.6004896036783904,False,False,False
+wizard,both,0,Wizard/Diviner/XPHB,Wizard/Evoker/XPHB,2.3360192871093775,3.464494850852269,3.060752563476557,False,False,False
+wizard,both,0,Wizard/Diviner/XPHB,Wizard/Illusionist/XPHB,2.327559814453127,3.5669118430397697,3.1642030843098903,False,False,False
+wizard,both,0,Wizard/Diviner/XPHB,Wizard/Necromancer/AU,2.327559814453127,3.5669118430397697,3.1642030843098903,False,False,False
+wizard,both,0,Wizard/Diviner/XPHB,Wizard/Transmuter/AU,2.4583081054687517,3.6042498224431787,3.2070558675130147,False,False,False
+wizard,both,0,Wizard/Enchanter/AU,Wizard/Evoker/XPHB,6.823920898437507,5.019908558238637,3.6612421671549473,False,False,False
+wizard,both,0,Wizard/Enchanter/AU,Wizard/Illusionist/XPHB,6.8154614257812565,5.122325550426138,3.7646926879882807,False,False,False
+wizard,both,0,Wizard/Enchanter/AU,Wizard/Necromancer/AU,6.8154614257812565,5.122325550426138,3.7646926879882807,False,False,False
+wizard,both,0,Wizard/Enchanter/AU,Wizard/Transmuter/AU,6.946209716796881,5.159663529829547,3.807545471191405,False,False,False
+wizard,both,0,Wizard/Evoker/XPHB,Wizard/Illusionist/XPHB,-0.008459472656250355,0.10241699218750089,0.10345052083333339,True,False,True
+wizard,both,0,Wizard/Evoker/XPHB,Wizard/Necromancer/AU,-0.008459472656250355,0.10241699218750089,0.10345052083333339,True,False,True
+wizard,both,0,Wizard/Evoker/XPHB,Wizard/Transmuter/AU,0.12228881835937422,0.13975497159090988,0.14630330403645786,False,False,False
+wizard,both,0,Wizard/Illusionist/XPHB,Wizard/Necromancer/AU,0.0,0.0,0.0,False,False,False
+wizard,both,0,Wizard/Illusionist/XPHB,Wizard/Transmuter/AU,0.13074829101562457,0.037337979403408994,0.04285278320312447,False,False,False
+wizard,both,0,Wizard/Necromancer/AU,Wizard/Transmuter/AU,0.13074829101562457,0.037337979403408994,0.04285278320312447,False,False,False
+wizard,both,1,Wizard/Abjurer/XPHB,Wizard/Bladesinger/FRHoF,0.45225292968750175,0.35731889204545464,0.3974206542968757,False,False,False
+wizard,both,1,Wizard/Abjurer/XPHB,Wizard/Conjurer/AU,0.34310742187500143,0.36844282670454476,0.38409871419270836,False,False,False
+wizard,both,1,Wizard/Abjurer/XPHB,Wizard/Diviner/XPHB,-1.8575883789062528,-3.0888254616477244,-2.697644856770829,False,False,False
+wizard,both,1,Wizard/Abjurer/XPHB,Wizard/Enchanter/AU,-6.478594238281256,-4.963792613636365,-3.571089274088539,False,False,False
+wizard,both,1,Wizard/Abjurer/XPHB,Wizard/Evoker/XPHB,0.33060009765625153,0.28705965909090914,0.2928043619791669,False,False,False
+wizard,both,1,Wizard/Abjurer/XPHB,Wizard/Illusionist/XPHB,0.34310742187500143,0.36844282670454476,0.38409871419270836,False,False,False
+wizard,both,1,Wizard/Abjurer/XPHB,Wizard/Necromancer/AU,0.34310742187500143,0.36844282670454476,0.38409871419270836,False,False,False
+wizard,both,1,Wizard/Abjurer/XPHB,Wizard/Transmuter/AU,0.4463129882812513,0.3926793323863631,0.40131062825520747,False,False,False
+wizard,both,1,Wizard/Bladesinger/FRHoF,Wizard/Conjurer/AU,-0.10914550781250032,0.011123934659090118,-0.013321940104167318,True,True,False
+wizard,both,1,Wizard/Bladesinger/FRHoF,Wizard/Diviner/XPHB,-2.3098413085937546,-3.446144353693179,-3.0950655110677046,False,False,False
+wizard,both,1,Wizard/Bladesinger/FRHoF,Wizard/Enchanter/AU,-6.930847167968758,-5.321111505681819,-3.968509928385415,False,False,False
+wizard,both,1,Wizard/Bladesinger/FRHoF,Wizard/Evoker/XPHB,-0.12165283203125021,-0.0702592329545455,-0.10461629231770875,False,False,False
+wizard,both,1,Wizard/Bladesinger/FRHoF,Wizard/Illusionist/XPHB,-0.10914550781250032,0.011123934659090118,-0.013321940104167318,True,True,False
+wizard,both,1,Wizard/Bladesinger/FRHoF,Wizard/Necromancer/AU,-0.10914550781250032,0.011123934659090118,-0.013321940104167318,True,True,False
+wizard,both,1,Wizard/Bladesinger/FRHoF,Wizard/Transmuter/AU,-0.005939941406250426,0.03536044034090846,0.003889973958331794,True,False,True
+wizard,both,1,Wizard/Conjurer/AU,Wizard/Diviner/XPHB,-2.2006958007812543,-3.457268288352269,-3.0817435709635372,False,False,False
+wizard,both,1,Wizard/Conjurer/AU,Wizard/Enchanter/AU,-6.821701660156258,-5.332235440340909,-3.9551879882812475,False,False,False
+wizard,both,1,Wizard/Conjurer/AU,Wizard/Evoker/XPHB,-0.012507324218749893,-0.08138316761363562,-0.09129435221354143,False,False,False
+wizard,both,1,Wizard/Conjurer/AU,Wizard/Illusionist/XPHB,0.0,0.0,0.0,False,False,False
+wizard,both,1,Wizard/Conjurer/AU,Wizard/Necromancer/AU,0.0,0.0,0.0,False,False,False
+wizard,both,1,Wizard/Conjurer/AU,Wizard/Transmuter/AU,0.1032055664062499,0.024236505681818343,0.017211914062499112,False,False,False
+wizard,both,1,Wizard/Diviner/XPHB,Wizard/Enchanter/AU,-4.621005859375003,-1.8749671519886402,-0.8734444173177103,False,False,False
+wizard,both,1,Wizard/Diviner/XPHB,Wizard/Evoker/XPHB,2.1881884765625044,3.3758851207386336,2.990449218749996,False,False,False
+wizard,both,1,Wizard/Diviner/XPHB,Wizard/Illusionist/XPHB,2.2006958007812543,3.457268288352269,3.0817435709635372,False,False,False
+wizard,both,1,Wizard/Diviner/XPHB,Wizard/Necromancer/AU,2.2006958007812543,3.457268288352269,3.0817435709635372,False,False,False
+wizard,both,1,Wizard/Diviner/XPHB,Wizard/Transmuter/AU,2.303901367187504,3.4815047940340875,3.0989554850260363,False,False,False
+wizard,both,1,Wizard/Enchanter/AU,Wizard/Evoker/XPHB,6.809194335937508,5.250852272727274,3.863893636067706,False,False,False
+wizard,both,1,Wizard/Enchanter/AU,Wizard/Illusionist/XPHB,6.821701660156258,5.332235440340909,3.9551879882812475,False,False,False
+wizard,both,1,Wizard/Enchanter/AU,Wizard/Necromancer/AU,6.821701660156258,5.332235440340909,3.9551879882812475,False,False,False
+wizard,both,1,Wizard/Enchanter/AU,Wizard/Transmuter/AU,6.924907226562508,5.356471946022728,3.9723999023437466,False,False,False
+wizard,both,1,Wizard/Evoker/XPHB,Wizard/Illusionist/XPHB,0.012507324218749893,0.08138316761363562,0.09129435221354143,False,False,False
+wizard,both,1,Wizard/Evoker/XPHB,Wizard/Necromancer/AU,0.012507324218749893,0.08138316761363562,0.09129435221354143,False,False,False
+wizard,both,1,Wizard/Evoker/XPHB,Wizard/Transmuter/AU,0.11571289062499979,0.10561967329545396,0.10850626627604054,False,False,False
+wizard,both,1,Wizard/Illusionist/XPHB,Wizard/Necromancer/AU,0.0,0.0,0.0,False,False,False
+wizard,both,1,Wizard/Illusionist/XPHB,Wizard/Transmuter/AU,0.1032055664062499,0.024236505681818343,0.017211914062499112,False,False,False
+wizard,both,1,Wizard/Necromancer/AU,Wizard/Transmuter/AU,0.1032055664062499,0.024236505681818343,0.017211914062499112,False,False,False
+wizard,both,2,Wizard/Abjurer/XPHB,Wizard/Bladesinger/FRHoF,0.4694985351562533,0.39919211647727426,0.43992513020833357,False,False,False
+wizard,both,2,Wizard/Abjurer/XPHB,Wizard/Conjurer/AU,0.33836328125000303,0.4337624289772739,0.46502888997395964,False,False,False
+wizard,both,2,Wizard/Abjurer/XPHB,Wizard/Diviner/XPHB,-2.116060546874998,-3.2427929687499937,-2.7816337076822846,False,False,False
+wizard,both,2,Wizard/Abjurer/XPHB,Wizard/Enchanter/AU,-6.470857910156254,-4.478653231534093,-3.1091684977213534,False,False,False
+wizard,both,2,Wizard/Abjurer/XPHB,Wizard/Evoker/XPHB,0.36778955078125275,0.3103116122159095,0.3494222005208334,False,False,False
+wizard,both,2,Wizard/Abjurer/XPHB,Wizard/Illusionist/XPHB,0.33836328125000303,0.4337624289772739,0.46502888997395964,False,False,False
+wizard,both,2,Wizard/Abjurer/XPHB,Wizard/Necromancer/AU,0.33836328125000303,0.4337624289772739,0.46502888997395964,False,False,False
+wizard,both,2,Wizard/Abjurer/XPHB,Wizard/Transmuter/AU,0.4966542968750032,0.48420188210227444,0.5335225423177095,False,False,False
+wizard,both,2,Wizard/Bladesinger/FRHoF,Wizard/Conjurer/AU,-0.13113525390625025,0.034570312499999645,0.025103759765626066,True,False,True
+wizard,both,2,Wizard/Bladesinger/FRHoF,Wizard/Diviner/XPHB,-2.585559082031251,-3.641985085227268,-3.221558837890618,False,False,False
+wizard,both,2,Wizard/Bladesinger/FRHoF,Wizard/Enchanter/AU,-6.940356445312507,-4.877845348011367,-3.549093627929687,False,False,False
+wizard,both,2,Wizard/Bladesinger/FRHoF,Wizard/Evoker/XPHB,-0.10170898437500053,-0.08888050426136473,-0.09050292968750018,False,False,False
+wizard,both,2,Wizard/Bladesinger/FRHoF,Wizard/Illusionist/XPHB,-0.13113525390625025,0.034570312499999645,0.025103759765626066,True,False,True
+wizard,both,2,Wizard/Bladesinger/FRHoF,Wizard/Necromancer/AU,-0.13113525390625025,0.034570312499999645,0.025103759765626066,True,False,True
+wizard,both,2,Wizard/Bladesinger/FRHoF,Wizard/Transmuter/AU,0.027155761718749893,0.08500976562500018,0.09359741210937589,False,False,False
+wizard,both,2,Wizard/Conjurer/AU,Wizard/Diviner/XPHB,-2.454423828125001,-3.6765553977272676,-3.246662597656244,False,False,False
+wizard,both,2,Wizard/Conjurer/AU,Wizard/Enchanter/AU,-6.809221191406257,-4.912415660511367,-3.574197387695313,False,False,False
+wizard,both,2,Wizard/Conjurer/AU,Wizard/Evoker/XPHB,0.029426269531249716,-0.12345081676136438,-0.11560668945312624,True,False,True
+wizard,both,2,Wizard/Conjurer/AU,Wizard/Illusionist/XPHB,0.0,0.0,0.0,False,False,False
+wizard,both,2,Wizard/Conjurer/AU,Wizard/Necromancer/AU,0.0,0.0,0.0,False,False,False
+wizard,both,2,Wizard/Conjurer/AU,Wizard/Transmuter/AU,0.15829101562500014,0.05043945312500053,0.06849365234374982,False,False,False
+wizard,both,2,Wizard/Diviner/XPHB,Wizard/Enchanter/AU,-4.354797363281256,-1.235860262784099,-0.3275347900390688,False,False,False
+wizard,both,2,Wizard/Diviner/XPHB,Wizard/Evoker/XPHB,2.4838500976562505,3.553104580965903,3.131055908203118,False,False,False
+wizard,both,2,Wizard/Diviner/XPHB,Wizard/Illusionist/XPHB,2.454423828125001,3.6765553977272676,3.246662597656244,False,False,False
+wizard,both,2,Wizard/Diviner/XPHB,Wizard/Necromancer/AU,2.454423828125001,3.6765553977272676,3.246662597656244,False,False,False
+wizard,both,2,Wizard/Diviner/XPHB,Wizard/Transmuter/AU,2.612714843750001,3.726994850852268,3.315156249999994,False,False,False
+wizard,both,2,Wizard/Enchanter/AU,Wizard/Evoker/XPHB,6.838647460937507,4.788964843750002,3.458590698242187,False,False,False
+wizard,both,2,Wizard/Enchanter/AU,Wizard/Illusionist/XPHB,6.809221191406257,4.912415660511367,3.574197387695313,False,False,False
+wizard,both,2,Wizard/Enchanter/AU,Wizard/Necromancer/AU,6.809221191406257,4.912415660511367,3.574197387695313,False,False,False
+wizard,both,2,Wizard/Enchanter/AU,Wizard/Transmuter/AU,6.967512207031257,4.962855113636367,3.642691040039063,False,False,False
+wizard,both,2,Wizard/Evoker/XPHB,Wizard/Illusionist/XPHB,-0.029426269531249716,0.12345081676136438,0.11560668945312624,True,False,True
+wizard,both,2,Wizard/Evoker/XPHB,Wizard/Necromancer/AU,-0.029426269531249716,0.12345081676136438,0.11560668945312624,True,False,True
+wizard,both,2,Wizard/Evoker/XPHB,Wizard/Transmuter/AU,0.12886474609375043,0.1738902698863649,0.18410034179687607,False,False,False
+wizard,both,2,Wizard/Illusionist/XPHB,Wizard/Necromancer/AU,0.0,0.0,0.0,False,False,False
+wizard,both,2,Wizard/Illusionist/XPHB,Wizard/Transmuter/AU,0.15829101562500014,0.05043945312500053,0.06849365234374982,False,False,False
+wizard,both,2,Wizard/Necromancer/AU,Wizard/Transmuter/AU,0.15829101562500014,0.05043945312500053,0.06849365234374982,False,False,False
+wizard,mixed,0,Wizard/Abjurer/XPHB,Wizard/Bladesinger/FRHoF,0.053261718749999964,0.09683948863636349,0.12255859375,False,False,False
+wizard,mixed,0,Wizard/Abjurer/XPHB,Wizard/Conjurer/AU,0.07027343749999959,0.12776988636363562,0.1650878906249993,False,False,False
+wizard,mixed,0,Wizard/Abjurer/XPHB,Wizard/Diviner/XPHB,-1.8081357421875124,-2.2368128551136373,-2.3764868164062465,False,False,False
+wizard,mixed,0,Wizard/Abjurer/XPHB,Wizard/Enchanter/AU,-5.897094726562518,-5.376362748579551,-4.139785766601563,False,False,False
+wizard,mixed,0,Wizard/Abjurer/XPHB,Wizard/Evoker/XPHB,0.04938964843749982,0.08979936079545503,0.11492919921875,False,False,False
+wizard,mixed,0,Wizard/Abjurer/XPHB,Wizard/Illusionist/XPHB,0.07027343749999959,0.12776988636363562,0.1650878906249993,False,False,False
+wizard,mixed,0,Wizard/Abjurer/XPHB,Wizard/Necromancer/AU,0.07027343749999959,0.12776988636363562,0.1650878906249993,False,False,False
+wizard,mixed,0,Wizard/Abjurer/XPHB,Wizard/Transmuter/AU,0.0515722656249995,0.09376775568181728,0.1183349609374984,False,False,False
+wizard,mixed,0,Wizard/Bladesinger/FRHoF,Wizard/Conjurer/AU,0.017011718749999627,0.03093039772727213,0.04252929687499929,False,False,False
+wizard,mixed,0,Wizard/Bladesinger/FRHoF,Wizard/Diviner/XPHB,-1.8613974609375123,-2.3336523437500007,-2.4990454101562465,False,False,False
+wizard,mixed,0,Wizard/Bladesinger/FRHoF,Wizard/Enchanter/AU,-5.950356445312518,-5.473202237215914,-4.262344360351563,False,False,False
+wizard,mixed,0,Wizard/Bladesinger/FRHoF,Wizard/Evoker/XPHB,-0.003872070312500142,-0.007040127840908461,-0.00762939453125,False,False,False
+wizard,mixed,0,Wizard/Bladesinger/FRHoF,Wizard/Illusionist/XPHB,0.017011718749999627,0.03093039772727213,0.04252929687499929,False,False,False
+wizard,mixed,0,Wizard/Bladesinger/FRHoF,Wizard/Necromancer/AU,0.017011718749999627,0.03093039772727213,0.04252929687499929,False,False,False
+wizard,mixed,0,Wizard/Bladesinger/FRHoF,Wizard/Transmuter/AU,-0.0016894531250004619,-0.0030717329545462135,-0.004223632812501599,False,False,False
+wizard,mixed,0,Wizard/Conjurer/AU,Wizard/Diviner/XPHB,-1.878409179687512,-2.364582741477273,-2.5415747070312458,False,False,False
+wizard,mixed,0,Wizard/Conjurer/AU,Wizard/Enchanter/AU,-5.967368164062517,-5.504132634943186,-4.304873657226563,False,False,False
+wizard,mixed,0,Wizard/Conjurer/AU,Wizard/Evoker/XPHB,-0.02088378906249977,-0.03797052556818059,-0.05015869140624929,False,False,False
+wizard,mixed,0,Wizard/Conjurer/AU,Wizard/Illusionist/XPHB,0.0,0.0,0.0,False,False,False
+wizard,mixed,0,Wizard/Conjurer/AU,Wizard/Necromancer/AU,0.0,0.0,0.0,False,False,False
+wizard,mixed,0,Wizard/Conjurer/AU,Wizard/Transmuter/AU,-0.01870117187500009,-0.03400213068181834,-0.04675292968750089,False,False,False
+wizard,mixed,0,Wizard/Diviner/XPHB,Wizard/Enchanter/AU,-4.088958984375005,-3.1395498934659134,-1.763298950195317,False,False,False
+wizard,mixed,0,Wizard/Diviner/XPHB,Wizard/Evoker/XPHB,1.8575253906250122,2.3266122159090923,2.4914160156249965,False,False,False
+wizard,mixed,0,Wizard/Diviner/XPHB,Wizard/Illusionist/XPHB,1.878409179687512,2.364582741477273,2.5415747070312458,False,False,False
+wizard,mixed,0,Wizard/Diviner/XPHB,Wizard/Necromancer/AU,1.878409179687512,2.364582741477273,2.5415747070312458,False,False,False
+wizard,mixed,0,Wizard/Diviner/XPHB,Wizard/Transmuter/AU,1.8597080078125119,2.3305806107954545,2.494821777343745,False,False,False
+wizard,mixed,0,Wizard/Enchanter/AU,Wizard/Evoker/XPHB,5.946484375000018,5.466162109375006,4.254714965820313,False,False,False
+wizard,mixed,0,Wizard/Enchanter/AU,Wizard/Illusionist/XPHB,5.967368164062517,5.504132634943186,4.304873657226563,False,False,False
+wizard,mixed,0,Wizard/Enchanter/AU,Wizard/Necromancer/AU,5.967368164062517,5.504132634943186,4.304873657226563,False,False,False
+wizard,mixed,0,Wizard/Enchanter/AU,Wizard/Transmuter/AU,5.948666992187517,5.470130504261368,4.258120727539062,False,False,False
+wizard,mixed,0,Wizard/Evoker/XPHB,Wizard/Illusionist/XPHB,0.02088378906249977,0.03797052556818059,0.05015869140624929,False,False,False
+wizard,mixed,0,Wizard/Evoker/XPHB,Wizard/Necromancer/AU,0.02088378906249977,0.03797052556818059,0.05015869140624929,False,False,False
+wizard,mixed,0,Wizard/Evoker/XPHB,Wizard/Transmuter/AU,0.0021826171874996803,0.003968394886362248,0.0034057617187484013,False,False,False
+wizard,mixed,0,Wizard/Illusionist/XPHB,Wizard/Necromancer/AU,0.0,0.0,0.0,False,False,False
+wizard,mixed,0,Wizard/Illusionist/XPHB,Wizard/Transmuter/AU,-0.01870117187500009,-0.03400213068181834,-0.04675292968750089,False,False,False
+wizard,mixed,0,Wizard/Necromancer/AU,Wizard/Transmuter/AU,-0.01870117187500009,-0.03400213068181834,-0.04675292968750089,False,False,False

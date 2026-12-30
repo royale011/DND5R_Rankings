@@ -59,12 +59,16 @@ class Replayed:
 
 
 class Scores:
-    def __init__(self, folder: Path, basis_name='score-basis.sqlite3', *, baseline_name='baseline.sqlite3'):
+    def __init__(self, folder: Path, basis_name='score-basis.sqlite3', *, baseline_name='baseline.sqlite3', include_keys=None):
         self.folder=folder
         self.roster_path=folder/baseline_name
         with closing(read_only(self.roster_path)) as db:
             self.subjects={r['id']:Subject(**dict(r)) for r in db.execute('SELECT * FROM subject')}
-            self.coverage={(r['subject'],r['tier']):r['levels'] for r in db.execute('SELECT * FROM tier')}
+            if include_keys is not None:
+                self.subjects={i:s for i,s in self.subjects.items() if s.key in include_keys}
+                if {s.key for s in self.subjects.values()} != set(include_keys):
+                    raise ValueError('Published route missing from signed score bank')
+            self.coverage={(r['subject'],r['tier']):r['levels'] for r in db.execute('SELECT * FROM tier') if r['subject'] in self.subjects}
             self.curves={r['tier']:Calibration(r['net_center'],r['index_center'],r['slope']) for r in db.execute('SELECT * FROM calibration')}
         self.by_key={s.key:s for s in self.subjects.values()}
         self.path=folder/basis_name
@@ -74,8 +78,10 @@ class Scores:
                 layouts[r['layout']].append((r['term_id'],r['group_id'],r['default_weight']))
             self.layouts={k:tuple(v) for k,v in layouts.items()}
             self.rows=[(r['subject'],r['tier'],r['environment'],r['team'],r['layout'],unpack(r['values_f64le']))
-                       for r in db.execute('SELECT * FROM tier_basis ORDER BY subject,tier,environment,team,layout')]
-            self.gates={(r['subject'],r['tier'],r['environment']):r['cap_start_score'] for r in db.execute('SELECT * FROM gate')}
+                       for r in db.execute('SELECT * FROM tier_basis ORDER BY subject,tier,environment,team,layout')
+                       if include_keys is None or r['subject'] in self.subjects]
+            self.gates={(r['subject'],r['tier'],r['environment']):r['cap_start_score'] for r in db.execute('SELECT * FROM gate')
+                        if include_keys is None or r['subject'] in self.subjects}
         self.names_by_tier=defaultdict(set)
         for t,l in {(r[1],r[4]) for r in self.rows}:
             self.names_by_tier[t].update(k for k,_,_ in self.layouts[l])
@@ -106,6 +112,19 @@ class Scores:
                            (sid,level,ENVIRONMENTS.index(environment),TEAMS.index(team))).fetchone()
         if row is None:raise KeyError((subject_key,level,environment,team))
         return tuple(Term(k,g,v,w) for (k,g,w),v in zip(self.layouts[row[0]],unpack(row[1]),strict=True))
+
+    def repeated_days(self, replayed, subject_key, level, environment, team, measurements):
+        """Replace a complete, reviewed A/B day domain. Retain all existing weights."""
+        from .adventure.repeated_scoring import day_terms
+
+        slot = (subject_key, level, environment, team)
+        key = (*slot, "days")
+        if key in replayed.terms:
+            raise ValueError('days already supplied for this scoring coordinate')
+        template = tuple(t for t in self.level_terms(*slot) if t.group == "days")
+        terms = day_terms(slot, template, measurements)
+        replayed.terms[key] = terms
+        return terms
 
     def task_contributions(self, subject_key, stage, environment, policy, replayed=None):
         """Explain the same projection using its saved tier rows and only the changed level vectors."""

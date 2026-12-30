@@ -1,0 +1,41 @@
+﻿tier,preview,level,days,tasks,perTask,levelShare
+1,False,1,4,1A / 1B / 1C / 1D,1/16,1/4
+1,False,2,1,1B,1/4,1/4
+1,False,3,1,1E,1/4,1/4
+1,False,4,0,,,1/4
+1,True,1,4,1A / 1B / 1C / 1D,1/16,1/4
+1,True,2,2,1B / frozen,1/8,1/4
+1,True,3,2,1E / codex,1/8,1/4
+1,True,4,3,hollow / rhyme / salvage,1/12,1/4
+2,False,5,2,2A / 2B,1/12,1/6
+2,False,6,1,2C,1/6,1/6
+2,False,7,0,,,1/6
+2,False,8,0,,,1/6
+2,False,9,1,2E,1/6,1/6
+2,False,10,1,2D,1/6,1/6
+2,True,5,3,2A / 2B / spa,1/18,1/6
+2,True,6,2,2C / axe,1/12,1/6
+2,True,7,2,gold / miners,1/12,1/6
+2,True,8,2,memories / shard,1/12,1/6
+2,True,9,2,2E / express,1/12,1/6
+2,True,10,2,2D / pangil,1/12,1/6
+3,False,11,1,3A,1/6,1/6
+3,False,12,0,,,1/6
+3,False,13,0,,,1/6
+3,False,14,2,3D / 3E,1/12,1/6
+3,False,15,2,3C / 3E,1/12,1/6
+3,False,16,1,3B,1/6,1/6
+3,True,11,2,3A / festival,1/12,1/6
+3,True,12,2,nightsea / pages,1/12,1/6
+3,True,13,2,dynasty / pyarados,1/12,1/6
+3,True,14,3,3D / 3E / mark,1/18,1/6
+3,True,15,3,3C / 3E / scroll,1/18,1/6
+3,True,16,2,3B / spire,1/12,1/6
+4,False,17,4,4B / 4C / 4D / 4E,1/16,1/4
+4,False,18,2,4D / 4E,1/8,1/4
+4,False,19,3,4A / 4D / 4E,1/12,1/4
+4,False,20,2,4D / 4E,1/8,1/4
+4,True,17,5,4B / 4C / 4D / 4E / apparatus,1/20,1/4
+4,True,18,3,4D / 4E / trapdoor,1/12,1/4
+4,True,19,4,4A / 4D / 4E / guardians,1/16,1/4
+4,True,20,3,4D / 4E / throne,1/12,1/4

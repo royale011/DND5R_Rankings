@@ -1,0 +1,206 @@
+{
+  "bundles": {
+    "firstCases": {
+      "0390e742dcd448d68037b74d991d3df49abdac4eef7bec237cbb2468b29b314c": 4,
+      "45aef067f3eb716857e57bf323a7d56620f681f2d0f94f22eb178bf334be96ee": 19,
+      "5d7835e9d135814d8f9498ebc609c3ed4719ef393b93e52447815fbfa240fd93": 1,
+      "750adff097d6a87a5850c66436a3a2f719d8eecb2c7ee1a61a4eb0b993a1a022": 212,
+      "ab08631754c82cc0f6146c151ccc41e22b3ddeb8cce89914d4f01d64f2926296": 2,
+      "ca8ba628dc3374d70e77281a02e2c64d1ba741444cb1f8cfe1869c4d8a4b2c87": 240,
+      "e7b91abda6a750d2c3ee10f25d94e6fdfee68a1798ea4b51d30da1a6c869ae84": 4,
+      "e7dabff1e8255f884865818f04bba260581a63a23f5151d9fc964ee13ed9f235": 382,
+      "fceac3616164ac38c4a891d4815e8f85ac71dd8657b05999d40f0b3bd05b22a4": 4
+    },
+    "lateCases": {
+      "1d8eb1a1fa1ca6a59a97387bf8c562d22dcfa2341eec6f4ae9d68eca01917185": 80,
+      "aa89c5db17c0dfef58799d74fcbaa95b1e9101efb9517a0a94bee6e83bf3182b": 48,
+      "b8b37d425d3cca8ec8680f71b77f14883abd03feac5f14f13aee6b50d2172aad": 160
+    },
+    "streetCases": {
+      "1a1a8ba9aa653a97a85100e6614a6b37f9484fcd5222e47d465d6f8af35a74f3": 240,
+      "3044263f613e1cd322907f79d43a3f7c55ef3df702ebd073c31fcf66b6cadf57": 240,
+      "45e88197c7fbe228c62f67f4ba37c917c895f4fbf74bdea9412580f0be83d98c": 48,
+      "73227d6bcb844ce9a011e8de4795cbd46fdd4de26dabcf9a0119daa138579503": 48,
+      "7ce93a90e09ec99e28de08b9225da2c326ccdcc2d9f30773fddfbeb26cae8fe3": 48,
+      "b874511cc51efdc1943cd63130c409b15a4bdbb4cb36cb4e2b99930b40d66199": 240,
+      "d2c444628ef8a633a8c444d7a2747fc5a766bd0e19f4f1f20845df76b1743df8": 240,
+      "fb12488d4f390d639f65d36efa3d5a8a9326cb9d452f92ec67bf70d1b3744c26": 48
+    }
+  },
+  "files": {
+    "docs/work-notes/den-reentry-20261223/evidence.json": "08d1db4f19514c480f7bd2d29c43ddfa80e68560b6867b5d5ab7bff2cd79aa26",
+    "docs/work-notes/turns-20261222/evidence.json": "231261e58b5a03f5f94cb606038d7fada9160a758e5dc24ddb1ea714d082601f",
+    "strength/adventure/care_request.mjs": "bcb404307bb5fb3b09023313b272b7b7c46e0aa0fd9ecd17e3bfcf1ab350465e",
+    "strength/adventure/care_request_actions.js.inc": "d272053b92575407df97be9f1e232c15382e5de28214b801039ff0ce850a77de",
+    "strength/adventure/care_request_check.py": "07b7f79ba50ea020586ab38fbfba4dc768d4e85c53a1a42afccbb9e43b596e2f",
+    "strength/adventure/care_request_combat.js.inc": "8698deaf2d8903678a10767c6b132c165971625ae72c1c11445b9edd02baa373",
+    "strength/adventure/care_request_edition.py": "f4a35c47ec6bbc30997c2d43787c26e1bd2d4dc71443b7047c1a136894db5428",
+    "strength/adventure/care_request_first.py": "cf67c24b23a9e4d5579222312ea70651ebba8e58ed0130817292a5dc23594d7b",
+    "strength/adventure/care_request_proof.py": "d05b2171e1f42ecf1dccbd2eb0d9f06555f904e5cea21c594d0ddd64fb649e95",
+    "strength/adventure/care_request_report.py": "872ed3980e67b6db6f1bd3706a7a6ac36c9e38accf218e172a5b47619064b3de",
+    "strength/adventure/care_request_runs.py": "793952231f476fcc967ba71ab1717f38c27253fb797d6f0df7b5c1abbe1cda41",
+    "strength/adventure/care_request_stop.py": "13b922c40ebfd794095dcb4884639f37083d21036c3963f32eb710decbda0c40",
+    "strength/adventure/care_request_tables.py": "dc9d395d75cbb1125e6839e51ed47320ae68eb825692926938ba98a7fb1ee4d4",
+    "strength/adventure/care_request_talk.js.inc": "9f5ba9c01fb5bc04b3fffcdc04661c5f4e63757894adb996bb68cecccc99fa23",
+    "strength/adventure/cordon_grants.py": "aecb5335b7e08571d628f39724e73a1d10c57a2268bffada1771c8c3cd16c415",
+    "strength/adventure/grid_policy.py": "333879410744074820896ce40f9535a3b6db549822c283257e8bc55f39d0ff96",
+    "strength/adventure/margin_review.py": "a83f1d76871c5492e2d0191b31907a4bcf997aa0cc49d8bdcda0cad807898b8a",
+    "strength/adventure/responder_chamber.py": "d75a8beb09f15facde3c0d74729ec56456f3bb60fa79983048d478c8bd8fc5ec",
+    "strength/adventure/slot_evidence.py": "f7c7434522cae4682580aaa83496515919270c2d71171831af38f6fefb499d99",
+    "strength/adventure/triboar_focus.py": "73c98b3bcd4f2b5d7526b7f0a1a0125a5960057d17c0f0c02a4356c5867fa6e8",
+    "strength/adventure/triboar_proof.py": "5a8bb9eebe016bd2c7435dbc2bb0cdbac69fc1976d289b3edeff4d1605a34aa1",
+    "strength/adventure/triboar_results.py": "22df308bebcc80b0273b222faa99bbf724c008973e96b43b465219b0278afcfd",
+    "strength/adventure/triboar_spell.js.inc": "c33e3be18370025256dfd79f4cd4a63fb3b747da011c4786d8dd86a8301058ae",
+    "strength/adventure/triboar_templates.mjs": "ce9f49680e38e08b390a650a6a9b8a415ffcaeb30fac64ea484996c0734dc56e",
+    "strength/adventure/triboar_trials.py": "814bddf03b31c40ba005e0f08f4344b8b926a50a6e0aa437096c75a06cbf2b60",
+    "strength/adventure/turn_town.py": "6755f402715791ba93788cbe16ecf855b14b7e2f7ce4839a16f11e2d573a3c30"
+  },
+  "primary": "square",
+  "rankEligible": false,
+  "rulers": {
+    "area": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "first": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "focus": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "focusArea": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "movement": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "return": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "rules": {
+    "actions.json#/action/27": "46c1d269efb45157c49374b936109d538109a97bcf92619366ee2b2cb5bae033",
+    "adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/4/entries/5": "65e5923690401b0b23333b9091b35296d6b727e8033529262610748f575f84fe",
+    "adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/7": "1d59acb41cafff6ee7aa9b2deeac9d41c6a343f5643fd3c8127c324d92820604",
+    "adventure/adventure-skt.json#/adventureData/0/data/2/entries/5/entries/5": "1655317e52e9182b5411595e855e027514209b60d74fdea5ff0a9f6a703bb694",
+    "bestiary/bestiary-mm.json#/monster/140": "866eec970a56b847c878336ce0ee296bdc864bf35fe05821694b07e3dcdc3504",
+    "bestiary/bestiary-mm.json#/monster/197": "8b7abcbb9cf65968bc83d5a7d3ceff6f8decd5b3da5e7557d8b454dd92ae6c35",
+    "bestiary/bestiary-mm.json#/monster/261": "88b4b25ea69626ff065bd2e6bbad878e39a6c4b9a7e227ae8d612b45d3246513",
+    "bestiary/bestiary-mm.json#/monster/297": "d720d044b0dc652c14ae4c16d3235ffa0efff9a62c65c16920107b7e80cf5502",
+    "bestiary/bestiary-mm.json#/monster/300": "ccdd2c2eda4fbdfb7d4684cfc5abdff07574bd979d4fcd2ec0f5b221dc514c13",
+    "bestiary/bestiary-mm.json#/monster/37": "59f4665fc7c202ecc555b92e495ec16aa715417fdbee1692b9fe6faf65cd7860",
+    "book/book-xdmg.json#/bookData/0/data/1/entries/9/entries/5/entries/4": "06909c676f77b14fcd9a5f74a47681fe8e9a311a123f3bebe68a0a511673ee65",
+    "book/book-xphb.json#/bookData/0/data/1/entries/16/entries/2/entries/3/entries/3": "5c388ab354ffc39105f19f24bd1e65696a360dbb5342b0bb4345605864b5a75b",
+    "conditionsdiseases.json#/condition/13": "df82dcac74cf85647cb27c56180bbe7d5f3e36b4136e88717b4a1473727b1c9f",
+    "conditionsdiseases.json#/condition/3": "b42c3cdc430e391d10efbea52a50cc37818392102ebdd3df233419bff78858f7",
+    "conditionsdiseases.json#/status/2": "be5b2601e1c4b4464bdf2ffcf825626788e928f80252afdb6fb35e704df02bef",
+    "items.json#/item/1015": "489345f0187531259561a1f09b66dad03a4bf2b998dd40785bc914c311d28d5b",
+    "items.json#/item/1672": "426c06e17bc3bc0e71d06c94c104d9100e26f0573e5f41cd092f430fa7ff6046",
+    "spells/spells-xphb.json#/spell/143": "8248a0bdf1778b059e3d5fa625538a2dabf1c531d38731db7c9c05b31e90c0e2",
+    "spells/spells-xphb.json#/spell/180": "741ab26ef073d5ff4c029f5ecf6797ae9735fa5a784dc81e7786358799b9c6c7",
+    "spells/spells-xphb.json#/spell/191": "d1e23684c5bcfca52aa33a652046bffe3962d7aea53c2e886c93721d5f2cc662",
+    "spells/spells-xphb.json#/spell/380": "f125c518b094483ef237e8fa26db77a96d0e0ad394c8321e5bfbb7cb47895503",
+    "variantrules.json#/variantrule/11": "aade7538b45ffe03e9148db25c3d43d51c08fb889f96670d94a0e382de05d466",
+    "variantrules.json#/variantrule/129": "2d63f956eb55426b49b616889e19fffddb6f59fcc481749f2120436f5e073212",
+    "variantrules.json#/variantrule/135": "7a47439a77c4146a97377bff7c2075737f2f4b8db5b0a1bfe5c4ec6d31eceda7",
+    "variantrules.json#/variantrule/18": "c40025849efcc382dfa7759ece59fa93015c3dffadf19b10599f105e92d38759",
+    "variantrules.json#/variantrule/211": "89040880342560a975ab9861ce2dbdcd7184d53bf63f36db9b01e5fbf8c3d54f",
+    "variantrules.json#/variantrule/221": "55cf642e4a5abd0a34b240e3ef7bea23e92a66ee9af64102ff6b1c7285bd40de",
+    "variantrules.json#/variantrule/32": "69fb343f3cbe8b9a11ad350f819a44d7b0691576789dbc3792bf498f59e0c89b",
+    "variantrules.json#/variantrule/39": "b57d8945a490945dab5539f8fd81854bf2697f1193659e9a052fb7aee94f763e"
+  },
+  "schema": "aid-and-triboar-v1",
+  "scoresWritten": false,
+  "tables": [
+    [
+      "climb.csv",
+      48,
+      "f63c3e16f19dd17eb214b16a229af1afb0c7e6ae92d6de254ca5df0b3100d0a0"
+    ],
+    [
+      "comparisons.csv",
+      192,
+      "dd1f4eb3801232ba7f4bf33fba4c1bff3003d3bc70fe00af36861d876a6f7713"
+    ],
+    [
+      "delta.csv",
+      96,
+      "4580b690883490cfbda76f5d032a54f0578964891ce8302288c7ae872fc04e6c"
+    ],
+    [
+      "falls.csv.gz",
+      1460,
+      "a90b010039097c2873107fd23ca74b5ebd7e0d8e992e1fb0a814761a4d43bd2f"
+    ],
+    [
+      "firstCases.csv.gz",
+      868,
+      "4e6dee43ac14d5fcf4fb0b59489bdeeba3171f6aa1e8e49d6340d4bb91aee18b"
+    ],
+    [
+      "firstLog.csv.gz",
+      5208,
+      "9f9af334bf9933178e74c5315d8ddae9fe0f7c390a614c5a02d6e744d1655548"
+    ],
+    [
+      "history.csv",
+      478,
+      "45fb594f8b456b226374a77e06e581376d712c8110562e7b4c0fbd423148c1dc"
+    ],
+    [
+      "lateCases.csv.gz",
+      288,
+      "36779ae6a3f11c27ecb6d168d0ac5d4f9ac05ffffc36a2fc54599128b2ba30bb"
+    ],
+    [
+      "lateLog.csv.gz",
+      768,
+      "e5853d177fa3e206fc1b5a52923d35c7fb93e09d6359b18fd7261f1c204714cc"
+    ],
+    [
+      "later.csv",
+      26,
+      "b56a156a84c15d14042857b83d4d70ad6d63bd4f6bd4bd1bccdc8ee2a257bc8c"
+    ],
+    [
+      "revisit.csv.gz",
+      992,
+      "8256695093de9f6f624ea5ac16125eabb688bc9f21c53a638b164eb143f7e00b"
+    ],
+    [
+      "spellLog.csv.gz",
+      1152,
+      "596e9e5f8a757e13d8659823b8706e55919c21d28475d8eff65f7388e34135d2"
+    ],
+    [
+      "streetCases.csv.gz",
+      1152,
+      "bdbaabe0dfb2d611b7045be89cfbdedafead56c6529bc6f3bbebafe2e8e38dca"
+    ],
+    [
+      "streets.csv",
+      72,
+      "7dfaa130b187889c30a96a73cf7b6214f9f66f9883ea141317bbfb718ba88e3e"
+    ],
+    [
+      "totals.csv",
+      168,
+      "f9725919ef3a993513397ac67c29b1728971b892a81f88b2adbd047ccb57e3f9"
+    ],
+    [
+      "triggered.csv",
+      168,
+      "461b3e3caef5f2ca3ed27e4c020fe6b10e8de842d195c77e8257ea485dd3af08"
+    ],
+    [
+      "visits.csv.gz",
+      6076,
+      "f9cd5706207b60fd24e717a393f87944a733d878e33e7b01c15a1d50ca8f1abc"
+    ]
+  ]
+}

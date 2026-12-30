@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2E · 从哪一步重新算</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#173334;background:#f6f5ef;line-height:1.65;--jade:#11665f;--red:#a04927;--gray:#526667}
+*{box-sizing:border-box}body{max-width:1040px;margin:auto;padding:28px clamp(16px,4vw,48px) 54px}
+h1,h2,p{margin:0}h1{font-size:clamp(1.75rem,5vw,2.7rem);line-height:1.35}h2{font-size:1.28rem;margin-bottom:10px}
+a{color:var(--jade);text-underline-offset:3px}header{border-top:5px solid var(--jade);padding:20px 0 12px}
+header p,small,footer{color:var(--gray)}p{margin:8px 0}section{background:white;padding:clamp(14px,3vw,26px);border:1px solid #d8ded9;border-radius:12px;margin:16px 0}
+.controls{display:flex;gap:12px 22px;flex-wrap:wrap;margin:12px 0}select{font:inherit;color:inherit;border:1px solid #91a9a5;padding:5px;border-radius:4px;background:#fff}
+nav,footer{font-size:.92rem;margin:8px 0}
+label{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.track{display:flex;height:26px;border-radius:5px;overflow:hidden}
+.track i:first-child{background:var(--red)}.track i:nth-child(2){background:#dfb562}.track i:last-child{background:var(--jade)}
+#keys,.clock{font-variant-numeric:tabular-nums;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+#keys span{font-weight:620}.clock>div{min-width:10em;flex:1}.clock b{display:block;font-size:1.55rem;color:var(--jade)}
+.output{margin-top:15px;background:#f1f6f3;padding:12px 14px;border-left:3px solid var(--jade)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:9px 2px;text-align:right;border-bottom:1px solid #dce4e1}
+td:first-child,th:first-child{text-align:left}
+input{accent-color:var(--jade);max-width:100%}
+@media(max-width:520px){table{font-size:.89rem}.controls{gap:10px}body{padding-top:16px}#keys{font-size:.85rem}}
+</style>
+<header>
+<nav><a href="../2026-12-28-rejoin.md">工作记录</a>　/　<a href="forks.csv">下载 256 条明细</a></nav>
+<h1>2E · 从哪一步重新算</h1>
+<p>同一支队伍，两种留槽办法。第一次会作出不同选择时才重算。分歧前的治疗、时间、伤势和费用全部保留。</p>
+</header>
+<section>
+<h2>何时改用另一环的法术位</h2>
+<div class="controls">
+<label>牧师<select id="kind"><option value="ordinary">本职</option><option value="life">生命领域</option></select></label>
+<label>等级<select id="level"><option value="0">九级和十级</option><option value="9">九级</option><option value="10">十级</option></select></label>
+<label>量距<select id="lane"><option value="both">两种分别计数</option><option value="square">斜格五尺</option><option value="alternating">交替五尺和十尺</option></select></label>
+</div>
+<div class="track" aria-hidden="true"><i></i><i></i><i></i></div>
+<p id="keys" aria-live="polite"></p>
+<p>红褐色表示第一次治疗前就要分开计算，黄色表示可以继续到后一次决策，绿色表示整条记录都支持相同的选择。64 个种子分别跑了两级、两套量距。</p>
+<label>查看一条路线<select id="route"></select></label>
+<p id="explain" class="output" aria-live="polite"></p>
+</section>
+<section>
+<h2>换一种九级配法，还能从同一刻接着算吗？</h2>
+<p>给每种配法同样的 64 个开局和两把尺，共 128 个位置。选择不同的配法后，实际能用的法术也会变。这里记录引入治疗增益、允许留二环位的那一组。</p>
+<table><thead><tr><th>配法</th><th>份额</th><th>先试放逐</th><th>分歧时刻变动</th><th>未触发</th></tr></thead><tbody id="variants"></tbody></table>
+<p><small>“先试放逐”指比本次检查的首个治疗或用槽决定更早。分歧时刻与配法 0 比较，包括这一轮完全没碰到该决定的情况。</small></p>
+<p id="different" class="output"></p>
+<p><a href="families.csv">查看六种配法的统计表</a></p>
+</section>
+<section>
+<h2>一次请求要等多久</h2>
+<table><thead><tr><th>同样的分组</th><th>从头算</th><th>读断点</th><th>节省</th></tr></thead><tbody id="times"></tbody></table>
+<p><small>单位为秒。16 个物理核心，包含准备、执行和核验。黑门两行是同一批路线交换顺序，床边是一个开局的 52 种条件。未计入首次建档或编写新能力。</small></p>
+</section>
+<section>
+<h2>如果换成一篇新子职</h2>
+<p>以下只用黑门这一段的两次速度，估计同样工作量要多久。每种配法保留两批 286 组同伴和两个环境。改变能证明等价的比例，只影响执行次数，保留每个位置的份额。</p>
+<div class="controls">
+<label>同级配法<select id="plans"></select></label>
+<label>可直接沿用的比例<input id="reuse" type="range" min="0" max="100" step="1" value="0"><output id="ratio"></output></label>
+</div>
+<div class="clock output" aria-live="polite">
+<div>另算的位置<b id="jobs"></b></div>
+<div>从头算<b id="full"></b></div>
+<div>有现成断点<b id="saved"></b></div>
+</div>
+<p id="budget"></p>
+<small>这是按比例换算的模拟用时，假定完全复用的位置零成本，少量任务的并行效率可能更低。两套量距只用于验证程序。这里的两个环境沿用原有预算，未将量距当作环境。没有把其他题、替补首算和正式评语加进去。</small>
+</section>
+<footer>2026 年 12 月 28 日 · 执行器核对 · 不改榜单和权重</footer>
+<script>
+const data=__DATA__,cases=__ROWS__;
+const by=id=>document.getElementById(id);
+const option=(v,t)=>new Option(t,v);
+function seconds(v){return v===''?'全程没有分歧':'第 '+v+' 秒'}
+function inspect(){
+ const r=cases.find(v=>v.id===+by('route').value);
+ const spot=val=>val===''?'可沿用全程':seconds(val)+'首次改变留槽决定';
+ by('explain').textContent='第一次治疗在'+seconds(r.healing)+'。本职'+spot(r.decision)+'，生命领域'+spot(r.life)+'。'+
+ (r.decision===''&&r.life!==''?'此前治疗改变了队友的伤势，不能用本职的记录替它判断。':'');
+}
+function filter(){
+ const level=+by('level').value,lane=by('lane').value,life=by('kind').value==='life';
+ const rows=cases.filter(r=>(!level||r.level===level)&&(lane==='both'||r.lane===lane));
+ const groups=[0,0,0],select=by('route'),current=+select.value;
+ select.replaceChildren();
+ for(const r of rows){
+   const t=life?r.life:r.decision;
+   groups[t===''?2:(t===r.healing?0:1)]++;
+   select.add(option(r.id,r.level+' 级 · 种子 '+r.seed+' · '+(r.lane==='square'?'五尺':'交替')));
+ }
+ const chosen=rows.find(x=>x.id===current)||rows.find(x=>x.decision===''&&x.life!=='')||rows.find(x=>x.decision===3858)||rows[0];
+ select.value=chosen.id;
+ const labels=['首次治疗','后来分歧','可沿用全程'];
+ by('keys').replaceChildren(...groups.map((n,i)=>{
+    document.querySelectorAll('.track i')[i].style.width=100*n/rows.length+'%';
+    const s=document.createElement('span');s.textContent=labels[i]+' '+n+' 条';return s;
+ }));
+ inspect();
+}
+for(const id of ['level','kind','lane'])by(id).onchange=filter;
+by('route').onchange=inspect;
+filter();
+for(const [k,text] of [['d1','黑门正序'],['d2','黑门逆序'],['d3','床边变体']]){
+ const row=by('times').insertRow(),a=data.fresh[k][0],b=data.request[k][0];
+ for(const v of [text,a.toFixed(2),b.toFixed(2),((a-b)*100/a).toFixed(1)+'%'])row.insertCell().textContent=v;
+}
+for(const item of data.six.inputs){
+ const row=by('variants').insertRow();
+ for(const v of [item.family,Number((item.mass*100).toFixed(1))+'%',item.before,item.changed,item.noDecision])row.insertCell().textContent=v;
+}
+const relation=data.six.pairs[1];
+by('different').textContent='逐个开局交叉比较六种配法。有 '+relation.end+' 对在同一时间取得同样的任务结果或因同样原因停下，其中 '+relation.resource+' 对仍有队员生命或法术位不同。';
+for(let k=1;k<=16;k++)by('plans').add(option(k,k+' 种'));
+by('plans').value=6;
+function estimate(){
+ const n=+by('plans').value*1144,share=+by('reuse').value;
+ const jobs=Math.ceil(n*(100-share)/100);
+ const rates=kind=>['d1','d2'].map(k=>data[kind][k][0]/256).sort((a,b)=>a-b);
+ function amount(kind){return rates(kind).map(x=>(jobs*x/60).toFixed(2)).join(' 至 ')+' 分钟'}
+ by('jobs').textContent=jobs.toLocaleString('zh-CN');
+ by('full').textContent=amount('fresh');
+ by('saved').textContent=amount('request');
+ by('ratio').textContent=share+'%';
+ const threshold=Math.max(0,Math.ceil(100*(1-Math.floor(600/rates('request')[1])/n)));
+ by('budget').textContent='如果把整篇的十分钟全给这一段，按两次中较慢的一次估算，'+(threshold?'约需有 '+threshold+'% 的位置可以直接沿用。':'这一段本身在预算内。')+'其他题还需要单独留出时间。';
+}
+by('plans').onchange=estimate;by('reuse').oninput=estimate;estimate();
+</script></html>

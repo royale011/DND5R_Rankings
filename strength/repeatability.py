@@ -123,11 +123,13 @@ def extract(folder):
     return file
 
 
-def estimate(folder):
+def estimate(folder, *, archive=False):
     file = path(folder) / "batches.json.gz"
     inputs = json.loads(gzip.decompress(file.read_bytes()))
     if inputs["edition"] != folder.name or inputs["manifest"] != checksum(folder / "release.json"):
         raise ValueError("Repeat measurements refer to another release")
+    from .build_scope import admitted
+    selected = None if archive else {c.key for c in admitted().values()}
     for (named, bank, r), (key, t, env, arr) in zip(targets(folder), inputs["rows"], strict=True):
         end = r.primary
         if (key, t, env, len(arr)) != (r.subject.key, r.tier, end.environment, r.levels):
@@ -152,7 +154,9 @@ def estimate(folder):
         scores = [bank.curves[t].project(fixed + sums[0][i] + sums[1][i])[1] for i in (0, 1)]
         if min(scores) > end.continuous + 1e-8 or max(scores) < end.continuous - 1e-8:
             raise ValueError(key)
-        yield r, scores, sums
+        # Consume and check the original paired stream, including archived concepts.
+        if not named or archive or key in selected:
+            yield r, scores, sums
 
 
 def display_range(scores):

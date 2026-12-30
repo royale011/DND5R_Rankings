@@ -1,0 +1,985 @@
+﻿grid,index,identity,batch,repeat,n,common,matchedRescue,referenceRescue,roadNet,matchedHand,referenceHand,matched12,reference12,paired12,denominator,opposed,roadOpposed,sensitive,rankEligible
+alternating,0,Ref,a,1,286,279,0,0,0,0,0,0,0,0,3348,0,0,0,False
+alternating,0,Ref,a,2,286,279,0,0,0,0,0,0,0,0,6696,0,0,0,False
+alternating,0,Ref,a,4,286,279,0,0,0,0,0,0,0,0,13392,0,0,0,False
+alternating,0,Ref,a,8,286,279,0,0,0,0,0,0,0,0,26784,0,0,0,False
+alternating,0,Ref,all,1,572,553,10,10,0,0,0,10,10,0,6636,0,0,0,False
+alternating,0,Ref,all,2,572,553,10,10,0,0,0,20,20,0,13272,0,0,0,False
+alternating,0,Ref,all,4,572,553,10,10,0,0,0,40,40,0,26544,0,0,0,False
+alternating,0,Ref,all,8,572,553,10,10,0,0,0,80,80,0,53088,0,0,0,False
+alternating,0,Ref,b,1,286,274,10,10,0,0,0,10,10,0,3288,0,0,0,False
+alternating,0,Ref,b,2,286,274,10,10,0,0,0,20,20,0,6576,0,0,0,False
+alternating,0,Ref,b,4,286,274,10,10,0,0,0,40,40,0,13152,0,0,0,False
+alternating,0,Ref,b,8,286,274,10,10,0,0,0,80,80,0,26304,0,0,0,False
+alternating,1,Artificer,a,1,286,273,5,0,5,0,0,5,0,5,3276,0,0,0,False
+alternating,1,Artificer,a,2,286,273,5,0,5,0,0,10,0,10,6552,0,0,0,False
+alternating,1,Artificer,a,4,286,273,5,0,5,0,0,20,0,20,13104,0,0,0,False
+alternating,1,Artificer,a,8,286,273,5,0,5,0,0,40,0,40,26208,0,0,0,False
+alternating,1,Artificer,all,1,572,546,14,10,4,0,0,14,10,4,6552,0,0,0,False
+alternating,1,Artificer,all,2,572,546,14,10,4,0,0,28,20,8,13104,0,0,0,False
+alternating,1,Artificer,all,4,572,546,14,10,4,0,0,56,40,16,26208,0,0,0,False
+alternating,1,Artificer,all,8,572,546,14,10,4,0,0,112,80,32,52416,0,0,0,False
+alternating,1,Artificer,b,1,286,273,9,10,-1,0,0,9,10,-1,3276,1,0,4,False
+alternating,1,Artificer,b,2,286,273,9,10,-1,0,0,18,20,-2,6552,1,0,4,False
+alternating,1,Artificer,b,4,286,273,9,10,-1,0,0,36,40,-4,13104,1,0,4,False
+alternating,1,Artificer,b,8,286,273,9,10,-1,0,0,72,80,-8,26208,1,0,4,False
+alternating,2,Barbarian,a,1,286,275,5,1,4,0,0,5,1,4,3300,0,0,0,False
+alternating,2,Barbarian,a,2,286,275,5,1,4,0,0,10,2,8,6600,0,0,0,False
+alternating,2,Barbarian,a,4,286,275,5,1,4,0,0,20,4,16,13200,0,0,0,False
+alternating,2,Barbarian,a,8,286,275,5,1,4,-1,0,31,8,23,26400,0,0,1,False
+alternating,2,Barbarian,all,1,572,544,18,11,7,-1,0,9,11,-2,6528,1,1,4,False
+alternating,2,Barbarian,all,2,572,544,18,11,7,-2,0,18,22,-4,13056,1,1,5,False
+alternating,2,Barbarian,all,4,572,544,18,11,7,-2,0,54,44,10,26112,0,0,4,False
+alternating,2,Barbarian,all,8,572,544,18,11,7,-4,0,108,88,20,52224,0,0,4,False
+alternating,2,Barbarian,b,1,286,269,13,10,3,-1,0,4,10,-6,3228,1,1,1,False
+alternating,2,Barbarian,b,2,286,269,13,10,3,-2,0,8,20,-12,6456,1,1,0,False
+alternating,2,Barbarian,b,4,286,269,13,10,3,-2,0,34,40,-6,12912,1,1,5,False
+alternating,2,Barbarian,b,8,286,269,13,10,3,-3,0,77,80,-3,25824,1,1,5,False
+alternating,3,Bard,a,1,286,270,10,0,10,0,0,10,0,10,3240,0,0,0,False
+alternating,3,Bard,a,2,286,270,10,0,10,0,0,20,0,20,6480,0,0,0,False
+alternating,3,Bard,a,4,286,270,10,0,10,0,0,40,0,40,12960,0,0,0,False
+alternating,3,Bard,a,8,286,270,10,0,10,0,0,80,0,80,25920,0,0,0,False
+alternating,3,Bard,all,1,572,540,20,10,10,0,0,20,10,10,6480,0,0,0,False
+alternating,3,Bard,all,2,572,540,20,10,10,0,0,40,20,20,12960,0,0,0,False
+alternating,3,Bard,all,4,572,540,20,10,10,0,0,80,40,40,25920,0,0,0,False
+alternating,3,Bard,all,8,572,540,20,10,10,1,0,169,80,89,51840,0,0,0,False
+alternating,3,Bard,b,1,286,270,10,10,0,0,0,10,10,0,3240,0,0,11,False
+alternating,3,Bard,b,2,286,270,10,10,0,0,0,20,20,0,6480,0,0,11,False
+alternating,3,Bard,b,4,286,270,10,10,0,0,0,40,40,0,12960,0,0,11,False
+alternating,3,Bard,b,8,286,270,10,10,0,1,0,89,80,9,25920,0,0,4,False
+alternating,4,Cleric,a,1,286,274,0,0,0,0,0,0,0,0,3288,0,0,3,False
+alternating,4,Cleric,a,2,286,274,0,0,0,0,0,0,0,0,6576,0,0,3,False
+alternating,4,Cleric,a,4,286,274,0,0,0,0,0,0,0,0,13152,0,0,3,False
+alternating,4,Cleric,a,8,286,274,0,0,0,0,0,0,0,0,26304,0,0,3,False
+alternating,4,Cleric,all,1,572,544,5,10,-5,1,0,14,10,4,6528,0,1,1,False
+alternating,4,Cleric,all,2,572,544,5,10,-5,0,0,10,20,-10,13056,1,0,0,False
+alternating,4,Cleric,all,4,572,544,5,10,-5,1,0,29,40,-11,26112,1,0,3,False
+alternating,4,Cleric,all,8,572,544,5,10,-5,4,0,76,80,-4,52224,1,0,5,False
+alternating,4,Cleric,b,1,286,270,5,10,-5,1,0,14,10,4,3240,0,1,1,False
+alternating,4,Cleric,b,2,286,270,5,10,-5,0,0,10,20,-10,6480,1,0,0,False
+alternating,4,Cleric,b,4,286,270,5,10,-5,1,0,29,40,-11,12960,1,0,3,False
+alternating,4,Cleric,b,8,286,270,5,10,-5,4,0,76,80,-4,25920,1,0,4,False
+alternating,5,Druid,a,1,286,277,0,0,0,0,0,0,0,0,3324,0,0,3,False
+alternating,5,Druid,a,2,286,277,0,0,0,0,0,0,0,0,6648,0,0,3,False
+alternating,5,Druid,a,4,286,277,0,0,0,0,0,0,0,0,13296,0,0,3,False
+alternating,5,Druid,a,8,286,277,0,0,0,0,0,0,0,0,26592,0,0,3,False
+alternating,5,Druid,all,1,572,546,14,10,4,1,0,23,10,13,6552,0,0,0,False
+alternating,5,Druid,all,2,572,546,14,10,4,1,0,37,20,17,13104,0,0,0,False
+alternating,5,Druid,all,4,572,546,14,10,4,1,0,65,40,25,26208,0,0,0,False
+alternating,5,Druid,all,8,572,546,14,10,4,1,0,121,80,41,52416,0,0,0,False
+alternating,5,Druid,b,1,286,269,14,10,4,1,0,23,10,13,3228,0,0,0,False
+alternating,5,Druid,b,2,286,269,14,10,4,1,0,37,20,17,6456,0,0,0,False
+alternating,5,Druid,b,4,286,269,14,10,4,1,0,65,40,25,12912,0,0,0,False
+alternating,5,Druid,b,8,286,269,14,10,4,1,0,121,80,41,25824,0,0,0,False
+alternating,6,Fighter,a,1,286,272,0,0,0,0,0,0,0,0,3264,0,0,3,False
+alternating,6,Fighter,a,2,286,272,0,0,0,0,0,0,0,0,6528,0,0,3,False
+alternating,6,Fighter,a,4,286,272,0,0,0,0,0,0,0,0,13056,0,0,3,False
+alternating,6,Fighter,a,8,286,272,0,0,0,0,0,0,0,0,26112,0,0,3,False
+alternating,6,Fighter,all,1,572,543,13,7,6,0,0,13,7,6,6516,0,0,0,False
+alternating,6,Fighter,all,2,572,543,13,7,6,0,0,26,14,12,13032,0,0,0,False
+alternating,6,Fighter,all,4,572,543,13,7,6,0,0,52,28,24,26064,0,0,0,False
+alternating,6,Fighter,all,8,572,543,13,7,6,0,0,104,56,48,52128,0,0,0,False
+alternating,6,Fighter,b,1,286,271,13,7,6,0,0,13,7,6,3252,0,0,0,False
+alternating,6,Fighter,b,2,286,271,13,7,6,0,0,26,14,12,6504,0,0,0,False
+alternating,6,Fighter,b,4,286,271,13,7,6,0,0,52,28,24,13008,0,0,0,False
+alternating,6,Fighter,b,8,286,271,13,7,6,0,0,104,56,48,26016,0,0,0,False
+alternating,7,Monk,a,1,286,276,4,0,4,0,0,4,0,4,3312,0,0,0,False
+alternating,7,Monk,a,2,286,276,4,0,4,0,0,8,0,8,6624,0,0,0,False
+alternating,7,Monk,a,4,286,276,4,0,4,0,0,16,0,16,13248,0,0,0,False
+alternating,7,Monk,a,8,286,276,4,0,4,0,0,32,0,32,26496,0,0,0,False
+alternating,7,Monk,all,1,572,546,8,7,1,0,0,8,7,1,6552,0,0,4,False
+alternating,7,Monk,all,2,572,546,8,7,1,0,0,16,14,2,13104,0,0,4,False
+alternating,7,Monk,all,4,572,546,8,7,1,0,0,32,28,4,26208,0,0,4,False
+alternating,7,Monk,all,8,572,546,8,7,1,1,0,73,56,17,52416,0,0,1,False
+alternating,7,Monk,b,1,286,270,4,7,-3,0,0,4,7,-3,3240,1,0,2,False
+alternating,7,Monk,b,2,286,270,4,7,-3,0,0,8,14,-6,6480,1,0,2,False
+alternating,7,Monk,b,4,286,270,4,7,-3,0,0,16,28,-12,12960,1,0,2,False
+alternating,7,Monk,b,8,286,270,4,7,-3,1,0,41,56,-15,25920,1,0,2,False
+alternating,8,Paladin,a,1,286,250,18,0,18,1,0,27,0,27,3000,0,0,0,False
+alternating,8,Paladin,a,2,286,250,18,0,18,1,0,45,0,45,6000,0,0,0,False
+alternating,8,Paladin,a,4,286,250,18,0,18,0,0,72,0,72,12000,0,0,0,False
+alternating,8,Paladin,a,8,286,250,18,0,18,1,0,153,0,153,24000,0,0,0,False
+alternating,8,Paladin,all,1,572,492,47,10,37,1,0,56,10,46,5904,0,0,0,False
+alternating,8,Paladin,all,2,572,492,47,10,37,1,0,103,20,83,11808,0,0,0,False
+alternating,8,Paladin,all,4,572,492,47,10,37,1,0,197,40,157,23616,0,0,0,False
+alternating,8,Paladin,all,8,572,492,47,10,37,4,0,412,80,332,47232,0,0,0,False
+alternating,8,Paladin,b,1,286,242,29,10,19,0,0,29,10,19,2904,0,0,0,False
+alternating,8,Paladin,b,2,286,242,29,10,19,0,0,58,20,38,5808,0,0,0,False
+alternating,8,Paladin,b,4,286,242,29,10,19,1,0,125,40,85,11616,0,0,0,False
+alternating,8,Paladin,b,8,286,242,29,10,19,3,0,259,80,179,23232,0,0,0,False
+alternating,9,Ranger,a,1,286,274,8,1,7,0,0,8,1,7,3288,0,0,0,False
+alternating,9,Ranger,a,2,286,274,8,1,7,0,0,16,2,14,6576,0,0,0,False
+alternating,9,Ranger,a,4,286,274,8,1,7,0,0,32,4,28,13152,0,0,0,False
+alternating,9,Ranger,a,8,286,274,8,1,7,0,0,64,8,56,26304,0,0,0,False
+alternating,9,Ranger,all,1,572,545,17,8,9,0,0,17,8,9,6540,0,0,0,False
+alternating,9,Ranger,all,2,572,545,17,8,9,0,0,34,16,18,13080,0,0,0,False
+alternating,9,Ranger,all,4,572,545,17,8,9,0,0,68,32,36,26160,0,0,0,False
+alternating,9,Ranger,all,8,572,545,17,8,9,-1,0,127,64,63,52320,0,0,0,False
+alternating,9,Ranger,b,1,286,271,9,7,2,0,0,9,7,2,3252,0,0,3,False
+alternating,9,Ranger,b,2,286,271,9,7,2,0,0,18,14,4,6504,0,0,3,False
+alternating,9,Ranger,b,4,286,271,9,7,2,0,0,36,28,8,13008,0,0,3,False
+alternating,9,Ranger,b,8,286,271,9,7,2,-1,0,63,56,7,26016,0,0,3,False
+alternating,10,Rogue,a,1,286,270,6,0,6,0,0,6,0,6,3240,0,0,0,False
+alternating,10,Rogue,a,2,286,270,6,0,6,0,0,12,0,12,6480,0,0,0,False
+alternating,10,Rogue,a,4,286,270,6,0,6,0,0,24,0,24,12960,0,0,0,False
+alternating,10,Rogue,a,8,286,270,6,0,6,0,0,48,0,48,25920,0,0,0,False
+alternating,10,Rogue,all,1,572,543,16,7,9,1,0,25,7,18,6516,0,0,0,False
+alternating,10,Rogue,all,2,572,543,16,7,9,2,0,50,14,36,13032,0,0,0,False
+alternating,10,Rogue,all,4,572,543,16,7,9,2,0,82,28,54,26064,0,0,0,False
+alternating,10,Rogue,all,8,572,543,16,7,9,1,0,137,56,81,52128,0,0,0,False
+alternating,10,Rogue,b,1,286,273,10,7,3,1,0,19,7,12,3276,0,0,0,False
+alternating,10,Rogue,b,2,286,273,10,7,3,2,0,38,14,24,6552,0,0,0,False
+alternating,10,Rogue,b,4,286,273,10,7,3,2,0,58,28,30,13104,0,0,0,False
+alternating,10,Rogue,b,8,286,273,10,7,3,1,0,89,56,33,26208,0,0,0,False
+alternating,11,Sorcerer,a,1,286,270,-3,1,-4,0,0,-3,1,-4,3240,0,0,0,False
+alternating,11,Sorcerer,a,2,286,270,-3,1,-4,0,0,-6,2,-8,6480,0,0,0,False
+alternating,11,Sorcerer,a,4,286,270,-3,1,-4,0,0,-12,4,-16,12960,0,0,0,False
+alternating,11,Sorcerer,a,8,286,270,-3,1,-4,0,0,-24,8,-32,25920,0,0,0,False
+alternating,11,Sorcerer,all,1,572,539,2,8,-6,0,0,2,8,-6,6468,1,0,0,False
+alternating,11,Sorcerer,all,2,572,539,2,8,-6,0,0,4,16,-12,12936,1,0,0,False
+alternating,11,Sorcerer,all,4,572,539,2,8,-6,0,0,8,32,-24,25872,1,0,0,False
+alternating,11,Sorcerer,all,8,572,539,2,8,-6,0,0,16,64,-48,51744,1,0,0,False
+alternating,11,Sorcerer,b,1,286,269,5,7,-2,0,0,5,7,-2,3228,1,0,3,False
+alternating,11,Sorcerer,b,2,286,269,5,7,-2,0,0,10,14,-4,6456,1,0,3,False
+alternating,11,Sorcerer,b,4,286,269,5,7,-2,0,0,20,28,-8,12912,1,0,3,False
+alternating,11,Sorcerer,b,8,286,269,5,7,-2,0,0,40,56,-16,25824,1,0,3,False
+alternating,12,Warlock,a,1,286,271,6,1,5,0,0,6,1,5,3252,0,0,0,False
+alternating,12,Warlock,a,2,286,271,6,1,5,0,0,12,2,10,6504,0,0,0,False
+alternating,12,Warlock,a,4,286,271,6,1,5,0,0,24,4,20,13008,0,0,0,False
+alternating,12,Warlock,a,8,286,271,6,1,5,0,0,48,8,40,26016,0,0,0,False
+alternating,12,Warlock,all,1,572,542,12,11,1,0,0,12,11,1,6504,0,0,5,False
+alternating,12,Warlock,all,2,572,542,12,11,1,0,0,24,22,2,13008,0,0,5,False
+alternating,12,Warlock,all,4,572,542,12,11,1,0,0,48,44,4,26016,0,0,5,False
+alternating,12,Warlock,all,8,572,542,12,11,1,0,0,96,88,8,52032,0,0,5,False
+alternating,12,Warlock,b,1,286,271,6,10,-4,0,0,6,10,-4,3252,1,0,0,False
+alternating,12,Warlock,b,2,286,271,6,10,-4,0,0,12,20,-8,6504,1,0,0,False
+alternating,12,Warlock,b,4,286,271,6,10,-4,0,0,24,40,-16,13008,1,0,0,False
+alternating,12,Warlock,b,8,286,271,6,10,-4,0,0,48,80,-32,26016,1,0,0,False
+alternating,13,Wizard,a,1,286,271,10,1,9,0,0,10,1,9,3252,0,0,0,False
+alternating,13,Wizard,a,2,286,271,10,1,9,0,0,20,2,18,6504,0,0,0,False
+alternating,13,Wizard,a,4,286,271,10,1,9,0,0,40,4,36,13008,0,0,0,False
+alternating,13,Wizard,a,8,286,271,10,1,9,0,0,80,8,72,26016,0,0,0,False
+alternating,13,Wizard,all,1,572,541,15,11,4,0,0,15,11,4,6492,0,0,0,False
+alternating,13,Wizard,all,2,572,541,15,11,4,0,0,30,22,8,12984,0,0,0,False
+alternating,13,Wizard,all,4,572,541,15,11,4,0,0,60,44,16,25968,0,0,0,False
+alternating,13,Wizard,all,8,572,541,15,11,4,0,0,120,88,32,51936,0,0,0,False
+alternating,13,Wizard,b,1,286,270,5,10,-5,0,0,5,10,-5,3240,1,0,0,False
+alternating,13,Wizard,b,2,286,270,5,10,-5,0,0,10,20,-10,6480,1,0,0,False
+alternating,13,Wizard,b,4,286,270,5,10,-5,0,0,20,40,-20,12960,1,0,0,False
+alternating,13,Wizard,b,8,286,270,5,10,-5,0,0,40,80,-40,25920,1,0,0,False
+alternating,14,Barbarian/Path of the Berserker/XPHB,a,1,286,277,8,0,8,0,0,8,0,8,3324,0,0,0,False
+alternating,14,Barbarian/Path of the Berserker/XPHB,a,2,286,277,8,0,8,0,0,16,0,16,6648,0,0,0,False
+alternating,14,Barbarian/Path of the Berserker/XPHB,a,4,286,277,8,0,8,0,0,32,0,32,13296,0,0,0,False
+alternating,14,Barbarian/Path of the Berserker/XPHB,a,8,286,277,8,0,8,0,0,64,0,64,26592,0,0,0,False
+alternating,14,Barbarian/Path of the Berserker/XPHB,all,1,572,547,24,10,14,-1,0,15,10,5,6564,0,0,0,False
+alternating,14,Barbarian/Path of the Berserker/XPHB,all,2,572,547,24,10,14,-1,0,39,20,19,13128,0,0,0,False
+alternating,14,Barbarian/Path of the Berserker/XPHB,all,4,572,547,24,10,14,-1,0,87,40,47,26256,0,0,0,False
+alternating,14,Barbarian/Path of the Berserker/XPHB,all,8,572,547,24,10,14,-1,0,183,80,103,52512,0,0,0,False
+alternating,14,Barbarian/Path of the Berserker/XPHB,b,1,286,270,16,10,6,-1,0,7,10,-3,3240,1,1,3,False
+alternating,14,Barbarian/Path of the Berserker/XPHB,b,2,286,270,16,10,6,-1,0,23,20,3,6480,0,0,5,False
+alternating,14,Barbarian/Path of the Berserker/XPHB,b,4,286,270,16,10,6,-1,0,55,40,15,12960,0,0,0,False
+alternating,14,Barbarian/Path of the Berserker/XPHB,b,8,286,270,16,10,6,-1,0,119,80,39,25920,0,0,0,False
+alternating,15,Barbarian/Path of the World Tree/XPHB,a,1,286,277,8,1,7,0,0,8,1,7,3324,0,0,0,False
+alternating,15,Barbarian/Path of the World Tree/XPHB,a,2,286,277,8,1,7,0,0,16,2,14,6648,0,0,0,False
+alternating,15,Barbarian/Path of the World Tree/XPHB,a,4,286,277,8,1,7,0,0,32,4,28,13296,0,0,0,False
+alternating,15,Barbarian/Path of the World Tree/XPHB,a,8,286,277,8,1,7,0,0,64,8,56,26592,0,0,0,False
+alternating,15,Barbarian/Path of the World Tree/XPHB,all,1,572,547,17,11,6,-1,0,8,11,-3,6564,1,1,5,False
+alternating,15,Barbarian/Path of the World Tree/XPHB,all,2,572,547,17,11,6,-2,0,16,22,-6,13128,1,1,6,False
+alternating,15,Barbarian/Path of the World Tree/XPHB,all,4,572,547,17,11,6,-1,0,59,44,15,26256,0,0,0,False
+alternating,15,Barbarian/Path of the World Tree/XPHB,all,8,572,547,17,11,6,0,0,136,88,48,52512,0,0,0,False
+alternating,15,Barbarian/Path of the World Tree/XPHB,b,1,286,270,9,10,-1,-1,0,0,10,-10,3240,0,0,0,False
+alternating,15,Barbarian/Path of the World Tree/XPHB,b,2,286,270,9,10,-1,-2,0,0,20,-20,6480,0,0,0,False
+alternating,15,Barbarian/Path of the World Tree/XPHB,b,4,286,270,9,10,-1,-1,0,27,40,-13,12960,1,0,0,False
+alternating,15,Barbarian/Path of the World Tree/XPHB,b,8,286,270,9,10,-1,0,0,72,80,-8,25920,1,0,6,False
+alternating,16,Barbarian/Path of the Zealot/XPHB,a,1,286,275,2,1,1,0,0,2,1,1,3300,0,0,1,False
+alternating,16,Barbarian/Path of the Zealot/XPHB,a,2,286,275,2,1,1,0,0,4,2,2,6600,0,0,1,False
+alternating,16,Barbarian/Path of the Zealot/XPHB,a,4,286,275,2,1,1,0,0,8,4,4,13200,0,0,1,False
+alternating,16,Barbarian/Path of the Zealot/XPHB,a,8,286,275,2,1,1,0,0,16,8,8,26400,0,0,1,False
+alternating,16,Barbarian/Path of the Zealot/XPHB,all,1,572,546,11,11,0,0,0,11,11,0,6552,0,0,10,False
+alternating,16,Barbarian/Path of the Zealot/XPHB,all,2,572,546,11,11,0,-1,0,13,22,-9,13104,1,0,1,False
+alternating,16,Barbarian/Path of the Zealot/XPHB,all,4,572,546,11,11,0,0,0,44,44,0,26208,0,0,12,False
+alternating,16,Barbarian/Path of the Zealot/XPHB,all,8,572,546,11,11,0,1,0,97,88,9,52416,0,0,4,False
+alternating,16,Barbarian/Path of the Zealot/XPHB,b,1,286,271,9,10,-1,0,0,9,10,-1,3252,1,0,4,False
+alternating,16,Barbarian/Path of the Zealot/XPHB,b,2,286,271,9,10,-1,-1,0,9,20,-11,6504,1,0,0,False
+alternating,16,Barbarian/Path of the Zealot/XPHB,b,4,286,271,9,10,-1,0,0,36,40,-4,13008,1,0,5,False
+alternating,16,Barbarian/Path of the Zealot/XPHB,b,8,286,271,9,10,-1,1,0,81,80,1,26016,0,1,6,False
+alternating,17,Bard/College of Lore/XPHB,a,1,286,274,10,0,10,0,0,10,0,10,3288,0,0,0,False
+alternating,17,Bard/College of Lore/XPHB,a,2,286,274,10,0,10,0,0,20,0,20,6576,0,0,0,False
+alternating,17,Bard/College of Lore/XPHB,a,4,286,274,10,0,10,0,0,40,0,40,13152,0,0,0,False
+alternating,17,Bard/College of Lore/XPHB,a,8,286,274,10,0,10,0,0,80,0,80,26304,0,0,0,False
+alternating,17,Bard/College of Lore/XPHB,all,1,572,547,17,10,7,0,0,17,10,7,6564,0,0,0,False
+alternating,17,Bard/College of Lore/XPHB,all,2,572,547,17,10,7,0,0,34,20,14,13128,0,0,0,False
+alternating,17,Bard/College of Lore/XPHB,all,4,572,547,17,10,7,0,0,68,40,28,26256,0,0,0,False
+alternating,17,Bard/College of Lore/XPHB,all,8,572,547,17,10,7,0,0,136,80,56,52512,0,0,0,False
+alternating,17,Bard/College of Lore/XPHB,b,1,286,273,7,10,-3,0,0,7,10,-3,3276,1,0,4,False
+alternating,17,Bard/College of Lore/XPHB,b,2,286,273,7,10,-3,0,0,14,20,-6,6552,1,0,4,False
+alternating,17,Bard/College of Lore/XPHB,b,4,286,273,7,10,-3,0,0,28,40,-12,13104,1,0,4,False
+alternating,17,Bard/College of Lore/XPHB,b,8,286,273,7,10,-3,0,0,56,80,-24,26208,1,0,4,False
+alternating,18,Bard/College of Valor/XPHB,a,1,286,272,11,0,11,0,0,11,0,11,3264,0,0,0,False
+alternating,18,Bard/College of Valor/XPHB,a,2,286,272,11,0,11,0,0,22,0,22,6528,0,0,0,False
+alternating,18,Bard/College of Valor/XPHB,a,4,286,272,11,0,11,0,0,44,0,44,13056,0,0,0,False
+alternating,18,Bard/College of Valor/XPHB,a,8,286,272,11,0,11,0,0,88,0,88,26112,0,0,0,False
+alternating,18,Bard/College of Valor/XPHB,all,1,572,544,15,10,5,0,0,15,10,5,6528,0,0,0,False
+alternating,18,Bard/College of Valor/XPHB,all,2,572,544,15,10,5,0,0,30,20,10,13056,0,0,0,False
+alternating,18,Bard/College of Valor/XPHB,all,4,572,544,15,10,5,0,0,60,40,20,26112,0,0,0,False
+alternating,18,Bard/College of Valor/XPHB,all,8,572,544,15,10,5,0,0,120,80,40,52224,0,0,0,False
+alternating,18,Bard/College of Valor/XPHB,b,1,286,272,4,10,-6,0,0,4,10,-6,3264,1,0,0,False
+alternating,18,Bard/College of Valor/XPHB,b,2,286,272,4,10,-6,0,0,8,20,-12,6528,1,0,0,False
+alternating,18,Bard/College of Valor/XPHB,b,4,286,272,4,10,-6,0,0,16,40,-24,13056,1,0,0,False
+alternating,18,Bard/College of Valor/XPHB,b,8,286,272,4,10,-6,0,0,32,80,-48,26112,1,0,0,False
+alternating,19,Fighter/Battle Master/XPHB,a,1,286,271,-1,0,-1,0,0,-1,0,-1,3252,0,0,1,False
+alternating,19,Fighter/Battle Master/XPHB,a,2,286,271,-1,0,-1,-1,0,-11,0,-11,6504,0,0,0,False
+alternating,19,Fighter/Battle Master/XPHB,a,4,286,271,-1,0,-1,-1,0,-13,0,-13,13008,0,0,0,False
+alternating,19,Fighter/Battle Master/XPHB,a,8,286,271,-1,0,-1,-1,0,-17,0,-17,26016,0,0,0,False
+alternating,19,Fighter/Battle Master/XPHB,all,1,572,541,8,7,1,0,0,8,7,1,6492,0,0,6,False
+alternating,19,Fighter/Battle Master/XPHB,all,2,572,541,8,7,1,-1,0,7,14,-7,12984,1,1,1,False
+alternating,19,Fighter/Battle Master/XPHB,all,4,572,541,8,7,1,-1,0,23,28,-5,25968,1,1,4,False
+alternating,19,Fighter/Battle Master/XPHB,all,8,572,541,8,7,1,0,0,64,56,8,51936,0,0,7,False
+alternating,19,Fighter/Battle Master/XPHB,b,1,286,270,9,7,2,0,0,9,7,2,3240,0,0,3,False
+alternating,19,Fighter/Battle Master/XPHB,b,2,286,270,9,7,2,0,0,18,14,4,6480,0,0,3,False
+alternating,19,Fighter/Battle Master/XPHB,b,4,286,270,9,7,2,0,0,36,28,8,12960,0,0,3,False
+alternating,19,Fighter/Battle Master/XPHB,b,8,286,270,9,7,2,1,0,81,56,25,25920,0,0,0,False
+alternating,20,Fighter/Champion/XPHB,a,1,286,272,5,0,5,0,0,5,0,5,3264,0,0,0,False
+alternating,20,Fighter/Champion/XPHB,a,2,286,272,5,0,5,-1,0,1,0,1,6528,0,0,3,False
+alternating,20,Fighter/Champion/XPHB,a,4,286,272,5,0,5,-1,0,11,0,11,13056,0,0,2,False
+alternating,20,Fighter/Champion/XPHB,a,8,286,272,5,0,5,-1,0,31,0,31,26112,0,0,0,False
+alternating,20,Fighter/Champion/XPHB,all,1,572,543,18,7,11,1,0,27,7,20,6516,0,0,0,False
+alternating,20,Fighter/Champion/XPHB,all,2,572,543,18,7,11,0,0,36,14,22,13032,0,0,0,False
+alternating,20,Fighter/Champion/XPHB,all,4,572,543,18,7,11,0,0,72,28,44,26064,0,0,0,False
+alternating,20,Fighter/Champion/XPHB,all,8,572,543,18,7,11,0,0,144,56,88,52128,0,0,0,False
+alternating,20,Fighter/Champion/XPHB,b,1,286,271,13,7,6,1,0,22,7,15,3252,0,0,0,False
+alternating,20,Fighter/Champion/XPHB,b,2,286,271,13,7,6,1,0,35,14,21,6504,0,0,0,False
+alternating,20,Fighter/Champion/XPHB,b,4,286,271,13,7,6,1,0,61,28,33,13008,0,0,0,False
+alternating,20,Fighter/Champion/XPHB,b,8,286,271,13,7,6,1,0,113,56,57,26016,0,0,0,False
+alternating,21,Fighter/Psi Warrior/XPHB,a,1,286,269,6,0,6,0,0,6,0,6,3228,0,0,0,False
+alternating,21,Fighter/Psi Warrior/XPHB,a,2,286,269,6,0,6,0,0,12,0,12,6456,0,0,0,False
+alternating,21,Fighter/Psi Warrior/XPHB,a,4,286,269,6,0,6,0,0,24,0,24,12912,0,0,0,False
+alternating,21,Fighter/Psi Warrior/XPHB,a,8,286,269,6,0,6,0,0,48,0,48,25824,0,0,0,False
+alternating,21,Fighter/Psi Warrior/XPHB,all,1,572,538,17,7,10,0,0,17,7,10,6456,0,0,0,False
+alternating,21,Fighter/Psi Warrior/XPHB,all,2,572,538,17,7,10,1,0,43,14,29,12912,0,0,0,False
+alternating,21,Fighter/Psi Warrior/XPHB,all,4,572,538,17,7,10,1,0,77,28,49,25824,0,0,0,False
+alternating,21,Fighter/Psi Warrior/XPHB,all,8,572,538,17,7,10,2,0,154,56,98,51648,0,0,0,False
+alternating,21,Fighter/Psi Warrior/XPHB,b,1,286,269,11,7,4,0,0,11,7,4,3228,0,0,0,False
+alternating,21,Fighter/Psi Warrior/XPHB,b,2,286,269,11,7,4,1,0,31,14,17,6456,0,0,0,False
+alternating,21,Fighter/Psi Warrior/XPHB,b,4,286,269,11,7,4,1,0,53,28,25,12912,0,0,0,False
+alternating,21,Fighter/Psi Warrior/XPHB,b,8,286,269,11,7,4,2,0,106,56,50,25824,0,0,0,False
+alternating,22,Fighter/Samurai/XGE,a,1,286,273,9,0,9,0,0,9,0,9,3276,0,0,0,False
+alternating,22,Fighter/Samurai/XGE,a,2,286,273,9,0,9,0,0,18,0,18,6552,0,0,0,False
+alternating,22,Fighter/Samurai/XGE,a,4,286,273,9,0,9,0,0,36,0,36,13104,0,0,0,False
+alternating,22,Fighter/Samurai/XGE,a,8,286,273,9,0,9,0,0,72,0,72,26208,0,0,0,False
+alternating,22,Fighter/Samurai/XGE,all,1,572,544,19,7,12,-1,0,10,7,3,6528,0,0,5,False
+alternating,22,Fighter/Samurai/XGE,all,2,572,544,19,7,12,-1,0,29,14,15,13056,0,0,0,False
+alternating,22,Fighter/Samurai/XGE,all,4,572,544,19,7,12,-1,0,67,28,39,26112,0,0,0,False
+alternating,22,Fighter/Samurai/XGE,all,8,572,544,19,7,12,-1,0,143,56,87,52224,0,0,0,False
+alternating,22,Fighter/Samurai/XGE,b,1,286,271,10,7,3,-1,0,1,7,-6,3252,1,1,1,False
+alternating,22,Fighter/Samurai/XGE,b,2,286,271,10,7,3,-1,0,11,14,-3,6504,1,1,4,False
+alternating,22,Fighter/Samurai/XGE,b,4,286,271,10,7,3,-1,0,31,28,3,13008,0,0,6,False
+alternating,22,Fighter/Samurai/XGE,b,8,286,271,10,7,3,-1,0,71,56,15,26016,0,0,5,False
+alternating,23,Monk/Warrior of Mercy/XPHB,a,1,286,275,5,0,5,0,0,5,0,5,3300,0,0,0,False
+alternating,23,Monk/Warrior of Mercy/XPHB,a,2,286,275,5,0,5,0,0,10,0,10,6600,0,0,0,False
+alternating,23,Monk/Warrior of Mercy/XPHB,a,4,286,275,5,0,5,0,0,20,0,20,13200,0,0,0,False
+alternating,23,Monk/Warrior of Mercy/XPHB,a,8,286,275,5,0,5,0,0,40,0,40,26400,0,0,0,False
+alternating,23,Monk/Warrior of Mercy/XPHB,all,1,572,544,11,9,2,1,0,20,9,11,6528,0,0,0,False
+alternating,23,Monk/Warrior of Mercy/XPHB,all,2,572,544,11,9,2,1,0,31,18,13,13056,0,0,0,False
+alternating,23,Monk/Warrior of Mercy/XPHB,all,4,572,544,11,9,2,1,0,53,36,17,26112,0,0,0,False
+alternating,23,Monk/Warrior of Mercy/XPHB,all,8,572,544,11,9,2,4,0,124,72,52,52224,0,0,0,False
+alternating,23,Monk/Warrior of Mercy/XPHB,b,1,286,269,6,9,-3,1,0,15,9,6,3228,0,1,1,False
+alternating,23,Monk/Warrior of Mercy/XPHB,b,2,286,269,6,9,-3,1,0,21,18,3,6456,0,1,2,False
+alternating,23,Monk/Warrior of Mercy/XPHB,b,4,286,269,6,9,-3,1,0,33,36,-3,12912,1,0,2,False
+alternating,23,Monk/Warrior of Mercy/XPHB,b,8,286,269,6,9,-3,4,0,84,72,12,25824,0,1,2,False
+alternating,24,Monk/Warrior of the Open Hand/XPHB,a,1,286,275,1,0,1,-1,0,-8,0,-8,3300,0,1,1,False
+alternating,24,Monk/Warrior of the Open Hand/XPHB,a,2,286,275,1,0,1,-1,0,-7,0,-7,6600,0,1,1,False
+alternating,24,Monk/Warrior of the Open Hand/XPHB,a,4,286,275,1,0,1,-1,0,-5,0,-5,13200,0,1,2,False
+alternating,24,Monk/Warrior of the Open Hand/XPHB,a,8,286,275,1,0,1,-1,0,-1,0,-1,26400,0,1,2,False
+alternating,24,Monk/Warrior of the Open Hand/XPHB,all,1,572,546,5,9,-4,-1,0,-4,9,-13,6552,0,0,0,False
+alternating,24,Monk/Warrior of the Open Hand/XPHB,all,2,572,546,5,9,-4,0,0,10,18,-8,13104,1,0,1,False
+alternating,24,Monk/Warrior of the Open Hand/XPHB,all,4,572,546,5,9,-4,0,0,20,36,-16,26208,1,0,0,False
+alternating,24,Monk/Warrior of the Open Hand/XPHB,all,8,572,546,5,9,-4,1,0,49,72,-23,52416,1,0,4,False
+alternating,24,Monk/Warrior of the Open Hand/XPHB,b,1,286,271,4,9,-5,0,0,4,9,-5,3252,1,0,0,False
+alternating,24,Monk/Warrior of the Open Hand/XPHB,b,2,286,271,4,9,-5,1,0,17,18,-1,6504,1,0,3,False
+alternating,24,Monk/Warrior of the Open Hand/XPHB,b,4,286,271,4,9,-5,1,0,25,36,-11,13008,1,0,3,False
+alternating,24,Monk/Warrior of the Open Hand/XPHB,b,8,286,271,4,9,-5,2,0,50,72,-22,26016,1,0,3,False
+alternating,25,Paladin/Oath of Devotion/XPHB,a,1,286,251,21,0,21,0,0,21,0,21,3012,0,0,0,False
+alternating,25,Paladin/Oath of Devotion/XPHB,a,2,286,251,21,0,21,0,0,42,0,42,6024,0,0,0,False
+alternating,25,Paladin/Oath of Devotion/XPHB,a,4,286,251,21,0,21,-1,0,75,0,75,12048,0,0,0,False
+alternating,25,Paladin/Oath of Devotion/XPHB,a,8,286,251,21,0,21,-1,0,159,0,159,24096,0,0,0,False
+alternating,25,Paladin/Oath of Devotion/XPHB,all,1,572,495,50,10,40,0,0,50,10,40,5940,0,0,0,False
+alternating,25,Paladin/Oath of Devotion/XPHB,all,2,572,495,50,10,40,1,0,109,20,89,11880,0,0,0,False
+alternating,25,Paladin/Oath of Devotion/XPHB,all,4,572,495,50,10,40,1,0,209,40,169,23760,0,0,0,False
+alternating,25,Paladin/Oath of Devotion/XPHB,all,8,572,495,50,10,40,2,0,418,80,338,47520,0,0,0,False
+alternating,25,Paladin/Oath of Devotion/XPHB,b,1,286,244,29,10,19,0,0,29,10,19,2928,0,0,0,False
+alternating,25,Paladin/Oath of Devotion/XPHB,b,2,286,244,29,10,19,1,0,67,20,47,5856,0,0,0,False
+alternating,25,Paladin/Oath of Devotion/XPHB,b,4,286,244,29,10,19,2,0,134,40,94,11712,0,0,0,False
+alternating,25,Paladin/Oath of Devotion/XPHB,b,8,286,244,29,10,19,3,0,259,80,179,23424,0,0,0,False
+alternating,26,Paladin/Oath of Vengeance/XPHB,a,1,286,248,17,0,17,2,0,35,0,35,2976,0,0,0,False
+alternating,26,Paladin/Oath of Vengeance/XPHB,a,2,286,248,17,0,17,2,0,52,0,52,5952,0,0,0,False
+alternating,26,Paladin/Oath of Vengeance/XPHB,a,4,286,248,17,0,17,2,0,86,0,86,11904,0,0,0,False
+alternating,26,Paladin/Oath of Vengeance/XPHB,a,8,286,248,17,0,17,2,0,154,0,154,23808,0,0,0,False
+alternating,26,Paladin/Oath of Vengeance/XPHB,all,1,572,496,40,10,30,3,0,67,10,57,5952,0,0,0,False
+alternating,26,Paladin/Oath of Vengeance/XPHB,all,2,572,496,40,10,30,3,0,107,20,87,11904,0,0,0,False
+alternating,26,Paladin/Oath of Vengeance/XPHB,all,4,572,496,40,10,30,3,0,187,40,147,23808,0,0,0,False
+alternating,26,Paladin/Oath of Vengeance/XPHB,all,8,572,496,40,10,30,3,0,347,80,267,47616,0,0,0,False
+alternating,26,Paladin/Oath of Vengeance/XPHB,b,1,286,248,23,10,13,1,0,32,10,22,2976,0,0,0,False
+alternating,26,Paladin/Oath of Vengeance/XPHB,b,2,286,248,23,10,13,1,0,55,20,35,5952,0,0,0,False
+alternating,26,Paladin/Oath of Vengeance/XPHB,b,4,286,248,23,10,13,1,0,101,40,61,11904,0,0,0,False
+alternating,26,Paladin/Oath of Vengeance/XPHB,b,8,286,248,23,10,13,1,0,193,80,113,23808,0,0,0,False
+alternating,27,Ranger/Gloom Stalker/XPHB,a,1,286,274,5,1,4,0,0,5,1,4,3288,0,0,0,False
+alternating,27,Ranger/Gloom Stalker/XPHB,a,2,286,274,5,1,4,0,0,10,2,8,6576,0,0,0,False
+alternating,27,Ranger/Gloom Stalker/XPHB,a,4,286,274,5,1,4,0,0,20,4,16,13152,0,0,0,False
+alternating,27,Ranger/Gloom Stalker/XPHB,a,8,286,274,5,1,4,0,0,40,8,32,26304,0,0,0,False
+alternating,27,Ranger/Gloom Stalker/XPHB,all,1,572,543,10,8,2,0,0,10,8,2,6516,0,0,4,False
+alternating,27,Ranger/Gloom Stalker/XPHB,all,2,572,543,10,8,2,0,0,20,16,4,13032,0,0,4,False
+alternating,27,Ranger/Gloom Stalker/XPHB,all,4,572,543,10,8,2,0,0,40,32,8,26064,0,0,4,False
+alternating,27,Ranger/Gloom Stalker/XPHB,all,8,572,543,10,8,2,1,0,89,64,25,52128,0,0,0,False
+alternating,27,Ranger/Gloom Stalker/XPHB,b,1,286,269,5,7,-2,0,0,5,7,-2,3228,1,0,2,False
+alternating,27,Ranger/Gloom Stalker/XPHB,b,2,286,269,5,7,-2,0,0,10,14,-4,6456,1,0,2,False
+alternating,27,Ranger/Gloom Stalker/XPHB,b,4,286,269,5,7,-2,0,0,20,28,-8,12912,1,0,2,False
+alternating,27,Ranger/Gloom Stalker/XPHB,b,8,286,269,5,7,-2,1,0,49,56,-7,25824,1,0,4,False
+alternating,28,Ranger/Hunter/XPHB,a,1,286,273,8,1,7,0,0,8,1,7,3276,0,0,0,False
+alternating,28,Ranger/Hunter/XPHB,a,2,286,273,8,1,7,0,0,16,2,14,6552,0,0,0,False
+alternating,28,Ranger/Hunter/XPHB,a,4,286,273,8,1,7,0,0,32,4,28,13104,0,0,0,False
+alternating,28,Ranger/Hunter/XPHB,a,8,286,273,8,1,7,0,0,64,8,56,26208,0,0,0,False
+alternating,28,Ranger/Hunter/XPHB,all,1,572,542,17,8,9,-1,0,8,8,0,6504,0,0,10,False
+alternating,28,Ranger/Hunter/XPHB,all,2,572,542,17,8,9,-1,0,25,16,9,13008,0,0,0,False
+alternating,28,Ranger/Hunter/XPHB,all,4,572,542,17,8,9,-1,0,59,32,27,26016,0,0,0,False
+alternating,28,Ranger/Hunter/XPHB,all,8,572,542,17,8,9,-2,0,118,64,54,52032,0,0,0,False
+alternating,28,Ranger/Hunter/XPHB,b,1,286,269,9,7,2,-1,0,0,7,-7,3228,0,1,1,False
+alternating,28,Ranger/Hunter/XPHB,b,2,286,269,9,7,2,-1,0,9,14,-5,6456,1,1,3,False
+alternating,28,Ranger/Hunter/XPHB,b,4,286,269,9,7,2,-1,0,27,28,-1,12912,1,1,4,False
+alternating,28,Ranger/Hunter/XPHB,b,8,286,269,9,7,2,-2,0,54,56,-2,25824,1,1,5,False
+alternating,29,Ranger/Swarmkeeper/TCE,a,1,286,273,8,1,7,0,0,8,1,7,3276,0,0,0,False
+alternating,29,Ranger/Swarmkeeper/TCE,a,2,286,273,8,1,7,0,0,16,2,14,6552,0,0,0,False
+alternating,29,Ranger/Swarmkeeper/TCE,a,4,286,273,8,1,7,0,0,32,4,28,13104,0,0,0,False
+alternating,29,Ranger/Swarmkeeper/TCE,a,8,286,273,8,1,7,-1,0,55,8,47,26208,0,0,0,False
+alternating,29,Ranger/Swarmkeeper/TCE,all,1,572,544,17,8,9,1,0,26,8,18,6528,0,0,0,False
+alternating,29,Ranger/Swarmkeeper/TCE,all,2,572,544,17,8,9,1,0,43,16,27,13056,0,0,0,False
+alternating,29,Ranger/Swarmkeeper/TCE,all,4,572,544,17,8,9,1,0,77,32,45,26112,0,0,0,False
+alternating,29,Ranger/Swarmkeeper/TCE,all,8,572,544,17,8,9,-1,0,127,64,63,52224,0,0,0,False
+alternating,29,Ranger/Swarmkeeper/TCE,b,1,286,271,9,7,2,1,0,18,7,11,3252,0,0,0,False
+alternating,29,Ranger/Swarmkeeper/TCE,b,2,286,271,9,7,2,1,0,27,14,13,6504,0,0,0,False
+alternating,29,Ranger/Swarmkeeper/TCE,b,4,286,271,9,7,2,1,0,45,28,17,13008,0,0,0,False
+alternating,29,Ranger/Swarmkeeper/TCE,b,8,286,271,9,7,2,0,0,72,56,16,26016,0,0,3,False
+alternating,30,Rogue/Assassin/XPHB,a,1,286,273,0,0,0,0,0,0,0,0,3276,0,0,2,False
+alternating,30,Rogue/Assassin/XPHB,a,2,286,273,0,0,0,0,0,0,0,0,6552,0,0,2,False
+alternating,30,Rogue/Assassin/XPHB,a,4,286,273,0,0,0,0,0,0,0,0,13104,0,0,2,False
+alternating,30,Rogue/Assassin/XPHB,a,8,286,273,0,0,0,0,0,0,0,0,26208,0,0,2,False
+alternating,30,Rogue/Assassin/XPHB,all,1,572,546,10,7,3,1,0,19,7,12,6552,0,0,0,False
+alternating,30,Rogue/Assassin/XPHB,all,2,572,546,10,7,3,2,0,38,14,24,13104,0,0,0,False
+alternating,30,Rogue/Assassin/XPHB,all,4,572,546,10,7,3,1,0,49,28,21,26208,0,0,0,False
+alternating,30,Rogue/Assassin/XPHB,all,8,572,546,10,7,3,1,0,89,56,33,52416,0,0,0,False
+alternating,30,Rogue/Assassin/XPHB,b,1,286,273,10,7,3,1,0,19,7,12,3276,0,0,0,False
+alternating,30,Rogue/Assassin/XPHB,b,2,286,273,10,7,3,2,0,38,14,24,6552,0,0,0,False
+alternating,30,Rogue/Assassin/XPHB,b,4,286,273,10,7,3,1,0,49,28,21,13104,0,0,0,False
+alternating,30,Rogue/Assassin/XPHB,b,8,286,273,10,7,3,1,0,89,56,33,26208,0,0,0,False
+alternating,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,a,1,286,275,8,1,7,0,0,8,1,7,3300,0,0,0,False
+alternating,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,a,2,286,275,8,1,7,0,0,16,2,14,6600,0,0,0,False
+alternating,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,a,4,286,275,8,1,7,0,0,32,4,28,13200,0,0,0,False
+alternating,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,a,8,286,275,8,1,7,0,0,64,8,56,26400,0,0,0,False
+alternating,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,all,1,572,546,27,10,17,0,0,27,10,17,6552,0,0,0,False
+alternating,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,all,2,572,546,27,10,17,0,0,54,20,34,13104,0,0,0,False
+alternating,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,all,4,572,546,27,10,17,0,0,108,40,68,26208,0,0,0,False
+alternating,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,all,8,572,546,27,10,17,0,0,216,80,136,52416,0,0,0,False
+alternating,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,b,1,286,271,19,9,10,0,0,19,9,10,3252,0,0,0,False
+alternating,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,b,2,286,271,19,9,10,0,0,38,18,20,6504,0,0,0,False
+alternating,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,b,4,286,271,19,9,10,0,0,76,36,40,13008,0,0,0,False
+alternating,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,b,8,286,271,19,9,10,0,0,152,72,80,26016,0,0,0,False
+alternating,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,a,1,286,277,3,0,3,0,0,3,0,3,3324,0,0,1,False
+alternating,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,a,2,286,277,3,0,3,0,0,6,0,6,6648,0,0,1,False
+alternating,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,a,4,286,277,3,0,3,-1,0,3,0,3,13296,0,0,3,False
+alternating,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,a,8,286,277,3,0,3,0,0,24,0,24,26592,0,0,1,False
+alternating,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,all,1,572,549,11,7,4,1,0,20,7,13,6588,0,0,0,False
+alternating,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,all,2,572,549,11,7,4,1,0,31,14,17,13176,0,0,0,False
+alternating,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,all,4,572,549,11,7,4,0,0,44,28,16,26352,0,0,0,False
+alternating,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,all,8,572,549,11,7,4,3,0,115,56,59,52704,0,0,0,False
+alternating,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,b,1,286,272,8,7,1,1,0,17,7,10,3264,0,0,0,False
+alternating,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,b,2,286,272,8,7,1,1,0,25,14,11,6528,0,0,0,False
+alternating,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,b,4,286,272,8,7,1,1,0,41,28,13,13056,0,0,0,False
+alternating,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,b,8,286,272,8,7,1,3,0,91,56,35,26112,0,0,0,False
+alternating,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,a,1,286,276,8,0,8,0,0,8,0,8,3312,0,0,0,False
+alternating,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,a,2,286,276,8,0,8,0,0,16,0,16,6624,0,0,0,False
+alternating,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,a,4,286,276,8,0,8,0,0,32,0,32,13248,0,0,0,False
+alternating,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,a,8,286,276,8,0,8,1,0,73,0,73,26496,0,0,0,False
+alternating,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,all,1,572,549,18,10,8,1,0,27,10,17,6588,0,0,0,False
+alternating,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,all,2,572,549,18,10,8,0,0,36,20,16,13176,0,0,0,False
+alternating,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,all,4,572,549,18,10,8,1,0,81,40,41,26352,0,0,0,False
+alternating,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,all,8,572,549,18,10,8,1,0,153,80,73,52704,0,0,0,False
+alternating,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,b,1,286,273,10,10,0,1,0,19,10,9,3276,0,0,1,False
+alternating,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,b,2,286,273,10,10,0,0,0,20,20,0,6552,0,0,10,False
+alternating,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,b,4,286,273,10,10,0,1,0,49,40,9,13104,0,0,3,False
+alternating,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,b,8,286,273,10,10,0,0,0,80,80,0,26208,0,0,13,False
+alternating,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,a,1,286,277,6,0,6,0,0,6,0,6,3324,0,0,0,False
+alternating,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,a,2,286,277,6,0,6,0,0,12,0,12,6648,0,0,0,False
+alternating,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,a,4,286,277,6,0,6,-1,0,15,0,15,13296,0,0,0,False
+alternating,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,a,8,286,277,6,0,6,0,0,48,0,48,26592,0,0,0,False
+alternating,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,all,1,572,550,11,10,1,1,0,20,10,10,6600,0,0,0,False
+alternating,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,all,2,572,550,11,10,1,0,0,22,20,2,13200,0,0,7,False
+alternating,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,all,4,572,550,11,10,1,0,0,44,40,4,26400,0,0,7,False
+alternating,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,all,8,572,550,11,10,1,2,0,106,80,26,52800,0,0,0,False
+alternating,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,b,1,286,273,5,10,-5,1,0,14,10,4,3276,0,1,1,False
+alternating,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,b,2,286,273,5,10,-5,0,0,10,20,-10,6552,1,0,0,False
+alternating,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,b,4,286,273,5,10,-5,1,0,29,40,-11,13104,1,0,3,False
+alternating,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,b,8,286,273,5,10,-5,2,0,58,80,-22,26208,1,0,3,False
+alternating,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,a,1,286,274,3,0,3,0,0,3,0,3,3288,0,0,1,False
+alternating,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,a,2,286,274,3,0,3,0,0,6,0,6,6576,0,0,1,False
+alternating,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,a,4,286,274,3,0,3,0,0,12,0,12,13152,0,0,1,False
+alternating,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,a,8,286,274,3,0,3,0,0,24,0,24,26304,0,0,1,False
+alternating,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,all,1,572,546,8,10,-2,0,0,8,10,-2,6552,1,0,4,False
+alternating,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,all,2,572,546,8,10,-2,0,0,16,20,-4,13104,1,0,4,False
+alternating,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,all,4,572,546,8,10,-2,0,0,32,40,-8,26208,1,0,4,False
+alternating,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,all,8,572,546,8,10,-2,0,0,64,80,-16,52416,1,0,4,False
+alternating,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,b,1,286,272,5,10,-5,0,0,5,10,-5,3264,1,0,0,False
+alternating,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,b,2,286,272,5,10,-5,0,0,10,20,-10,6528,1,0,0,False
+alternating,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,b,4,286,272,5,10,-5,0,0,20,40,-20,13056,1,0,0,False
+alternating,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,b,8,286,272,5,10,-5,0,0,40,80,-40,26112,1,0,0,False
+alternating,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,a,1,286,277,7,0,7,0,0,7,0,7,3324,0,0,0,False
+alternating,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,a,2,286,277,7,0,7,0,0,14,0,14,6648,0,0,0,False
+alternating,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,a,4,286,277,7,0,7,0,0,28,0,28,13296,0,0,0,False
+alternating,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,a,8,286,277,7,0,7,0,0,56,0,56,26592,0,0,0,False
+alternating,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,all,1,572,546,12,10,2,0,0,12,10,2,6552,0,0,4,False
+alternating,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,all,2,572,546,12,10,2,0,0,24,20,4,13104,0,0,4,False
+alternating,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,all,4,572,546,12,10,2,0,0,48,40,8,26208,0,0,4,False
+alternating,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,all,8,572,546,12,10,2,0,0,96,80,16,52416,0,0,4,False
+alternating,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,b,1,286,269,5,10,-5,0,0,5,10,-5,3228,1,0,0,False
+alternating,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,b,2,286,269,5,10,-5,0,0,10,20,-10,6456,1,0,0,False
+alternating,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,b,4,286,269,5,10,-5,0,0,20,40,-20,12912,1,0,0,False
+alternating,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,b,8,286,269,5,10,-5,0,0,40,80,-40,25824,1,0,0,False
+alternating,37,build:战士 ／ 奇械师：魔法装备武器平台,a,1,286,278,7,0,7,0,0,7,0,7,3336,0,0,0,False
+alternating,37,build:战士 ／ 奇械师：魔法装备武器平台,a,2,286,278,7,0,7,0,0,14,0,14,6672,0,0,0,False
+alternating,37,build:战士 ／ 奇械师：魔法装备武器平台,a,4,286,278,7,0,7,0,0,28,0,28,13344,0,0,0,False
+alternating,37,build:战士 ／ 奇械师：魔法装备武器平台,a,8,286,278,7,0,7,0,0,56,0,56,26688,0,0,0,False
+alternating,37,build:战士 ／ 奇械师：魔法装备武器平台,all,1,572,549,12,10,2,0,0,12,10,2,6588,0,0,6,False
+alternating,37,build:战士 ／ 奇械师：魔法装备武器平台,all,2,572,549,12,10,2,0,0,24,20,4,13176,0,0,6,False
+alternating,37,build:战士 ／ 奇械师：魔法装备武器平台,all,4,572,549,12,10,2,-1,0,39,40,-1,26352,1,1,8,False
+alternating,37,build:战士 ／ 奇械师：魔法装备武器平台,all,8,572,549,12,10,2,-2,0,78,80,-2,52704,1,1,8,False
+alternating,37,build:战士 ／ 奇械师：魔法装备武器平台,b,1,286,271,5,10,-5,0,0,5,10,-5,3252,1,0,0,False
+alternating,37,build:战士 ／ 奇械师：魔法装备武器平台,b,2,286,271,5,10,-5,0,0,10,20,-10,6504,1,0,0,False
+alternating,37,build:战士 ／ 奇械师：魔法装备武器平台,b,4,286,271,5,10,-5,-1,0,11,40,-29,13008,1,0,0,False
+alternating,37,build:战士 ／ 奇械师：魔法装备武器平台,b,8,286,271,5,10,-5,-2,0,22,80,-58,26016,1,0,0,False
+alternating,38,build:战士 ／ 游侠：远程武器专家,a,1,286,276,4,0,4,0,0,4,0,4,3312,0,0,0,False
+alternating,38,build:战士 ／ 游侠：远程武器专家,a,2,286,276,4,0,4,0,0,8,0,8,6624,0,0,0,False
+alternating,38,build:战士 ／ 游侠：远程武器专家,a,4,286,276,4,0,4,0,0,16,0,16,13248,0,0,0,False
+alternating,38,build:战士 ／ 游侠：远程武器专家,a,8,286,276,4,0,4,0,0,32,0,32,26496,0,0,0,False
+alternating,38,build:战士 ／ 游侠：远程武器专家,all,1,572,546,7,7,0,0,0,7,7,0,6552,0,0,9,False
+alternating,38,build:战士 ／ 游侠：远程武器专家,all,2,572,546,7,7,0,0,0,14,14,0,13104,0,0,9,False
+alternating,38,build:战士 ／ 游侠：远程武器专家,all,4,572,546,7,7,0,0,0,28,28,0,26208,0,0,9,False
+alternating,38,build:战士 ／ 游侠：远程武器专家,all,8,572,546,7,7,0,1,0,65,56,9,52416,0,0,4,False
+alternating,38,build:战士 ／ 游侠：远程武器专家,b,1,286,270,3,7,-4,0,0,3,7,-4,3240,1,0,0,False
+alternating,38,build:战士 ／ 游侠：远程武器专家,b,2,286,270,3,7,-4,0,0,6,14,-8,6480,1,0,0,False
+alternating,38,build:战士 ／ 游侠：远程武器专家,b,4,286,270,3,7,-4,0,0,12,28,-16,12960,1,0,0,False
+alternating,38,build:战士 ／ 游侠：远程武器专家,b,8,286,270,3,7,-4,1,0,33,56,-23,25920,1,0,2,False
+alternating,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,a,1,286,276,9,0,9,0,0,9,0,9,3312,0,0,0,False
+alternating,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,a,2,286,276,9,0,9,0,0,18,0,18,6624,0,0,0,False
+alternating,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,a,4,286,276,9,0,9,0,0,36,0,36,13248,0,0,0,False
+alternating,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,a,8,286,276,9,0,9,0,0,72,0,72,26496,0,0,0,False
+alternating,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,all,1,572,545,18,9,9,0,0,18,9,9,6540,0,0,0,False
+alternating,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,all,2,572,545,18,9,9,0,0,36,18,18,13080,0,0,0,False
+alternating,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,all,4,572,545,18,9,9,0,0,72,36,36,26160,0,0,0,False
+alternating,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,all,8,572,545,18,9,9,0,0,144,72,72,52320,0,0,0,False
+alternating,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,b,1,286,269,9,9,0,0,0,9,9,0,3228,0,0,6,False
+alternating,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,b,2,286,269,9,9,0,0,0,18,18,0,6456,0,0,6,False
+alternating,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,b,4,286,269,9,9,0,0,0,36,36,0,12912,0,0,6,False
+alternating,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,b,8,286,269,9,9,0,0,0,72,72,0,25824,0,0,6,False
+alternating,40,build:诡术师游荡者 ／ 法师：技能控制混合,a,1,286,273,-4,0,-4,0,0,-4,0,-4,3276,0,0,0,False
+alternating,40,build:诡术师游荡者 ／ 法师：技能控制混合,a,2,286,273,-4,0,-4,0,0,-8,0,-8,6552,0,0,0,False
+alternating,40,build:诡术师游荡者 ／ 法师：技能控制混合,a,4,286,273,-4,0,-4,0,0,-16,0,-16,13104,0,0,0,False
+alternating,40,build:诡术师游荡者 ／ 法师：技能控制混合,a,8,286,273,-4,0,-4,0,0,-32,0,-32,26208,0,0,0,False
+alternating,40,build:诡术师游荡者 ／ 法师：技能控制混合,all,1,572,546,3,10,-7,0,0,3,10,-7,6552,1,0,0,False
+alternating,40,build:诡术师游荡者 ／ 法师：技能控制混合,all,2,572,546,3,10,-7,0,0,6,20,-14,13104,1,0,0,False
+alternating,40,build:诡术师游荡者 ／ 法师：技能控制混合,all,4,572,546,3,10,-7,0,0,12,40,-28,26208,1,0,0,False
+alternating,40,build:诡术师游荡者 ／ 法师：技能控制混合,all,8,572,546,3,10,-7,1,0,33,80,-47,52416,1,0,0,False
+alternating,40,build:诡术师游荡者 ／ 法师：技能控制混合,b,1,286,273,7,10,-3,0,0,7,10,-3,3276,1,0,3,False
+alternating,40,build:诡术师游荡者 ／ 法师：技能控制混合,b,2,286,273,7,10,-3,0,0,14,20,-6,6552,1,0,3,False
+alternating,40,build:诡术师游荡者 ／ 法师：技能控制混合,b,4,286,273,7,10,-3,0,0,28,40,-12,13104,1,0,3,False
+alternating,40,build:诡术师游荡者 ／ 法师：技能控制混合,b,8,286,273,7,10,-3,1,0,65,80,-15,26208,1,0,3,False
+square,0,Ref,a,1,286,281,2,2,0,0,0,2,2,0,3372,0,0,0,False
+square,0,Ref,a,2,286,281,2,2,0,0,0,4,4,0,6744,0,0,0,False
+square,0,Ref,a,4,286,281,2,2,0,0,0,8,8,0,13488,0,0,0,False
+square,0,Ref,a,8,286,281,2,2,0,0,0,16,16,0,26976,0,0,0,False
+square,0,Ref,all,1,572,561,7,7,0,1,1,16,16,0,6732,0,0,0,False
+square,0,Ref,all,2,572,561,7,7,0,1,1,23,23,0,13464,0,0,0,False
+square,0,Ref,all,4,572,561,7,7,0,1,1,37,37,0,26928,0,0,0,False
+square,0,Ref,all,8,572,561,7,7,0,1,1,65,65,0,53856,0,0,0,False
+square,0,Ref,b,1,286,280,5,5,0,1,1,14,14,0,3360,0,0,0,False
+square,0,Ref,b,2,286,280,5,5,0,1,1,19,19,0,6720,0,0,0,False
+square,0,Ref,b,4,286,280,5,5,0,1,1,29,29,0,13440,0,0,0,False
+square,0,Ref,b,8,286,280,5,5,0,1,1,49,49,0,26880,0,0,0,False
+square,1,Artificer,a,1,286,275,11,2,9,0,0,11,2,9,3300,0,0,0,False
+square,1,Artificer,a,2,286,275,11,2,9,0,0,22,4,18,6600,0,0,0,False
+square,1,Artificer,a,4,286,275,11,2,9,0,0,44,8,36,13200,0,0,0,False
+square,1,Artificer,a,8,286,275,11,2,9,0,0,88,16,72,26400,0,0,0,False
+square,1,Artificer,all,1,572,552,19,7,12,-1,1,10,16,-6,6624,1,1,1,False
+square,1,Artificer,all,2,572,552,19,7,12,-1,1,29,23,6,13248,0,0,4,False
+square,1,Artificer,all,4,572,552,19,7,12,-2,1,58,37,21,26496,0,0,0,False
+square,1,Artificer,all,8,572,552,19,7,12,-2,1,134,65,69,52992,0,0,0,False
+square,1,Artificer,b,1,286,277,8,5,3,-1,1,-1,14,-15,3324,0,1,1,False
+square,1,Artificer,b,2,286,277,8,5,3,-1,1,7,19,-12,6648,1,1,1,False
+square,1,Artificer,b,4,286,277,8,5,3,-2,1,14,29,-15,13296,1,1,1,False
+square,1,Artificer,b,8,286,277,8,5,3,-2,1,46,49,-3,26592,1,1,4,False
+square,2,Barbarian,a,1,286,278,3,2,1,0,0,3,2,1,3336,0,0,1,False
+square,2,Barbarian,a,2,286,278,3,2,1,0,0,6,4,2,6672,0,0,1,False
+square,2,Barbarian,a,4,286,278,3,2,1,0,0,12,8,4,13344,0,0,1,False
+square,2,Barbarian,a,8,286,278,3,2,1,0,0,24,16,8,26688,0,0,1,False
+square,2,Barbarian,all,1,572,551,12,7,5,0,1,12,16,-4,6612,1,1,1,False
+square,2,Barbarian,all,2,572,551,12,7,5,0,1,24,23,1,13224,0,0,5,False
+square,2,Barbarian,all,4,572,551,12,7,5,0,1,48,37,11,26448,0,0,3,False
+square,2,Barbarian,all,8,572,551,12,7,5,0,1,96,65,31,52896,0,0,0,False
+square,2,Barbarian,b,1,286,273,9,5,4,0,1,9,14,-5,3276,1,1,1,False
+square,2,Barbarian,b,2,286,273,9,5,4,0,1,18,19,-1,6552,1,1,4,False
+square,2,Barbarian,b,4,286,273,9,5,4,0,1,36,29,7,13104,0,0,4,False
+square,2,Barbarian,b,8,286,273,9,5,4,0,1,72,49,23,26208,0,0,3,False
+square,3,Bard,a,1,286,280,5,2,3,0,0,5,2,3,3360,0,0,1,False
+square,3,Bard,a,2,286,280,5,2,3,0,0,10,4,6,6720,0,0,1,False
+square,3,Bard,a,4,286,280,5,2,3,0,0,20,8,12,13440,0,0,1,False
+square,3,Bard,a,8,286,280,5,2,3,0,0,40,16,24,26880,0,0,1,False
+square,3,Bard,all,1,572,559,6,7,-1,0,1,6,16,-10,6708,1,0,0,False
+square,3,Bard,all,2,572,559,6,7,-1,0,1,12,23,-11,13416,1,0,1,False
+square,3,Bard,all,4,572,559,6,7,-1,0,1,24,37,-13,26832,1,0,1,False
+square,3,Bard,all,8,572,559,6,7,-1,0,1,48,65,-17,53664,1,0,1,False
+square,3,Bard,b,1,286,279,1,5,-4,0,1,1,14,-13,3348,1,0,0,False
+square,3,Bard,b,2,286,279,1,5,-4,0,1,2,19,-17,6696,1,0,0,False
+square,3,Bard,b,4,286,279,1,5,-4,0,1,4,29,-25,13392,1,0,0,False
+square,3,Bard,b,8,286,279,1,5,-4,0,1,8,49,-41,26784,1,0,1,False
+square,4,Cleric,a,1,286,277,7,2,5,0,0,7,2,5,3324,0,0,0,False
+square,4,Cleric,a,2,286,277,7,2,5,1,0,23,4,19,6648,0,0,0,False
+square,4,Cleric,a,4,286,277,7,2,5,2,0,46,8,38,13296,0,0,0,False
+square,4,Cleric,a,8,286,277,7,2,5,2,0,74,16,58,26592,0,0,0,False
+square,4,Cleric,all,1,572,555,18,7,11,0,1,18,16,2,6660,0,0,6,False
+square,4,Cleric,all,2,572,555,18,7,11,1,1,45,23,22,13320,0,0,0,False
+square,4,Cleric,all,4,572,555,18,7,11,2,1,90,37,53,26640,0,0,0,False
+square,4,Cleric,all,8,572,555,18,7,11,3,1,171,65,106,53280,0,0,0,False
+square,4,Cleric,b,1,286,278,11,5,6,0,1,11,14,-3,3336,1,1,2,False
+square,4,Cleric,b,2,286,278,11,5,6,0,1,22,19,3,6672,0,0,4,False
+square,4,Cleric,b,4,286,278,11,5,6,0,1,44,29,15,13344,0,0,0,False
+square,4,Cleric,b,8,286,278,11,5,6,1,1,97,49,48,26688,0,0,0,False
+square,5,Druid,a,1,286,274,0,2,-2,-1,0,-9,2,-11,3288,0,0,0,False
+square,5,Druid,a,2,286,274,0,2,-2,-1,0,-9,4,-13,6576,0,0,0,False
+square,5,Druid,a,4,286,274,0,2,-2,-1,0,-9,8,-17,13152,0,0,0,False
+square,5,Druid,a,8,286,274,0,2,-2,-1,0,-9,16,-25,26304,0,0,0,False
+square,5,Druid,all,1,572,548,6,7,-1,-2,1,-12,16,-28,6576,0,0,0,False
+square,5,Druid,all,2,572,548,6,7,-1,-2,1,-6,23,-29,13152,0,0,0,False
+square,5,Druid,all,4,572,548,6,7,-1,-1,1,15,37,-22,26304,1,0,0,False
+square,5,Druid,all,8,572,548,6,7,-1,0,1,48,65,-17,52608,1,0,1,False
+square,5,Druid,b,1,286,274,6,5,1,-1,1,-3,14,-17,3288,0,1,1,False
+square,5,Druid,b,2,286,274,6,5,1,-1,1,3,19,-16,6576,1,1,1,False
+square,5,Druid,b,4,286,274,6,5,1,0,1,24,29,-5,13152,1,1,3,False
+square,5,Druid,b,8,286,274,6,5,1,1,1,57,49,8,26304,0,0,4,False
+square,6,Fighter,a,1,286,275,3,2,1,0,0,3,2,1,3300,0,0,1,False
+square,6,Fighter,a,2,286,275,3,2,1,0,0,6,4,2,6600,0,0,1,False
+square,6,Fighter,a,4,286,275,3,2,1,0,0,12,8,4,13200,0,0,1,False
+square,6,Fighter,a,8,286,275,3,2,1,-1,0,15,16,-1,26400,1,1,2,False
+square,6,Fighter,all,1,572,550,15,6,9,-1,1,6,15,-9,6600,1,1,2,False
+square,6,Fighter,all,2,572,550,15,6,9,0,1,30,21,9,13200,0,0,1,False
+square,6,Fighter,all,4,572,550,15,6,9,1,1,69,33,36,26400,0,0,0,False
+square,6,Fighter,all,8,572,550,15,6,9,-1,1,111,57,54,52800,0,0,0,False
+square,6,Fighter,b,1,286,275,12,4,8,-1,1,3,13,-10,3300,1,1,0,False
+square,6,Fighter,b,2,286,275,12,4,8,0,1,24,17,7,6600,0,0,1,False
+square,6,Fighter,b,4,286,275,12,4,8,1,1,57,25,32,13200,0,0,0,False
+square,6,Fighter,b,8,286,275,12,4,8,0,1,96,41,55,26400,0,0,0,False
+square,7,Monk,a,1,286,273,1,2,-1,0,0,1,2,-1,3276,1,0,2,False
+square,7,Monk,a,2,286,273,1,2,-1,-1,0,-7,4,-11,6552,0,0,0,False
+square,7,Monk,a,4,286,273,1,2,-1,-1,0,-5,8,-13,13104,0,0,0,False
+square,7,Monk,a,8,286,273,1,2,-1,-1,0,-1,16,-17,26208,0,0,0,False
+square,7,Monk,all,1,572,550,1,7,-6,2,1,19,16,3,6600,0,1,3,False
+square,7,Monk,all,2,572,550,1,7,-6,1,1,11,23,-12,13200,1,0,0,False
+square,7,Monk,all,4,572,550,1,7,-6,1,1,13,37,-24,26400,1,0,0,False
+square,7,Monk,all,8,572,550,1,7,-6,4,1,44,65,-21,52800,1,0,0,False
+square,7,Monk,b,1,286,277,0,5,-5,2,1,18,14,4,3324,0,1,2,False
+square,7,Monk,b,2,286,277,0,5,-5,2,1,18,19,-1,6648,1,0,3,False
+square,7,Monk,b,4,286,277,0,5,-5,2,1,18,29,-11,13296,1,0,0,False
+square,7,Monk,b,8,286,277,0,5,-5,5,1,45,49,-4,26592,1,0,4,False
+square,8,Paladin,a,1,286,256,39,2,37,0,0,39,2,37,3072,0,0,0,False
+square,8,Paladin,a,2,286,256,39,2,37,0,0,78,4,74,6144,0,0,0,False
+square,8,Paladin,a,4,286,256,39,2,37,-1,0,147,8,139,12288,0,0,0,False
+square,8,Paladin,a,8,286,256,39,2,37,-2,0,294,16,278,24576,0,0,0,False
+square,8,Paladin,all,1,572,515,60,7,53,0,1,60,16,44,6180,0,0,0,False
+square,8,Paladin,all,2,572,515,60,7,53,0,1,120,23,97,12360,0,0,0,False
+square,8,Paladin,all,4,572,515,60,7,53,0,1,240,37,203,24720,0,0,0,False
+square,8,Paladin,all,8,572,515,60,7,53,-1,1,471,65,406,49440,0,0,0,False
+square,8,Paladin,b,1,286,259,21,5,16,0,1,21,14,7,3108,0,0,0,False
+square,8,Paladin,b,2,286,259,21,5,16,0,1,42,19,23,6216,0,0,0,False
+square,8,Paladin,b,4,286,259,21,5,16,1,1,93,29,64,12432,0,0,0,False
+square,8,Paladin,b,8,286,259,21,5,16,1,1,177,49,128,24864,0,0,0,False
+square,9,Ranger,a,1,286,273,9,2,7,0,0,9,2,7,3276,0,0,0,False
+square,9,Ranger,a,2,286,273,9,2,7,0,0,18,4,14,6552,0,0,0,False
+square,9,Ranger,a,4,286,273,9,2,7,0,0,36,8,28,13104,0,0,0,False
+square,9,Ranger,a,8,286,273,9,2,7,1,0,81,16,65,26208,0,0,0,False
+square,9,Ranger,all,1,572,548,7,7,0,1,1,16,16,0,6576,0,0,10,False
+square,9,Ranger,all,2,572,548,7,7,0,1,1,23,23,0,13152,0,0,10,False
+square,9,Ranger,all,4,572,548,7,7,0,0,1,28,37,-9,26304,1,0,2,False
+square,9,Ranger,all,8,572,548,7,7,0,2,1,74,65,9,52608,0,0,3,False
+square,9,Ranger,b,1,286,275,-2,5,-7,1,1,7,14,-7,3300,1,0,1,False
+square,9,Ranger,b,2,286,275,-2,5,-7,1,1,5,19,-14,6600,1,0,0,False
+square,9,Ranger,b,4,286,275,-2,5,-7,0,1,-8,29,-37,13200,0,0,0,False
+square,9,Ranger,b,8,286,275,-2,5,-7,1,1,-7,49,-56,26400,0,0,0,False
+square,10,Rogue,a,1,286,275,3,2,1,-1,0,-6,2,-8,3300,0,1,1,False
+square,10,Rogue,a,2,286,275,3,2,1,-1,0,-3,4,-7,6600,0,1,1,False
+square,10,Rogue,a,4,286,275,3,2,1,-1,0,3,8,-5,13200,1,1,2,False
+square,10,Rogue,a,8,286,275,3,2,1,-1,0,15,16,-1,26400,1,1,2,False
+square,10,Rogue,all,1,572,550,12,7,5,0,1,12,16,-4,6600,1,1,2,False
+square,10,Rogue,all,2,572,550,12,7,5,0,1,24,23,1,13200,0,0,5,False
+square,10,Rogue,all,4,572,550,12,7,5,0,1,48,37,11,26400,0,0,4,False
+square,10,Rogue,all,8,572,550,12,7,5,-1,1,87,65,22,52800,0,0,4,False
+square,10,Rogue,b,1,286,275,9,5,4,1,1,18,14,4,3300,0,0,1,False
+square,10,Rogue,b,2,286,275,9,5,4,1,1,27,19,8,6600,0,0,0,False
+square,10,Rogue,b,4,286,275,9,5,4,1,1,45,29,16,13200,0,0,0,False
+square,10,Rogue,b,8,286,275,9,5,4,0,1,72,49,23,26400,0,0,3,False
+square,11,Sorcerer,a,1,286,276,0,2,-2,0,0,0,2,-2,3312,0,0,2,False
+square,11,Sorcerer,a,2,286,276,0,2,-2,0,0,0,4,-4,6624,0,0,2,False
+square,11,Sorcerer,a,4,286,276,0,2,-2,0,0,0,8,-8,13248,0,0,2,False
+square,11,Sorcerer,a,8,286,276,0,2,-2,0,0,0,16,-16,26496,0,0,2,False
+square,11,Sorcerer,all,1,572,553,-3,7,-10,0,1,-3,16,-19,6636,0,0,0,False
+square,11,Sorcerer,all,2,572,553,-3,7,-10,0,1,-6,23,-29,13272,0,0,0,False
+square,11,Sorcerer,all,4,572,553,-3,7,-10,0,1,-12,37,-49,26544,0,0,0,False
+square,11,Sorcerer,all,8,572,553,-3,7,-10,0,1,-24,65,-89,53088,0,0,0,False
+square,11,Sorcerer,b,1,286,277,-3,5,-8,0,1,-3,14,-17,3324,0,0,0,False
+square,11,Sorcerer,b,2,286,277,-3,5,-8,0,1,-6,19,-25,6648,0,0,0,False
+square,11,Sorcerer,b,4,286,277,-3,5,-8,0,1,-12,29,-41,13296,0,0,0,False
+square,11,Sorcerer,b,8,286,277,-3,5,-8,0,1,-24,49,-73,26592,0,0,0,False
+square,12,Warlock,a,1,286,279,4,2,2,0,0,4,2,2,3348,0,0,1,False
+square,12,Warlock,a,2,286,279,4,2,2,0,0,8,4,4,6696,0,0,1,False
+square,12,Warlock,a,4,286,279,4,2,2,0,0,16,8,8,13392,0,0,1,False
+square,12,Warlock,a,8,286,279,4,2,2,0,0,32,16,16,26784,0,0,1,False
+square,12,Warlock,all,1,572,555,8,7,1,0,1,8,16,-8,6660,1,1,1,False
+square,12,Warlock,all,2,572,555,8,7,1,0,1,16,23,-7,13320,1,1,1,False
+square,12,Warlock,all,4,572,555,8,7,1,0,1,32,37,-5,26640,1,1,4,False
+square,12,Warlock,all,8,572,555,8,7,1,0,1,64,65,-1,53280,1,1,7,False
+square,12,Warlock,b,1,286,276,4,5,-1,0,1,4,14,-10,3312,1,0,0,False
+square,12,Warlock,b,2,286,276,4,5,-1,0,1,8,19,-11,6624,1,0,0,False
+square,12,Warlock,b,4,286,276,4,5,-1,0,1,16,29,-13,13248,1,0,0,False
+square,12,Warlock,b,8,286,276,4,5,-1,0,1,32,49,-17,26496,1,0,2,False
+square,13,Wizard,a,1,286,278,1,2,-1,0,0,1,2,-1,3336,1,0,3,False
+square,13,Wizard,a,2,286,278,1,2,-1,0,0,2,4,-2,6672,1,0,3,False
+square,13,Wizard,a,4,286,278,1,2,-1,0,0,4,8,-4,13344,1,0,3,False
+square,13,Wizard,a,8,286,278,1,2,-1,0,0,8,16,-8,26688,1,0,3,False
+square,13,Wizard,all,1,572,556,3,7,-4,0,1,3,16,-13,6672,1,0,0,False
+square,13,Wizard,all,2,572,556,3,7,-4,0,1,6,23,-17,13344,1,0,0,False
+square,13,Wizard,all,4,572,556,3,7,-4,0,1,12,37,-25,26688,1,0,0,False
+square,13,Wizard,all,8,572,556,3,7,-4,0,1,24,65,-41,53376,1,0,0,False
+square,13,Wizard,b,1,286,278,2,5,-3,0,1,2,14,-12,3336,1,0,0,False
+square,13,Wizard,b,2,286,278,2,5,-3,0,1,4,19,-15,6672,1,0,0,False
+square,13,Wizard,b,4,286,278,2,5,-3,0,1,8,29,-21,13344,1,0,0,False
+square,13,Wizard,b,8,286,278,2,5,-3,0,1,16,49,-33,26688,1,0,0,False
+square,14,Barbarian/Path of the Berserker/XPHB,a,1,286,279,2,2,0,0,0,2,2,0,3348,0,0,0,False
+square,14,Barbarian/Path of the Berserker/XPHB,a,2,286,279,2,2,0,0,0,4,4,0,6696,0,0,0,False
+square,14,Barbarian/Path of the Berserker/XPHB,a,4,286,279,2,2,0,1,0,17,8,9,13392,0,0,1,False
+square,14,Barbarian/Path of the Berserker/XPHB,a,8,286,279,2,2,0,1,0,25,16,9,26784,0,0,1,False
+square,14,Barbarian/Path of the Berserker/XPHB,all,1,572,555,11,7,4,0,1,11,16,-5,6660,1,1,1,False
+square,14,Barbarian/Path of the Berserker/XPHB,all,2,572,555,11,7,4,0,1,22,23,-1,13320,1,1,3,False
+square,14,Barbarian/Path of the Berserker/XPHB,all,4,572,555,11,7,4,1,1,53,37,16,26640,0,0,0,False
+square,14,Barbarian/Path of the Berserker/XPHB,all,8,572,555,11,7,4,2,1,106,65,41,53280,0,0,0,False
+square,14,Barbarian/Path of the Berserker/XPHB,b,1,286,276,9,5,4,0,1,9,14,-5,3312,1,1,1,False
+square,14,Barbarian/Path of the Berserker/XPHB,b,2,286,276,9,5,4,0,1,18,19,-1,6624,1,1,3,False
+square,14,Barbarian/Path of the Berserker/XPHB,b,4,286,276,9,5,4,0,1,36,29,7,13248,0,0,3,False
+square,14,Barbarian/Path of the Berserker/XPHB,b,8,286,276,9,5,4,1,1,81,49,32,26496,0,0,0,False
+square,15,Barbarian/Path of the World Tree/XPHB,a,1,286,279,3,2,1,0,0,3,2,1,3348,0,0,1,False
+square,15,Barbarian/Path of the World Tree/XPHB,a,2,286,279,3,2,1,0,0,6,4,2,6696,0,0,1,False
+square,15,Barbarian/Path of the World Tree/XPHB,a,4,286,279,3,2,1,0,0,12,8,4,13392,0,0,1,False
+square,15,Barbarian/Path of the World Tree/XPHB,a,8,286,279,3,2,1,-1,0,15,16,-1,26784,1,1,1,False
+square,15,Barbarian/Path of the World Tree/XPHB,all,1,572,553,13,7,6,0,1,13,16,-3,6636,1,1,3,False
+square,15,Barbarian/Path of the World Tree/XPHB,all,2,572,553,13,7,6,0,1,26,23,3,13272,0,0,4,False
+square,15,Barbarian/Path of the World Tree/XPHB,all,4,572,553,13,7,6,0,1,52,37,15,26544,0,0,0,False
+square,15,Barbarian/Path of the World Tree/XPHB,all,8,572,553,13,7,6,0,1,104,65,39,53088,0,0,0,False
+square,15,Barbarian/Path of the World Tree/XPHB,b,1,286,274,10,5,5,0,1,10,14,-4,3288,1,1,1,False
+square,15,Barbarian/Path of the World Tree/XPHB,b,2,286,274,10,5,5,0,1,20,19,1,6576,0,0,4,False
+square,15,Barbarian/Path of the World Tree/XPHB,b,4,286,274,10,5,5,0,1,40,29,11,13152,0,0,3,False
+square,15,Barbarian/Path of the World Tree/XPHB,b,8,286,274,10,5,5,1,1,89,49,40,26304,0,0,0,False
+square,16,Barbarian/Path of the Zealot/XPHB,a,1,286,278,2,2,0,1,0,11,2,9,3336,0,0,1,False
+square,16,Barbarian/Path of the Zealot/XPHB,a,2,286,278,2,2,0,1,0,13,4,9,6672,0,0,1,False
+square,16,Barbarian/Path of the Zealot/XPHB,a,4,286,278,2,2,0,2,0,26,8,18,13344,0,0,1,False
+square,16,Barbarian/Path of the Zealot/XPHB,a,8,286,278,2,2,0,3,0,43,16,27,26688,0,0,1,False
+square,16,Barbarian/Path of the Zealot/XPHB,all,1,572,555,17,7,10,1,1,26,16,10,6660,0,0,0,False
+square,16,Barbarian/Path of the Zealot/XPHB,all,2,572,555,17,7,10,1,1,43,23,20,13320,0,0,0,False
+square,16,Barbarian/Path of the Zealot/XPHB,all,4,572,555,17,7,10,2,1,86,37,49,26640,0,0,0,False
+square,16,Barbarian/Path of the Zealot/XPHB,all,8,572,555,17,7,10,4,1,172,65,107,53280,0,0,0,False
+square,16,Barbarian/Path of the Zealot/XPHB,b,1,286,277,15,5,10,0,1,15,14,1,3324,0,0,5,False
+square,16,Barbarian/Path of the Zealot/XPHB,b,2,286,277,15,5,10,0,1,30,19,11,6648,0,0,0,False
+square,16,Barbarian/Path of the Zealot/XPHB,b,4,286,277,15,5,10,0,1,60,29,31,13296,0,0,0,False
+square,16,Barbarian/Path of the Zealot/XPHB,b,8,286,277,15,5,10,1,1,129,49,80,26592,0,0,0,False
+square,17,Bard/College of Lore/XPHB,a,1,286,277,5,2,3,0,0,5,2,3,3324,0,0,2,False
+square,17,Bard/College of Lore/XPHB,a,2,286,277,5,2,3,0,0,10,4,6,6648,0,0,2,False
+square,17,Bard/College of Lore/XPHB,a,4,286,277,5,2,3,0,0,20,8,12,13296,0,0,2,False
+square,17,Bard/College of Lore/XPHB,a,8,286,277,5,2,3,0,0,40,16,24,26592,0,0,2,False
+square,17,Bard/College of Lore/XPHB,all,1,572,555,6,7,-1,0,1,6,16,-10,6660,1,0,0,False
+square,17,Bard/College of Lore/XPHB,all,2,572,555,6,7,-1,0,1,12,23,-11,13320,1,0,1,False
+square,17,Bard/College of Lore/XPHB,all,4,572,555,6,7,-1,1,1,33,37,-4,26640,1,0,6,False
+square,17,Bard/College of Lore/XPHB,all,8,572,555,6,7,-1,-1,1,39,65,-26,53280,1,0,2,False
+square,17,Bard/College of Lore/XPHB,b,1,286,278,1,5,-4,0,1,1,14,-13,3336,1,0,0,False
+square,17,Bard/College of Lore/XPHB,b,2,286,278,1,5,-4,0,1,2,19,-17,6672,1,0,0,False
+square,17,Bard/College of Lore/XPHB,b,4,286,278,1,5,-4,1,1,13,29,-16,13344,1,0,1,False
+square,17,Bard/College of Lore/XPHB,b,8,286,278,1,5,-4,-1,1,-1,49,-50,26688,0,0,0,False
+square,18,Bard/College of Valor/XPHB,a,1,286,277,9,2,7,0,0,9,2,7,3324,0,0,0,False
+square,18,Bard/College of Valor/XPHB,a,2,286,277,9,2,7,0,0,18,4,14,6648,0,0,0,False
+square,18,Bard/College of Valor/XPHB,a,4,286,277,9,2,7,0,0,36,8,28,13296,0,0,0,False
+square,18,Bard/College of Valor/XPHB,a,8,286,277,9,2,7,0,0,72,16,56,26592,0,0,0,False
+square,18,Bard/College of Valor/XPHB,all,1,572,554,5,7,-2,0,1,5,16,-11,6648,1,0,0,False
+square,18,Bard/College of Valor/XPHB,all,2,572,554,5,7,-2,0,1,10,23,-13,13296,1,0,0,False
+square,18,Bard/College of Valor/XPHB,all,4,572,554,5,7,-2,0,1,20,37,-17,26592,1,0,1,False
+square,18,Bard/College of Valor/XPHB,all,8,572,554,5,7,-2,0,1,40,65,-25,53184,1,0,1,False
+square,18,Bard/College of Valor/XPHB,b,1,286,277,-4,5,-9,0,1,-4,14,-18,3324,0,0,0,False
+square,18,Bard/College of Valor/XPHB,b,2,286,277,-4,5,-9,0,1,-8,19,-27,6648,0,0,0,False
+square,18,Bard/College of Valor/XPHB,b,4,286,277,-4,5,-9,0,1,-16,29,-45,13296,0,0,0,False
+square,18,Bard/College of Valor/XPHB,b,8,286,277,-4,5,-9,0,1,-32,49,-81,26592,0,0,0,False
+square,19,Fighter/Battle Master/XPHB,a,1,286,277,9,2,7,0,0,9,2,7,3324,0,0,0,False
+square,19,Fighter/Battle Master/XPHB,a,2,286,277,9,2,7,-1,0,9,4,5,6648,0,0,3,False
+square,19,Fighter/Battle Master/XPHB,a,4,286,277,9,2,7,-2,0,18,8,10,13296,0,0,3,False
+square,19,Fighter/Battle Master/XPHB,a,8,286,277,9,2,7,-2,0,54,16,38,26592,0,0,0,False
+square,19,Fighter/Battle Master/XPHB,all,1,572,553,17,7,10,-1,1,8,16,-8,6636,1,1,1,False
+square,19,Fighter/Battle Master/XPHB,all,2,572,553,17,7,10,-1,1,25,23,2,13272,0,0,7,False
+square,19,Fighter/Battle Master/XPHB,all,4,572,553,17,7,10,-1,1,59,37,22,26544,0,0,0,False
+square,19,Fighter/Battle Master/XPHB,all,8,572,553,17,7,10,-2,1,118,65,53,53088,0,0,0,False
+square,19,Fighter/Battle Master/XPHB,b,1,286,276,8,5,3,-1,1,-1,14,-15,3312,0,1,1,False
+square,19,Fighter/Battle Master/XPHB,b,2,286,276,8,5,3,0,1,16,19,-3,6624,1,1,3,False
+square,19,Fighter/Battle Master/XPHB,b,4,286,276,8,5,3,1,1,41,29,12,13248,0,0,3,False
+square,19,Fighter/Battle Master/XPHB,b,8,286,276,8,5,3,0,1,64,49,15,26496,0,0,3,False
+square,20,Fighter/Champion/XPHB,a,1,286,277,6,2,4,0,0,6,2,4,3324,0,0,0,False
+square,20,Fighter/Champion/XPHB,a,2,286,277,6,2,4,0,0,12,4,8,6648,0,0,0,False
+square,20,Fighter/Champion/XPHB,a,4,286,277,6,2,4,0,0,24,8,16,13296,0,0,0,False
+square,20,Fighter/Champion/XPHB,a,8,286,277,6,2,4,-2,0,30,16,14,26592,0,0,2,False
+square,20,Fighter/Champion/XPHB,all,1,572,552,8,6,2,0,1,8,15,-7,6624,1,1,1,False
+square,20,Fighter/Champion/XPHB,all,2,572,552,8,6,2,1,1,25,21,4,13248,0,0,3,False
+square,20,Fighter/Champion/XPHB,all,4,572,552,8,6,2,1,1,41,33,8,26496,0,0,3,False
+square,20,Fighter/Champion/XPHB,all,8,572,552,8,6,2,1,1,73,57,16,52992,0,0,3,False
+square,20,Fighter/Champion/XPHB,b,1,286,275,2,4,-2,0,1,2,13,-11,3300,1,0,0,False
+square,20,Fighter/Champion/XPHB,b,2,286,275,2,4,-2,1,1,13,17,-4,6600,1,0,3,False
+square,20,Fighter/Champion/XPHB,b,4,286,275,2,4,-2,1,1,17,25,-8,13200,1,0,3,False
+square,20,Fighter/Champion/XPHB,b,8,286,275,2,4,-2,3,1,43,41,2,26400,0,1,3,False
+square,21,Fighter/Psi Warrior/XPHB,a,1,286,276,0,2,-2,0,0,0,2,-2,3312,0,0,1,False
+square,21,Fighter/Psi Warrior/XPHB,a,2,286,276,0,2,-2,0,0,0,4,-4,6624,0,0,1,False
+square,21,Fighter/Psi Warrior/XPHB,a,4,286,276,0,2,-2,0,0,0,8,-8,13248,0,0,1,False
+square,21,Fighter/Psi Warrior/XPHB,a,8,286,276,0,2,-2,0,0,0,16,-16,26496,0,0,1,False
+square,21,Fighter/Psi Warrior/XPHB,all,1,572,552,1,6,-5,1,1,10,15,-5,6624,1,0,1,False
+square,21,Fighter/Psi Warrior/XPHB,all,2,572,552,1,6,-5,2,1,20,21,-1,13248,1,0,5,False
+square,21,Fighter/Psi Warrior/XPHB,all,4,572,552,1,6,-5,2,1,22,33,-11,26496,1,0,1,False
+square,21,Fighter/Psi Warrior/XPHB,all,8,572,552,1,6,-5,2,1,26,57,-31,52992,1,0,0,False
+square,21,Fighter/Psi Warrior/XPHB,b,1,286,276,1,4,-3,1,1,10,13,-3,3312,1,0,2,False
+square,21,Fighter/Psi Warrior/XPHB,b,2,286,276,1,4,-3,2,1,20,17,3,6624,0,1,3,False
+square,21,Fighter/Psi Warrior/XPHB,b,4,286,276,1,4,-3,2,1,22,25,-3,13248,1,0,4,False
+square,21,Fighter/Psi Warrior/XPHB,b,8,286,276,1,4,-3,2,1,26,41,-15,26496,1,0,2,False
+square,22,Fighter/Samurai/XGE,a,1,286,276,6,2,4,0,0,6,2,4,3312,0,0,0,False
+square,22,Fighter/Samurai/XGE,a,2,286,276,6,2,4,1,0,21,4,17,6624,0,0,0,False
+square,22,Fighter/Samurai/XGE,a,4,286,276,6,2,4,1,0,33,8,25,13248,0,0,0,False
+square,22,Fighter/Samurai/XGE,a,8,286,276,6,2,4,1,0,57,16,41,26496,0,0,0,False
+square,22,Fighter/Samurai/XGE,all,1,572,550,11,7,4,1,1,20,16,4,6600,0,0,1,False
+square,22,Fighter/Samurai/XGE,all,2,572,550,11,7,4,3,1,49,23,26,13200,0,0,0,False
+square,22,Fighter/Samurai/XGE,all,4,572,550,11,7,4,4,1,80,37,43,26400,0,0,0,False
+square,22,Fighter/Samurai/XGE,all,8,572,550,11,7,4,3,1,115,65,50,52800,0,0,0,False
+square,22,Fighter/Samurai/XGE,b,1,286,274,5,5,0,1,1,14,14,0,3288,0,0,7,False
+square,22,Fighter/Samurai/XGE,b,2,286,274,5,5,0,2,1,28,19,9,6576,0,0,2,False
+square,22,Fighter/Samurai/XGE,b,4,286,274,5,5,0,3,1,47,29,18,13152,0,0,2,False
+square,22,Fighter/Samurai/XGE,b,8,286,274,5,5,0,2,1,58,49,9,26304,0,0,3,False
+square,23,Monk/Warrior of Mercy/XPHB,a,1,286,276,0,2,-2,1,0,9,2,7,3312,0,1,1,False
+square,23,Monk/Warrior of Mercy/XPHB,a,2,286,276,0,2,-2,1,0,9,4,5,6624,0,1,1,False
+square,23,Monk/Warrior of Mercy/XPHB,a,4,286,276,0,2,-2,2,0,18,8,10,13248,0,1,1,False
+square,23,Monk/Warrior of Mercy/XPHB,a,8,286,276,0,2,-2,0,0,0,16,-16,26496,0,0,2,False
+square,23,Monk/Warrior of Mercy/XPHB,all,1,572,552,0,6,-6,2,1,18,15,3,6624,0,1,2,False
+square,23,Monk/Warrior of Mercy/XPHB,all,2,572,552,0,6,-6,2,1,18,21,-3,13248,1,0,3,False
+square,23,Monk/Warrior of Mercy/XPHB,all,4,572,552,0,6,-6,3,1,27,33,-6,26496,1,0,3,False
+square,23,Monk/Warrior of Mercy/XPHB,all,8,572,552,0,6,-6,4,1,36,57,-21,52992,1,0,0,False
+square,23,Monk/Warrior of Mercy/XPHB,b,1,286,276,0,4,-4,1,1,9,13,-4,3312,1,0,1,False
+square,23,Monk/Warrior of Mercy/XPHB,b,2,286,276,0,4,-4,1,1,9,17,-8,6624,1,0,1,False
+square,23,Monk/Warrior of Mercy/XPHB,b,4,286,276,0,4,-4,1,1,9,25,-16,13248,1,0,0,False
+square,23,Monk/Warrior of Mercy/XPHB,b,8,286,276,0,4,-4,4,1,36,41,-5,26496,1,0,2,False
+square,24,Monk/Warrior of the Open Hand/XPHB,a,1,286,272,1,2,-1,0,0,1,2,-1,3264,1,0,2,False
+square,24,Monk/Warrior of the Open Hand/XPHB,a,2,286,272,1,2,-1,-1,0,-7,4,-11,6528,0,0,0,False
+square,24,Monk/Warrior of the Open Hand/XPHB,a,4,286,272,1,2,-1,-1,0,-5,8,-13,13056,0,0,0,False
+square,24,Monk/Warrior of the Open Hand/XPHB,a,8,286,272,1,2,-1,-1,0,-1,16,-17,26112,0,0,0,False
+square,24,Monk/Warrior of the Open Hand/XPHB,all,1,572,548,1,7,-6,0,1,1,16,-15,6576,1,0,0,False
+square,24,Monk/Warrior of the Open Hand/XPHB,all,2,572,548,1,7,-6,-1,1,-7,23,-30,13152,0,0,0,False
+square,24,Monk/Warrior of the Open Hand/XPHB,all,4,572,548,1,7,-6,1,1,13,37,-24,26304,1,0,0,False
+square,24,Monk/Warrior of the Open Hand/XPHB,all,8,572,548,1,7,-6,2,1,26,65,-39,52608,1,0,0,False
+square,24,Monk/Warrior of the Open Hand/XPHB,b,1,286,276,0,5,-5,0,1,0,14,-14,3312,0,0,0,False
+square,24,Monk/Warrior of the Open Hand/XPHB,b,2,286,276,0,5,-5,0,1,0,19,-19,6624,0,0,0,False
+square,24,Monk/Warrior of the Open Hand/XPHB,b,4,286,276,0,5,-5,2,1,18,29,-11,13248,1,0,0,False
+square,24,Monk/Warrior of the Open Hand/XPHB,b,8,286,276,0,5,-5,3,1,27,49,-22,26496,1,0,0,False
+square,25,Paladin/Oath of Devotion/XPHB,a,1,286,261,27,2,25,-2,0,9,2,7,3132,0,0,0,False
+square,25,Paladin/Oath of Devotion/XPHB,a,2,286,261,27,2,25,-2,0,36,4,32,6264,0,0,0,False
+square,25,Paladin/Oath of Devotion/XPHB,a,4,286,261,27,2,25,-2,0,90,8,82,12528,0,0,0,False
+square,25,Paladin/Oath of Devotion/XPHB,a,8,286,261,27,2,25,0,0,216,16,200,25056,0,0,0,False
+square,25,Paladin/Oath of Devotion/XPHB,all,1,572,516,48,7,41,-2,1,30,16,14,6192,0,0,0,False
+square,25,Paladin/Oath of Devotion/XPHB,all,2,572,516,48,7,41,-2,1,78,23,55,12384,0,0,0,False
+square,25,Paladin/Oath of Devotion/XPHB,all,4,572,516,48,7,41,-2,1,174,37,137,24768,0,0,0,False
+square,25,Paladin/Oath of Devotion/XPHB,all,8,572,516,48,7,41,0,1,384,65,319,49536,0,0,0,False
+square,25,Paladin/Oath of Devotion/XPHB,b,1,286,255,21,5,16,0,1,21,14,7,3060,0,0,0,False
+square,25,Paladin/Oath of Devotion/XPHB,b,2,286,255,21,5,16,0,1,42,19,23,6120,0,0,0,False
+square,25,Paladin/Oath of Devotion/XPHB,b,4,286,255,21,5,16,0,1,84,29,55,12240,0,0,0,False
+square,25,Paladin/Oath of Devotion/XPHB,b,8,286,255,21,5,16,0,1,168,49,119,24480,0,0,0,False
+square,26,Paladin/Oath of Vengeance/XPHB,a,1,286,256,13,2,11,1,0,22,2,20,3072,0,0,0,False
+square,26,Paladin/Oath of Vengeance/XPHB,a,2,286,256,13,2,11,2,0,44,4,40,6144,0,0,0,False
+square,26,Paladin/Oath of Vengeance/XPHB,a,4,286,256,13,2,11,3,0,79,8,71,12288,0,0,0,False
+square,26,Paladin/Oath of Vengeance/XPHB,a,8,286,256,13,2,11,1,0,113,16,97,24576,0,0,0,False
+square,26,Paladin/Oath of Vengeance/XPHB,all,1,572,513,42,7,35,2,1,60,16,44,6156,0,0,0,False
+square,26,Paladin/Oath of Vengeance/XPHB,all,2,572,513,42,7,35,3,1,111,23,88,12312,0,0,0,False
+square,26,Paladin/Oath of Vengeance/XPHB,all,4,572,513,42,7,35,5,1,213,37,176,24624,0,0,0,False
+square,26,Paladin/Oath of Vengeance/XPHB,all,8,572,513,42,7,35,4,1,372,65,307,49248,0,0,0,False
+square,26,Paladin/Oath of Vengeance/XPHB,b,1,286,257,29,5,24,1,1,38,14,24,3084,0,0,0,False
+square,26,Paladin/Oath of Vengeance/XPHB,b,2,286,257,29,5,24,1,1,67,19,48,6168,0,0,0,False
+square,26,Paladin/Oath of Vengeance/XPHB,b,4,286,257,29,5,24,2,1,134,29,105,12336,0,0,0,False
+square,26,Paladin/Oath of Vengeance/XPHB,b,8,286,257,29,5,24,3,1,259,49,210,24672,0,0,0,False
+square,27,Ranger/Gloom Stalker/XPHB,a,1,286,277,13,2,11,0,0,13,2,11,3324,0,0,0,False
+square,27,Ranger/Gloom Stalker/XPHB,a,2,286,277,13,2,11,0,0,26,4,22,6648,0,0,0,False
+square,27,Ranger/Gloom Stalker/XPHB,a,4,286,277,13,2,11,1,0,61,8,53,13296,0,0,0,False
+square,27,Ranger/Gloom Stalker/XPHB,a,8,286,277,13,2,11,1,0,113,16,97,26592,0,0,0,False
+square,27,Ranger/Gloom Stalker/XPHB,all,1,572,552,10,7,3,0,1,10,16,-6,6624,1,1,1,False
+square,27,Ranger/Gloom Stalker/XPHB,all,2,572,552,10,7,3,0,1,20,23,-3,13248,1,1,5,False
+square,27,Ranger/Gloom Stalker/XPHB,all,4,572,552,10,7,3,1,1,49,37,12,26496,0,0,5,False
+square,27,Ranger/Gloom Stalker/XPHB,all,8,572,552,10,7,3,2,1,98,65,33,52992,0,0,2,False
+square,27,Ranger/Gloom Stalker/XPHB,b,1,286,275,-3,5,-8,0,1,-3,14,-17,3300,0,0,0,False
+square,27,Ranger/Gloom Stalker/XPHB,b,2,286,275,-3,5,-8,0,1,-6,19,-25,6600,0,0,0,False
+square,27,Ranger/Gloom Stalker/XPHB,b,4,286,275,-3,5,-8,0,1,-12,29,-41,13200,0,0,0,False
+square,27,Ranger/Gloom Stalker/XPHB,b,8,286,275,-3,5,-8,1,1,-15,49,-64,26400,0,0,0,False
+square,28,Ranger/Hunter/XPHB,a,1,286,276,9,2,7,0,0,9,2,7,3312,0,0,0,False
+square,28,Ranger/Hunter/XPHB,a,2,286,276,9,2,7,0,0,18,4,14,6624,0,0,0,False
+square,28,Ranger/Hunter/XPHB,a,4,286,276,9,2,7,0,0,36,8,28,13248,0,0,0,False
+square,28,Ranger/Hunter/XPHB,a,8,286,276,9,2,7,2,0,90,16,74,26496,0,0,0,False
+square,28,Ranger/Hunter/XPHB,all,1,572,550,7,7,0,0,1,7,16,-9,6600,1,0,1,False
+square,28,Ranger/Hunter/XPHB,all,2,572,550,7,7,0,0,1,14,23,-9,13200,1,0,1,False
+square,28,Ranger/Hunter/XPHB,all,4,572,550,7,7,0,-1,1,19,37,-18,26400,1,0,1,False
+square,28,Ranger/Hunter/XPHB,all,8,572,550,7,7,0,1,1,65,65,0,52800,0,0,9,False
+square,28,Ranger/Hunter/XPHB,b,1,286,274,-2,5,-7,0,1,-2,14,-16,3288,0,0,0,False
+square,28,Ranger/Hunter/XPHB,b,2,286,274,-2,5,-7,0,1,-4,19,-23,6576,0,0,0,False
+square,28,Ranger/Hunter/XPHB,b,4,286,274,-2,5,-7,-1,1,-17,29,-46,13152,0,0,0,False
+square,28,Ranger/Hunter/XPHB,b,8,286,274,-2,5,-7,-1,1,-25,49,-74,26304,0,0,0,False
+square,29,Ranger/Swarmkeeper/TCE,a,1,286,275,9,2,7,0,0,9,2,7,3300,0,0,0,False
+square,29,Ranger/Swarmkeeper/TCE,a,2,286,275,9,2,7,0,0,18,4,14,6600,0,0,0,False
+square,29,Ranger/Swarmkeeper/TCE,a,4,286,275,9,2,7,0,0,36,8,28,13200,0,0,0,False
+square,29,Ranger/Swarmkeeper/TCE,a,8,286,275,9,2,7,2,0,90,16,74,26400,0,0,0,False
+square,29,Ranger/Swarmkeeper/TCE,all,1,572,550,10,7,3,1,1,19,16,3,6600,0,0,4,False
+square,29,Ranger/Swarmkeeper/TCE,all,2,572,550,10,7,3,1,1,29,23,6,13200,0,0,3,False
+square,29,Ranger/Swarmkeeper/TCE,all,4,572,550,10,7,3,-1,1,31,37,-6,26400,1,1,2,False
+square,29,Ranger/Swarmkeeper/TCE,all,8,572,550,10,7,3,2,1,98,65,33,52800,0,0,1,False
+square,29,Ranger/Swarmkeeper/TCE,b,1,286,275,1,5,-4,1,1,10,14,-4,3300,1,0,1,False
+square,29,Ranger/Swarmkeeper/TCE,b,2,286,275,1,5,-4,1,1,11,19,-8,6600,1,0,1,False
+square,29,Ranger/Swarmkeeper/TCE,b,4,286,275,1,5,-4,-1,1,-5,29,-34,13200,0,0,0,False
+square,29,Ranger/Swarmkeeper/TCE,b,8,286,275,1,5,-4,0,1,8,49,-41,26400,1,0,0,False
+square,30,Rogue/Assassin/XPHB,a,1,286,274,3,2,1,0,0,3,2,1,3288,0,0,1,False
+square,30,Rogue/Assassin/XPHB,a,2,286,274,3,2,1,0,0,6,4,2,6576,0,0,1,False
+square,30,Rogue/Assassin/XPHB,a,4,286,274,3,2,1,0,0,12,8,4,13152,0,0,1,False
+square,30,Rogue/Assassin/XPHB,a,8,286,274,3,2,1,0,0,24,16,8,26304,0,0,1,False
+square,30,Rogue/Assassin/XPHB,all,1,572,549,12,7,5,1,1,21,16,5,6588,0,0,1,False
+square,30,Rogue/Assassin/XPHB,all,2,572,549,12,7,5,2,1,42,23,19,13176,0,0,0,False
+square,30,Rogue/Assassin/XPHB,all,4,572,549,12,7,5,2,1,66,37,29,26352,0,0,0,False
+square,30,Rogue/Assassin/XPHB,all,8,572,549,12,7,5,2,1,114,65,49,52704,0,0,0,False
+square,30,Rogue/Assassin/XPHB,b,1,286,275,9,5,4,1,1,18,14,4,3300,0,0,1,False
+square,30,Rogue/Assassin/XPHB,b,2,286,275,9,5,4,2,1,36,19,17,6600,0,0,0,False
+square,30,Rogue/Assassin/XPHB,b,4,286,275,9,5,4,2,1,54,29,25,13200,0,0,0,False
+square,30,Rogue/Assassin/XPHB,b,8,286,275,9,5,4,2,1,90,49,41,26400,0,0,0,False
+square,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,a,1,286,279,3,2,1,0,0,3,2,1,3348,0,0,1,False
+square,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,a,2,286,279,3,2,1,0,0,6,4,2,6696,0,0,1,False
+square,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,a,4,286,279,3,2,1,0,0,12,8,4,13392,0,0,1,False
+square,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,a,8,286,279,3,2,1,0,0,24,16,8,26784,0,0,1,False
+square,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,all,1,572,555,15,7,8,1,1,24,16,8,6660,0,0,0,False
+square,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,all,2,572,555,15,7,8,2,1,48,23,25,13320,0,0,0,False
+square,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,all,4,572,555,15,7,8,2,1,78,37,41,26640,0,0,0,False
+square,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,all,8,572,555,15,7,8,3,1,147,65,82,53280,0,0,0,False
+square,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,b,1,286,276,12,5,7,1,1,21,14,7,3312,0,0,0,False
+square,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,b,2,286,276,12,5,7,2,1,42,19,23,6624,0,0,0,False
+square,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,b,4,286,276,12,5,7,2,1,66,29,37,13248,0,0,0,False
+square,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,b,8,286,276,12,5,7,3,1,123,49,74,26496,0,0,0,False
+square,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,a,1,286,275,7,2,5,0,0,7,2,5,3300,0,0,0,False
+square,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,a,2,286,275,7,2,5,0,0,14,4,10,6600,0,0,0,False
+square,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,a,4,286,275,7,2,5,0,0,28,8,20,13200,0,0,0,False
+square,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,a,8,286,275,7,2,5,1,0,65,16,49,26400,0,0,0,False
+square,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,all,1,572,550,16,7,9,0,1,16,16,0,6600,0,0,12,False
+square,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,all,2,572,550,16,7,9,1,1,41,23,18,13200,0,0,0,False
+square,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,all,4,572,550,16,7,9,1,1,73,37,36,26400,0,0,0,False
+square,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,all,8,572,550,16,7,9,1,1,137,65,72,52800,0,0,0,False
+square,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,b,1,286,275,9,5,4,0,1,9,14,-5,3300,1,1,2,False
+square,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,b,2,286,275,9,5,4,1,1,27,19,8,6600,0,0,1,False
+square,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,b,4,286,275,9,5,4,1,1,45,29,16,13200,0,0,0,False
+square,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,b,8,286,275,9,5,4,0,1,72,49,23,26400,0,0,1,False
+square,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,a,1,286,275,2,2,0,0,0,2,2,0,3300,0,0,0,False
+square,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,a,2,286,275,2,2,0,0,0,4,4,0,6600,0,0,0,False
+square,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,a,4,286,275,2,2,0,0,0,8,8,0,13200,0,0,0,False
+square,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,a,8,286,275,2,2,0,-1,0,7,16,-9,26400,1,0,1,False
+square,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,all,1,572,548,11,7,4,2,1,29,16,13,6576,0,0,0,False
+square,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,all,2,572,548,11,7,4,0,1,22,23,-1,13152,1,1,2,False
+square,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,all,4,572,548,11,7,4,0,1,44,37,7,26304,0,0,4,False
+square,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,all,8,572,548,11,7,4,-2,1,70,65,5,52608,0,0,4,False
+square,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,b,1,286,273,9,5,4,2,1,27,14,13,3276,0,0,0,False
+square,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,b,2,286,273,9,5,4,0,1,18,19,-1,6552,1,1,2,False
+square,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,b,4,286,273,9,5,4,0,1,36,29,7,13104,0,0,4,False
+square,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,b,8,286,273,9,5,4,-1,1,63,49,14,26208,0,0,3,False
+square,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,a,1,286,275,7,2,5,0,0,7,2,5,3300,0,0,0,False
+square,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,a,2,286,275,7,2,5,0,0,14,4,10,6600,0,0,0,False
+square,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,a,4,286,275,7,2,5,0,0,28,8,20,13200,0,0,0,False
+square,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,a,8,286,275,7,2,5,0,0,56,16,40,26400,0,0,0,False
+square,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,all,1,572,548,19,7,12,0,1,19,16,3,6576,0,0,5,False
+square,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,all,2,572,548,19,7,12,-1,1,29,23,6,13152,0,0,4,False
+square,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,all,4,572,548,19,7,12,-1,1,67,37,30,26304,0,0,0,False
+square,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,all,8,572,548,19,7,12,0,1,152,65,87,52608,0,0,0,False
+square,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,b,1,286,273,12,5,7,0,1,12,14,-2,3276,1,1,2,False
+square,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,b,2,286,273,12,5,7,-1,1,15,19,-4,6552,1,1,3,False
+square,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,b,4,286,273,12,5,7,-1,1,39,29,10,13104,0,0,2,False
+square,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,b,8,286,273,12,5,7,0,1,96,49,47,26208,0,0,0,False
+square,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,a,1,286,274,0,2,-2,0,0,0,2,-2,3288,0,0,2,False
+square,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,a,2,286,274,0,2,-2,0,0,0,4,-4,6576,0,0,2,False
+square,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,a,4,286,274,0,2,-2,0,0,0,8,-8,13152,0,0,2,False
+square,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,a,8,286,274,0,2,-2,0,0,0,16,-16,26304,0,0,2,False
+square,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,all,1,572,548,0,7,-7,1,1,9,16,-7,6576,1,0,0,False
+square,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,all,2,572,548,0,7,-7,1,1,9,23,-14,13152,1,0,0,False
+square,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,all,4,572,548,0,7,-7,1,1,9,37,-28,26304,1,0,0,False
+square,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,all,8,572,548,0,7,-7,2,1,18,65,-47,52608,1,0,0,False
+square,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,b,1,286,274,0,5,-5,1,1,9,14,-5,3288,1,0,1,False
+square,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,b,2,286,274,0,5,-5,1,1,9,19,-10,6576,1,0,0,False
+square,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,b,4,286,274,0,5,-5,1,1,9,29,-20,13152,1,0,0,False
+square,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,b,8,286,274,0,5,-5,2,1,18,49,-31,26304,1,0,0,False
+square,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,a,1,286,280,9,2,7,0,0,9,2,7,3360,0,0,0,False
+square,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,a,2,286,280,9,2,7,0,0,18,4,14,6720,0,0,0,False
+square,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,a,4,286,280,9,2,7,0,0,36,8,28,13440,0,0,0,False
+square,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,a,8,286,280,9,2,7,0,0,72,16,56,26880,0,0,0,False
+square,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,all,1,572,556,10,7,3,1,1,19,16,3,6672,0,0,4,False
+square,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,all,2,572,556,10,7,3,1,1,29,23,6,13344,0,0,3,False
+square,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,all,4,572,556,10,7,3,1,1,49,37,12,26688,0,0,3,False
+square,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,all,8,572,556,10,7,3,1,1,89,65,24,53376,0,0,3,False
+square,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,b,1,286,276,1,5,-4,1,1,10,14,-4,3312,1,0,1,False
+square,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,b,2,286,276,1,5,-4,1,1,11,19,-8,6624,1,0,1,False
+square,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,b,4,286,276,1,5,-4,1,1,13,29,-16,13248,1,0,0,False
+square,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,b,8,286,276,1,5,-4,1,1,17,49,-32,26496,1,0,0,False
+square,37,build:战士 ／ 奇械师：魔法装备武器平台,a,1,286,274,8,2,6,0,0,8,2,6,3288,0,0,0,False
+square,37,build:战士 ／ 奇械师：魔法装备武器平台,a,2,286,274,8,2,6,-1,0,7,4,3,6576,0,0,3,False
+square,37,build:战士 ／ 奇械师：魔法装备武器平台,a,4,286,274,8,2,6,-1,0,23,8,15,13152,0,0,0,False
+square,37,build:战士 ／ 奇械师：魔法装备武器平台,a,8,286,274,8,2,6,-2,0,46,16,30,26304,0,0,0,False
+square,37,build:战士 ／ 奇械师：魔法装备武器平台,all,1,572,548,17,7,10,0,1,17,16,1,6576,0,0,7,False
+square,37,build:战士 ／ 奇械师：魔法装备武器平台,all,2,572,548,17,7,10,-1,1,25,23,2,13152,0,0,7,False
+square,37,build:战士 ／ 奇械师：魔法装备武器平台,all,4,572,548,17,7,10,0,1,68,37,31,26304,0,0,0,False
+square,37,build:战士 ／ 奇械师：魔法装备武器平台,all,8,572,548,17,7,10,0,1,136,65,71,52608,0,0,0,False
+square,37,build:战士 ／ 奇械师：魔法装备武器平台,b,1,286,274,9,5,4,0,1,9,14,-5,3288,1,1,1,False
+square,37,build:战士 ／ 奇械师：魔法装备武器平台,b,2,286,274,9,5,4,0,1,18,19,-1,6576,1,1,3,False
+square,37,build:战士 ／ 奇械师：魔法装备武器平台,b,4,286,274,9,5,4,1,1,45,29,16,13152,0,0,0,False
+square,37,build:战士 ／ 奇械师：魔法装备武器平台,b,8,286,274,9,5,4,2,1,90,49,41,26304,0,0,0,False
+square,38,build:战士 ／ 游侠：远程武器专家,a,1,286,276,0,2,-2,0,0,0,2,-2,3312,0,0,1,False
+square,38,build:战士 ／ 游侠：远程武器专家,a,2,286,276,0,2,-2,1,0,9,4,5,6624,0,1,1,False
+square,38,build:战士 ／ 游侠：远程武器专家,a,4,286,276,0,2,-2,1,0,9,8,1,13248,0,1,1,False
+square,38,build:战士 ／ 游侠：远程武器专家,a,8,286,276,0,2,-2,1,0,9,16,-7,26496,1,0,1,False
+square,38,build:战士 ／ 游侠：远程武器专家,all,1,572,551,0,7,-7,0,1,0,16,-16,6612,0,0,0,False
+square,38,build:战士 ／ 游侠：远程武器专家,all,2,572,551,0,7,-7,2,1,18,23,-5,13224,1,0,3,False
+square,38,build:战士 ／ 游侠：远程武器专家,all,4,572,551,0,7,-7,3,1,27,37,-10,26448,1,0,2,False
+square,38,build:战士 ／ 游侠：远程武器专家,all,8,572,551,0,7,-7,5,1,45,65,-20,52896,1,0,2,False
+square,38,build:战士 ／ 游侠：远程武器专家,b,1,286,275,0,5,-5,0,1,0,14,-14,3300,0,0,0,False
+square,38,build:战士 ／ 游侠：远程武器专家,b,2,286,275,0,5,-5,1,1,9,19,-10,6600,1,0,0,False
+square,38,build:战士 ／ 游侠：远程武器专家,b,4,286,275,0,5,-5,2,1,18,29,-11,13200,1,0,2,False
+square,38,build:战士 ／ 游侠：远程武器专家,b,8,286,275,0,5,-5,4,1,36,49,-13,26400,1,0,3,False
+square,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,a,1,286,278,4,2,2,0,0,4,2,2,3336,0,0,2,False
+square,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,a,2,286,278,4,2,2,0,0,8,4,4,6672,0,0,2,False
+square,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,a,4,286,278,4,2,2,0,0,16,8,8,13344,0,0,2,False
+square,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,a,8,286,278,4,2,2,0,0,32,16,16,26688,0,0,2,False
+square,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,all,1,572,552,15,6,9,0,1,15,15,0,6624,0,0,10,False
+square,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,all,2,572,552,15,6,9,0,1,30,21,9,13248,0,0,0,False
+square,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,all,4,572,552,15,6,9,0,1,60,33,27,26496,0,0,0,False
+square,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,all,8,572,552,15,6,9,0,1,120,57,63,52992,0,0,0,False
+square,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,b,1,286,274,11,4,7,0,1,11,13,-2,3288,1,1,2,False
+square,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,b,2,286,274,11,4,7,0,1,22,17,5,6576,0,0,2,False
+square,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,b,4,286,274,11,4,7,0,1,44,25,19,13152,0,0,0,False
+square,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,b,8,286,274,11,4,7,0,1,88,41,47,26304,0,0,0,False
+square,40,build:诡术师游荡者 ／ 法师：技能控制混合,a,1,286,276,-3,2,-5,-1,0,-12,2,-14,3312,0,0,0,False
+square,40,build:诡术师游荡者 ／ 法师：技能控制混合,a,2,286,276,-3,2,-5,-1,0,-15,4,-19,6624,0,0,0,False
+square,40,build:诡术师游荡者 ／ 法师：技能控制混合,a,4,286,276,-3,2,-5,-1,0,-21,8,-29,13248,0,0,0,False
+square,40,build:诡术师游荡者 ／ 法师：技能控制混合,a,8,286,276,-3,2,-5,-2,0,-42,16,-58,26496,0,0,0,False
+square,40,build:诡术师游荡者 ／ 法师：技能控制混合,all,1,572,550,5,7,-2,0,1,5,16,-11,6600,1,0,0,False
+square,40,build:诡术师游荡者 ／ 法师：技能控制混合,all,2,572,550,5,7,-2,0,1,10,23,-13,13200,1,0,0,False
+square,40,build:诡术师游荡者 ／ 法师：技能控制混合,all,4,572,550,5,7,-2,0,1,20,37,-17,26400,1,0,0,False
+square,40,build:诡术师游荡者 ／ 法师：技能控制混合,all,8,572,550,5,7,-2,0,1,40,65,-25,52800,1,0,0,False
+square,40,build:诡术师游荡者 ／ 法师：技能控制混合,b,1,286,274,8,5,3,1,1,17,14,3,3288,0,0,3,False
+square,40,build:诡术师游荡者 ／ 法师：技能控制混合,b,2,286,274,8,5,3,1,1,25,19,6,6576,0,0,2,False
+square,40,build:诡术师游荡者 ／ 法师：技能控制混合,b,4,286,274,8,5,3,1,1,41,29,12,13152,0,0,2,False
+square,40,build:诡术师游荡者 ／ 法师：技能控制混合,b,8,286,274,8,5,3,2,1,82,49,33,26304,0,0,0,False

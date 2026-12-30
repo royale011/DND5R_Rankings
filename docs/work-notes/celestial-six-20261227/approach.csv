@@ -1,0 +1,37 @@
+﻿height,targetVisible,space,hoverLane,focus,atStart,route,remaining,rankEligible
+30,True,True,False,Dispel Magic,0,Jump,0,False
+30,True,True,False,Dispel Magic,1,Jump,1,False
+30,True,True,False,Dispel Magic,2,Jump,2,False
+30,True,True,False,Fly,0,Jump,0,False
+30,True,True,False,Fly,1,Jump,1,False
+30,True,True,False,Fly,2,Jump,2,False
+30,True,True,False,Hypnotic Pattern,0,Jump,0,False
+30,True,True,False,Hypnotic Pattern,1,Jump,1,False
+30,True,True,False,Hypnotic Pattern,2,Jump,2,False
+30,False,True,False,Dispel Magic,0,pending,0,False
+30,False,True,False,Dispel Magic,1,pending,1,False
+30,False,True,False,Dispel Magic,2,pending,2,False
+30,False,True,False,Fly,0,pending,0,False
+30,False,True,False,Fly,1,pending,1,False
+30,False,True,False,Fly,2,pending,2,False
+30,False,True,False,Hypnotic Pattern,0,pending,0,False
+30,False,True,False,Hypnotic Pattern,1,pending,1,False
+30,False,True,False,Hypnotic Pattern,2,pending,2,False
+35,True,False,True,Dispel Magic,0,pending,0,False
+35,True,False,True,Dispel Magic,1,pending,1,False
+35,True,False,True,Dispel Magic,2,pending,2,False
+35,True,False,True,Fly,0,pending,0,False
+35,True,False,True,Fly,1,Fly,0,False
+35,True,False,True,Fly,2,Fly,1,False
+35,True,False,True,Hypnotic Pattern,0,pending,0,False
+35,True,False,True,Hypnotic Pattern,1,pending,1,False
+35,True,False,True,Hypnotic Pattern,2,pending,2,False
+45,True,True,False,Dispel Magic,0,pending,0,False
+45,True,True,False,Dispel Magic,1,pending,1,False
+45,True,True,False,Dispel Magic,2,pending,2,False
+45,True,True,False,Fly,0,pending,0,False
+45,True,True,False,Fly,1,Fly,0,False
+45,True,True,False,Fly,2,Fly,1,False
+45,True,True,False,Hypnotic Pattern,0,pending,0,False
+45,True,True,False,Hypnotic Pattern,1,pending,1,False
+45,True,True,False,Hypnotic Pattern,2,pending,2,False

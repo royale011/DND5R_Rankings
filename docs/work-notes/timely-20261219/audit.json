@@ -1,0 +1,201 @@
+{
+  "arms": [
+    "first",
+    "last",
+    "stay",
+    "both",
+    "static",
+    "position",
+    "standard",
+    "wait",
+    "public",
+    "save",
+    "nearby",
+    "shared",
+    "protect"
+  ],
+  "atStation": 177230,
+  "caps": {
+    "estimate": [
+      6,
+      65
+    ],
+    "exposed": [
+      6,
+      65
+    ],
+    "pool": [
+      0,
+      65
+    ],
+    "sixth": [
+      6,
+      65
+    ],
+    "standard": [
+      0,
+      0
+    ],
+    "third": [
+      3,
+      25
+    ]
+  },
+  "checksPerPlan": 6576,
+  "decisions": [
+    1043,
+    "9ae192bc09681abf16b45cac3634809ca50d5ac2363fb29ea7ada019bd1a5e07"
+  ],
+  "distinctHandsByOpeningAndMode": 391912,
+  "fields": [
+    "safe",
+    "dead",
+    "joined",
+    "slots",
+    "active",
+    "attempt",
+    "home",
+    "slot",
+    "spentScroll",
+    "interrupted",
+    "when",
+    "actor",
+    "travellers",
+    "pendingAtDeparture",
+    "decisions",
+    "walkForAid",
+    "failedApproach",
+    "interruptedAid"
+  ],
+  "files": [
+    [
+      "batches.csv.gz",
+      9636,
+      "42aac9ad9ac0444ef0df8a1ab92a5c974499de834311073be8df1b8a78555aad"
+    ],
+    [
+      "combined.csv.gz",
+      720,
+      "323dafb6b0211f57389c4ebf1bdb261b4860c8bb10ad9b9c2f19a7d4d03c237d"
+    ],
+    [
+      "costs.csv",
+      720,
+      "0701fcfc85c850d5f8067a70c6dc131e929fe2ee9f5d1c3e47f01da73b2a507c"
+    ],
+    [
+      "giant.csv",
+      360,
+      "ff390f836a940bd9e4a8fe06c6b328b58d8626feef9bf11494f734ad9cf5bc17"
+    ],
+    [
+      "history.csv",
+      88,
+      "9c0ef70d6e427c6cb4b1f53252dd326dbd13c78de9bed5d8b781ee05f63868c3"
+    ],
+    [
+      "loadouts.csv.gz",
+      27,
+      "4595e8b3868bdc88616328f59cf36f39aea1c05a38b5fa14e841c2585afb0350"
+    ],
+    [
+      "openings.csv.gz",
+      2288,
+      "cb76f56404e7842198a66f06b8279116c1184410f44c642719330b58889adbac"
+    ],
+    [
+      "opposite.csv.gz",
+      683,
+      "10fb4e467f6895fd67f3347f4fd399b72a950e42244a89819c9dc8ca2cd18fa1"
+    ],
+    [
+      "overlap.csv.gz",
+      9516,
+      "4e07f98dd582786a8cc62c8d7c2de6af75ae3ee4cca8ca3418e592cb9e3540d4"
+    ],
+    [
+      "paired.csv",
+      32,
+      "b6da9fabf1655762152f5577bde4ec01e3708a403b3a720043c1c218a87375fb"
+    ],
+    [
+      "patients.csv.gz",
+      581,
+      "52ff471e94ef9a9c183dbc874580c2de5e39e452d2369675ac22c7ab0f3871d8"
+    ],
+    [
+      "prepared.csv.gz",
+      480,
+      "ec9d69b13e3514e5023fc109f0401bfd788d047270d288bdcaefdd5c07300fff"
+    ],
+    [
+      "return.csv.gz",
+      384,
+      "8ccc73b61811e835865d04601be67f3aa821b2539c7ce97319c42809690ff1b1"
+    ],
+    [
+      "routes.csv.gz",
+      4818,
+      "ac93d26c487b3d40e69c39eae04d0a93f058a82e2532dadb3f1bacd9fd1b419d"
+    ],
+    [
+      "seats.csv.gz",
+      2192,
+      "dbfb9634396ea4a3dbf7f33fa24f98a18ac5f61eb218d80633d560edea43320f"
+    ],
+    [
+      "windows.csv",
+      79,
+      "6519d08ec93f2c8d363b1598cae4ee345d61a6abbb9149eb9e59cc097fed8c4d"
+    ]
+  ],
+  "level": 13,
+  "modes": {
+    "giant": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "station": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "patients": [
+    11718,
+    "31f1cfd6413e7c8ef552ff71cc3ae986064a0f5eb3a073315036831a6c43a34b"
+  ],
+  "plans": [
+    "first",
+    "standard",
+    "last"
+  ],
+  "registry": "6a2ac6ab9d001b8f3a570612d4ce742473abad8b8db682aeee7d0ff7f6cce6e1",
+  "roster": 548,
+  "rowsPerPlan": 626912,
+  "score": false,
+  "scripts": {
+    "timely_aid.py": "cd4e49e3e6eba2acec457195cd3043fd1626fa5f7053c3539584cb97ddc7b60a",
+    "timely_colossus.py": "8455bd6e5bef56c0927105b5720477889b165a534409c0b68af1cd816aeefc3e",
+    "timely_cost.py": "599d4eb424562403038ede249f599b1d5c61e8f75d4d2fab6c34279d94363232",
+    "timely_estimate.py": "d4952a87654b4a809ccca4b33d0103ffacd2a7a08e1f42b5bd10280ebfbc943e",
+    "timely_follow.py": "afdf97e4d124c6c4c9b426be3bcb98ee43a644573ed02243cf5fe03484b19087",
+    "timely_gate.py": "c0d4d3a1a307a1e173952ee81e59865fc380e623afd09020acbf90973fa21488",
+    "timely_joint.py": "633c42bc09ac597847fe7b55aa84faafa86c0ad9db74c70bf92e43d80b1630c0",
+    "timely_more.py": "002399efd2736b5f2bfa3a5b0909b82f2558f43d814114535b76ac3b0b5afa83",
+    "timely_order.py": "3e75827682adfd636b3e6ac3d43792dd6ece9ff6d8466e2214de036815c457f0",
+    "timely_prepared.py": "477e47200721612a9a140466ada5cfac3277df1332ac4681dcfe27c52298353e",
+    "timely_report.py": "5aa8867d3f11e1c67615f7457f81ebe7e8bbbcec047d2dde092e04712e676f7f",
+    "timely_return.py": "bf09f69e4dbd3bd94594d75041887c29a0e1a163632fd8b442af10f9214a5164",
+    "timely_review.py": "7ae9f86a03a1aa9417e4b00c9d76f0b6c13ce301addad637a6af33f23b8159c8",
+    "timely_station.py": "9b9cd7bc82ec72115289d6f3a03ab0935a3e62c6e86fc597c194938ed8cca139",
+    "timely_trials.py": "f338bb569ba5a4425b5a6f90dde0d6289caccb7c4b60e08044966c971febd1b1"
+  },
+  "sentinels": [
+    "forced",
+    "initiative",
+    "recover",
+    "unwarned",
+    "again",
+    "agreed"
+  ]
+}

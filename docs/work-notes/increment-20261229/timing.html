@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>新增子职的四段实测</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eff2f1;color:#1c2d33;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1050px;margin:auto;padding:36px 24px 64px}
+h1{font-size:clamp(26px,4.1vw,42px);letter-spacing:-.035em;line-height:1.25;margin:10px 0 12px}
+h2{font-size:19px;margin:0 0 12px}
+header{margin-bottom:25px}header div{font-weight:650;color:#266b66}
+p{margin:6px 0}small,footer,p{color:#486068}
+small{font-size:14px}
+section,form{background:#fff;padding:22px 24px;border-radius:13px;border:1px solid #dbe0df;margin:14px 0}
+form{display:flex;flex-flow:row wrap;gap:18px 46px}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+legend{font-weight:650;margin-bottom:6px}
+input{position:absolute;opacity:0}
+label{display:inline-block;margin:2px 6px 3px 0;cursor:pointer}
+label span{display:inline-block;padding:6px 13px;border-radius:8px;background:#eff2f1}
+input:checked+span{background:#174742;color:white}
+input:focus-visible+span{outline:3px solid #a56218;outline-offset:2px}
+.key{display:flex;gap:10px 22px;flex-wrap:wrap;margin:0 0 20px}
+i{display:inline-block;width:12px;height:12px;background:var(--c);margin-right:.4em;border-radius:2px}
+.item{margin:14px 0 24px}
+.line{display:flex;justify-content:space-between;align-items:baseline}
+b,td{font-variant-numeric:tabular-nums}
+.bar{height:24px;background:#f2f5f3;display:flex;position:relative;margin:5px 0;overflow:hidden;border-radius:5px}
+.bar span{height:24px;background:var(--c);border-right:1px solid white}
+.mark{position:absolute;top:0;bottom:0;border-left:2px dashed #262b2a;width:1px}
+.indication{font-size:14px;text-align:right;color:#486068}
+.wrap{overflow:auto}table{border-collapse:collapse;text-align:right;width:100%;font-size:15px}
+th,td{padding:9px 8px;white-space:nowrap;border-bottom:1px solid #e1e7e3}
+tr:last-child td{border-bottom:0}td:first-child,th:first-child{text-align:left}
+footer{font-size:14px;margin:16px auto}
+table.compact{display:none}
+@media(max-width:620px){table.wide{display:none}table.compact{display:table}th,td{font-size:14px;padding:8px 3px}main{padding:18px 12px}section,form{padding:16px 14px}small{font-size:13px}.key{font-size:14px;gap:6px 14px}body{font-size:15px}.item{margin-bottom:18px}}
+</style></head>
+<body><main>
+<header><div>5R　/　增量重算研究</div>
+<h1>新增一个子职，时间花在哪？</h1>
+<p>只加总实际跑过的四段。每段单独启动，原有规则和配法都保留。完整评测还有其它题目、等级与审核工作。</p></header>
+<form id="settings">
+<fieldset><legend>伤害计算已有的本职资料</legend>
+<label><input type="radio" name="cache" value="cold"><span>空库</span></label>
+<label><input type="radio" name="cache" value="warm"><span>只有投骰</span></label>
+<label><input type="radio" name="cache" value="menus" checked><span>投骰和行动目录</span></label></fieldset>
+<fieldset><legend>用时口径</legend><label><input type="radio" name="time" value="0" checked><span>含温控暂停</span></label>
+<label><input type="radio" name="time" value="1"><span>扣除温控暂停</span></label></fieldset>
+</form>
+<section aria-live="polite"><h2>四段耗时</h2><div id="legend" class="key"></div>
+<div id="bars"></div><div class="indication">虚线表示整篇评测的十分钟目标</div>
+</section>
+<section><h2>每段实际用了多少秒</h2><div class="wrap">
+<table class="wide"><thead><tr><th>子职</th><th>建卡</th><th>三级山门</th><th>十三级两题</th><th>十三级伤害</th><th>合计</th></tr></thead>
+<tbody id="times"></tbody></table><table class="compact" id="smallTimes"></table></div>
+<small>建卡覆盖一到二十级的指定输入。山门测正门守备区进出。十三级两题为民团救援和巨像取件。伤害六栏均使用原数值程序。</small></section>
+<section><h2>只看十三级伤害</h2><div class="wrap">
+<table class="wide"><thead><tr><th>子职</th><th>空库用时</th><th>只查投骰</th><th>也查行动目录</th><th>当前新算作业</th></tr></thead>
+<tbody id="rolls"></tbody></table><table class="compact" id="smallRolls"></table></div>
+<small>用时以秒计。新算作业数随选择变化，表示还要交给数值程序的作业数量。复用时仍要重新核对规则、候选和资源归属。</small></section>
+<footer>分段分别使用一个、两个、四个、一个物理核。计时包含各自的读取、计算和程序内核验，未计入本职和队友库冷建、运行前降温等待、失败试跑、单独对照和人工复核。温控暂停来自当时的机器记录。切换选项只换用相应实测，不按核心数或处理器型号估算。尚未发布整榜成绩。</footer>
+</main>
+<script>
+"use strict";
+const data=[{"name":"勇士","measured":{"gate":[164.090618101,145.457926273],"damage":[78.632854062,76.29981712700001],"missionPair":[18.845838182,14.339812693000002],"input":[13.193276344,13.193276344]},"damage":{"cold":[228.379589165,225.93091,20213],"warm":[75.249310027,75.24931,6556],"menus":[78.632854062,76.29982,6556]}},{"name":"生命领域","measured":{"gate":[439.214840716,286.53871860800007],"missionPair":[179.407810141,83.45910093799999],"input":[49.870739727,49.870739727],"damage":[5.696196979,5.696196979]},"damage":{"cold":[161.045077048,161.04508,18810],"warm":[31.379583164,31.37958,0],"menus":[5.696196979,5.6962,0]}},{"name":"塑能师","measured":{"gate":[448.17607326,328.634812486],"damage":[142.056149872,142.056149872],"missionPair":[134.062379566,46.4243429],"input":[54.105548028,54.105548028]},"damage":{"cold":[332.641420371,332.64142,39471],"warm":[135.825408883,135.82541,14038],"menus":[142.056149872,142.05615,14038]}}];
+const byId=id=>document.getElementById(id);
+const labels=[["input","建卡","#7558a5"],["gate","三级山门","#166d65"],["missionPair","十三级两题","#345896"],["damage","十三级伤害","#ad6015"]];
+const options=byId("settings");
+const num=n=>n.toFixed(2);
+const max=Math.max(660,...data.map(d=>d.measured.input[0]+d.measured.gate[0]+d.measured.missionPair[0]+Math.max(...Object.values(d.damage).map(a=>a[0]))))*1.03;
+byId("legend").innerHTML=labels.map(([,s,c])=>'<span><i style="--c:'+c+'"></i>'+s+'</span>').join("");
+function row(s,a){return '<tr><td>'+s+'</td>'+a.map(n=>'<td>'+n+'</td>').join("")+'</tr>'}
+function compact(source,target,heads){
+ const cells=Array.from(byId(source).rows,r=>Array.from(r.cells,c=>c.textContent));
+ byId(target).innerHTML='<thead><tr><th>项目</th>'+cells.map(a=>'<th>'+a[0]+'</th>').join('')+'</tr></thead><tbody>'+heads.map((label,i)=>row(label,cells.map(a=>a[i+1]))).join('')+'</tbody>';
+}
+function draw(){
+ const basis=options.elements.cache.value,k=Number(options.elements.time.value),charts=[],totals=[],rolls=[];
+ for(const d of data){
+   const v=labels.map(([key])=>key==="damage"?d.damage[basis][k]:d.measured[key][k]);
+   const sum=v.reduce((x,y)=>x+y,0),order=v.map((x,i)=>[x,i]).sort((a,b)=>b[0]-a[0]);
+   const pieces=labels.map(([,name,color],i)=>'<span title="'+name+' '+num(v[i])+' 秒" style="--c:'+color+';width:'+100*v[i]/max+'%"></span>').join("");
+   charts.push('<div class="item"><div class="line"><b>'+d.name+'</b><b>'+num(sum/60)+' 分钟</b></div><div class="bar">'+pieces+'<div class="mark" style="left:'+60000/max+'%"></div></div><small>'+order.slice(0,3).map(([x,i])=>labels[i][1]+' '+(100*x/sum).toFixed(1)+'%').join('　')+'</small></div>');
+   totals.push(row(d.name,v.concat(sum).map(num)));
+   rolls.push(row(d.name,["cold","warm","menus"].map(x=>num(d.damage[x][k])).concat(d.damage[basis][2].toLocaleString("zh-CN"))));
+ }
+ byId("bars").innerHTML=charts.join("");byId("times").innerHTML=totals.join("");byId("rolls").innerHTML=rolls.join("");
+ compact("times","smallTimes",["建卡","山门","两题","伤害","合计"]);
+ compact("rolls","smallRolls",["空库","只查投骰","含行动表","新算作业"]);
+}
+options.addEventListener("change",draw);draw();
+</script></body></html>

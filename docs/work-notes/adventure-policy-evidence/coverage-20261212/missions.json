@@ -1,0 +1,233 @@
+{
+  "edition": "career-coverage-v1",
+  "program": "ac0aac942517e68971ce81aeab78758201c4fc8dfb74606ed20e5a5b300f946f",
+  "rankingEligible": false,
+  "sources": {
+    "11": {
+      "control": {
+        "bundle": "ac5714cd1314700c34cb9f8c019d52325544086c28eb7041fb226610eaf78ec0",
+        "checks": 4607,
+        "dash84": 4607,
+        "edition": "study-delivery-control-v2",
+        "excluded": [
+          "Captain/Chieftain/TLotRR",
+          "Captain/Thane/TLotRR",
+          "Champion/Sharp-Shooter/TLotRR",
+          "Champion/Slayer/TLotRR",
+          "Messenger/Counsellor/TLotRR",
+          "Messenger/Herald/TLotRR",
+          "Ranger (Ambuscade)/Guardian/UARanger",
+          "Ranger (Ambuscade)/Seeker/UARanger",
+          "Ranger (Ambuscade)/Stalker/UARanger",
+          "Scholar/Healing/TLotRR",
+          "Scholar/Lore/TLotRR",
+          "Treasure Hunter/Burglar/TLotRR",
+          "Treasure Hunter/Spy/TLotRR",
+          "Warden/Forayer/TLotRR",
+          "Warden/Hunter/TLotRR",
+          "base:Captain/TLotRR",
+          "base:Champion/TLotRR",
+          "base:Messenger/TLotRR",
+          "base:Ranger (Ambuscade)/UARanger",
+          "base:Scholar/TLotRR",
+          "base:Treasure Hunter/TLotRR",
+          "base:Warden/TLotRR"
+        ],
+        "identities": 552,
+        "level": 11,
+        "parent": "3687c5bcfa21fe33102ec30c4e6eed4fdacf702cc953d2ea2fa1bf9102fc6d6a",
+        "rankingEligible": false,
+        "receipt": "f6fe6b3bc33f45eab363588262101bed7c692472de3d300d8da4b27e4e9b173c",
+        "scope": "one Study control; no spell, recovery, special actions or class scoring",
+        "seats": 553,
+        "table": "7cc12b5296dda5903ab2cf9feea46a9fe13b8b533c521062a3ad83303186a0af",
+        "tests": 19908,
+        "walk180": 4607,
+        "walk84": 761,
+        "walkExactly84": 446
+      },
+      "party": {
+        "edition": "e3be88b51c0ed43c97c7b61d2eedbbb6e9518b26b162e9ef8d3d4a3924defeff",
+        "level": 11,
+        "new": 10,
+        "party": "41d15b4d6872fe2efbf424aea29e0f312803ac3cf028afc9aff2a7ea77337300",
+        "producer": "9b4c47c7d7d65c71fc89dd343dfe1ff68981aab6423803659c39dc74fa36ac71",
+        "rankingEligible": false,
+        "seats": 39,
+        "study": "ac5714cd1314700c34cb9f8c019d52325544086c28eb7041fb226610eaf78ec0",
+        "table": "643d41a8a6411c9cf68ea9975ce901a1b606daaf71ed0c344691064a821b971f"
+      },
+      "wizard": {
+        "bundle": "52fe15e1b9433d712e33cc14a2dfc4dca47bb0c0610e5760b713567c29e6e226",
+        "edition": "adventure-wizard-relay-v1",
+        "level": 11,
+        "rankingEligible": false,
+        "receipts": "3f8cdbb11666ee387e575c8132bafe06af063913b686c001c334e5e71df41d70",
+        "table": "ee2fd3ab46aca6eb0f1cc4d9a69e906094968feeef00db8f64100be60744b76f",
+        "trials": 78
+      }
+    },
+    "17": {
+      "control": {
+        "bundle": "aa2c5088d61eb4ed8bb98c2159091b851da0bb1f550c9ca98e9e793faba05cf7",
+        "checks": 4781,
+        "dash84": 4781,
+        "edition": "study-delivery-control-v2",
+        "excluded": [
+          "Captain/Chieftain/TLotRR",
+          "Captain/Thane/TLotRR",
+          "Champion/Sharp-Shooter/TLotRR",
+          "Champion/Slayer/TLotRR",
+          "Messenger/Counsellor/TLotRR",
+          "Messenger/Herald/TLotRR",
+          "Ranger (Ambuscade)/Guardian/UARanger",
+          "Ranger (Ambuscade)/Seeker/UARanger",
+          "Ranger (Ambuscade)/Stalker/UARanger",
+          "Scholar/Healing/TLotRR",
+          "Scholar/Lore/TLotRR",
+          "Treasure Hunter/Burglar/TLotRR",
+          "Treasure Hunter/Spy/TLotRR",
+          "Warden/Forayer/TLotRR",
+          "Warden/Hunter/TLotRR",
+          "base:Captain/TLotRR",
+          "base:Champion/TLotRR",
+          "base:Messenger/TLotRR",
+          "base:Ranger (Ambuscade)/UARanger",
+          "base:Scholar/TLotRR",
+          "base:Treasure Hunter/TLotRR",
+          "base:Warden/TLotRR"
+        ],
+        "identities": 552,
+        "level": 17,
+        "parent": "74fa5ef1b45ef1be96c6c626242161b901063d6e0469f40df9022c5ef29ba951",
+        "rankingEligible": false,
+        "receipt": "e7b289fb1415962f2217e6c6eae55cd4195b91cfebb2c9389f6b785528acea73",
+        "scope": "one Study control; no spell, recovery, special actions or class scoring",
+        "seats": 553,
+        "table": "b7ba37dffcbf6728330004680d913dc828c8163be405378c0846c9282a348e52",
+        "tests": 19908,
+        "walk180": 4781,
+        "walk84": 813,
+        "walkExactly84": 442
+      },
+      "party": {
+        "edition": "65da9be3db5085b045489303436796d7067ef53748a9984322924a6ad0de1fbe",
+        "level": 17,
+        "new": 10,
+        "party": "07913dc0466d36a2443e9e953d763136e0c64309df6d5ebf4d7b4db857e89a86",
+        "producer": "9b4c47c7d7d65c71fc89dd343dfe1ff68981aab6423803659c39dc74fa36ac71",
+        "rankingEligible": false,
+        "seats": 39,
+        "study": "aa2c5088d61eb4ed8bb98c2159091b851da0bb1f550c9ca98e9e793faba05cf7",
+        "table": "92baeb5de76af7958e19ce65a2fe74635ba6ff947479f82c228e7b664239e82d"
+      },
+      "wizard": {
+        "bundle": "aab22d4b0567ea0e17bd0d2e38b623dcc0cbc178e961af85e64bf9ba78e952e9",
+        "edition": "adventure-wizard-relay-v1",
+        "level": 17,
+        "rankingEligible": false,
+        "receipts": "e41fcb4ce06608783ae6a84d0fbcb6f1dde913c707e0e14b7dd2954152379497",
+        "table": "27102a52f127065bb664bbcf7facf1524998dcb2705a3dc87962a3a977ba2192",
+        "trials": 78
+      }
+    },
+    "3": {
+      "control": {
+        "bundle": "298e4a0ecb24884ea49932fdda3d96869e435d16afe6bc769b1d8691aa150dec",
+        "checks": 4053,
+        "dash84": 4053,
+        "edition": "study-delivery-control-v2",
+        "excluded": [],
+        "identities": 574,
+        "level": 3,
+        "parent": "a2379e37362d511ed85b9ed14594374347a9bbb8e89308f074ec3e6f05cfb529",
+        "rankingEligible": false,
+        "receipt": "17859ac68a4ab69055834dd6f53eb610de02e2a5d8d3d1013788a4352fd3bba7",
+        "scope": "one Study control; no spell, recovery, special actions or class scoring",
+        "seats": 575,
+        "table": "d21038596b52d22917787dd367ce891b829b43da5d5f55ad71e48e08c1bf35e1",
+        "tests": 20700,
+        "walk180": 4053,
+        "walk84": 242,
+        "walkExactly84": 539
+      },
+      "party": {
+        "edition": "32fb1a80283d1ab57a8455351fca7035e20f759b5a0829d11ad7aca34c1212bd",
+        "level": 3,
+        "new": 10,
+        "party": "ae9a91b2d65bb9ca5cb6a00337dcb5fc635c1045b5d950ca4219873c8c35daa4",
+        "producer": "9b4c47c7d7d65c71fc89dd343dfe1ff68981aab6423803659c39dc74fa36ac71",
+        "rankingEligible": false,
+        "seats": 39,
+        "study": "298e4a0ecb24884ea49932fdda3d96869e435d16afe6bc769b1d8691aa150dec",
+        "table": "eb9a48a5d8778a981c0c727ca746e2c3e6090c3783e8f8eb186ebaa2e3a3d5c0"
+      },
+      "wizard": {
+        "bundle": "5a19f1ddbca332f8391889440ce14eccce4c57418d32e021c5018d1e92babee1",
+        "edition": "adventure-wizard-relay-v1",
+        "level": 3,
+        "rankingEligible": false,
+        "receipts": "b7aa1fe51fe222852b0b7240cfca7e2a87110278dab5df3629a2b16146b0c773",
+        "table": "9ce732bd8bfb827940bde03234b6333e14fe022ce33954aa043ce7cfcfcc70e4",
+        "trials": 78
+      }
+    },
+    "7": {
+      "control": {
+        "bundle": "a3a0d94224e0b9663ac87a16882b7d854b15fff008cc7051eb533aef0a704b56",
+        "checks": 4430,
+        "dash84": 4430,
+        "edition": "study-delivery-control-v2",
+        "excluded": [
+          "Ranger (Ambuscade)/Guardian/UARanger",
+          "Ranger (Ambuscade)/Seeker/UARanger",
+          "Ranger (Ambuscade)/Stalker/UARanger",
+          "base:Ranger (Ambuscade)/UARanger"
+        ],
+        "identities": 570,
+        "level": 7,
+        "parent": "9dd830cd92bdaf1c1c7638a1f29ff3f4d6ad5d3c0a38ef249364db51e2f87094",
+        "rankingEligible": false,
+        "receipt": "020173f95d5eb0acde6a68bd602fcf0dfe6c5b40f22f05ceb5a0c18f1cab0495",
+        "scope": "one Study control; no spell, recovery, special actions or class scoring",
+        "seats": 571,
+        "table": "2b8b5e1d2daf3743938386398d113af988948f09b71c26064e433506bf0ec222",
+        "tests": 20556,
+        "walk180": 4430,
+        "walk84": 604,
+        "walkExactly84": 475
+      },
+      "party": {
+        "edition": "1090657cdff7d1a3ab4f773639077efe699a537d71a9f300ce85c37c8cda4dad",
+        "level": 7,
+        "new": 10,
+        "party": "6820fd5c438b6b24f1d6097ca12c1a9f833ebb2e70bceaa6a28117c19063dfa4",
+        "producer": "9b4c47c7d7d65c71fc89dd343dfe1ff68981aab6423803659c39dc74fa36ac71",
+        "rankingEligible": false,
+        "seats": 39,
+        "study": "a3a0d94224e0b9663ac87a16882b7d854b15fff008cc7051eb533aef0a704b56",
+        "table": "5c25f2622379915e0ae821ea3a67e7e326d27f45db4adc1988507819f01df857"
+      },
+      "wizard": {
+        "bundle": "8236a57e78d44c6af5097cb42f95de29c31f7537f30c846c5a17e5f44764a20e",
+        "edition": "adventure-wizard-relay-v1",
+        "level": 7,
+        "rankingEligible": false,
+        "receipts": "cb34f9076e7cdaa9f3ee0891de6b99635a3659f799fe52cfb3dcebbc784fcf4a",
+        "table": "3686a8501f2e750c8c5cb5eb0cb45d3ee619612a7c822354457262760151eddd",
+        "trials": 78
+      }
+    },
+    "oaths": {
+      "child": "974f1de53cae50e3ceb6d214fcd2966cc30d6cd935d7af45d1bf439a0c404a3e",
+      "parent": "aa74f4564deba10695bd35cb0c6bd013e7def8978fcb80acd9d060c3729b8c81",
+      "receipts": "23652c812f6e5bcbd726cbd9248683d1110bd987aa5ac8258e78aedd6b178a2f"
+    }
+  },
+  "tables": {
+    "oaths": "7e99d31b38534370fd597a3133de1215950df3f80b365d64ec76962907b685b7",
+    "party": "a742d5afb965d4c9ddbef63bc1f60ceda95f1728c14fd30ef3a3b88708905f13",
+    "study": "2f0074b66ea54fb974f13b0c0acf5c4ab717b242a8d5224b2c4c30a27258afab",
+    "wizard": "754d55f8fe419e4c99aea79aee438b531e2f2a2d988cfad941a11925c848e36b"
+  }
+}

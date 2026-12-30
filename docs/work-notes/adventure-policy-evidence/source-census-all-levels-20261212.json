@@ -1,0 +1,249 @@
+{
+  "scope": "source-projection-only",
+  "rankingEligible": false,
+  "allEffectsCovered": false,
+  "planSha256": "d664d2544e7e58659c6ed58c0a0d27d69f77beab42093eb96715bd08ac5c8eb2",
+  "censusCode": "76b6bc683a0fe8e3b0555913a152daa65b37c105139048abf1dee440a42a0d7d",
+  "orderedCaseDigests": "d8ef2971b4432afa5e444ca726860cabdb230d0bbc75de2efb356dadfec3392a",
+  "index": {
+    "public-scope.csv": "9e52fbf67e11f37ca336710ebb451a87234f501cafc2947c7e66ba89b48bef37",
+    "resource-index.sqlite3": "1687362d26edaf53238789b1518ff4b06979da1837a1327715873fcc0d666f80",
+    "resource-manifest.json": "7141f8997f667c55699823d2489be1b2c9d7e97f6b667f694ad5e1a0f03f91f7"
+  },
+  "sourceFileCount": 121,
+  "sourceRevisions": "128a410a376e90cb65a52440c19863b9151a58441c8713a9a2d172efccd2a9de",
+  "subjects": 559,
+  "eligible": 10940,
+  "outsideCareer": 240,
+  "levels": {
+    "1": {
+      "identities": 559,
+      "alternatives": 844
+    },
+    "2": {
+      "identities": 559,
+      "alternatives": 869
+    },
+    "3": {
+      "identities": 559,
+      "alternatives": 1249
+    },
+    "4": {
+      "identities": 559,
+      "alternatives": 2232
+    },
+    "5": {
+      "identities": 559,
+      "alternatives": 2267
+    },
+    "6": {
+      "identities": 555,
+      "alternatives": 2290
+    },
+    "7": {
+      "identities": 555,
+      "alternatives": 2294
+    },
+    "8": {
+      "identities": 555,
+      "alternatives": 3185
+    },
+    "9": {
+      "identities": 555,
+      "alternatives": 3194
+    },
+    "10": {
+      "identities": 555,
+      "alternatives": 3408
+    },
+    "11": {
+      "identities": 537,
+      "alternatives": 3393
+    },
+    "12": {
+      "identities": 537,
+      "alternatives": 4355
+    },
+    "13": {
+      "identities": 537,
+      "alternatives": 4355
+    },
+    "14": {
+      "identities": 537,
+      "alternatives": 4371
+    },
+    "15": {
+      "identities": 537,
+      "alternatives": 4371
+    },
+    "16": {
+      "identities": 537,
+      "alternatives": 4372
+    },
+    "17": {
+      "identities": 537,
+      "alternatives": 4372
+    },
+    "18": {
+      "identities": 537,
+      "alternatives": 4372
+    },
+    "19": {
+      "identities": 537,
+      "alternatives": 3842
+    },
+    "20": {
+      "identities": 537,
+      "alternatives": 4474
+    }
+  },
+  "alternatives": {
+    "partial": 62743,
+    "unsupported": 15,
+    "projected": 1351
+  },
+  "unsupported": [
+    {
+      "identity": "Artificer/Maverick/ExploringEberron24",
+      "level": 9,
+      "count": 6
+    },
+    {
+      "identity": "Artificer/Maverick/ExploringEberron24",
+      "level": 10,
+      "count": 9
+    }
+  ],
+  "gapOccurrences": {
+    "class-list: selected public printing lacks a verified applicable class membership": 730082,
+    "known: mixed known field alone cannot distinguish fixed preparation, pet, item, feat or other conditional route": 493391,
+    "chosen: selected position lacks verified book membership, applicable class list or learned-spell rule": 143856,
+    "sheet_data: no unique raw_profile return with a typed sheet equals this final alternative; expanded, fixed, paid book and cantrip choices cannot be reconstructed from known": 37917,
+    "ritual: ritual marker does not identify an owned ritual book": 36975,
+    "book: typed book position lacks a verified in-rank Wizard addition or paid Arcane Initiate replacement": 23024,
+    "arcane-initiate: no verified domain row or completed-domain and Cleric-list prerequisite at acquisition": 16052,
+    "always: no verified unlocked additional-spell route for this printing and producer position": 15188,
+    "arcanum: no verified non-formula arcanum grant for this class, level and selection": 12360,
+    "mapped-effect: Shared Channel Arcana uses, Wizard-level scaling and Wizard save DC are not casting grants.": 9228,
+    "mapped-effect: Domain entry benefits other than Channel Divinity require separate adapters; no armor or weapon proficiencies.": 8424,
+    "mastery: mastery flag does not specify a reviewed casting cost or granting feature": 7862,
+    "mapped-effect: Domain level 6 benefit requires a separate adapter with Wisdom effects/uses converted to Intelligence.": 6804,
+    "additionalSpells: multiple source branches and no exact typed-sheet witness for this alternative": 6548,
+    "book: no bound final paid spellbook; a publication Wizard delta is not an acquisition ledger": 5967,
+    "mapped-effect: Domain level 17 benefit requires a separate adapter; no inferred high-rank acquisitions.": 4536,
+    "additionalSpells: no reviewed casting route for this spell group": 2928,
+    "arcane-initiate: not a verified leveled substitution of one of this level’s two Wizard additions": 2794,
+    "mapped-grant: sheet label alone does not establish an independent mapped feature grant": 2415,
+    "free: no verified unlocked additional-spell route for this printing and producer position": 1753,
+    "chosen: not a leveled spell within the selected class slot progression": 1161,
+    "evocation-adept: producer access does not match the unlocked feat printing": 740,
+    "domain-table: no unique complete printed domain-spell column bound to this branch": 684,
+    "book: only explicit final Wizard book positions bound; latent growth acquisitions not reconstructed": 472,
+    "additionalSpells: conditional or nonliteral spell entry not resolved": 336,
+    "book: book position lacks verified list membership for this printing": 323,
+    "list: no verified unlocked additional-spell route for this printing and producer position": 192,
+    "rank: no slot progression for the selected mode": 180,
+    "class-list: sidekick spell list depends on the selected mode": 180,
+    "capacity: producer count exceeds class progression; a printed capacity exception is required": 151,
+    "ordinary: named ordinary occupations exceed evidenced preparation capacity": 15,
+    "additionalSpells: unreviewed innate casting condition": 15
+  },
+  "independentColdMatches": [
+    {
+      "identity": "Bard",
+      "level": 10
+    },
+    {
+      "identity": "Bard",
+      "level": 17
+    },
+    {
+      "identity": "Cleric",
+      "level": 10
+    },
+    {
+      "identity": "Cleric",
+      "level": 17
+    },
+    {
+      "identity": "Druid",
+      "level": 10
+    },
+    {
+      "identity": "Druid",
+      "level": 17
+    },
+    {
+      "identity": "Paladin",
+      "level": 10
+    },
+    {
+      "identity": "Paladin",
+      "level": 17
+    },
+    {
+      "identity": "Ranger",
+      "level": 10
+    },
+    {
+      "identity": "Ranger",
+      "level": 17
+    },
+    {
+      "identity": "Sorcerer",
+      "level": 10
+    },
+    {
+      "identity": "Sorcerer",
+      "level": 17
+    },
+    {
+      "identity": "Wizard",
+      "level": 10
+    },
+    {
+      "identity": "Wizard",
+      "level": 17
+    },
+    {
+      "identity": "Artificer",
+      "level": 10
+    },
+    {
+      "identity": "Artificer",
+      "level": 17
+    },
+    {
+      "identity": "Warlock",
+      "level": 10
+    },
+    {
+      "identity": "Warlock",
+      "level": 17
+    },
+    {
+      "identity": "Rogue/Arcane Trickster/XPHB",
+      "level": 10
+    },
+    {
+      "identity": "Rogue/Arcane Trickster/XPHB",
+      "level": 17
+    },
+    {
+      "identity": "Wizard/Theurgy/Ambition Domain (PSA)/PSA",
+      "level": 10
+    },
+    {
+      "identity": "Wizard/Theurgy/Ambition Domain (PSA)/PSA",
+      "level": 17
+    },
+    {
+      "identity": "Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven",
+      "level": 10
+    },
+    {
+      "identity": "Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven",
+      "level": 17
+    }
+  ]
+}

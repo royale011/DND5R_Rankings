@@ -1,0 +1,125 @@
+{
+  "groups": [
+    {
+      "attempts": {
+        "unimplemented": 36
+      },
+      "dashes": 0,
+      "delivered": 0,
+      "history": "unrecorded",
+      "paid": 0,
+      "total": 36,
+      "unknown": 36,
+      "variant": "reference"
+    },
+    {
+      "attempts": {
+        "no-opportunity": 12,
+        "performed": 24
+      },
+      "dashes": 0,
+      "delivered": 24,
+      "history": "unused",
+      "paid": 24,
+      "total": 36,
+      "unknown": 12,
+      "variant": "reference"
+    },
+    {
+      "attempts": {
+        "no-route": 36
+      },
+      "dashes": 0,
+      "delivered": 0,
+      "history": "spent",
+      "paid": 0,
+      "total": 36,
+      "unknown": 36,
+      "variant": "reference"
+    },
+    {
+      "attempts": {
+        "performed": 36
+      },
+      "dashes": 36,
+      "delivered": 36,
+      "history": "unusedDash",
+      "paid": 36,
+      "total": 36,
+      "unknown": 0,
+      "variant": "reference"
+    },
+    {
+      "attempts": {
+        "unimplemented": 36
+      },
+      "dashes": 0,
+      "delivered": 0,
+      "history": "unrecorded",
+      "paid": 0,
+      "total": 36,
+      "unknown": 36,
+      "variant": "structural"
+    },
+    {
+      "attempts": {
+        "performed": 36
+      },
+      "dashes": 0,
+      "delivered": 0,
+      "history": "unused",
+      "paid": 36,
+      "total": 36,
+      "unknown": 0,
+      "variant": "structural"
+    },
+    {
+      "attempts": {
+        "no-route": 36
+      },
+      "dashes": 0,
+      "delivered": 0,
+      "history": "spent",
+      "paid": 0,
+      "total": 36,
+      "unknown": 36,
+      "variant": "structural"
+    },
+    {
+      "attempts": {
+        "performed": 36
+      },
+      "dashes": 12,
+      "delivered": 0,
+      "history": "unusedDash",
+      "paid": 36,
+      "total": 36,
+      "unknown": 0,
+      "variant": "structural"
+    }
+  ],
+  "paired": 72,
+  "pairs": "75bdfe34fa703bea35c92550c707a667cdc7b2804f4e2bd281fcf8266bd526de",
+  "plan": {
+    "assessor": "85800f43112ec9d3d57ee42911fef98b1da4626016d99fef11cb5eb3d7dc2072",
+    "child": "92bd1d05d8111a4b9b20836b847c0d11f1fbfa7e086633bd43881134bee23ef3",
+    "parent": "a35ee514e330cc472e820e4354a3f978862f2e0f579f0c1146231652c81ff76a",
+    "program": "2a22d3bcc1d9b009054a31c0a0bfe84883129ee0602a7a6217b6bccca4cd4351",
+    "reference": "537eb557268088fdabcd5ec8a63449ffa0c221af92cdb8cc7d0d37f256e605e4",
+    "seeds": [
+      170341,
+      170342,
+      170343,
+      170344,
+      170345,
+      170346,
+      170347,
+      170348,
+      170349,
+      170350,
+      170351,
+      170352
+    ]
+  },
+  "rankEligible": false
+}

@@ -1,0 +1,111 @@
+{
+  "eligible": false,
+  "scope": "single physical core, separate processes",
+  "meters": [
+    {
+      "phase": "source",
+      "wallNS": 1650917120,
+      "cpuMS": 1647.122,
+      "peakKiB": 28100,
+      "monitorNS": 1723107751,
+      "waitNS": 268034193,
+      "pause": [],
+      "peakC": 67.125,
+      "status": 0
+    },
+    {
+      "phase": "isolate",
+      "wallNS": 683221094,
+      "cpuMS": 691.815,
+      "peakKiB": 24624,
+      "monitorNS": 811556059,
+      "waitNS": 268765364,
+      "pause": [],
+      "peakC": 60.125,
+      "status": 0
+    },
+    {
+      "phase": "inspect_plans",
+      "wallNS": 2338780835,
+      "cpuMS": 2324.721,
+      "peakKiB": 38888,
+      "monitorNS": 2426529624,
+      "waitNS": 267316445,
+      "pause": [],
+      "peakC": 73.625,
+      "status": 0
+    },
+    {
+      "phase": "execute",
+      "wallNS": 7341949803,
+      "cpuMS": 6876.568,
+      "peakKiB": 121964,
+      "monitorNS": 7501498667,
+      "waitNS": 268669383,
+      "pause": [],
+      "peakC": 74.5,
+      "status": 0
+    },
+    {
+      "phase": "compare",
+      "wallNS": 2488881723,
+      "cpuMS": 2474.068,
+      "peakKiB": 62984,
+      "monitorNS": 2632355429,
+      "waitNS": 264946675,
+      "pause": [],
+      "peakC": 72.125,
+      "status": 0
+    },
+    {
+      "phase": "cross_check",
+      "wallNS": 4599067367,
+      "cpuMS": 4167.236,
+      "peakKiB": 121768,
+      "monitorNS": 4768040943,
+      "waitNS": 264597269,
+      "pause": [],
+      "peakC": 72.125,
+      "status": 0
+    }
+  ],
+  "proposal": {
+    "scope": {
+      "inputs": 23303,
+      "before": 372848,
+      "kept": 372848,
+      "actions": 186424
+    },
+    "input": "f80a13cc9ce4fbeac7a792e9b118b99626620fb1cf3aa351ecd1f0f2ba6fe7fa",
+    "output": "1991b9a14395b8df830f3e4b3ae09dbbf1523a25c58bb72c13b23387a14a7967",
+    "coreNS": 451620491,
+    "elapsedNS": 671266866,
+    "peakKiB": 24624
+  },
+  "work": {
+    "beforeNS": 773609021,
+    "newNS": 2651021400,
+    "priorNS": 764489941,
+    "setupNS": 2057562878,
+    "wallNS": 6457897525
+  },
+  "prior": {
+    "beforeNS": 776983271,
+    "newNS": 2597288554,
+    "priorNS": 821001684,
+    "setupNS": 2038981650,
+    "wallNS": 6451106234
+  },
+  "archive": "f59fcd7bbc8cbf7f3332bfeabfc08d054444dbef04d7d322258b2b30c85908f3",
+  "algorithm": {
+    "compare.py": "5687e81a6b9072b9d38a1b7bcf01ddffd6a200e0e9aa9b130abd62970b5254a0",
+    "cross_check.py": "ac2c96c9e3df05e42f7f4205e32644cd7d5d82c1b8e1073575e59beae1a1759a",
+    "execute.py": "441a7e8e73ff140047ec1d48b9a760884689efe85ca58e801d081a5f857dd60b",
+    "inspect_plans.py": "4483219419d2b3f93eff0cbb85fea967457c7c6081555250fce49b7006e028f0",
+    "isolate.py": "d5f70fbf580368ecd1e89c473d8b849e50feea1575339af2aed09f4e94db767c",
+    "measure.py": "0d8270e1fea88e9c80e569538a8fba36b4da2992021ae4f72b8709f7468fd99b",
+    "offers.py": "9c220b8c94bbee6646301e8306121f764e07bfd71b2544d3416d86ab50c9edfa",
+    "plan.md": "c2da41d81f0a497b5cb17dbbc04005e4c29b58a7f8aed1095ab3469ffad93bfe",
+    "source.py": "3ed4ba3648da7d1dab19ed21498dc592afdd4867eba0d62892622f2aedb4a3db"
+  }
+}

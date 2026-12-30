@@ -1,0 +1,55 @@
+﻿seed,route,arm,halted,workroom,searches,d20,failed,doors,upper,lower,delivered,contact,receipt,at,stop,earned,ceiling,rankEligible
+27122301,default,east,2,0,1,20,,4,462,222,1,0,12402,12408,local-chain-complete,100,100,False
+27122301,default,west,2,4,3,17 10 11,,4,396,390,1,0,12510,12516,local-chain-complete,100,100,False
+27122301,default,roll,2,4,3,17 10 11,,4,396,390,1,0,12510,12516,local-chain-complete,100,100,False
+27122301,default,pass,2,2,0,,,1,198,48,0,0,0,11340,empty-handed-at-camp,90,100,False
+27122301,default,watch,2,1,0,,,0,65,0,0,0,0,10842,implementation-gap,90,100,False
+27122301,default,open,2,1,2,17 10,,3,102,71,0,0,0,10950,implementation-gap,90,100,False
+27122301,split,east,2,0,1,20,,4,462,222,1,1,12402,12408,local-chain-complete,100,100,False
+27122301,split,west,2,4,3,17 10 11,,4,396,390,1,0,12510,12516,local-chain-complete,100,100,False
+27122301,split,roll,2,4,3,17 10 11,,4,396,390,1,0,12510,12516,local-chain-complete,100,100,False
+27122301,split,pass,2,2,0,,,1,198,48,0,0,0,11340,empty-handed-at-camp,90,100,False
+27122301,split,watch,2,1,0,,,0,65,0,0,0,0,10842,implementation-gap,90,100,False
+27122301,split,open,2,1,2,17 10,,3,102,71,0,0,0,10950,implementation-gap,90,100,False
+27122302,default,east,2,0,1,7,,4,456,228,1,0,12421,12426,local-chain-complete,100,100,False
+27122302,default,west,2,4,3,15 14 11,,4,396,414,1,0,12529,12534,local-chain-complete,100,100,False
+27122302,default,roll,2,4,3,15 14 11,,4,396,414,1,0,12529,12534,local-chain-complete,100,100,False
+27122302,split,east,2,0,1,7,,4,456,228,1,0,12421,12426,local-chain-complete,100,100,False
+27122302,split,west,2,4,3,15 14 11,,4,396,384,1,0,12499,12504,local-chain-complete,100,100,False
+27122302,split,roll,2,4,3,15 14 11,,4,396,384,1,0,12499,12504,local-chain-complete,100,100,False
+27122303,default,east,2,0,1,3,,4,480,234,1,1,12432,12438,local-chain-complete,100,100,False
+27122303,default,west,2,4,3,3 5 19,,4,396,402,1,1,12522,12528,local-chain-complete,100,100,False
+27122303,default,roll,2,2,1,3,d32-a,1,198,48,0,0,0,11346,empty-handed-at-camp,90,100,False
+27122303,split,east,2,0,1,3,,4,480,222,1,1,12420,12426,local-chain-complete,100,100,False
+27122303,split,west,2,4,3,3 5 19,,4,396,390,1,0,12510,12516,local-chain-complete,100,100,False
+27122303,split,roll,2,2,1,3,d32-a,1,198,48,0,0,0,11346,empty-handed-at-camp,90,100,False
+27122304,default,east,2,0,1,17,,4,462,240,1,0,12407,12408,local-chain-complete,100,100,False
+27122304,default,west,2,4,3,12 17 9,,4,408,402,1,0,12533,12534,local-chain-complete,100,100,False
+27122304,default,roll,2,2,3,12 17 9,d33-secret,3,210,144,0,0,0,11454,empty-handed-at-camp,90,100,False
+27122304,split,east,2,0,1,17,,4,462,240,1,0,12407,12408,local-chain-complete,100,100,False
+27122304,split,west,2,4,3,12 17 9,,4,408,402,1,1,12533,12534,local-chain-complete,100,100,False
+27122304,split,roll,2,2,3,12 17 9,d33-secret,3,210,144,0,0,0,11454,empty-handed-at-camp,90,100,False
+28122301,default,east,2,0,1,14,,4,450,234,1,0,12382,12384,local-chain-complete,100,100,False
+28122301,default,west,2,4,3,2 7 16,,4,396,384,1,0,12490,12492,local-chain-complete,100,100,False
+28122301,default,roll,2,2,1,2,d32-a,1,198,48,0,0,0,11340,empty-handed-at-camp,90,100,False
+28122301,split,east,2,0,1,14,,4,450,234,1,0,12382,12384,local-chain-complete,100,100,False
+28122301,split,west,2,4,3,2 7 16,,4,396,384,1,0,12490,12492,local-chain-complete,100,100,False
+28122301,split,roll,2,2,1,2,d32-a,1,198,48,0,0,0,11340,empty-handed-at-camp,90,100,False
+28122302,default,east,2,0,1,4,,4,462,264,1,0,12432,12438,local-chain-complete,100,100,False
+28122302,default,west,2,4,3,6 14 20,,4,408,408,1,0,12564,12570,local-chain-complete,100,100,False
+28122302,default,roll,2,2,1,6,d32-a,1,210,48,0,0,0,11352,empty-handed-at-camp,90,100,False
+28122302,split,east,2,0,1,4,,4,462,264,1,0,12432,12438,local-chain-complete,100,100,False
+28122302,split,west,2,4,3,6 14 20,,4,408,408,1,0,12564,12570,local-chain-complete,100,100,False
+28122302,split,roll,2,2,1,6,d32-a,1,210,48,0,0,0,11352,empty-handed-at-camp,90,100,False
+28122303,default,east,2,0,1,5,,4,450,222,1,0,12383,12384,local-chain-complete,100,100,False
+28122303,default,west,2,4,3,20 15 1,,4,396,402,1,0,12515,12516,local-chain-complete,100,100,False
+28122303,default,roll,2,2,3,20 15 1,d33-secret,3,198,162,0,0,0,11460,empty-handed-at-camp,90,100,False
+28122303,split,east,2,0,1,5,,4,450,222,1,1,12383,12384,local-chain-complete,100,100,False
+28122303,split,west,2,4,3,20 15 1,,4,396,390,1,0,12503,12504,local-chain-complete,100,100,False
+28122303,split,roll,2,2,3,20 15 1,d33-secret,3,198,162,0,0,0,11460,empty-handed-at-camp,90,100,False
+28122304,default,east,2,0,1,1,,4,456,240,1,0,12436,12438,local-chain-complete,100,100,False
+28122304,default,west,2,4,3,8 20 4,,4,402,432,1,1,12568,12570,local-chain-complete,100,100,False
+28122304,default,roll,2,2,1,8,d32-a,1,204,48,0,0,0,11352,empty-handed-at-camp,90,100,False
+28122304,split,east,2,0,1,1,,4,456,240,1,1,12436,12438,local-chain-complete,100,100,False
+28122304,split,west,2,4,3,8 20 4,,4,402,432,1,1,12568,12570,local-chain-complete,100,100,False
+28122304,split,roll,2,2,1,8,d32-a,1,204,48,0,0,0,11352,empty-handed-at-camp,90,100,False

@@ -1,0 +1,118 @@
+{
+  "Armor of Agathys": {
+    "ref": "5etools-src/data/spells/spells-xphb.json#/spell/16",
+    "sha256": "cfd979c6603a4bb18951ca2db8c4513b0facdb82e088604a148bbb3a90d6bb63"
+  },
+  "Bugbear": {
+    "ref": "5etools-src/data/bestiary/bestiary-mm.json#/monster/68",
+    "sha256": "adc639124cbc6c71d7ac127a0a99fd47fe68c12937ab0c88508bf20f363dedfb"
+  },
+  "Cunning Action": {
+    "ref": "5etools-src/data/class/class-rogue.json#/classFeature/27",
+    "sha256": "9ed9fe97a68894ac4a20182992407380d73a07e3ce4993fbd577431dac729576"
+  },
+  "Cure Wounds": {
+    "ref": "5etools-src/data/spells/spells-xphb.json#/spell/86",
+    "sha256": "d4a7307827bbabaa9a876010c59b0e07647a60c170dce2fadf7ba94ea15752ba"
+  },
+  "Goblin": {
+    "ref": "5etools-src/data/bestiary/bestiary-mm.json#/monster/196",
+    "sha256": "e45b3a67913119f3def784166eaac8059eec00f18b52a1c1d1c36217c34ec003"
+  },
+  "Goblin Boss": {
+    "ref": "5etools-src/data/bestiary/bestiary-mm.json#/monster/197",
+    "sha256": "8b7abcbb9cf65968bc83d5a7d3ceff6f8decd5b3da5e7557d8b454dd92ae6c35"
+  },
+  "H3": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/4",
+    "sha256": "59a4405c3505e518122a40c90ba18a8c025f453d494c38ef009f60cf77acb2d3"
+  },
+  "H7": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/8",
+    "sha256": "88b499a81f989825dbb3020a8668293e259ea634574922a87aaf9617e87039db"
+  },
+  "Healing Word": {
+    "ref": "5etools-src/data/spells/spells-xphb.json#/spell/180",
+    "sha256": "741ab26ef073d5ff4c029f5ecf6797ae9735fa5a784dc81e7786358799b9c6c7"
+  },
+  "Light": {
+    "ref": "5etools-src/data/spells/spells-xphb.json#/spell/209",
+    "sha256": "c1afdc9f41c18e55e1d2b739bf0ce7427cc22d69012f89bbb5df7bd04c5d7060"
+  },
+  "Shield Spell": {
+    "ref": "5etools-src/data/spells/spells-xphb.json#/spell/304",
+    "sha256": "181c80566240abc9bf959575073673925771b692927c47f2617164df0c97f86f"
+  },
+  "Tinderbox": {
+    "ref": "5etools-src/data/items.json#/item/2397",
+    "sha256": "75654ae95b0a7d325d871fd90606c59c950fc4e5a4852ecf35991a3d5cb1a1b0"
+  },
+  "Torch": {
+    "ref": "5etools-src/data/items.json#/item/2416",
+    "sha256": "c35a8708d6c1b9e5ba158bf687e86a5d2ffc6f03515430e0be59d78fd52bbef9"
+  },
+  "Wolf": {
+    "ref": "5etools-src/data/bestiary/bestiary-mm.json#/monster/425",
+    "sha256": "b60cee8fca8452f08864ef28699dc29bf6d80f17428d4005cbc0ba24b4378b18"
+  },
+  "capacity": {
+    "ref": "5etools-src/data/variantrules.json#/variantrule/24",
+    "sha256": "d3ebf266863b9e2375076c3823b68c07acc589a024d41d1e9461db25840ab0f6"
+  },
+  "cave": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/3",
+    "sha256": "52c4550f67db32410f54f676f486cffc0426e34b810a6c701f3b46b818733941"
+  },
+  "climb": {
+    "ref": "5etools-src/data/variantrules.json#/variantrule/29",
+    "sha256": "5b1a515f5913e4bcf24217515857a3975ac5290a020c7294b825473a35c99f10"
+  },
+  "cover": {
+    "ref": "5etools-src/data/variantrules.json#/variantrule/32",
+    "sha256": "69fb343f3cbe8b9a11ad350f819a44d7b0691576789dbc3792bf498f59e0c89b"
+  },
+  "h6": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/7",
+    "sha256": "1d59acb41cafff6ee7aa9b2deeac9d41c6a343f5643fd3c8127c324d92820604"
+  },
+  "h8": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/9",
+    "sha256": "5224b94b805e9014b6eb2f8ed17002950e7012b4a694a491b4e456db67d957db"
+  },
+  "influence": {
+    "ref": "5etools-src/data/actions.json#/action/27",
+    "sha256": "46c1d269efb45157c49374b936109d538109a97bcf92619366ee2b2cb5bae033"
+  },
+  "life": {
+    "ref": "5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/17/entries/9",
+    "sha256": "cb728a1d79a4f986d12c2954d16ded420c421f558e6f3056a1b2257d0d210dcf"
+  },
+  "map": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/1/images/0",
+    "sha256": "eed2c7e857fbfc738849f50d52eefaed698030e069b7437fc62eb16295f86ad4"
+  },
+  "movement": {
+    "ref": "5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/16/entries/3",
+    "sha256": "b0799c41b6b10736715e93e7bbb64fee5eaddeb027c5e9589b357886613f26b1"
+  },
+  "potion": {
+    "ref": "5etools-src/data/items.json#/item/1672",
+    "sha256": "426c06e17bc3bc0e71d06c94c104d9100e26f0573e5f41cd092f430fa7ff6046"
+  },
+  "road": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/6/entries/4",
+    "sha256": "b79f240c8df5db15627c3350c627d9f2f76f6e0ef01d8d0c58c6545eb2aa12d2"
+  },
+  "short rest": {
+    "ref": "5etools-src/data/variantrules.json#/variantrule/195",
+    "sha256": "3d5bd4a9cef1c5f5969b0678efc54ee84ec456d4865da3eb2b0a764ea4a824cd"
+  },
+  "surprise": {
+    "ref": "5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/16/entries/2/entries/2/entries/1",
+    "sha256": "7affc937273b468f18c04e977c119843d3a224ed685cd948fde7c1ae8d495009"
+  },
+  "turn": {
+    "ref": "5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/16/entries/2/entries/3",
+    "sha256": "6a1b6865160ad0a0cc00a4dfd506353b03ec046347c255f44a1ced8610406040"
+  }
+}

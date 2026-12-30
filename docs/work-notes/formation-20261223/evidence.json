@@ -1,0 +1,74 @@
+{
+  "files": {
+    "captive_initiative.py": "902ffd1f21f72af62479d3e4daad5315a08b55fc62418c5d37306ceb6d9032c2",
+    "clear_exit.mjs": "84ab509c8cc6f23d41d8edef0c421e1d4b0cec1b1c37fbaee98a3a9dffe2f51e",
+    "formation.mjs": "656b55302eb77b86e378d506c501eadd02846e5838d1c5c4895094d60075256d",
+    "formation_bend.mjs": "dca663e2dc29cc4c79e09cc131b6d391cd449c608a62a3d0f9e71b2e7bf8d59e",
+    "formation_bend.py": "2c9aef9391aaa18ebd53d5554c62e68c88abfd754a2bf22236e6d6e2da526484",
+    "formation_cases.py": "e23bb5eb622d0a975068b0e34ba4b214c861ac3ae3c0a55646e3ee6944bb830d",
+    "formation_check.mjs": "5413d9427f3ea02b9987c0135ac0243e349c76fd96f12b60ce0c2135257f2434",
+    "formation_contact.py": "ff5adcaec4a4a172e03137909dcd22e331f31641309b6e9beb0a827070280b1e",
+    "formation_continue.mjs": "8eb39600ab24d79004e938432e203bfadfc0bdf0483ff3e85667b661b22e4b4d",
+    "formation_continue.py": "68907084284fefc5eff34b779806602d21bcb23e72c6d5600f47880a1d765a7f",
+    "formation_map.py": "c0bb4050c2e175c7402acec2a8484a6e92878c875d245a92bbfc1b3627e096cf",
+    "formation_march.py": "a49fb8912a61024f64689c688a1c9032ed142cabd66603f6ca68b30f495a377f",
+    "formation_metrics.py": "1b3faac62f630d5e51bf016cc1cb747e992f672af30682a1e007d08b03342e9d",
+    "formation_report.py": "d03cdcd7f9c2f41ab814602d801ccf8adbe7ac83643e16e2488db72a03e94838",
+    "formation_secondary.py": "a1a04f1fb1722e48dc411281e4b6c54c9c928a38b3c1a6ecc8b41d2b5d974957",
+    "formation_trials.py": "ef71b5667f92baa6557fe578ae2f859d8874e18482a9ea5a3fd5f8f35e971318"
+  },
+  "parents": {
+    "1E": "a57541f6a8f69f1f070b725126c25a16cff96b30a99662687e7fcfc9efba6773",
+    "3A": "0dbc624b12620f40228569d630972971d7447f763f0d301d8202032de13ca789",
+    "3E": "d17ce23df4662efe3ac7bcda3b77433832899370b4d2db106c4b2e46cc70d555"
+  },
+  "programs": {
+    "1E": [
+      "2710ba3ed08eef8e26fa553d0c39df258cedf3285562c1b0ff728d02037852b0",
+      "b5e15703f2052e8880a88fc955696e044a8f194d52b97e51b4e3e716769a2c4c",
+      "-"
+    ],
+    "3A": [
+      "0dbc624b12620f40228569d630972971d7447f763f0d301d8202032de13ca789",
+      "582efd4f07bf2258b8360f4d97578f2e6ac1d991a24f3868d0954786e58fcf38",
+      "-"
+    ],
+    "3E": [
+      "d17ce23df4662efe3ac7bcda3b77433832899370b4d2db106c4b2e46cc70d555",
+      "f644d0c621bca8fc8b52d26d31ac6535716355de70ccde4452558777f6b1a28d",
+      "9423c718efa6a87b44723b48dfa2b21ce2d87291a080f01889f4cb9937ba279f"
+    ],
+    "bend": "022269360416ac1cc0bd51826ff5bf70dcea1ff1b570f4891bd59e81da186c7f",
+    "body": "91165f992fb2414145f6bd35cdb5a6bd61d41e9788e08c99f7ad2a14e9b18258",
+    "contact": "35101e5d303bbb198337c9e2a8af43280da885039d3cbc2fec754ec94abe3874",
+    "hall": "2589949d6007d805460a6df1f0559f8a0ab80efbc17e77b0335acbab2995c48a",
+    "map": "95b110d308a754a3b1b16c742c379c2e9f1662d5525f3ccdc2e4b3fbdd5f0bff",
+    "march": "9494f3c13e74a69753789d132a30d92b923ff2e918a9612c1810ec6112031248",
+    "posts": "ed55dedb79c54081d84007d873b8e7c9865f3516420990635f962ee2a956c903"
+  },
+  "rankEligible": false,
+  "schema": "local-formation-v1",
+  "scoresWritten": false,
+  "tables": [
+    [
+      "receipts.csv.gz",
+      645,
+      "415ef23ef3855aeb439d5701c33d9fc98760db364333a218b4a5495b65a258ed"
+    ],
+    [
+      "gate.csv",
+      768,
+      "9812cd39f958367292f9c5197a810d1c86ab88ddc3011b5939c117ac0d375b03"
+    ],
+    [
+      "steading.csv",
+      125,
+      "338de1e7d796ed0a2fc231992e172d7a3b8c1de681ac69d054068c2da5848164"
+    ],
+    [
+      "ritual.csv",
+      672,
+      "0205f8ea039c2611b317e19364bd220e58b107782fe2ca1f45c4ebb4924b6151"
+    ]
+  ]
+}

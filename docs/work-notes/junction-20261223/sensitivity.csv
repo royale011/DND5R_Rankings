@@ -1,0 +1,17 @@
+﻿level,grid,mode,other,sharedfull,sharedref,firstfull,firstref,secondfull,secondref,confirmedDelta,minus,plus
+1,alternating,correct,listen,3,5,0,0,0,0,0,0,0
+1,alternating,correct,react,3,4,0,1,0,0,75/512,25/256,75/512
+1,alternating,listen,follow,0,0,3,5,0,0,75/256,25/512,225/512
+1,alternating,listen,noise,3,4,0,1,0,0,75/512,25/256,75/512
+1,square,correct,listen,9,4,0,0,0,0,0,0,0
+1,square,correct,react,6,4,3,0,0,0,0,0,75/512
+1,square,listen,follow,0,0,9,4,0,0,-25/512,-125/512,25/64
+1,square,listen,noise,6,4,3,0,0,0,0,0,75/512
+2,alternating,correct,listen,5,15,0,0,0,0,-25/256,-25/256,-25/256
+2,alternating,correct,react,3,9,2,6,0,1,25/256,-25/128,125/512
+2,alternating,listen,follow,0,0,5,15,0,0,325/512,-25/256,225/256
+2,alternating,listen,noise,3,9,2,6,0,1,25/128,-25/256,175/512
+2,square,correct,listen,8,13,0,0,0,0,-25/512,-25/512,-25/512
+2,square,correct,react,3,8,5,5,2,1,775/2048,75/2048,1375/2048
+2,square,listen,follow,0,0,8,13,0,0,175/512,-75/256,375/512
+2,square,listen,noise,3,8,5,5,2,1,875/2048,175/2048,1475/2048

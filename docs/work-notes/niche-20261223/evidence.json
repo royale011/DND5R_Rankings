@@ -1,0 +1,608 @@
+{
+  "counts": {
+    "extra": 79,
+    "guard": 454,
+    "repeat": 1450,
+    "roles": 529,
+    "sample": 435
+  },
+  "files": {
+    "docs/work-notes/turn-party-20261222/evidence.json": "bde0591590242dfeb62884cb69b43093bc7c50d8fefe2617b20bb1b6326cd2d0",
+    "strength/adventure/cordon_grants.py": "aecb5335b7e08571d628f39724e73a1d10c57a2268bffada1771c8c3cd16c415",
+    "strength/adventure/crag_terms.mjs": "fa10066e0d7836550dc9eb8d03d40a3d91d18f730a9fdc447c5dd233bf075333",
+    "strength/adventure/departure/familiar_departure.mjs": "a6209ac4ef39699a11151711baf15a98061906e892c4d8b8032ce6e14b687efa",
+    "strength/adventure/departure/salsvault.py": "c1316582104226372dea234bb32dfb44f61cd77c38d9c4c6180d45224f9caf16",
+    "strength/adventure/grid_policy.py": "333879410744074820896ce40f9535a3b6db549822c283257e8bc55f39d0ff96",
+    "strength/adventure/niche_access.py": "b042bb03652aa4a124619f2d3a869be27b9fee66a7a2c0f1733b91ca7e591fd3",
+    "strength/adventure/niche_approach.js.inc": "2c4348c2102611a14c1d66933aa741aaafb455a98db50fbb83ca09d00c790062",
+    "strength/adventure/niche_contact.py": "019f20bf5cdf3aad9152c288d2b6f5987a65013b2a00e42627e9d89b584a9c09",
+    "strength/adventure/niche_ledger.py": "fd1035967da677a16313f6274d8d79be4f13a10072e27ba80170951ead963f99",
+    "strength/adventure/niche_line.py": "88da2b5db0f959581233002701218714c3a29ce494da765b1c4801d2d8d7cb2b",
+    "strength/adventure/niche_party.mjs": "933eaa6eff167353e76e627d9d7e7bb34f7b86e8431609242e75e1c77f0ee6bc",
+    "strength/adventure/niche_patrol.py": "f116c33e427fd763edf3b653d0233a77826cd3d4e4474bdc2a313d93acfdade7",
+    "strength/adventure/niche_play.py": "8f9aa775478c574bceeac19af1896db04ce98b704dece0f3b0047435b2403459",
+    "strength/adventure/niche_proof.py": "dbf0f75ab816c80a2f95ad963d789709f9fc7a20fb378b6bed944e88c94803c2",
+    "strength/adventure/niche_report.py": "eb71d7f4c9961468b445118a77de6150dc23246b7d58108921d6478ec9207968",
+    "strength/adventure/niche_role.py": "568ec830d776cf13e10b2655b7f4af973fbf5fabb9613289106bd969724853c5",
+    "strength/adventure/niche_rules.mjs": "31769fb13bb4a8a89f70dd8b8e2d15a59ca40d8df5e68a0734f7edafb300d4b1",
+    "strength/adventure/niche_second.py": "630e714e135328057fdf39154b88409cd070b2d43df9d1716e01d6b7449c247e",
+    "strength/adventure/niche_tables.py": "ddb00e1ed1d574e4ca7c8e032a10fcd931f64e17d7f6595aec2d436dc6c8c874",
+    "strength/adventure/niche_watch.py": "caa5813180879e04c8c73d071d155c0e247d02bb29d46b20e680936f0d3c769e",
+    "strength/adventure/replay_csv.py": "7a87de35e27d2f6f5e0390ed8769b6edda4c85f6022ecdd5c2c2de759bfc0522",
+    "strength/adventure/shaft_rules.mjs": "3a950f49f5319384086505bb2510a71c72303a0e888d0581efee12bef158c896"
+  },
+  "primary": "square",
+  "proof": {
+    "extra": {
+      "blocks": {
+        "arcs/standard/equal/aid-2": [
+          1,
+          "f30596095cb2cfa400832c3125cb5c1d043aa46b57497359b0c7120442514017",
+          "d7da14c6e54a165ab84cf5e89c405421ab981d08e6079072f918e8cd7a5195b4"
+        ],
+        "standard/equal/aid-2": [
+          29,
+          "91cf65fa06d40ca678132b636d8bde7a30b119fca8486ebf58ed183d31e0d760",
+          "f202fcb527d8c8aa4a21a04f7f9156f0b4b927f1d4c5769b603f8b3bf0436444"
+        ],
+        "standard/together/aid-main": [
+          47,
+          "15ef3c6815d104438320670dd08dca1a4089bd9573343ee3edb09f51aae67c5d",
+          "2eb9f0318ce23defa9fbeb4cee26759515c0dd50dd577747dd8d210d1f00b1e5"
+        ],
+        "standard/together/faces-main": [
+          2,
+          "6a2154156862cd3bc7c62399445cd2d1e63df495f0d7d6fc765d4fc462b56c88",
+          "27e20b0efd2d94f4d96480e6bd4e7805a9590b1f7cc1fab4049d8b5d9fbb30be"
+        ]
+      },
+      "geometry": {
+        "arcs/standard/equal/aid-2": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "standard/equal/aid-2": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "standard/together/aid-main": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "standard/together/faces-main": {
+          "primary": "square",
+          "quarantined": {}
+        }
+      }
+    },
+    "guard": {
+      "blocks": {
+        "roles/standard/equal/aid-1": [
+          22,
+          "0fd42c5b22cda70e2d1dbb5359ada73687d2e1241aad54318178715b2551c305",
+          "d4d757a9805074f19970fa600f0e02b20dbc0e1e30f17e38fc7f273b9b9bb9e7"
+        ],
+        "roles/standard/equal/aid-2": [
+          79,
+          "5894cfccc670b04e83b0a28daaab0fa2692b82cbaac4390a71c286cd2db140e4",
+          "b337dbcc3b944971ea2f416da29f2c7f083006ca58df30182608af03804377f4"
+        ],
+        "roles/standard/together/aid-main": [
+          120,
+          "3c354b03bd6b8415359069b2d1a69b0c2679aa85db5c2a6de3482a498120ba11",
+          "317e2f683d894c1644cd9f605b5ad89d15d91b3a8bd8a375642e42c4c7689a27"
+        ],
+        "roles/standard/together/faces-main": [
+          3,
+          "561ac312c61f9c97f2462fbccde2c16966d764d1ff38da064dcab018ff26247b",
+          "3647e81c2eba52277571f08a78b4a7516aa3bc4eb12c47689d020dc7558ca1cc"
+        ],
+        "sample/standard/equal/aid-1": [
+          23,
+          "990943e4f1473529d32064ba2cc399685ebd4f059ea900c3530eecd73cacfb1c",
+          "1898d2b179980496bf3cf7b725bf39d7e2375b0b430dd8c9ffb820a3d3fc3284"
+        ],
+        "sample/standard/equal/aid-2": [
+          81,
+          "b117bf0672427a1ea9e251424eeff0b290e884805b56a694d6693321f292d926",
+          "c503f8021fcbe50cdcfc9303c128c29699c16db3a298ad5213ff3f8a6f77d2bd"
+        ],
+        "sample/standard/together/aid-main": [
+          122,
+          "66fb734a77ff8874a6f0b2a61740565d343c9c45a1e07c3491f31668391ca8f6",
+          "915c6f0a6533f87a28674d9d0091d58ca1814b45d706967b878e8791acfcc895"
+        ],
+        "sample/standard/together/faces-main": [
+          4,
+          "941c6fee2724fc598298700ec610767de8e44d000a2b7b257078c678dcbd235f",
+          "24f2d219a2c13c4d1ad253f9b0d0f30ca86c4c37036ed32af3161b95403d0077"
+        ]
+      },
+      "geometry": {
+        "roles/standard/equal/aid-1": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "roles/standard/equal/aid-2": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "roles/standard/together/aid-main": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "roles/standard/together/faces-main": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "sample/standard/equal/aid-1": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "sample/standard/equal/aid-2": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "sample/standard/together/aid-main": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "sample/standard/together/faces-main": {
+          "primary": "square",
+          "quarantined": {}
+        }
+      }
+    },
+    "repeat": {
+      "blocks": {
+        "arcs/standard/equal/aid-1": [
+          2,
+          "7dbc739d267ce0d16ea6da17204c85fd81e92f3eedfbf5af92265e5f33c0cde0",
+          "7d46cf8cadab6489f1ed9cf435171e03927774b0ee546634bf6f5909cdd2bf77"
+        ],
+        "arcs/standard/equal/aid-2": [
+          11,
+          "e1702a8a5a8d5b501541ed217ba15ddda06385966450998140f94a45e6624b2e",
+          "d7da14c6e54a165ab84cf5e89c405421ab981d08e6079072f918e8cd7a5195b4"
+        ],
+        "arcs/standard/together/aid-main": [
+          4,
+          "bad3473350b5cd63538b78ad2d47fa3876296608158deb45aae95bbd90408f78",
+          "0ac332cd327776960a1579fe1837b74887e508ab60ffc0d57588e64ce3540b40"
+        ],
+        "standard/equal/aid-1": [
+          150,
+          "ad4a9b675a0883c937cd5de7580dc77114b8ed67e79782230f649aa2e4514468",
+          "9158e1063179131f8a19dc4d275855721c92fc1b6e6836d65e88e42dd195a700"
+        ],
+        "standard/equal/aid-2": [
+          467,
+          "a2a02f6d349dac9649cc5bdbb98338edd0a62a35dda76bf23b7cf2080e1af475",
+          "f202fcb527d8c8aa4a21a04f7f9156f0b4b927f1d4c5769b603f8b3bf0436444"
+        ],
+        "standard/equal/faces-2": [
+          11,
+          "ecc78ea6729cf8631367030a7e343ba96b116e43bbee7c9611062365627f2a37",
+          "2cc3cf022add81f29bafb4fc73eb883d4e4cf04870ba35e503d7447a228e5651"
+        ],
+        "standard/together/aid-main": [
+          789,
+          "d701761abe69c062c387ea4ba1054307d73de60c565768bd48873b84c2ad02fb",
+          "2eb9f0318ce23defa9fbeb4cee26759515c0dd50dd577747dd8d210d1f00b1e5"
+        ],
+        "standard/together/faces-main": [
+          16,
+          "e5d6e6884b0d92fda6934f962319e94cbe873d24e1301af37586c3cc96febc66",
+          "27e20b0efd2d94f4d96480e6bd4e7805a9590b1f7cc1fab4049d8b5d9fbb30be"
+        ]
+      },
+      "geometry": {
+        "arcs/standard/equal/aid-1": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "arcs/standard/equal/aid-2": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "arcs/standard/together/aid-main": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "standard/equal/aid-1": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "standard/equal/aid-2": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "standard/equal/faces-2": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "standard/together/aid-main": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "standard/together/faces-main": {
+          "primary": "square",
+          "quarantined": {}
+        }
+      }
+    },
+    "roles": {
+      "blocks": {
+        "arcs/standard/equal/aid-2": [
+          1,
+          "19f9e336d6aeeb864a92454f195841cc0cc3965f011e2529fe57aef702a90863",
+          "89ad3247e26972682eef0e7e7014ea9b144119027b3d2d010e54b41c0d2b226a"
+        ],
+        "standard/equal/aid-1": [
+          60,
+          "1273d693fd91e7877e6100e4e9a4edca461fc01013e0057956f0eb1d25ae7bb1",
+          "d17497f434726199ba93478ceecfd069f11fa89958941700c0d612332b764c25"
+        ],
+        "standard/equal/aid-2": [
+          152,
+          "97c4c9a0e65f65e6af4f6b218be9db9c9f35a97d69e3587d8dc8b955e24fd8c4",
+          "d7e53c7d0ff9df2a4412c1cdb529616d111e689790a4f35e3e23e7f4147fd3f6"
+        ],
+        "standard/equal/faces-2": [
+          1,
+          "763dafc64d2ccc5d1a2a8e50a0970f7eed1d88a931aad1aff04cc15e4c95e07c",
+          "d869a1e0c3b08ca6654f95e029140d91547752d5afad10615000b584b40f1503"
+        ],
+        "standard/together/aid-main": [
+          303,
+          "eb26779cf5493d8da4c70a7788b156843a0cf6f43cec5a3cf2da35c93fef82ec",
+          "0b1717a630b5eed945d5df8a61bc352767407047ba1cfdda328a56631ea0a9a1"
+        ],
+        "standard/together/faces-main": [
+          10,
+          "c44311bfcf635ab13c27b838f3dc3510e7eb608ee0a584299d621f15e158f116",
+          "b08d75cf9d23a22fbd0ab8e1b8bc1b6bfc36e9b08e8edcfcc1e078204555b761"
+        ],
+        "standard/together/next-main": [
+          2,
+          "3f6087655499d2e56b24fda5b8946b0167fdfa526b7c770e0ba1de7dc8e40b2b",
+          "6d82ffd4de48910fe6e36ce07149926d2a19fdbff8023f6334e282a846522634"
+        ]
+      },
+      "geometry": {
+        "arcs/standard/equal/aid-2": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "standard/equal/aid-1": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "standard/equal/aid-2": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "standard/equal/faces-2": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "standard/together/aid-main": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "standard/together/faces-main": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "standard/together/next-main": {
+          "primary": "square",
+          "quarantined": {}
+        }
+      }
+    },
+    "sample": {
+      "blocks": {
+        "arcs/standard/equal/aid-2": [
+          1,
+          "5777bf07d0211d97d4bd680043864bb6ea0fc2d10641d98b0b6902bf6cd6dece",
+          "d7da14c6e54a165ab84cf5e89c405421ab981d08e6079072f918e8cd7a5195b4"
+        ],
+        "standard/equal/aid-1": [
+          40,
+          "0c7d750c40545ce6c67cce61b14ace16763874677e6f5cd5210323aa83bfecac",
+          "9158e1063179131f8a19dc4d275855721c92fc1b6e6836d65e88e42dd195a700"
+        ],
+        "standard/equal/aid-2": [
+          140,
+          "8132cd58ecb7c785f9195070fe213467b5353c72e05a455badd50b7620ac0653",
+          "f202fcb527d8c8aa4a21a04f7f9156f0b4b927f1d4c5769b603f8b3bf0436444"
+        ],
+        "standard/equal/faces-2": [
+          1,
+          "f081a257f7f1d3e7d8414e98aae7c0652ae26b1f7976c94060608928b5311ed4",
+          "2cc3cf022add81f29bafb4fc73eb883d4e4cf04870ba35e503d7447a228e5651"
+        ],
+        "standard/together/aid-main": [
+          242,
+          "ba3aa7b316f513dfe0165d0a6870a3852740995d5384859538216d577cb72d44",
+          "2eb9f0318ce23defa9fbeb4cee26759515c0dd50dd577747dd8d210d1f00b1e5"
+        ],
+        "standard/together/faces-main": [
+          9,
+          "0b43591b49fd7292945a86c932fbaba100ae7f9bab37ae762a735841b25354a9",
+          "27e20b0efd2d94f4d96480e6bd4e7805a9590b1f7cc1fab4049d8b5d9fbb30be"
+        ],
+        "standard/together/next-main": [
+          2,
+          "9c6381a190aa0c8ac3e741a0214e684b68e3530b3b6f00ef3279da94afe17505",
+          "f0cb0dc608894c93f4372a66df6ab2126ca2a39943a94afd0f696c5020c3932f"
+        ]
+      },
+      "geometry": {
+        "arcs/standard/equal/aid-2": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "standard/equal/aid-1": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "standard/equal/aid-2": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "standard/equal/faces-2": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "standard/together/aid-main": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "standard/together/faces-main": {
+          "primary": "square",
+          "quarantined": {}
+        },
+        "standard/together/next-main": {
+          "primary": "square",
+          "quarantined": {}
+        }
+      }
+    }
+  },
+  "rankEligible": false,
+  "rules": {
+    "actions.json#/action/23": "23b43a20ca75af8a05f263a63d1926d3ae0db8abc3d740a5c3d932ecec55493b",
+    "actions.json#/action/37": "20494c6aa6049a5d679e37adb1e6be4ac49e21d056aa86db9c783208718a441f",
+    "adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/3": "52c4550f67db32410f54f676f486cffc0426e34b810a6c701f3b46b818733941",
+    "adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/3": "7ca48542ac4d560b59a3d11e132f924cf3b2f34c77f568a766fb4322fd77feca",
+    "adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/4": "59a4405c3505e518122a40c90ba18a8c025f453d494c38ef009f60cf77acb2d3",
+    "adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/7": "1d59acb41cafff6ee7aa9b2deeac9d41c6a343f5643fd3c8127c324d92820604",
+    "adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/8": "88b499a81f989825dbb3020a8668293e259ea634574922a87aaf9617e87039db",
+    "adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/9": "5224b94b805e9014b6eb2f8ed17002950e7012b4a694a491b4e456db67d957db",
+    "bestiary/bestiary-mm.json#/monster/196": "e45b3a67913119f3def784166eaac8059eec00f18b52a1c1d1c36217c34ec003",
+    "bestiary/bestiary-mm.json#/monster/425": "b60cee8fca8452f08864ef28699dc29bf6d80f17428d4005cbc0ba24b4378b18",
+    "bestiary/bestiary-mm.json#/monster/68": "adc639124cbc6c71d7ac127a0a99fd47fe68c12937ab0c88508bf20f363dedfb",
+    "conditionsdiseases.json#/condition/15": "606793214a58193493e801ee11386ca213b501099f2e2a8600d2d4a4553f290a",
+    "races.json#/race/94": "9b724811a4e86fcdc49c0ca430a612feae1bd07cd1633bc946237b041644c2c5",
+    "senses.json#/sense/3": "50a71623c8a3fe75e4400888787656a41bd905915999e52e0b8c8b85e107e55a",
+    "spells/spells-xphb.json#/spell/135": "f00c4664c5e37c142b404cecd085b33dcf0ec78b6a06bb29e9fbffb6b84ce3bb",
+    "spells/spells-xphb.json#/spell/209": "c1afdc9f41c18e55e1d2b739bf0ce7427cc22d69012f89bbb5df7bd04c5d7060",
+    "variantrules.json#/variantrule/122": "749b24f1286049a53b3ba25aa18b34e68f1e8f6e25d453bf3ab9f5cf1df6bfdc",
+    "variantrules.json#/variantrule/136": "917d1c13f073dd635232eb7edcdf73f92366aec5c9470e3e0c520aaa9424e5d5",
+    "variantrules.json#/variantrule/144": "08969ea84d71be89dd747858daea4231e59a5d285185c779bde3dd9681264a84",
+    "variantrules.json#/variantrule/166": "0a7f5b0798052f0e2fe9e5eaa09bbd95bca730b77f42cdeccbd4f0d5ef82f82e",
+    "variantrules.json#/variantrule/32": "69fb343f3cbe8b9a11ad350f819a44d7b0691576789dbc3792bf498f59e0c89b",
+    "variantrules.json#/variantrule/49": "1a2ee01861f044cb5f30d5c553f24b88ae179b63ffb3047b4454841c9d82eff1",
+    "variantrules.json#/variantrule/55": "7619de2792612d90af010649dfde7915833beb432989c05e942b2d1465c0f6d8"
+  },
+  "sample": [
+    213122002,
+    213122006,
+    213122010,
+    213122014,
+    213122018,
+    213122022,
+    213122026,
+    213122030,
+    213122034,
+    213122038,
+    213122042,
+    213122046,
+    213122050,
+    213122054,
+    213122058,
+    213122062,
+    213122066,
+    213122070,
+    213122074,
+    213122078,
+    213122082,
+    213122086,
+    213122090,
+    213122094,
+    213122098,
+    213122102,
+    213122106,
+    213122110,
+    213122114,
+    213122118,
+    213122122,
+    213122126,
+    227122002,
+    227122006,
+    227122010,
+    227122014,
+    227122018,
+    227122022,
+    227122026,
+    227122030,
+    227122034,
+    227122038,
+    227122042,
+    227122046,
+    227122050,
+    227122054,
+    227122058,
+    227122062,
+    227122066,
+    227122070,
+    227122074,
+    227122078,
+    227122082,
+    227122086,
+    227122090,
+    227122094,
+    227122098,
+    227122102,
+    227122106,
+    227122110,
+    227122114,
+    227122118,
+    227122122,
+    227122126,
+    236122002,
+    236122006,
+    236122010,
+    236122014,
+    236122018,
+    236122022,
+    236122026,
+    236122030,
+    236122034,
+    236122038,
+    236122042,
+    236122046,
+    236122050,
+    236122054,
+    236122058,
+    236122062,
+    236122066,
+    236122070,
+    236122074,
+    236122078,
+    236122082,
+    236122086,
+    236122090,
+    236122094,
+    236122098,
+    236122102,
+    236122106,
+    236122110,
+    236122114,
+    236122118,
+    236122122,
+    236122126,
+    249122002,
+    249122006,
+    249122010,
+    249122014,
+    249122018,
+    249122022,
+    249122026,
+    249122030,
+    249122034,
+    249122038,
+    249122042,
+    249122046,
+    249122050,
+    249122054,
+    249122058,
+    249122062,
+    249122066,
+    249122070,
+    249122074,
+    249122078,
+    249122082,
+    249122086,
+    249122090,
+    249122094,
+    249122098,
+    249122102,
+    249122106,
+    249122110,
+    249122114,
+    249122118,
+    249122122,
+    249122126
+  ],
+  "schema": "chimney-scout-v1",
+  "scoresWritten": false,
+  "tables": [
+    [
+      "actives.csv",
+      454,
+      "399280d38c89dccb4577941c55890c29dfdca5cc6b7615b17ef904c32f387b91"
+    ],
+    [
+      "attempts.csv",
+      28,
+      "9f62e32fae277a658b50bb2e81dd915a865b04986298215aafaea408b3bc3dd2"
+    ],
+    [
+      "cases.csv.gz",
+      4504,
+      "5d7e5cb7d3acfc0c8ce6d14cd628e37a903aefef2c682ffeee70280935688a4b"
+    ],
+    [
+      "contacts.csv.gz",
+      1651,
+      "609170a2176f26511121c4b09086b96cbeb2ba3b3a5e2e2290bd94b2b94e29a6"
+    ],
+    [
+      "history.csv",
+      331,
+      "afdb759018e093166ef2dc227c89695c031d3eb9ae54fdd937bc5c057dac452f"
+    ],
+    [
+      "interrupted.csv.gz",
+      1692,
+      "fce146956a76d50ba67efea407f581620f4757c5a3467a2c1b8446470f6a3bfb"
+    ],
+    [
+      "materials.csv",
+      18,
+      "6c89e0678a44a69fbab47afa4e69d3349cbd9fbbe5bb7353be5434fc9a19c9ac"
+    ],
+    [
+      "net.csv",
+      708,
+      "f0d80cd99f184384b787c564ac7ce3e195d8bad2cfed1b4c901196373b251dd5"
+    ],
+    [
+      "observations.csv.gz",
+      8895,
+      "937650634306bf635819ff655ad2ebdfaea6737699e5b60faa00550c6c0eca62"
+    ],
+    [
+      "order.csv",
+      86,
+      "05aded607dd6d969fa2b50fc1719c8577b6bdfae3d1f06daf8b42aea82af4cf8"
+    ],
+    [
+      "receipts.csv.gz",
+      11518,
+      "8b4e35117d7a9432131f24ac9830ec6c1d4b76a960db4701363aae37986a30a5"
+    ],
+    [
+      "roster.csv",
+      16,
+      "3851aad81121a64539c6caf1fb3a67a092491b921c2a67a9a314e95aa4b716b3"
+    ],
+    [
+      "sequence.csv.gz",
+      537,
+      "cf851f45c829a6f8f17207e8f1d3c5ebbf867dbf064a25a221680c5c42ab8206"
+    ],
+    [
+      "starts.csv.gz",
+      62464,
+      "d4f729f3c7c4af796764d8cfe4e6199c4e18c4b15989ee4ceca951570cfb7a0c"
+    ],
+    [
+      "totals.csv",
+      888,
+      "44b7de0e6a996528b5339080cf17120fc594942534f1efad9c1de558e310f3b6"
+    ]
+  ]
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>多给内存能省多久 · 5R 调度复核</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6ef;color:#172f35;font:16px/1.65 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:925px;margin:auto;padding:32px 5% 50px}h1,h2,p{margin:0 0 .6rem}h1,h2{line-height:1.28;letter-spacing:.01em}h1{font-size:clamp(25px,5vw,38px)}h2{font-size:1.38rem}section{border-top:2px solid #214549;margin:27px 0;padding-top:19px}header{font-size:13px;letter-spacing:.14em;color:#327371;margin-bottom:16px}small,.sub{display:block;color:#4f6565;font-size:14px}label{display:flex;align-items:center;gap:7px;font-size:14px;white-space:nowrap}select{background:#fffef9;color:inherit;min-height:36px;border:1px solid #9cadab;border-radius:6px;padding:5px 8px;font:inherit}select:focus{outline:3px solid #f6b647}.filters{display:flex;gap:9px 19px;flex-wrap:wrap;margin:15px 0}figure{margin:13px 0;padding:6px;background:#fffef9;border:1px solid #d9dfd8;border-radius:10px}svg{display:block;width:100%;height:auto}svg text{font:13px system-ui,sans-serif;fill:#385457}table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0}td,th{padding:7px 3px;text-align:right;border-bottom:1px solid #cedad5}th{font-weight:500;color:#465f60}td:first-child,th:first-child{text-align:left}b{color:#006954}i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}#note,#delta{padding:11px 14px;background:#e4eeea;border-left:4px solid #1d786d;font-size:.95rem}.bar{display:grid;grid-template-columns:9em 1fr 6.6em;align-items:center;gap:6px;margin:12px 4px;font-size:14px}.bar strong{text-align:right}.track{background:#e5ece8}.track div{height:13px;background:#3d7378}.bar:last-child .track div{background:#b05628}footer{font-size:13px;color:#586968} @media(max-width:560px){main{padding:19px 4% 32px}td,th{padding:6px 2px}table,.bar,small,.sub{font-size:12px}.bar{grid-template-columns:8em 1fr 6.5em}.filters{gap:8px}body{font-size:15px}}
+</style></head><body><main>
+<header>5R　／　冒险日　·　执行时间复核</header>
+<h1>多给内存，能省多久？</h1><p>原本的 680 份回执各查一次，缓存没有命中。这里加上明确的复核请求，看看哪些记录值得留下，提前做哪些工作更快。</p>
+<section><h2>固定请求顺序，改变缓存容量</h2>
+<p class="sub">相同的回执和检查，三轮墙钟中位数，越低越快。四种方法都要验证命中内容。0 MiB 是关闭可选缓存的共同起点。</p>
+<div class="filters"><label>设备<select id="host"><option value="linux16">Linux · 16 核机</option><option value="windows8">Windows · 8 核机</option></select></label><label>任务<select id="task"><option>2E</option><option>3A</option></select></label><label>磁盘<select id="path"><option value="packed">压缩副本</option><option value="tier">部分还有展开副本</option></select></label></div>
+<figure><svg id="chart" role="img" aria-label="不同缓存容量下的核验耗时"></svg></figure>
+<div class="filters"><label>查看数据<select id="mem"><option>2</option><option selected>8</option><option>32</option></select>MiB</label></div>
+<table><thead><tr><th>保留策略</th><th>毫秒</th><th>命中</th><th>边际秒/GiB</th></tr></thead><tbody id="body"></tbody></table>
+<p id="note" aria-live="polite"></p><small>边际值用相邻两档的配对节时除以增加的预算。负值表示本次加量反而更慢。曲线按容量的实际间距绘制，连接线仅供阅读。没有清空系统文件缓存。</small></section>
+<section><h2>请求可以改序时，先做什么？</h2>
+<p class="sub">随上方设备切换。固定 592 次回执检查和 416 批独立投骰，模拟不同到达条件。每组四轮，条形从零起算。此处只调整已就绪任务的顺序。</p>
+<div class="filters"><label>设备<select id="device"><option value="linux16">Linux · 16 核机</option><option value="windows8">Windows · 8 核机</option></select></label><label>外部顺序<select id="order"><option value="source">按题进入</option><option value="mixed">两题混排</option></select></label><label>容量<select id="room"><option>2</option><option>32</option></select>MiB</label></div>
+<figure id="bars"></figure><p id="delta" aria-live="polite"></p><small>只换缓存用已知的剩余需求决定保留。改派工时优先补充设备需要的同类工作，内存紧张时也优先完成最后一位使用者。配对节时先算同轮之差，再取中位数。</small></section>
+<footer>PR #4 研究记录　·　公开回执重放　·　没有改动角色得分或采样。图一按单核测读回和核验，图二计入排空、投骰结果落盘与核验，编译和设备冷启动另计。这些时间只对应所测工作。</footer>
+<script>
+const [data,groups]=__OBSERVATIONS__;
+const el=k=>document.getElementById(k), val=k=>el(k).value;
+const styles={none:['无缓存','#6d7975'],lru:['最近用过','#34588f'],gdsf:['频率和成本','#964c87'],demand:['已知需求','#007d65'],net:['可省成本','#bd5625']};
+function draw(){
+ const rows=data.filter(r=>r[0]===val('host')&&r[1]===val('task')&&r[2]===val('path')),base=rows.find(r=>r[3]==='none'),k=+val('mem'),selected=rows.filter(r=>r[4]===k);
+ const svg=el('chart'),w=Math.max(288,svg.clientWidth),h=236,x=v=>42+v/32*(w-62),ceiling=Math.ceil(Math.max(...rows.map(r=>r[5]))/4)*4,y=v=>h-30-(h-60)*v/ceiling;
+ svg.setAttribute('viewBox','0 0 '+w+' '+h);
+ let s='<text x="3" y="15">毫秒</text>';
+ for(let i=0;i<5;i++){let v=ceiling*i/4;s+='<path stroke="#d9e1dc" d="M42 '+y(v)+' H'+(w-20)+'"/><text x="34" text-anchor="end" y="'+(y(v)+4)+'">'+v+'</text>'}
+ for(let v of [0,2,8,32])s+='<text x="'+x(v)+'" y="'+(h-9)+'" text-anchor="middle">'+v+'</text>';
+ s+='<text x="'+x(20)+'" y="'+(h-9)+'" text-anchor="middle">MiB</text><path stroke="#809795" stroke-dasharray="3 3" d="M'+x(k)+' 20 V'+(h-29)+'"/>';
+ for(let [key,r] of Object.entries(styles).slice(1)){
+   let series=[base,...rows.filter(v=>v[3]===key).sort((a,b)=>a[4]-b[4])];
+   s+='<polyline points="'+series.map(t=>x(t[4])+','+y(t[5])).join(' ')+'" stroke="'+r[1]+'" fill="none" stroke-width="2.3"/>';
+   for(let t of series)s+='<circle cx="'+x(t[4])+'" cy="'+y(t[5])+'" r="'+(t[4]===k?4:2.5)+'" fill="'+r[1]+'"><title>'+r[0]+' · '+t[4]+' MiB · '+t[5]+' ms</title></circle>';
+ }
+ svg.innerHTML=s;el('body').innerHTML=[base,...selected].map(r=>'<tr><td><i style="background:'+styles[r[3]][1]+'"></i>'+styles[r[3]][0]+'</td><td>'+r[5].toFixed(2)+'</td><td>'+r[6]+'</td><td>'+(r[4]?r[7].toFixed(3):'—')+'</td></tr>').join('');
+ const diff=base[5]-selected.find(v=>v[3]==='demand')[5];
+ el('note').textContent='在 '+k+' MiB 下，按已知需求保留的耗时中位数较无缓存'+(diff>0?'缩短':'增加')+' '+Math.abs(diff).toFixed(2)+' 毫秒。';
+ el('device').value=val('host');const mode=groups.filter(r=>r[0]===val('order')&&r[1]===+val('room')&&r[2].length===1&&r[8]===val("host")),labels=['A　最近使用','B　只换缓存','C　只改派工','D　两项都改'];
+ el('bars').innerHTML=mode.map((r,i)=>'<div class="bar"><span>'+labels[i]+'</span><div class="track"><div style="width:'+r[3]*100/(r[8]==="linux16"?155:340)+'%"></div></div><strong>'+r[3].toFixed(2)+' ms</strong></div>').join('');
+ const r=mode[3];el('delta').textContent='D 相对 A 的配对节时为 '+r[6].toFixed(2)+' 毫秒，4 轮中快了 '+r[7]+' 轮。等待补充设备工作的时间从 '+mode[0][5].toFixed(2)+' 变为 '+r[5].toFixed(2)+' 毫秒。';
+}
+document.querySelectorAll('select').forEach(s=>s.onchange=draw);el('device').onchange=()=>{el('host').value=val('device');draw()};window.onresize=draw;draw();
+</script></main></body></html>

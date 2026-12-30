@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>撤令之后的交手声 · 冒险日 1A</title>
+<style>
+:root{--green:#105d4d;--amber:#96401b;--pale:#edf6ee;--line:#cbdcd1;--muted:#48635e}
+*{box-sizing:border-box}
+body{margin:0;background:#faf9f2;color:#183835;font:16px/1.67 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(94%,1000px);margin:auto;padding:18px 0 40px}
+nav,footer{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;font-size:.92rem;color:var(--muted)}
+nav{border-bottom:1px solid var(--line);padding-bottom:12px}nav b{margin-right:auto}
+a{color:var(--green);text-underline-offset:4px}
+h1,h2{font-family:serif;line-height:1.36;margin:.46em 0;text-wrap:balance}
+h1{font-size:clamp(1.7rem,4.7vw,2.65rem)}
+h1 span{display:inline-block}h2{font-size:1.36rem;margin-top:0}
+p{margin:.55em 0}
+fieldset{display:flex;flex-wrap:wrap;padding:0;margin:16px 0;border:0;gap:10px 16px;min-width:0}
+label{min-width:0;display:block;font-size:.95rem;font-weight:650;color:var(--green);flex:1 1 160px}
+label:first-child{flex:2 1 230px}
+select{display:block;width:100%;max-width:100%;font:normal 1rem/1.4 system-ui;color:#183835;background:white;border:1px solid #85a399;border-radius:5px;padding:9px 6px;margin-top:4px}
+:focus-visible{outline:3px solid #a4430f;outline-offset:3px}
+[hidden]{display:none}
+#top{margin-top:6px;border-left:4px solid var(--green);padding-left:12px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.card{background:#e6f1e8;color:var(--green);border-top:3px solid currentColor;padding:12px 15px}
+.card:last-child{background:#faf0df;color:var(--amber)}
+.card b{display:block;font:600 1.94rem/1.34 system-ui;font-variant-numeric:tabular-nums}
+.card small{color:var(--muted)}
+section{background:white;border:1px solid var(--line);border-radius:9px;margin:17px 0;padding:17px 20px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:right;padding:7px 6px;border-bottom:1px solid #e0e9e2}
+th{font-size:.93rem;font-weight:570}th:first-child{text-align:left}
+.note{color:var(--muted);font-size:.92rem}
+.track{display:block;max-width:100%;height:6px;background:#e7eee8;margin-top:2px}
+.track i{display:block;height:100%;background:var(--green)}
+#extra{margin:8px 0 0}
+@media(max-width:700px){section{padding:14px 9px}body{font-size:15px}th,td{font-size:.86rem;padding:7px 3px}fieldset{gap:9px}label{min-width:0;flex-basis:40%}label:first-child{flex-basis:100%}.cards{gap:6px}.card{padding:9px}.card b{font-size:1.5rem}}
+@media(max-width:530px){.cards{grid-template-columns:1fr}.card{display:grid;grid-template-columns:1.3fr 1fr;align-items:center}.card b{text-align:right}.card small{grid-column:1/-1}nav b{flex:0 0 100%}#extra label{flex-basis:100%}select{font-size:.93rem}}
+
+#choices{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px 16px}
+#compare{grid-column:span 4}
+#peek{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:.6em 0}
+h3{font-size:1rem;margin:16px 0 6px;color:var(--green)}
+#timeline td:last-child{white-space:normal;text-align:left}
+#timeline th:last-child{text-align:left}
+#timeline th:first-child{width:6.3em}
+#timeline td:nth-child(2){width:5em;text-align:left}
+.em{background:var(--pale)}
+summary{cursor:pointer;color:var(--green);font-weight:650}
+#consequence{background:#f9f0dc;border-left:3px solid #92531d;padding:10px}
+@media(max-width:740px){#choices{grid-template-columns:1fr 1fr;gap:8px}#choices label:first-child,#compare{grid-column:span 2}#choices label:nth-child(4){grid-column:span 2}#peek{grid-template-columns:1fr;gap:6px}}
+@media(max-width:530px){#compare select{font-size:.84rem}.card small{font-size:.85rem}#rows th{max-width:6em}#timeline td:nth-child(2){white-space:normal}}
+</style>
+<main>
+<nav><b>冒险日 1A　首领洞</b><a href="den-reentry.html">岔路口折返</a><a href="niche.html">井口侦察</a><a href="turns.html">急救时机</a></nav>
+<h1>听见交手声，要上去帮忙吗？</h1>
+<p>先头刚喊完“撤”，上面又响起打斗声。后队往下让，还是迎上去？把两种决定放回同一批冒险日，分别看送货、救人和队员能否安全回来。</p>
+<fieldset id="choices" aria-label="对照条件">
+<label>出发条件<select id="batch">
+<option value="main">原队形 · 512 对</option><option value="retry">可多试一次 · 512 对</option>
+<option value="subset">原队形子集 · 128 对</option><option value="scout">换领队 · 128 对</option><option value="watch">狼靠近井口 · 128 对</option><option value="both">换领队与狼靠近 · 128 对</option></select></label>
+<label>等级<select id="level"><option value="1">一级 · 原章</option><option value="2" selected>二级 · 对照</option></select></label>
+<label>批次<select id="part"><option value="all">合看</option><option value="A">第一批</option><option value="B">第二批</option></select></label>
+<label>量距<select id="grid"><option value="square">固定五尺</option><option value="alternating">五尺、十尺交替</option></select></label>
+<label id="compare">比较哪两种做法<select id="pair">
+<option value="listen|noise">听撤令让路 ／ 再闻交手就上</option>
+<option value="correct|listen">当场改喊求援 ／ 下回合才改口</option>
+<option value="correct|react">可改口，听令让路 ／ 可改口，再闻交手就上</option>
+<option value="react|noise">再闻交手就上，分别允许当场或下回合改口</option>
+<option value="listen|follow">分清信号 ／ 见空位就跟进</option>
+<option value="listen|stay">听撤令让路 ／ 听撤令原地等</option>
+<option value="listen|wait">听声靠近查看 ／ 等明确指令</option>
+<option value="listen|advance">听声靠近查看 ／ 先听到交战就上</option>
+<option value="listen|aid">按局势下令 ／ 一开始就求援</option>
+<option value="tight|listen">不能穿过同伴 ／ 可以穿过</option>
+<option value="edge|listen">可停井下五尺 ／ 至少退十尺</option>
+<option value="muffled|listen">全井受水声干扰 ／ 井底受干扰</option>
+<option value="hurry|listen">必要时冒险疾走 ／ 受威胁先脱离</option>
+</select></label></fieldset>
+<div id="top" aria-live="polite"></div>
+<div class="cards" id="scores"></div>
+<section>
+<h2>两队各自做到了什么</h2>
+<p class="note">只换法师这一席。另三人是牧师、魔契师、游荡者。两队各自分工。甲、乙指上面两种做法，人数按出发次数累计。</p>
+<table id="rows"><thead><tr><th scope="col">做法</th><th colspan="2" scope="colgroup">法师队</th><th colspan="2" scope="colgroup">替补队</th></tr>
+<tr><th scope="col">实际结果</th><th>甲</th><th>乙</th><th>甲</th><th>乙</th></tr></thead><tbody id="numbers"></tbody></table>
+<p class="note" id="scale"></p>
+<details><summary>哪些环节真正走通了？</summary><p class="note">同一场可以发生多件事。井口能让路还得有人成功爬下去。旧的直接跟进没有口令，相关格记为横线。</p>
+<table><thead><tr><th>现场记录</th><th>法师甲</th><th>法师乙</th><th>替补甲</th><th>替补乙</th></tr></thead><tbody id="signals"></tbody></table></details>
+</section>
+<section id="further" hidden><h2>退到井下，后来怎样了？</h2><div id="pursuit"></div><p id="fork" class="note"></p></section>
+<section>
+<h2>再看最初两轮</h2>
+<p class="note">这两个具体开局都来自二级、固定五尺的普通替补队，货车已交付。与上面的筛选独立。时间从接战算起，同一秒按先攻顺序读。</p>
+<div id="peek"><label>开局<select id="scene"><option value="227122060">撤退后挨了一击</option><option value="227122057">刚要退就卡住了</option></select></label>
+<label>做法<select id="route"><option value="listen">听令让路</option><option value="noise">再闻交战就上</option><option value="correct">受阻当场改口</option></select></label></div>
+<p id="consequence"></p>
+<table id="timeline"><thead><tr><th>回合与时间</th><th>行动者</th><th>发生了什么</th></tr></thead><tbody id="events"></tbody></table>
+<p class="note">伤势和结局供复核。队友在现场只能使用自己取得的消息。守军留守时才能沿用这批返程结果，另查的追击时点没有折算成死亡或扣分。</p></section>
+<footer>仅供核验 1A 的策略。没有改动榜单、生还权重或风险折扣。<a href="../work-notes/mouth-20261223/changes.csv">下载完整对照</a></footer>
+</main>
+<script>
+const data=@@EVIDENCE@@;
+const $=id=>document.getElementById(id);
+const names={listen:'听令让路',noise:'交手声盖过撤令',correct:'受阻当场改口',react:'当场改口，交手也上',stay:'撤令后原地等',wait:'等明确指令',advance:'无令闻声就上',aid:'一开始就求援',tight:'不能穿过同伴',edge:'可停五尺',muffled:'全井受干扰',hurry:'冒险疾走',follow:'直接跟进'};
+const show=x=>Number(x.toFixed(3)).toString();
+const change=x=>(x>0?'+':'')+x.toFixed(3);
+const card=(title,x,s)=>'<div class="card">'+title+'<b>'+change(x)+'</b><small>'+s+'</small></div>';
+function draw(){
+ const key=['batch','level','grid','part'].map(id=>$(id).value).join('|')+'|';
+ const pair=$('pair').value;
+ const [p,q]=pair.split('|');
+ const [a,b,d,n,lo,hi]=data.net[key+pair];
+ const rows=['full','ref'].flatMap(side=>[p,q].map(mode=>Object.fromEntries(data.names.map((t,i)=>[t,data.table[key+mode+'|'+side][i]]))));
+ $('top').innerHTML='<p><b>甲　'+names[p]+'　／　乙　'+names[q]+'</b></p><p>均按甲减乙。'+rows[0].n+' 对开局里，'+n+' 对的任务净增发生变化。</p>';
+ $('scores').innerHTML=card('法师队均分变化',a,'满分 100')+card('替补队均分变化',b,'满分 100')+card('相对净增变化',d,'法师队变化减替补队变化');
+ const build=(labels,quiet)=>Object.entries(labels).map(([k,title])=>'<tr'+(k==='average'||k==='safe'||k==='readyAfter'?' class="em"':'')+'><th scope="row">'+title+'</th>'+rows.map((r,i)=>'<td>'+(quiet&&i%2&&q==='follow'?'—':show(r[k]))+'</td>').join('')+'</tr>').join('');
+ $('numbers').innerHTML=build({cargo:'货车送达',hostage:'带回希尔达',openHostage:'救人未决',average:'任务均分',safe:'确认脱险',selfSafe:'其中本人',othersSafe:'其余三人',dead:'死亡',unknown:'安危未决'},false);
+ $('signals').innerHTML=build({exposed:'观察时暴露',back:'先喊撤退',afterClash:'撤令后遇袭',afterHit:'其中被击中',blocked:'先头受阻',newlyFree:'后来腾出空位',readyAfter:'成功下移',newOrder:'改喊求援',quick:'受阻当轮改口',passage:'退出狼舍'},true);
+ const subset=$('level').value+'|'+$('grid').value+'|';
+ const all=$('batch').value==='main'&&$('part').value==='all';
+ $('further').hidden=!all||!data.limits[subset+pair];
+ if(!$('further').hidden){
+   const labels=['法师队','替补队'];
+   $('pursuit').innerHTML=['full','ref'].map((s,i)=>{
+    const k=subset+p+'|'+s,[times,slow,fast]=data.pressure[k]||[0,0,0],[opportunities]=data.window[k]||[0,0];
+    return '<p><b>'+labels[i]+'按甲走</b>，有 '+times+' 次退到井下。其中 '+slow+' 次有人慢爬，'+fast+' 次在地精晚一轮才追、按固定骰序攀爬成功的条件下，时间仍够它接近井底。在所有返程记录里，有 '+opportunities+' 次具备从岔路口再出发的时间和人手。</p>';
+   }).join('');
+   const [a,b]=data.limits[subset+pair];
+   $('fork').textContent='留守和追击分开看。追得及不代表已接战。只查已交车、在岔路口休整完毕、四人都能行动的路线。假如仅改变这些路线能否送回希尔达，保持相同经历的后续一致，净增变化的两端为 '+change(a)+' 和 '+change(b)+' 分。这是上下限试算，没给第二次行动记分。';
+ }
+ $('scale').textContent='交车占 75%，送回希尔达占 25%。增援骰在同一开局内等分，所以次数可以有小数。分别去掉任意一整对开局，净增变化为 '+change(lo)+' 至 '+change(hi)+' 分。这个范围只说明单个开局的影响。';
+}
+const seats=['wizard','cleric','warlock','rogue'],hero={wizard:'替补',cleric:'牧师',rogue:'游荡者',warlock:'魔契师',Ripper:'战狼',Klarg:'克拉格','guard-a':'地精甲','guard-b':'地精乙',courier:'传令兵'};
+const desc=x=>hero[x]||x;
+const reply={hold:'等候',check:'上前核实',look:'留意井口',lower:'往下让路',up:'前去支援'};
+function describe([op,a,b,c]){
+ if(op==='call')return '喊“'+({back:'撤',help:'帮忙',up:'上来'})[a]+'”';
+ if(op==='heard')return a.length?a.map(desc).join('、')+'听见':'后队无人听清';
+ if(op==='reply')return reply[a];
+ if(op==='strike')return (c?'击中':'未击中')+desc(b);
+ if(op==='blocked')return '没有够得着的空位';
+ if(op==='down')return c==='slow'?'攀爬受阻，需十分钟':c==='fall'?'失手坠落':'从'+(a?'井下 '+a+' 尺':'井口')+'退至井下 '+b+' 尺';
+ if(op==='rejoin')return '折回';
+ return '';
+}
+function scene(){
+ const id=$('scene').value,which=$('route').value,v=data.scenes[id+'|'+which];
+ $('consequence').textContent='开局 '+id+'。'+(+v.hostage?'带回希尔达。':'未确认带回希尔达。')+Array.from(v.life,(ch,i)=>desc(seats[i])+({V:'脱险',D:'死亡','?':'安危未决'})[ch]).join('，')+'。';
+ $('events').innerHTML=v.events.map(([rd,j,at,seat,moves,hp,info])=>{
+ const guard=info.find(a=>a[0]==='strike');
+ const person=seat<4?desc(seats[seat]):guard?desc(guard[1]):'守军';
+ let line=info.map(describe);
+ for(const [who,act] of moves){
+   const what={Dodge:'闪避',Disengage:'脱离',Dash:'疾走','Ref Shortbow':'短弓射击','Ref Dagger':'匕首攻击','Sacred Flame':'圣火术',Shortbow:'短弓射击'}[act];
+   if(what)line.unshift(what);
+ }
+ for(const [i,b,a] of hp)line.push((i<4?desc(seats[i]):'守军')+'生命值 '+b+' → '+a);
+ return '<tr'+(info.some(t=>t[0]==='call')?' class="em"':'')+'><th>第 '+rd+' 轮<br>+'+at+' 秒</th><td>'+person+'</td><td>'+(line.join('，')||'继续交锋')+'</td></tr>';
+ }).join('');
+}
+$('grid').value=data.primary;
+$('choices').addEventListener('change',draw);$('peek').addEventListener('change',scene);
+draw();scene();
+</script>
+</html>

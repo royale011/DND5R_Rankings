@@ -1,0 +1,338 @@
+{
+  "date": "2026-12-11",
+  "baseHead": "2cef6dff67e9f93e005990f8a3afdf72af5eb5c7",
+  "edition": "b91a1b421d0a11ddb5bcc549ac2e611a779e4a10ba4f9308991d21a0d5346c0b",
+  "rankEligible": false,
+  "complete": false,
+  "scope": "Explicit two-sortie local route and real locator handoff; not complete Steading or ranking",
+  "sourceCounts": {
+    "aliases": 180,
+    "uniqueObjects": 179,
+    "files": 14
+  },
+  "files": [
+    {
+      "path": "strength/adventure/steading_edition.py",
+      "beforeSha256": null,
+      "afterSha256": "5081cb3f8382a9db1d0927443660b48fd7336ef9948dded10cae18c80cfcbfd0"
+    },
+    {
+      "path": "strength/adventure/steading_sources.py",
+      "beforeSha256": null,
+      "afterSha256": "866de62c9419c1f514f405726338f84a4bf3c012bcdef18d137bce878de310cd"
+    },
+    {
+      "path": "strength/adventure/steading_characters.py",
+      "beforeSha256": null,
+      "afterSha256": "94a3c4e50615b339f7d90f509603d605099d57322b75547f28c130d672c60b49"
+    },
+    {
+      "path": "strength/adventure/steading_roster.json",
+      "beforeSha256": null,
+      "afterSha256": "6fcee7fc8fb3791e4bc0a53892a174f1530d24dda5d11e266a6db33ecf41f15d"
+    },
+    {
+      "path": "strength/adventure/steading.mjs",
+      "beforeSha256": null,
+      "afterSha256": "f6a3248d37630395e811a589c74c9b2c322d11a7288b5ebb62b8d3c843e06cb0"
+    },
+    {
+      "path": "strength/adventure/steading_turns.mjs",
+      "beforeSha256": null,
+      "afterSha256": "6c39db62d71177efb3e721b0c9b8baac39d5ce504f4594ee294c30b0cfa23934"
+    },
+    {
+      "path": "strength/adventure/steading_geometry.mjs",
+      "beforeSha256": null,
+      "afterSha256": "185f478a059832af712e1559e0a1cc35cfd4be3444a28abc77b34310f2f3111b"
+    },
+    {
+      "path": "strength/adventure/steading_policy.mjs",
+      "beforeSha256": null,
+      "afterSha256": "9292e71c1d0dabf8f372476440df0047ff7cf94a21666c99595873fda39fbcef"
+    },
+    {
+      "path": "strength/adventure/steading_effects.mjs",
+      "beforeSha256": null,
+      "afterSha256": "7228e3014c5c3b586c8278089e9a6878c3d189bbda119c6c8faa2b481d477c09"
+    },
+    {
+      "path": "strength/adventure/steading_context.mjs",
+      "beforeSha256": null,
+      "afterSha256": "d647840aeba0ee3d065ffd33183f74d0124153bc6531c1d17508dd65fb44d94f"
+    },
+    {
+      "path": "tests/test_adventure_steading.py",
+      "beforeSha256": null,
+      "afterSha256": "f5e76dfe9e8c175ab988d85d6e1e4a5bb95b320bb0d53a3786507e46af35198c"
+    },
+    {
+      "path": "tests/adventure_steading.mjs",
+      "beforeSha256": null,
+      "afterSha256": "1dcdbc797d8200150c9b1d46e882360b9db02b0dc8683d21ad20c80d7cb560f2"
+    },
+    {
+      "path": "tests/adventure_steading_geometry.mjs",
+      "beforeSha256": null,
+      "afterSha256": "993a62e50126478fd53b0ae2afc18e56a9af6acde469985b2e9f3e9dd6162673"
+    }
+  ],
+  "validation": {
+    "coldPython": 3,
+    "coldSeconds": 72.689,
+    "flowModes": 15,
+    "flowGeometry": true,
+    "flowSeconds": 98.55938011000399,
+    "pcEntries": 16,
+    "pcScenarioOutputsEqualFlow": 15,
+    "pcSeconds": 80.6000524389674,
+    "physicalPC": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "threadPools": 1,
+    "noPCMechanismRetries": true,
+    "pcColdPython": false
+  },
+  "inputArchiveSha256": "17a506b2b7a0449e1857b4400170ea473c39c0d191b291e09465584669216655",
+  "fixed": [
+    "closed-door cargo passage",
+    "Mage Hand actual current object position",
+    "private exit-variant information leakage",
+    "physical Shield item source reference"
+  ],
+  "variants": {
+    "complete": {
+      "mode": "complete",
+      "supply": [
+        {
+          "id": "u11-hill-01",
+          "pick": 3779,
+          "assembled": 3893,
+          "left": 4247,
+          "west": [
+            [
+              3887,
+              9.999999999999996,
+              19.999999999999993
+            ]
+          ]
+        },
+        {
+          "id": "u11-hill-02",
+          "pick": 3770,
+          "assembled": 3866,
+          "left": 4250,
+          "west": [
+            [
+              3854,
+              1.7305898398896176,
+              3.461179679779235
+            ],
+            [
+              3860,
+              8.269410160110377,
+              16.538820320220754
+            ]
+          ]
+        }
+      ],
+      "scope": "one explicit local route, not rating",
+      "at": 10572,
+      "opened": 10080,
+      "read": 10092,
+      "present": 10566,
+      "acquired": {
+        "at": 10086,
+        "point": [
+          -102.5,
+          255,
+          -30
+        ]
+      },
+      "received": 10570,
+      "actualWounds": [
+        51,
+        42,
+        80,
+        80
+      ],
+      "checks": 14
+    },
+    "split": {
+      "mode": "split",
+      "checks": 6,
+      "localResolved": false,
+      "stop": "passed-last-intercept",
+      "gaps": [],
+      "at": 9690,
+      "forces": [
+        {
+          "id": "force1",
+          "members": [
+            "u11-hill-01",
+            "u11-ogre-01",
+            "u11-hill-02",
+            "u11-ogre-02"
+          ],
+          "halted": true,
+          "passed": []
+        },
+        {
+          "id": "force2",
+          "members": [
+            "u11-hill-03",
+            "u11-ogre-03",
+            "u11-hill-04",
+            "u11-ogre-04"
+          ],
+          "halted": false,
+          "passed": [
+            "u11-hill-03"
+          ]
+        }
+      ]
+    },
+    "asymmetric": {
+      "mode": "asymmetric",
+      "supply": [
+        {
+          "id": "u11-hill-01",
+          "pick": 3779,
+          "assembled": 3893,
+          "left": 4247,
+          "west": [
+            [
+              3887,
+              9.999999999999996,
+              19.999999999999993
+            ]
+          ]
+        },
+        {
+          "id": "u11-hill-02",
+          "pick": 3770,
+          "assembled": 3866,
+          "left": 4244,
+          "west": [
+            [
+              3854,
+              1.7305898398896176,
+              3.461179679779235
+            ],
+            [
+              3860,
+              8.269410160110377,
+              16.538820320220754
+            ]
+          ]
+        }
+      ],
+      "checks": 6,
+      "localResolved": true,
+      "stop": "local-chain-complete",
+      "gaps": [],
+      "at": 10614,
+      "forces": [
+        {
+          "id": "force1",
+          "members": [
+            "u11-hill-01",
+            "u11-hill-02",
+            "u11-hill-03",
+            "u11-ogre-01"
+          ],
+          "halted": true,
+          "passed": []
+        },
+        {
+          "id": "force2",
+          "members": [
+            "u11-hill-04",
+            "u11-ogre-02",
+            "u11-ogre-03",
+            "u11-ogre-04"
+          ],
+          "halted": true,
+          "passed": []
+        }
+      ]
+    },
+    "displaced": {
+      "mode": "displaced",
+      "opened": 10080,
+      "at": 10086,
+      "gaps": [
+        {
+          "reason": "眼前无可用法师之手取得的原图；另行搜索或接手未绑定",
+          "sourceRef": "project:3A-steading-local-v1"
+        }
+      ]
+    },
+    "nearby": {
+      "mode": "nearby",
+      "opened": 10080,
+      "approach": {
+        "at": 10086,
+        "action": "control Mage Hand",
+        "id": "wizard",
+        "channel": "main",
+        "interaction": "approach",
+        "from": [
+          -75,
+          245,
+          -30
+        ],
+        "to": [
+          -85,
+          265,
+          -30
+        ],
+        "feet": 22.360679774997898
+      },
+      "trip": {
+        "at": 10092,
+        "action": "control Mage Hand",
+        "id": "wizard",
+        "channel": "main",
+        "itemId": "d33-rift-map",
+        "handFrom": [
+          -85,
+          265,
+          -30
+        ],
+        "from": [
+          -88,
+          262,
+          -30
+        ],
+        "to": [
+          -102.5,
+          255,
+          -30
+        ],
+        "feet": 20.343882875223905,
+        "pounds": 0.1,
+        "sourceRef": "5etools-src/data/spells/spells-xphb.json#/spell/217",
+        "received": true,
+        "inventoryActionId": "steading-hand:wizard:1078"
+      }
+    }
+  },
+  "limitations": [
+    "whole-hall and cloud-giant alarm response",
+    "random arrivals and other entrances",
+    "capture and escort",
+    "active bridge destruction",
+    "ammunition recovery",
+    "cross-contact rests",
+    "Tome recreation and name rewriting",
+    "other character effects and strategies"
+  ]
+}

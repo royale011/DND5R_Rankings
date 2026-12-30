@@ -1,0 +1,6989 @@
+{
+  "followup": {
+    "Ref": {
+      "recovered": 56,
+      "savedVsWatch": 5,
+      "spent": 56
+    },
+    "Warlock": {
+      "recovered": 12,
+      "savedVsWatch": 10,
+      "spent": 12
+    }
+  },
+  "gate": {
+    "donorReleases": 17,
+    "donorWithdrawal": 0,
+    "lowReleases": 17,
+    "lowWithdrawal": 11,
+    "pairs": 30,
+    "rankEligible": false,
+    "sameRescued": 30
+  },
+  "implementation": {
+    "aid_checks.py": "f7cbfc07c0903b4e7d6f3f50f88f4cd0610daca6075e1c6c314aa4e28d177281",
+    "aid_continuation.py": "58c63ac60c98ab7149e878ae7d22d7f1d450a78d001b258eb63a51f8e84fb6fc",
+    "aid_edition.py": "37cf41cde5c7fd4ee35a3bc77b513d787e1be7c94b30033e1fa9913994cce9a8",
+    "aid_handover.mjs": "79ff11351732a516d730dabd0d74bb640e4c4621dbea2e4787541aa24014d2c5",
+    "aid_horizon.py": "29e487578407bf8ec923e4c15527bc1d5b7b40041f2536ed13208d081fa5908f",
+    "aid_relay.mjs": "6432d2b5b8b64e3e936f0baaa2c724d37a425a39588048359352a5cd634d56ca",
+    "aid_relay.py": "2b074e080903ccb038e1976a679bb507913e4d7ddc6f890d737b59062d90ed03",
+    "aid_report.py": "2e999da61c8c576016a68ec4d34de98eb4ea7f076ffdab837e8db622df80b1fe",
+    "aid_roles.py": "8bcf11f390481f709584c383fcc87cc32a8d22cc51141cd6707619e385d5d6a4",
+    "aid_trials.py": "51c684196771ee4ce13e19632763e7b0a7e9f54bf873f02d8471df35bbf24fef",
+    "card_contracts.mjs": "8ef177b843319433c9ba6a93e0fb8f846a2d1c9c7f06d78562dbb0a401ad76d7",
+    "chain_checks.py": "bf2b9c80618b530c6942d881ec9b82120f2b7fb7e0519cfbdb82a9e2f57e6c38",
+    "field_challenges.py": "90cb5f0a6e3a8cdd81a501dff896c7c773498a5eb057f16b65c1db4e63ce2481",
+    "marginal.py": "4759da58da2fb4880c847b2a7db403920ca96c1de8150dd6ab974e594c2376c0",
+    "ordinary_seat.mjs": "6970df8ec4e8b5aa404acc2e5ba1b06b3aeaf139c0cdc1b943f4298b50ddc092",
+    "paired_outcomes.py": "565c2131633afa8ad8c3466ce30199283e2f3ef9898b8fce954551c25b951fd7",
+    "receipt_observer.mjs": "a16823bf38351415b055ce1e24912dc649ff14b947c318fa2ba8a11b20f8c18b",
+    "recovery_report.py": "8e68b9239e02db5552d8ac215489b79293fff5f11aa207c29d3c7ccf090b0285",
+    "relief_ledger.py": "8eee44c239b194400572f641f396956d8ca2f11c50ee043f7f695dfc0c071735",
+    "response_value.py": "5deea0c8db69d6c59ba891d1d7df1772e7a6c3702c399b1bd78f06838b94a6e7"
+  },
+  "inputs": "b3cb221aeb639b7f9110e62474742584b1b136e73aa8597fb6871fea28f570d6",
+  "layouts": 23,
+  "openingReplay": 576,
+  "rankEligible": false,
+  "runs": 6848,
+  "scenes": {
+    "after/closing": {
+      "Ref": {
+        "allSafe": 128,
+        "allSafeAfterFailed": 56,
+        "complete": 128,
+        "failed": 56,
+        "installedOne": 0,
+        "launched": 72,
+        "passed": 72,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 56,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "Warlock": {
+        "allSafe": 128,
+        "allSafeAfterFailed": 12,
+        "complete": 128,
+        "failed": 12,
+        "installedOne": 0,
+        "launched": 116,
+        "passed": 116,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 12,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 5,
+          "waterSavings": 5
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 3,
+          "waterSavings": 3
+        },
+        "previous": {
+          "pairs": 96,
+          "rallyDifference": 36,
+          "waterSavings": 36
+        }
+      },
+      "differences": {
+        "bothFailed": 12,
+        "bothFailedAllSafe": 12,
+        "bothPassed": 72,
+        "differentExitTimes": 0,
+        "differentMeetings": 41,
+        "differentRollResultSameRescue": 44,
+        "onlyClass": 44,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 44
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 128,
+          "open": 0,
+          "tie": 128,
+          "up": 0
+        },
+        "condition": "975165958a11d88ec166b643128d2dab0dbc84f0a03fd8a03a2611c5ccac6fb8",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "after/declined-10800": {
+      "Ref": {
+        "allSafe": 0,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 0,
+        "pending": 0,
+        "people": 0,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 0,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 0,
+        "pending": 0,
+        "people": 0,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 0,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "4a8a9b6ced26e019d120858b1cb8db5390232c5faab6880e7c08374f9e1e014f",
+        "parts": {
+          "rescues/1": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "after/declined-14400": {
+      "Ref": {
+        "allSafe": 0,
+        "complete": 0,
+        "installedOne": 0,
+        "launched": 0,
+        "pending": 0,
+        "people": 0,
+        "thirdPaid": 0,
+        "unfinished": 32,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 0,
+        "complete": 0,
+        "installedOne": 0,
+        "launched": 0,
+        "pending": 0,
+        "people": 0,
+        "thirdPaid": 0,
+        "unfinished": 32,
+        "wizard4": 64
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 0,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "a17f96af098414f61dd55377c6443e1bd768bfa82f20a79414f56c23fa828236",
+        "parts": {
+          "rescues/1": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "after/declined-3600": {
+      "Ref": {
+        "allSafe": 0,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 0,
+        "pending": 0,
+        "people": 0,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 0,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 0,
+        "pending": 0,
+        "people": 0,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 0,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "6f3fce196ff295aec38b77389992bc6feb91042d6f549a6d205044a11d7ce6a8",
+        "parts": {
+          "rescues/1": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "after/declined-60": {
+      "Ref": {
+        "allSafe": 0,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 0,
+        "pending": 0,
+        "people": 0,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 0,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 0,
+        "pending": 0,
+        "people": 0,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 0,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "1677094a498924bfff9e9318b9dd3d2825d64d3ae801874fb2771dd8ad37d265",
+        "parts": {
+          "rescues/1": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "after/declined-ready": {
+      "Ref": {
+        "allSafe": 0,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 0,
+        "pending": 0,
+        "people": 0,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 0,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 0,
+        "pending": 0,
+        "people": 0,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 0,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "4519625f88c774d406e7a7997bf373845e799601e8bbc6f6701600e27a0ad156",
+        "parts": {
+          "rescues/1": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "after/declined-ready-rest": {
+      "Ref": {
+        "allSafe": 0,
+        "complete": 0,
+        "installedOne": 0,
+        "launched": 0,
+        "pending": 0,
+        "people": 0,
+        "thirdPaid": 0,
+        "unfinished": 32,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 0,
+        "complete": 0,
+        "installedOne": 0,
+        "launched": 0,
+        "pending": 0,
+        "people": 0,
+        "thirdPaid": 0,
+        "unfinished": 32,
+        "wizard4": 64
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 0,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "298732b2cfa0bcd136ef15c0a394412b9e54f5070dfa1b61e326adaf1c20254c",
+        "parts": {
+          "rescues/1": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "after/declined-skip": {
+      "Ref": {
+        "allSafe": 0,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 0,
+        "pending": 0,
+        "people": 0,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 0,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 0,
+        "pending": 0,
+        "people": 0,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 0,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "1c193f99b906e6039623fa2a42923c1b2adb9908b33ff29fa31a8263ade1e789",
+        "parts": {
+          "rescues/1": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "after/early": {
+      "Ref": {
+        "allSafe": 128,
+        "allSafeAfterFailed": 53,
+        "complete": 128,
+        "failed": 53,
+        "installedOne": 0,
+        "launched": 14,
+        "passed": 75,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 128,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "Warlock": {
+        "allSafe": 128,
+        "allSafeAfterFailed": 11,
+        "complete": 128,
+        "failed": 11,
+        "installedOne": 0,
+        "launched": 22,
+        "passed": 117,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 128,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 5,
+          "waterSavings": 0
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 4,
+          "waterSavings": 0
+        },
+        "previous": {
+          "pairs": 96,
+          "rallyDifference": 33,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "bothFailed": 11,
+        "bothFailedAllSafe": 11,
+        "bothPassed": 75,
+        "differentExitTimes": 0,
+        "differentMeetings": 0,
+        "differentRollResultSameRescue": 42,
+        "onlyClass": 42,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 128,
+          "open": 0,
+          "tie": 128,
+          "up": 0
+        },
+        "condition": "4837fa682cd0e6b3ab94c04b30504a11c7bcab1cd8666bf0be109f55242c72e6",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "after/hold": {
+      "Ref": {
+        "allSafe": 128,
+        "allSafeAfterFailed": 56,
+        "complete": 72,
+        "failed": 56,
+        "installedOne": 0,
+        "launched": 72,
+        "passed": 72,
+        "pending": 56,
+        "people": 384,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 144
+      },
+      "Warlock": {
+        "allSafe": 128,
+        "allSafeAfterFailed": 12,
+        "complete": 116,
+        "failed": 12,
+        "installedOne": 0,
+        "launched": 116,
+        "passed": 116,
+        "pending": 12,
+        "people": 384,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 232
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 5,
+          "waterSavings": 0
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 3,
+          "waterSavings": 0
+        },
+        "previous": {
+          "pairs": 96,
+          "rallyDifference": 36,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "bothFailed": 12,
+        "bothFailedAllSafe": 12,
+        "bothPassed": 72,
+        "differentExitTimes": 0,
+        "differentMeetings": 44,
+        "differentRollResultSameRescue": 44,
+        "onlyClass": 44,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "49/320",
+          "low": "-21/640",
+          "n": 128,
+          "open": 56,
+          "tie": 72,
+          "up": 0
+        },
+        "condition": "ea9d2f8aca70015300bd492a18fad96831f69b00dec79efae9d0f6fc106a4574",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 72,
+            "delta_high": 56,
+            "delta_low": -12,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 44,
+            "missing_both": 12,
+            "paired": 72,
+            "total": 128
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "after/watch": {
+      "Ref": {
+        "allSafe": 128,
+        "allSafeAfterFailed": 56,
+        "complete": 128,
+        "failed": 56,
+        "installedOne": 0,
+        "launched": 72,
+        "passed": 72,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 61,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "Warlock": {
+        "allSafe": 128,
+        "allSafeAfterFailed": 12,
+        "complete": 128,
+        "failed": 12,
+        "installedOne": 0,
+        "launched": 116,
+        "passed": 116,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 22,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 5,
+          "waterSavings": 5
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 3,
+          "waterSavings": 3
+        },
+        "previous": {
+          "pairs": 96,
+          "rallyDifference": 36,
+          "waterSavings": 31
+        }
+      },
+      "differences": {
+        "bothFailed": 12,
+        "bothFailedAllSafe": 12,
+        "bothPassed": 72,
+        "differentExitTimes": 0,
+        "differentMeetings": 29,
+        "differentRollResultSameRescue": 44,
+        "onlyClass": 44,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 39
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 128,
+          "open": 0,
+          "tie": 128,
+          "up": 0
+        },
+        "condition": "73224b3090062fefb29736bd6be5e2a40ff7820731cc0ef81112bf758a38dc70",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "delegate/outside": {
+      "Ref": {
+        "allSafe": 128,
+        "allSafeAfterFailed": 0,
+        "complete": 128,
+        "installedOne": 0,
+        "launched": 128,
+        "passed": 128,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "Warlock": {
+        "allSafe": 128,
+        "allSafeAfterFailed": 0,
+        "complete": 128,
+        "installedOne": 0,
+        "launched": 128,
+        "passed": 128,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "previous": {
+          "pairs": 96,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "bothPassed": 128,
+        "differentExitTimes": 0,
+        "differentMeetings": 0,
+        "differentRollResultSameRescue": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 128,
+          "open": 0,
+          "tie": 128,
+          "up": 0
+        },
+        "condition": "b17a9cf01c9cf8715074ab570fdfbb162256855ab259c91814130664ea8f2174",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "delegate/outside-watch": {
+      "Ref": {
+        "allSafe": 128,
+        "allSafeAfterFailed": 0,
+        "complete": 128,
+        "installedOne": 0,
+        "launched": 128,
+        "passed": 128,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 13,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "Warlock": {
+        "allSafe": 128,
+        "allSafeAfterFailed": 0,
+        "complete": 128,
+        "installedOne": 0,
+        "launched": 128,
+        "passed": 128,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 13,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "previous": {
+          "pairs": 96,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "bothPassed": 128,
+        "differentExitTimes": 0,
+        "differentMeetings": 0,
+        "differentRollResultSameRescue": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 128,
+          "open": 0,
+          "tie": 128,
+          "up": 0
+        },
+        "condition": "f7d61144e546e90300de3cfd566b8773c29a067afdc3be42b7a4dc81cbed6ff5",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "grid/locks-blocked": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "42f9a3254c377ba0d8a9a19130d32b658a106b6788d9193759b4e161b1f678ff",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "grid/locks-clear": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "warlock5": 64
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "7/20",
+          "low": "7/20",
+          "n": 32,
+          "open": 0,
+          "tie": 0,
+          "up": 32
+        },
+        "condition": "75e8dbb3fdbb7b0ba2416a3a7797b571a664ba440a612f9acea1fa73a4f922ff",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 0,
+            "delta_high": 32,
+            "delta_low": 32,
+            "gains": 32,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "grid/locks-missing": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "9f25ddecdc6f1627e29fadae5817519fe915a9aa53fb712e7eef54a3c7bf2c22",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "grid/locks-rockfall": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "31f76c9bbf5a69613197f381936ea87fe2b82e9719c9fe7269e5eeed81ff394d",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "grid/standard-blocked": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "1a240b40a91993279d09a182da5b3f35c8d3612a7237bf638d0ef382d0c5cc0f",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "grid/standard-clear": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "warlock5": 64
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 32,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "9e6f0c698329d999d385e56a590328938b895e88f10056ac393422c07a149362",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "grid/standard-missing": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "0ed5f785755f61fe095af6a31b841fca380c0042aebcadc35ffcd958a9cc0ed1",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "grid/standard-rockfall": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "87e91b24324e1d66576e34d66ffd4ef38f0b3ecbaf7a4caa7333cfb4ea0dd019",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/locks-carried-rest-eye": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "e0a22d77109c89f8782cd4343e7e74f68db4016ce4cb37cfefde3e3450cbc19d",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/locks-carried-rest-map": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "warlock5": 64
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 32,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "1ee75a4d060859f67c716684b7170bdf0b0f489bf18b50d93df95a6b1283413d",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/locks-carried-skip-eye": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "25b2a587f7ae0b53deabbbc5df48b00dba1f73f3639dcd93b6c7981369c131bf",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/locks-carried-skip-map": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "warlock5": 64
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "7/20",
+          "low": "7/20",
+          "n": 32,
+          "open": 0,
+          "tie": 0,
+          "up": 32
+        },
+        "condition": "d6460935df27a4349b6b4193d4695269eb3270ce86e7ecc10c3de0742cf83806",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 0,
+            "delta_high": 32,
+            "delta_low": 32,
+            "gains": 32,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/locks-lodging-rest-eye": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "bfb312c514e4e33cc4438cc6683f5577701796b33bc9a8a8f3d89c22ac9717e2",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/locks-lodging-rest-map": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "warlock5": 64
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "7/20",
+          "low": "7/20",
+          "n": 32,
+          "open": 0,
+          "tie": 0,
+          "up": 32
+        },
+        "condition": "0443e7f5b9625eb3eaa187eb76fab7e31a4f4ab82f611e66ef24949347875800",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 0,
+            "delta_high": 32,
+            "delta_low": 32,
+            "gains": 32,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/locks-lodging-skip-eye": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "a535d54fbe320376d3fcc958312cad2d0b916bf4ce301a115dd8587590a828e5",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/locks-lodging-skip-map": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "warlock5": 64
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "7/20",
+          "low": "7/20",
+          "n": 32,
+          "open": 0,
+          "tie": 0,
+          "up": 32
+        },
+        "condition": "c16a51623406465e4067230491b0360fd2abd37ef6dab90c155b0f7b21538743",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 0,
+            "delta_high": 32,
+            "delta_low": 32,
+            "gains": 32,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/recon-carried-rest-eye": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "51fcccdd423150d0b61581b7bc08ebc76d30850c6065719b1966418fe773573e",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/recon-carried-rest-map": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "warlock5": 64
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 32,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "4a67184060d617042d84a89678fb52582fa4177dade7bd044ea2e307019c0de4",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/recon-carried-skip-eye": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "78fa8ffe995596ad50941b94792506559e02ef04ff6f3d067722d84d1fd7f974",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/recon-carried-skip-map": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "warlock5": 64
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 32,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "49e1ec026ac56b431aa7eab311ae6577c6cbba44aaaa92cdf01ab370d5eddf8a",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/recon-lodging-rest-eye": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "7fd9eba4fc8c6940dd000ba9242fd7a201f347303228c4071f9dff995d9dc4af",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/recon-lodging-rest-map": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "warlock5": 64
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 32,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "86841e30043706f6e22e65f03e1b4bf79d02d7780af925949d4cad74c33b6295",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/recon-lodging-skip-eye": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "123f3daee2b0f74fc8a3537485d80298c1e0cac7383da95e94f2c6a6cbbf089c",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/recon-lodging-skip-map": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "warlock5": 64
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 32,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "7bb2f00ccd7533d5d2ba4fdcfbc880c0cbb5d0533f43a79951d009577e6f94fe",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/standard-carried-rest-eye": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "0b382c207d407765f27bf42692558ac421ee3648e11083cb64431daf8313417f",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/standard-carried-rest-map": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "warlock5": 64
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 32,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "cb37251d43519e432720c80707c4f919feb058d031c74b581231dd1c28fecea9",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/standard-carried-skip-eye": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "6357d9ca5cd8639c33e499358561ddb7bbda332d98e9737e51b94d8a00a1f4b0",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/standard-carried-skip-map": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "warlock5": 64
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 32,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "bde05cdc0d22d6f0c17ac51fab886874d7c0e72c449bbc9f97ff94cc461eb3a7",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/standard-lodging-rest-eye": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "589ff75fcc66e3dc20eb7e458ff08d65d8a31de5e639d36db75af26a8f9a2ded",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/standard-lodging-rest-map": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "warlock5": 64
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 32,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "18ec2b160efa3907e8f4fed17b5ae0a0d11533e1a796546489b115bbdd23d13f",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/standard-lodging-skip-eye": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "8b6baf807caed033c765715d880bb9453093f7bdde939fb53ac9f6334f83f065",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "road/standard-lodging-skip-map": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "warlock5": 64
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 32,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "46910f94ad3c4a8faaa712273e7996286c931b6d955d986469ec60ee8bb131be",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "seat/declined": {
+      "Ref": {
+        "allSafe": 0,
+        "complete": 0,
+        "installedOne": 0,
+        "launched": 0,
+        "pending": 128,
+        "people": 0,
+        "thirdPaid": 0,
+        "unfinished": 0
+      },
+      "Warlock": {
+        "allSafe": 0,
+        "complete": 0,
+        "installedOne": 0,
+        "launched": 0,
+        "pending": 128,
+        "people": 0,
+        "thirdPaid": 0,
+        "unfinished": 0
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "previous": {
+          "pairs": 96,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 0,
+        "differentMeetings": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "7/20",
+          "low": "-7/20",
+          "n": 128,
+          "open": 128,
+          "tie": 0,
+          "up": 0
+        },
+        "condition": "318c7b9a6ed1ba88cfb07bc1e4dab77bb0a4d1df0751402424bba3a97dd256b9",
+        "parts": {
+          "rescues/1": {
+            "both_no": 128,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/2": {
+            "both_no": 128,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/3": {
+            "both_no": 128,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 0,
+            "delta_high": 128,
+            "delta_low": -128,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 128,
+            "paired": 0,
+            "total": 128
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "seat/outside": {
+      "Ref": {
+        "allSafe": 128,
+        "allSafeAfterFailed": 56,
+        "complete": 72,
+        "failed": 56,
+        "installedOne": 0,
+        "launched": 72,
+        "passed": 72,
+        "pending": 56,
+        "people": 384,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 144
+      },
+      "Warlock": {
+        "allSafe": 128,
+        "allSafeAfterFailed": 12,
+        "complete": 116,
+        "failed": 12,
+        "installedOne": 0,
+        "launched": 116,
+        "passed": 116,
+        "pending": 12,
+        "people": 384,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 232
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 5,
+          "waterSavings": 0
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 3,
+          "waterSavings": 0
+        },
+        "previous": {
+          "pairs": 96,
+          "rallyDifference": 36,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "bothFailed": 12,
+        "bothFailedAllSafe": 12,
+        "bothPassed": 72,
+        "differentExitTimes": 0,
+        "differentMeetings": 44,
+        "differentRollResultSameRescue": 44,
+        "onlyClass": 44,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "49/320",
+          "low": "-21/640",
+          "n": 128,
+          "open": 56,
+          "tie": 72,
+          "up": 0
+        },
+        "condition": "42d3aa3189e9032f24c3d5688ba342635c83ff415f2c4b13b826be001bef2fb8",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 72,
+            "delta_high": 56,
+            "delta_low": -12,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 44,
+            "missing_both": 12,
+            "paired": 72,
+            "total": 128
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "seat/outside-early": {
+      "Ref": {
+        "allSafe": 128,
+        "allSafeAfterFailed": 53,
+        "complete": 128,
+        "failed": 53,
+        "installedOne": 0,
+        "launched": 14,
+        "passed": 75,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 128,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "Warlock": {
+        "allSafe": 128,
+        "allSafeAfterFailed": 11,
+        "complete": 128,
+        "failed": 11,
+        "installedOne": 0,
+        "launched": 22,
+        "passed": 117,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 128,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 5,
+          "waterSavings": 0
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 4,
+          "waterSavings": 0
+        },
+        "previous": {
+          "pairs": 96,
+          "rallyDifference": 33,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "bothFailed": 11,
+        "bothFailedAllSafe": 11,
+        "bothPassed": 75,
+        "differentExitTimes": 0,
+        "differentMeetings": 0,
+        "differentRollResultSameRescue": 42,
+        "onlyClass": 42,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 128,
+          "open": 0,
+          "tie": 128,
+          "up": 0
+        },
+        "condition": "f649edc65f6ec9ae30cd0d644f9fd66a93021b42bf916464ca947b56883281fb",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "seat/outside-watch": {
+      "Ref": {
+        "allSafe": 128,
+        "allSafeAfterFailed": 56,
+        "complete": 128,
+        "failed": 56,
+        "installedOne": 0,
+        "launched": 72,
+        "passed": 72,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 61,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "Warlock": {
+        "allSafe": 128,
+        "allSafeAfterFailed": 12,
+        "complete": 128,
+        "failed": 12,
+        "installedOne": 0,
+        "launched": 116,
+        "passed": 116,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 22,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 5,
+          "waterSavings": 5
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 3,
+          "waterSavings": 3
+        },
+        "previous": {
+          "pairs": 96,
+          "rallyDifference": 36,
+          "waterSavings": 31
+        }
+      },
+      "differences": {
+        "bothFailed": 12,
+        "bothFailedAllSafe": 12,
+        "bothPassed": 72,
+        "differentExitTimes": 0,
+        "differentMeetings": 29,
+        "differentRollResultSameRescue": 44,
+        "onlyClass": 44,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 39
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 128,
+          "open": 0,
+          "tie": 128,
+          "up": 0
+        },
+        "condition": "a47957edd0483802ebcb3f206b138c0bc7fc853971eb91f2635e70c68b0c08fa",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "seat/reserve-pact": {
+      "Ref": {
+        "allSafe": 128,
+        "complete": 128,
+        "installedOne": 0,
+        "launched": 128,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "Warlock": {
+        "allSafe": 128,
+        "complete": 128,
+        "installedOne": 0,
+        "launched": 128,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "previous": {
+          "pairs": 96,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 14,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 128,
+          "open": 0,
+          "tie": 128,
+          "up": 0
+        },
+        "condition": "73f834b35e5d7193b9c4f93f33daeef2506fb7f1f5c05b5af0a8b5255ac4f9e8",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "seat/reserve-wizard": {
+      "Ref": {
+        "allSafe": 128,
+        "complete": 128,
+        "installedOne": 0,
+        "launched": 128,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "Warlock": {
+        "allSafe": 128,
+        "complete": 128,
+        "installedOne": 0,
+        "launched": 128,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "warlock5": 256
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "previous": {
+          "pairs": 96,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 14,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 128,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 128,
+          "open": 0,
+          "tie": 128,
+          "up": 0
+        },
+        "condition": "f1a0f8c63df29fd80ea86bf062f37a2c0b87792a515f27d3714b15633bf84a27",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "seat/retain": {
+      "Ref": {
+        "allSafe": 128,
+        "complete": 128,
+        "installedOne": 0,
+        "launched": 128,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "Warlock": {
+        "allSafe": 128,
+        "complete": 128,
+        "installedOne": 0,
+        "launched": 128,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "warlock5": 256
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "previous": {
+          "pairs": 96,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 14,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 128,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 128,
+          "open": 0,
+          "tie": 128,
+          "up": 0
+        },
+        "condition": "f5eca14eea7fcba1f4963c6ceb0633978d76145f98d27a2090f692bc5937f183",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "seat/screened": {
+      "Ref": {
+        "allSafe": 128,
+        "complete": 128,
+        "installedOne": 0,
+        "launched": 128,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "Warlock": {
+        "allSafe": 128,
+        "complete": 128,
+        "installedOne": 0,
+        "launched": 128,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "previous": {
+          "pairs": 96,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 14,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 128,
+          "open": 0,
+          "tie": 128,
+          "up": 0
+        },
+        "condition": "5a3ae3d5faf4484f1cefc0743f59ecdb2bf1e3d2302acdbe78f376f2817b03fb",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "seat/split": {
+      "Ref": {
+        "allSafe": 128,
+        "allSafeAfterFailed": 57,
+        "complete": 128,
+        "failed": 57,
+        "installedOne": 0,
+        "launched": 128,
+        "passed": 71,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "Warlock": {
+        "allSafe": 128,
+        "allSafeAfterFailed": 9,
+        "complete": 128,
+        "failed": 9,
+        "installedOne": 0,
+        "launched": 128,
+        "passed": 119,
+        "pending": 0,
+        "people": 384,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 256
+      },
+      "batches": {
+        "extra-1": {
+          "pairs": 16,
+          "rallyDifference": 5,
+          "waterSavings": 0
+        },
+        "extra-2": {
+          "pairs": 16,
+          "rallyDifference": 7,
+          "waterSavings": 0
+        },
+        "previous": {
+          "pairs": 96,
+          "rallyDifference": 36,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "bothFailed": 9,
+        "bothFailedAllSafe": 9,
+        "bothPassed": 71,
+        "differentExitTimes": 0,
+        "differentMeetings": 1,
+        "differentRollResultSameRescue": 48,
+        "onlyClass": 48,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 128,
+          "open": 0,
+          "tie": 128,
+          "up": 0
+        },
+        "condition": "350dacc0b38b52708858f2aee56137166ed31b3aa6c3fc04c11415f68cc9c6e4",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 128,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 128,
+            "total": 128
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "view/locks-blocked": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "9b908a8499fe5512d4dfca41ca2ff795f50537b2ae4d66cf14d07ec83d4da5e7",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "view/locks-clear": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "2faad592330f5a31ed5703952252a65684e012bf0a2030b8de7110225c95f12a",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "view/locks-missing": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "6bcb0881ec37de0582a6b1b87a49f3c0730d7e081a6cbf4efdf662fec76926b4",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "view/locks-rockfall": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "4927a98f1c6eca9861c763adb40507b9cfa8fb1bf2e364ca571f903d4d90505f",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "view/standard-blocked": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "0d3f0fbd18bbb31733f63e1ac05d2c65530dbe8df153fbd47fa42334fa7161d6",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "view/standard-clear": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 32,
+        "installedOne": 0,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 0,
+        "wizard4": 64
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "0da12419c2ea0d1f8d74cfefff481c59ddf8942d2623b4a5a2e0e6303787437e",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "view/standard-missing": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "b2157036db0c6b8adc3deedf16e49d5bbe3eaed8a82e9bb585000b130c6b661a",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    },
+    "view/standard-rockfall": {
+      "Ref": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "Warlock": {
+        "allSafe": 32,
+        "complete": 0,
+        "installedOne": 32,
+        "launched": 32,
+        "pending": 0,
+        "people": 96,
+        "thirdPaid": 0,
+        "unfinished": 32
+      },
+      "batches": {
+        "extra-3": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        },
+        "extra-4": {
+          "pairs": 16,
+          "rallyDifference": 0,
+          "waterSavings": 0
+        }
+      },
+      "differences": {
+        "differentExitTimes": 4,
+        "differentMeetings": 0,
+        "sameDeliveryChangedCaster": 0,
+        "sameDeliveryExtraClericSlot": 0,
+        "sameDeliveryNoClericSlot": 0
+      },
+      "paired": {
+        "bounds": {
+          "down": 0,
+          "high": "0",
+          "low": "0",
+          "n": 32,
+          "open": 0,
+          "tie": 32,
+          "up": 0
+        },
+        "condition": "2f63daf160dade935ac0ff2ff95540453910db6e3520685e2670f244cabea166",
+        "parts": {
+          "rescues/1": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/2": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "rescues/3": {
+            "both_no": 0,
+            "both_yes": 32,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          },
+          "vane": {
+            "both_no": 32,
+            "both_yes": 0,
+            "delta_high": 0,
+            "delta_low": 0,
+            "gains": 0,
+            "losses": 0,
+            "missing_after": 0,
+            "missing_before": 0,
+            "missing_both": 0,
+            "paired": 32,
+            "total": 32
+          }
+        },
+        "rankEligible": false
+      }
+    }
+  },
+  "source": {
+    "5": "58a5c94b37ea1b60f85132ea25c20f503ac8074a864e12759a434dcbeb3cb3ca",
+    "6": "334be09ef2ea8b821295912738056725a2166dc19eabb53a845ad77e14e3d537",
+    "7": "15bda6aefa45b4cdcf7ed65f76e24f0a4431b7b4f276a5612f635e009cfb8867"
+  }
+}

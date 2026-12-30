@@ -1,0 +1,113 @@
+﻿seed,route,plan,first,doors,dice,gate,change,dash,falseHoard,lower,upper,received,contact,delivered,confirmed,end,rankEligible
+27122301,default,search,,d32-a/d32-b/d33-secret,17 10 11,0,0,0,2,390,396,12510,0,1,100,local-chain-complete,False
+27122301,default,decline,no search here,d33-secret,9,11029,1,0,0,276,684,12672,0,1,100,local-chain-complete,False
+27122301,default,risk,risk at the bars,d32-a/d33-secret,17 6,11065,1,0,0,312,684,12702,0,1,100,local-chain-complete,False
+27122301,default,workers,watched passage,d33-secret,9,10897,1,0,0,234,570,12504,0,1,100,local-chain-complete,False
+27122301,default,alarm,,,,0,0,0,0,0,65,0,0,0,90,implementation-gap,False
+27122301,default,undisturbed,,d32-a/d32-b/d33-secret,17 10 11,0,0,0,2,390,396,12510,0,1,100,local-chain-complete,False
+27122301,default,dash,,d32-a/d32-b/d33-secret,17 10 15,0,0,4,2,354,396,12498,0,1,100,local-chain-complete,False
+27122301,split,search,,d32-a/d32-b/d33-secret,17 10 11,0,0,0,2,390,396,12510,0,1,100,local-chain-complete,False
+27122301,split,decline,no search here,d33-secret,9,11029,1,0,0,276,684,12672,1,1,100,local-chain-complete,False
+27122301,split,risk,risk at the bars,d32-a/d33-secret,17 6,11065,1,0,0,312,684,12702,1,1,100,local-chain-complete,False
+27122301,split,workers,watched passage,d33-secret,9,10897,1,0,0,234,570,12504,1,1,100,local-chain-complete,False
+27122301,split,alarm,,,,0,0,0,0,0,65,0,0,0,90,implementation-gap,False
+27122301,split,undisturbed,,d32-a/d32-b/d33-secret,17 10 11,0,0,0,2,390,396,12510,0,1,100,local-chain-complete,False
+27122301,split,dash,,d32-a/d32-b/d33-secret,17 10 15,0,0,4,2,354,396,12498,1,1,100,local-chain-complete,False
+27122302,default,search,,d32-a/d32-b/d33-secret,15 14 11,0,0,0,2,414,396,12529,0,1,100,local-chain-complete,False
+27122302,default,decline,no search here,d33-secret,8,11034,1,0,0,288,666,12655,0,1,100,local-chain-complete,False
+27122302,default,risk,risk at the bars,d32-a/d33-secret,15 17,11064,1,0,0,306,666,12685,0,1,100,local-chain-complete,False
+27122302,default,workers,watched passage,d33-secret,16,10902,1,0,0,246,570,12535,0,1,100,local-chain-complete,False
+27122302,default,alarm,,,,0,0,0,0,0,66,0,0,0,90,implementation-gap,False
+27122302,default,undisturbed,,d32-a/d32-b/d33-secret,15 14 11,0,0,0,2,414,396,12529,0,1,100,local-chain-complete,False
+27122302,default,dash,,d32-a/d32-b/d33-secret,15 14 10,0,0,4,2,348,396,12457,0,1,100,local-chain-complete,False
+27122302,split,search,,d32-a/d32-b/d33-secret,15 14 11,0,0,0,2,384,396,12499,0,1,100,local-chain-complete,False
+27122302,split,decline,no search here,d33-secret,8,11034,1,0,0,264,666,12631,0,1,100,local-chain-complete,False
+27122302,split,risk,risk at the bars,d32-a/d33-secret,15 17,11064,1,0,0,306,666,12685,1,1,100,local-chain-complete,False
+27122302,split,workers,watched passage,d33-secret,16,10902,1,0,0,246,570,12535,1,1,100,local-chain-complete,False
+27122302,split,alarm,,,,0,0,0,0,0,66,0,0,0,90,implementation-gap,False
+27122302,split,undisturbed,,d32-a/d32-b/d33-secret,15 14 11,0,0,0,2,384,396,12499,0,1,100,local-chain-complete,False
+27122302,split,dash,,d32-a/d32-b/d33-secret,15 14 10,0,0,4,2,348,396,12457,1,1,100,local-chain-complete,False
+27122303,default,search,no door seen,d32-a/d33-secret,3 12,11034,1,0,0,300,672,12684,1,1,100,local-chain-complete,False
+27122303,default,decline,no search here,d33-secret,12,11034,1,0,0,300,672,12684,1,1,100,local-chain-complete,False
+27122303,default,risk,risk at the bars,d32-a/d33-secret,3 14,11070,1,0,0,306,654,12684,0,1,100,local-chain-complete,False
+27122303,default,workers,watched passage,d33-secret,4,10902,1,0,0,222,576,12504,0,1,100,local-chain-complete,False
+27122303,default,alarm,,,,0,0,0,0,0,66,0,0,0,90,implementation-gap,False
+27122303,default,undisturbed,,d32-a/d32-b/d33-secret,3 5 19,0,0,0,2,402,396,12522,1,1,100,local-chain-complete,False
+27122303,default,dash,,d32-a/d32-b/d33-secret,3 5 4,0,0,4,2,348,396,12498,0,1,100,local-chain-complete,False
+27122303,split,search,no door seen,d32-a/d33-secret,3 12,11034,1,0,0,276,672,12660,0,1,100,local-chain-complete,False
+27122303,split,decline,no search here,d33-secret,12,11034,1,0,0,276,672,12660,0,1,100,local-chain-complete,False
+27122303,split,risk,risk at the bars,d32-a/d33-secret,3 14,11070,1,0,0,306,654,12684,1,1,100,local-chain-complete,False
+27122303,split,workers,watched passage,d33-secret,4,10902,1,0,0,222,576,12504,1,1,100,local-chain-complete,False
+27122303,split,alarm,,,,0,0,0,0,0,66,0,0,0,90,implementation-gap,False
+27122303,split,undisturbed,,d32-a/d32-b/d33-secret,3 5 19,0,0,0,2,390,396,12510,0,1,100,local-chain-complete,False
+27122303,split,dash,,d32-a/d32-b/d33-secret,3 5 4,0,0,4,2,348,396,12498,1,1,100,local-chain-complete,False
+27122304,default,search,blank-wall,d32-a/d32-b/d33-secret,12 17 9,0,0,0,1,144,210,0,0,0,90,empty-handed-at-camp,False
+27122304,default,decline,no search here,d33-secret,17,11046,1,0,0,282,672,12695,0,1,100,local-chain-complete,False
+27122304,default,risk,risk at the bars,d32-a/d33-secret,12 13,11076,1,0,0,312,684,12719,1,1,100,local-chain-complete,False
+27122304,default,workers,watched passage,d33-secret,14,10902,1,0,0,228,570,12503,1,1,100,local-chain-complete,False
+27122304,default,alarm,,,,0,0,0,0,0,66,0,0,0,90,implementation-gap,False
+27122304,default,undisturbed,,d32-a/d32-b/d33-secret,12 17 9,0,0,0,2,402,408,12533,0,1,100,local-chain-complete,False
+27122304,default,dash,,d32-a/d32-b/d33-secret,12 17 12,0,0,4,2,330,408,12473,0,1,100,local-chain-complete,False
+27122304,split,search,blank-wall,d32-a/d32-b/d33-secret,12 17 9,0,0,0,1,144,210,0,0,0,90,empty-handed-at-camp,False
+27122304,split,decline,no search here,d33-secret,17,11046,1,0,0,282,672,12695,1,1,100,local-chain-complete,False
+27122304,split,risk,risk at the bars,d32-a/d33-secret,12 13,11076,1,0,0,312,684,12719,1,1,100,local-chain-complete,False
+27122304,split,workers,watched passage,d33-secret,14,10902,1,0,0,228,570,12503,1,1,100,local-chain-complete,False
+27122304,split,alarm,,,,0,0,0,0,0,66,0,0,0,90,implementation-gap,False
+27122304,split,undisturbed,,d32-a/d32-b/d33-secret,12 17 9,0,0,0,2,402,408,12533,1,1,100,local-chain-complete,False
+27122304,split,dash,,d32-a/d32-b/d33-secret,12 17 12,0,0,4,2,330,408,12473,0,1,100,local-chain-complete,False
+28122301,default,search,no door seen,d32-a/d33-secret,2 17,11031,1,0,0,300,654,12658,1,1,100,local-chain-complete,False
+28122301,default,decline,no search here,d33-secret,17,11031,1,0,0,300,654,12658,1,1,100,local-chain-complete,False
+28122301,default,risk,risk at the bars,d32-a/d33-secret,2 9,11061,1,0,0,306,654,12664,1,1,100,local-chain-complete,False
+28122301,default,workers,watched passage,d33-secret,11,10899,1,0,0,240,576,12526,1,1,100,local-chain-complete,False
+28122301,default,alarm,,,,0,0,0,0,0,63,0,0,0,90,implementation-gap,False
+28122301,default,undisturbed,,d32-a/d32-b/d33-secret,2 7 16,0,0,0,2,384,396,12490,0,1,100,local-chain-complete,False
+28122301,default,dash,,d32-a/d32-b/d33-secret,2 7 3,0,0,4,2,354,396,12478,1,1,100,local-chain-complete,False
+28122301,split,search,no door seen,d32-a/d33-secret,2 17,11031,1,0,0,300,654,12658,1,1,100,local-chain-complete,False
+28122301,split,decline,no search here,d33-secret,17,11031,1,0,0,300,654,12658,1,1,100,local-chain-complete,False
+28122301,split,risk,risk at the bars,d32-a/d33-secret,2 9,11061,1,0,0,300,654,12658,0,1,100,local-chain-complete,False
+28122301,split,workers,watched passage,d33-secret,11,10899,1,0,0,240,576,12526,1,1,100,local-chain-complete,False
+28122301,split,alarm,,,,0,0,0,0,0,63,0,0,0,90,implementation-gap,False
+28122301,split,undisturbed,,d32-a/d32-b/d33-secret,2 7 16,0,0,0,2,384,396,12490,0,1,100,local-chain-complete,False
+28122301,split,dash,,d32-a/d32-b/d33-secret,2 7 3,0,0,4,2,354,396,12478,0,1,100,local-chain-complete,False
+28122302,default,search,no door seen,d32-a/d33-secret,6 5,11045,1,0,0,108,480,0,0,0,90,empty-handed-at-camp,False
+28122302,default,decline,no search here,d33-secret,5,11045,1,0,0,276,702,12684,0,1,100,local-chain-complete,False
+28122302,default,risk,risk at the bars,d32-a/d33-secret,6 5,11075,1,0,0,306,672,12684,0,1,100,local-chain-complete,False
+28122302,default,workers,watched passage,d33-secret,11,10901,1,0,0,258,570,12534,0,1,100,local-chain-complete,False
+28122302,default,alarm,,,,0,0,0,0,0,61,0,0,0,90,implementation-gap,False
+28122302,default,undisturbed,,d32-a/d32-b/d33-secret,6 14 20,0,0,0,2,408,408,12564,0,1,100,local-chain-complete,False
+28122302,default,dash,,d32-a/d32-b/d33-secret,6 14 12,0,0,4,2,366,408,12504,0,1,100,local-chain-complete,False
+28122302,split,search,no door seen,d32-a/d33-secret,6 5,11045,1,0,0,108,480,0,0,0,90,empty-handed-at-camp,False
+28122302,split,decline,no search here,d33-secret,5,11045,1,0,0,276,702,12684,1,1,100,local-chain-complete,False
+28122302,split,risk,risk at the bars,d32-a/d33-secret,6 5,11075,1,0,0,306,672,12684,1,1,100,local-chain-complete,False
+28122302,split,workers,watched passage,d33-secret,11,10901,1,0,0,258,570,12534,1,1,100,local-chain-complete,False
+28122302,split,alarm,,,,0,0,0,0,0,61,0,0,0,90,implementation-gap,False
+28122302,split,undisturbed,,d32-a/d32-b/d33-secret,6 14 20,0,0,0,2,408,408,12564,0,1,100,local-chain-complete,False
+28122302,split,dash,,d32-a/d32-b/d33-secret,6 14 12,0,0,4,2,336,408,12474,0,1,100,local-chain-complete,False
+28122303,default,search,blank-wall,d32-a/d32-b/d33-secret,20 15 1,0,0,0,1,162,198,0,0,0,90,empty-handed-at-camp,False
+28122303,default,decline,no search here,d33-secret,9,11034,1,0,0,288,678,12671,1,1,100,local-chain-complete,False
+28122303,default,risk,risk at the bars,d32-a/d33-secret,20 7,11076,1,0,0,342,672,12725,0,1,100,local-chain-complete,False
+28122303,default,workers,watched passage,d33-secret,6,10902,1,0,0,294,576,12605,0,1,100,local-chain-complete,False
+28122303,default,alarm,,,,0,0,0,0,0,66,0,0,0,90,implementation-gap,False
+28122303,default,undisturbed,,d32-a/d32-b/d33-secret,20 15 1,0,0,0,2,402,396,12515,0,1,100,local-chain-complete,False
+28122303,default,dash,,d32-a/d32-b/d33-secret,20 15 2,0,0,4,2,366,396,12491,1,1,100,local-chain-complete,False
+28122303,split,search,blank-wall,d32-a/d32-b/d33-secret,20 15 1,0,0,0,1,162,198,0,0,0,90,empty-handed-at-camp,False
+28122303,split,decline,no search here,d33-secret,9,11034,1,0,0,276,678,12659,0,1,100,local-chain-complete,False
+28122303,split,risk,risk at the bars,d32-a/d33-secret,20 7,11076,1,0,0,342,672,12725,1,1,100,local-chain-complete,False
+28122303,split,workers,watched passage,d33-secret,6,10902,1,0,0,294,576,12605,1,1,100,local-chain-complete,False
+28122303,split,alarm,,,,0,0,0,0,0,66,0,0,0,90,implementation-gap,False
+28122303,split,undisturbed,,d32-a/d32-b/d33-secret,20 15 1,0,0,0,2,390,396,12503,0,1,100,local-chain-complete,False
+28122303,split,dash,,d32-a/d32-b/d33-secret,20 15 2,0,0,4,2,366,396,12491,1,1,100,local-chain-complete,False
+28122304,default,search,no door seen,d32-a/d33-secret,8 3,11040,1,0,0,108,456,0,0,0,90,empty-handed-at-camp,False
+28122304,default,decline,no search here,d33-secret,3,11040,1,0,0,294,678,12676,0,1,100,local-chain-complete,False
+28122304,default,risk,risk at the bars,d32-a/d33-secret,8 10,11070,1,0,0,312,660,12676,0,1,100,local-chain-complete,False
+28122304,default,workers,watched passage,d33-secret,3,10902,1,0,0,240,576,12520,0,1,100,local-chain-complete,False
+28122304,default,alarm,,,,0,0,0,0,0,66,0,0,0,90,implementation-gap,False
+28122304,default,undisturbed,,d32-a/d32-b/d33-secret,8 20 4,0,0,0,2,432,402,12568,1,1,100,local-chain-complete,False
+28122304,default,dash,,d32-a/d32-b/d33-secret,8 20 17,0,0,4,2,348,402,12478,0,1,100,local-chain-complete,False
+28122304,split,search,no door seen,d32-a/d33-secret,8 3,11040,1,0,0,108,456,0,0,0,90,empty-handed-at-camp,False
+28122304,split,decline,no search here,d33-secret,3,11040,1,0,0,294,678,12676,0,1,100,local-chain-complete,False
+28122304,split,risk,risk at the bars,d32-a/d33-secret,8 10,11070,1,0,0,312,660,12676,0,1,100,local-chain-complete,False
+28122304,split,workers,watched passage,d33-secret,3,10902,1,0,0,240,576,12520,1,1,100,local-chain-complete,False
+28122304,split,alarm,,,,0,0,0,0,0,66,0,0,0,90,implementation-gap,False
+28122304,split,undisturbed,,d32-a/d32-b/d33-secret,8 20 4,0,0,0,2,432,402,12568,1,1,100,local-chain-complete,False
+28122304,split,dash,,d32-a/d32-b/d33-secret,8 20 17,0,0,4,2,348,402,12478,1,1,100,local-chain-complete,False

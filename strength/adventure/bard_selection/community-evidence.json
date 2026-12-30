@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "scope": "bounded reread of existing calibration sources; short paraphrases only",
+  "accessedOn": "2026-12-11",
+  "sources": [
+    {
+      "id": "reddit-favorites-2026",
+      "url": "https://www.reddit.com/r/onednd/comments/1qt6u6d/tell_me_your_favorite_magical_secrets_for_bard/",
+      "title": "Tell me your favorite Magical Secrets for Bard. I'll go first. : r/onednd",
+      "evidenceType": "preferences-and-individual-experience",
+      "publishedAt": "2026-02-01T18:44:47.729Z",
+      "modifiedAt": null,
+      "httpLastModified": null,
+      "accessedOn": "2026-12-11",
+      "actualSamplingPeriod": null,
+      "independentCharacterCount": null,
+      "privateTextSha256": "19668e7d9d9c864c44f66ca0bcbe6bc8be1d65bfd841bc4ca5325c8aed8584ed",
+      "supports": [
+        "支持同时研究低环补缺与高环控制；明确有用活力灵光替代群体治愈真言的意见。",
+        "治疗祷言是否优先取决于队友是否已有；另有人建议低环防护由真实专长或多职承担。"
+      ],
+      "limits": [
+        "不是全人物分母或完整已验证书单。",
+        "关于MS戏法、旧版法术、无限模拟/祈愿等说法未采作本包权限。"
+      ],
+      "populationProbability": null,
+      "wholeCandidateSuppliedBySource": false
+    },
+    {
+      "id": "reddit-glamour-plan-2026",
+      "url": "https://www.reddit.com/r/onednd/comments/1vyzt41/help_with_glamour_bard_spells/",
+      "title": "Help with Glamour Bard Spells : r/onednd",
+      "evidenceType": "unvalidated-planned-subclass-build",
+      "publishedAt": "2026-08-26T15:10:48.546Z",
+      "modifiedAt": null,
+      "httpLastModified": null,
+      "accessedOn": "2026-12-11",
+      "actualSamplingPeriod": null,
+      "independentCharacterCount": null,
+      "privateTextSha256": "c761d9cdf1814d1e6bdca1cf21c81e7e91db49ea4d7bfb6c2114fbaee3436ee1",
+      "supports": [
+        "计划同时加入护盾术、法术反制与回生术，回复指出十级普通MS最多新增一道加替换一道。",
+        "本人偏控制/交涉，回复提醒与其他施法者协商分工。"
+      ],
+      "limits": [
+        "不是合法已完成配置样本。",
+        "未把迷惑学院、精灵或其赠予复制给本项目基础诗人。"
+      ],
+      "populationProbability": null,
+      "wholeCandidateSuppliedBySource": false
+    },
+    {
+      "id": "reddit-multiclass-2026",
+      "url": "https://www.reddit.com/r/onednd/comments/1seeuo7/help_with_magical_secrets/",
+      "title": "Help with Magical Secrets : r/onednd",
+      "evidenceType": "multiclass-rules-question-and-advice",
+      "publishedAt": "2026-04-06T23:13:00.313Z",
+      "modifiedAt": null,
+      "httpLastModified": null,
+      "accessedOn": "2026-12-11",
+      "actualSamplingPeriod": null,
+      "independentCharacterCount": null,
+      "privateTextSha256": "e072abac4ffd7192e7de8c9b668ee158103946df95c43f109f2b995357c82b86",
+      "supports": [
+        "讨论覆盖既有弱项，且在无人提供时考虑治疗祷言。",
+        "回复分别计算10–15级新增与替换；同时提醒加速术失去专注的后果。"
+      ],
+      "limits": [
+        "15Bard/3Paladin和一次特殊跨级不是本包单职成长证据。",
+        "戏法争议未解决，不从发言推导普通名额可选戏法。"
+      ],
+      "populationProbability": null,
+      "wholeCandidateSuppliedBySource": false
+    },
+    {
+      "id": "rpgbot-bard-2024",
+      "url": "https://rpgbot.net/2024-dnd/classes/bard/",
+      "title": "DnD 5.5 Bard Class Guide | 2024 DnD",
+      "evidenceType": "optimization-guide",
+      "publishedAt": "2026-05-14T11:41:35-04:00",
+      "modifiedAt": "2026-10-02T15:29:48-04:00",
+      "httpLastModified": null,
+      "accessedOn": "2026-12-11",
+      "actualSamplingPeriod": null,
+      "independentCharacterCount": null,
+      "privateTextSha256": "dc1a214eda807df4d6c4c17be23d0d1b81eda686b9463bc881af947125f8a696",
+      "supports": [
+        "指南建议通过升级替换取得外表低环；专长路线同时受背景属性与技能组合限制。"
+      ],
+      "limits": [
+        "优化建议没有玩家携带率分母。",
+        "同页低处仍称MS可选Find Steed，与当版四表相冲突；不采其局部规则说法。"
+      ],
+      "populationProbability": null,
+      "wholeCandidateSuppliedBySource": false
+    },
+    {
+      "id": "ddb-opportunity-cost",
+      "url": "https://www.dndbeyond.com/forums/class-forums/bard/205240-bards-no-longer-proficient-with-longswords-et-al?page=2",
+      "title": "Bards no longer proficient with longswords, et al, in 2024 rules - Bard - Class Forums - D&D Beyond Forums - D&D Beyond",
+      "evidenceType": "contested-forum-opinions",
+      "publishedAt": null,
+      "modifiedAt": null,
+      "httpLastModified": "Thu, 10 Dec 2026 18:08:39 GMT",
+      "accessedOn": "2026-12-11",
+      "actualSamplingPeriod": null,
+      "independentCharacterCount": null,
+      "privateTextSha256": "75408a03c6d1598809cd1977a66c983e445286754519f4a10f44ab33894f9359",
+      "supports": [
+        "讨论强调原生诗人控制/高环仍可有价值，选择外表法术会挤掉其他候选；不同发言者对强弱结论有分歧。"
+      ],
+      "limits": [
+        "不采发言中的版际强弱结论或错误数量推导。",
+        "页面发表/更新日期未知，HTTP Last-Modified不当原帖日期。"
+      ],
+      "populationProbability": null,
+      "wholeCandidateSuppliedBySource": false
+    }
+  ],
+  "method": [
+    "同帖回复不作独立人群样本；推荐/计划/经验/规则讨论分列。",
+    "三条完整路线由研究者补成并经当版逐级规则校验，不伪装成原帖给出的实测人物。",
+    "低环/高环优先条件为策略候选；没有概率、排名或预设降分。",
+    "同一评论者可跨帖重复；五条来源是五个页面，不是五个独立人物样本。"
+  ]
+}

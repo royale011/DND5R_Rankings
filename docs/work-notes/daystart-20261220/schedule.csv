@@ -1,0 +1,54 @@
+﻿tier,level,key,book,title,status,evidence,review
+1,1,1A,pabtso,官道伏击与洞中人质,reference,review,从护送队伍启程起记车马与人员，带着伏击的损失进洞。
+1,1,1B,dosi,菌洞里的出气口,reference,review,追溯到出发和潮汐。洞口至次晨已另核，等待不自动恢复。
+1,1,1C,kftgv,博物馆闭馆之夜,reference,review,核对闭馆前取得的消息、门票与工具，保留开馆和警报时钟。
+1,1,1D,hotdq,夜袭中的村民,reference,review,查夜袭前的值守、位置和休息，警报打断后逐人确认恢复。
+1,2,1B,dosi,菌洞里的出气口,reference,handoff,追溯到出发和潮汐。洞口至次晨已另核，等待不自动恢复。
+1,2,frozen,fs,取回解药并让它及时到达村庄,candidate,review,接续前段委托和已有资金。两处古龙语只是可用的线索，不另计分。
+1,3,1E,tftyp-tfof,打开山堡的退路,reference,review,从上山整备与侦察开始，返村再来要保留守军变化和绳索去向。
+1,3,codex,kftgv,带回受托的书，另核主人的结局,candidate,review,从同意寻书起算，搜索、避险和带人离开共用同一时钟。
+1,4,hollow,jttrc,带 Serapio 活着见到母亲,candidate,review,回看找到 Serapio 之前的调查和伤势。确认抵达时他是否仍能同行。
+1,4,rhyme,cm,隔离期间找出诅咒来源并设法终止,candidate,review,隔离起点和查找诅咒的支出都延续到最后一次尝试。
+1,4,salvage,gos,船沉前将箱子运离险区，交还给委托人,candidate,review,从登船记录携行和工具，带入取箱、运送和撤离阶段。
+2,5,2A,skt,巨人来取城下的遗物,reference,review,先记抵城和防守准备，分别跟踪来袭、居民与遗物。
+2,5,2B,kftgv,让失控城镇停机,reference,review,从入镇前最后有证据的休整起，追踪装置启动、调查和通行。
+2,5,spa,cm,查明变貌交易并解除受害人面临的威胁,candidate,review,身份查证耗时和当时还有谁能接应，都带入营救。
+2,6,2C,jttrc,被全城遗忘的功绩,reference,review,保留先前取得的证言和记忆变化，不能在终场恢复失去的线索。
+2,6,axe,kftgv,取回乐器并交还原主,candidate,review,保留进学院前的查访结果和工具，确认能否带出并交还乐器。
+2,7,gold,jttrc,核实矿场事件，跟踪指控是否引发正式查证,candidate,review,继承取证方式、证言和主管核实所需的时间。
+2,7,miners,pabtso,从矿洞带出三名被困矿工,candidate,review,从进入矿洞开始记录照明、支撑与救治，三名矿工逐人核对。
+2,8,memories,dsotdq,通过记忆之路，记录从 Demelin 实际取得的情报,candidate,review,沿用穿越记忆之路的消耗，按实际获知的内容交涉。
+2,8,shard,kftgv,修复 Xeluan 的心脏并确认震动停止,candidate,review,记录寻找修复手段的耗时，实际结算修复后的震动。
+2,9,2E,tftyp-dit,多区地城的警报,reference,review,从首次进入区域起追踪巡逻、开门和警报，分区不刷新敌我资源。
+2,9,express,kftgv,找到囚犯并让委托人取得真名,candidate,review,从登车时的准备出发，保留移动、接触守卫和传送限制。
+2,10,2D,drde-bts,火场之后还有风暴,reference,review,查明到镇与起火时刻。救援、侦察、夺宝及返航共享时间和消耗。
+2,10,pangil,jttrc,查明袭击原因，保护城镇和受影响的龙,candidate,review,从查访开始，追踪救援、查明原因与交锋时的剩余人手。
+3,11,3A,tftyp-atg,巨人前哨与袭击命令,reference,review,从抵达前哨和可知的情报出发，保留撤回、警戒和定位线索。
+3,11,festival,jttrc,处理袭击，向约定的一方完成交代,candidate,review,按实际立场和会面顺序保留承诺与消耗，不能合并敌对路线。
+3,12,nightsea,jttrc,完成深海探访，查明书的去向并安全返程,candidate,review,出发前查明水下呼吸、移动和返程手段各自的时限。
+3,12,pages,cm,追回失窃书页,candidate,review,沿用接到消息、追踪和取回书页的同一条行动记录。
+3,13,colossus,veor,进入兰德罗并实际取得第三块碎片,candidate,review,从接近巨像起追踪移动和救治。拿到碎片才启动自毁。
+3,13,pyarados,aud,民团和税站,candidate,review,按民团救援或香炉任务起点开局，保留山路伤亡、任务物与税站交付。两个起点共用一个位置。
+3,14,3D,jttrc,穿过位面裂口把队伍带回来,reference,review,先核查进入裂口的手段与支付，再开门、护持、撤回和关门。
+3,14,3E,rot,截断十轮召唤,reference,review,追溯至接近仪式区时的资源，仪式倒计时另按触发计算。
+3,14,mark,cm,调查印记并解除威胁,candidate,review,核对印记的进展、调查和赶路时间，按真实休整恢复。
+3,15,3C,aud,两支盟军和一份作战计划,reference,review,按两支盟军的行程逐段交接人手、计划和双方已知的消息。
+3,15,3E,rot,截断十轮召唤,reference,review,追溯至接近仪式区时的资源，仪式倒计时另按触发计算。
+3,15,scroll,cm,在遗迹中保护目标并核查卷轴归属,candidate,review,从护送之前清点物品，沿途保护、探查和使用卷轴分别记账。
+3,16,3B,cm,阻断地区蔓延的灾厄,reference,review,保留地区灾变的进展与转移成本，先核实抵达前最近的安全停留。
+3,16,spire,icc,清出撤离点并登上飞艇,candidate,review,继承到达撤离点时的人员状态、清场成本和飞艇时刻。
+4,17,4B,aud,让两股超凡势力同时履约,reference,review,带入外交筹码与既有承诺，跨日要复核人质状态和双方履约。
+4,17,4C,tofw,让一支军团穿过位面出口,reference,review,逐批跟踪前置调度、通路和军团位置，不能从最后一批独立开局。
+4,17,4D,wdmm,破除钢铁法师的魔像工坊,reference,conditional,核验第22层的营地、通行物、法印与答案，再继承至两室。当前仅试验17级。
+4,17,4E,veor,阻止维克那重写多元宇宙,reference,review,保留已取得的碎片、抵达成本和剩余时间，不从终场反推全日。
+4,17,apparatus,icc,击败首脑并摧毁装置,candidate,review,核实先前空运和本章开始时的整备，不能再次领高等级起装。
+4,18,4D,wdmm,破除钢铁法师的魔像工坊,reference,review,核验第22层的营地、通行物、法印与答案，再继承至两室。当前仅试验17级。
+4,18,4E,veor,阻止维克那重写多元宇宙,reference,review,保留已取得的碎片、抵达成本和剩余时间，不从终场反推全日。
+4,18,trapdoor,aud,穿过遭袭的城堡并进入通往要塞的通道,candidate,review,按原文在城堡前升至 18 级，先核 4B 留下的人手与消耗。
+4,19,4A,icc,冰冠的救援与攻坚,reference,review,保留前室真实时间、伤亡、资源和行动顺序，另核主动耽搁。
+4,19,4D,wdmm,破除钢铁法师的魔像工坊,reference,review,核验第22层的营地、通行物、法印与答案，再继承至两室。当前仅试验17级。
+4,19,4E,veor,阻止维克那重写多元宇宙,reference,review,保留已取得的碎片、抵达成本和剩余时间，不从终场反推全日。
+4,19,guardians,aud,绕开或处理守卫并抵达仪式室之前的通路,candidate,review,到达 Z14 前核实升级，不能重置生命、物资或法术位。
+4,20,4D,wdmm,破除钢铁法师的魔像工坊,reference,review,核验第22层的营地、通行物、法印与答案，再继承至两室。当前仅试验17级。
+4,20,4E,veor,阻止维克那重写多元宇宙,reference,review,保留已取得的碎片、抵达成本和剩余时间，不从终场反推全日。
+4,20,throne,icc,解救被困者，处理首领和后续威胁,candidate,review,先核 4A 的战果及下一章能否恢复。

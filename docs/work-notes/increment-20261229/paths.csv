@@ -1,0 +1,25 @@
+subject,level,grid,task,batch,paidProfiles,observedProfiles,tested,differentPerOpening,eventPaths,sameLogDifferentResult
+Fighter/Champion/XPHB,3,alternating,mountain,0,1,1,286,286,286,
+Fighter/Champion/XPHB,3,alternating,mountain,1,1,1,286,286,286,
+Fighter/Champion/XPHB,3,square,mountain,0,1,1,286,286,286,
+Fighter/Champion/XPHB,3,square,mountain,1,1,1,286,286,286,
+Fighter/Champion/XPHB,13,alternating,colossus,both,1,1,572,572,,0
+Fighter/Champion/XPHB,13,alternating,station,both,1,1,572,572,,0
+Fighter/Champion/XPHB,13,square,colossus,both,1,1,572,572,,0
+Fighter/Champion/XPHB,13,square,station,both,1,1,572,572,,0
+Cleric/Life Domain/XPHB,3,alternating,mountain,0,2,1,572,286,286,
+Cleric/Life Domain/XPHB,3,alternating,mountain,1,2,1,572,286,286,
+Cleric/Life Domain/XPHB,3,square,mountain,0,2,1,572,286,286,
+Cleric/Life Domain/XPHB,3,square,mountain,1,2,1,572,286,286,
+Cleric/Life Domain/XPHB,13,alternating,colossus,both,8,8,4576,1735,,59
+Cleric/Life Domain/XPHB,13,alternating,station,both,8,4,4576,1155,,3
+Cleric/Life Domain/XPHB,13,square,colossus,both,8,8,4576,1638,,64
+Cleric/Life Domain/XPHB,13,square,station,both,8,4,4576,1129,,6
+Wizard/Evoker/XPHB,3,alternating,mountain,0,2,2,572,572,572,
+Wizard/Evoker/XPHB,3,alternating,mountain,1,2,2,572,571,571,
+Wizard/Evoker/XPHB,3,square,mountain,0,2,2,572,571,571,
+Wizard/Evoker/XPHB,3,square,mountain,1,2,2,572,571,571,
+Wizard/Evoker/XPHB,13,alternating,colossus,both,8,8,4576,3433,,22
+Wizard/Evoker/XPHB,13,alternating,station,both,8,8,4576,1596,,3
+Wizard/Evoker/XPHB,13,square,colossus,both,8,8,4576,3412,,14
+Wizard/Evoker/XPHB,13,square,station,both,8,8,4576,1548,,3

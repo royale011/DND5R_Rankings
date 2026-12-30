@@ -1,0 +1,97 @@
+﻿grid,watch,source,plan,exchange,early,n,stall,left,pending,armor,spell,ready,second,rankEligible
+alternating,0,visible armor,crowd,0,0,64,0,32,32,0,0,64,0,False
+alternating,0,visible armor,crowd,0,1,64,0,32,32,0,0,64,0,False
+alternating,0,visible armor,crowd,1,0,64,0,32,32,0,0,64,0,False
+alternating,0,visible armor,crowd,1,1,64,0,32,32,0,0,64,0,False
+alternating,0,visible armor,minute,0,0,64,0,32,32,0,0,64,0,False
+alternating,0,visible armor,minute,0,1,64,0,32,32,0,0,64,0,False
+alternating,0,visible armor,minute,1,0,64,0,32,32,0,0,64,0,False
+alternating,0,visible armor,minute,1,1,64,0,32,32,0,0,64,0,False
+alternating,0,visible armor,timed,0,0,64,0,64,0,0,0,64,0,False
+alternating,0,visible armor,timed,0,1,64,0,64,0,0,0,64,0,False
+alternating,0,visible armor,timed,1,0,64,0,64,0,0,0,64,0,False
+alternating,0,visible armor,timed,1,1,64,0,64,0,0,0,64,0,False
+alternating,60,no return,crowd,0,0,112,0,0,112,0,16,112,0,False
+alternating,60,no return,crowd,0,1,112,80,0,32,0,16,112,0,False
+alternating,60,no return,crowd,1,0,112,0,0,112,0,16,112,0,False
+alternating,60,no return,crowd,1,1,112,80,0,32,32,16,112,32,False
+alternating,60,no return,minute,0,0,112,0,0,112,0,16,112,0,False
+alternating,60,no return,minute,0,1,112,0,0,112,0,16,112,0,False
+alternating,60,no return,minute,1,0,112,0,0,112,0,16,112,0,False
+alternating,60,no return,minute,1,1,112,0,0,112,0,16,112,0,False
+alternating,60,no return,timed,0,0,112,112,0,0,0,16,112,0,False
+alternating,60,no return,timed,0,1,112,112,0,0,0,16,112,0,False
+alternating,60,no return,timed,1,0,112,112,0,0,32,16,112,32,False
+alternating,60,no return,timed,1,1,112,112,0,0,32,16,112,32,False
+alternating,close,V15,crowd,0,0,336,336,0,0,0,48,336,0,False
+alternating,close,V15,crowd,0,1,336,336,0,0,0,48,336,0,False
+alternating,close,V15,crowd,1,0,336,336,0,0,160,48,336,160,False
+alternating,close,V15,crowd,1,1,336,336,0,0,160,48,336,160,False
+alternating,close,V15,minute,0,0,336,336,0,0,0,48,336,0,False
+alternating,close,V15,minute,0,1,336,336,0,0,0,48,336,0,False
+alternating,close,V15,minute,1,0,336,336,0,0,160,48,336,160,False
+alternating,close,V15,minute,1,1,336,336,0,0,160,48,336,160,False
+alternating,close,V15,timed,0,0,336,336,0,0,0,48,336,0,False
+alternating,close,V15,timed,0,1,336,336,0,0,0,48,336,0,False
+alternating,close,V15,timed,1,0,336,336,0,0,160,48,336,160,False
+alternating,close,V15,timed,1,1,336,336,0,0,160,48,336,160,False
+alternating,close,no return,crowd,0,0,112,0,0,112,0,16,112,0,False
+alternating,close,no return,crowd,0,1,112,80,0,32,0,16,112,0,False
+alternating,close,no return,crowd,1,0,112,0,0,112,0,16,112,0,False
+alternating,close,no return,crowd,1,1,112,80,0,32,32,16,112,32,False
+alternating,close,no return,minute,0,0,112,0,0,112,0,16,112,0,False
+alternating,close,no return,minute,0,1,112,0,0,112,0,16,112,0,False
+alternating,close,no return,minute,1,0,112,0,0,112,0,16,112,0,False
+alternating,close,no return,minute,1,1,112,0,0,112,0,16,112,0,False
+alternating,close,no return,timed,0,0,112,112,0,0,0,16,112,0,False
+alternating,close,no return,timed,0,1,112,112,0,0,0,16,112,0,False
+alternating,close,no return,timed,1,0,112,112,0,0,32,16,112,32,False
+alternating,close,no return,timed,1,1,112,112,0,0,32,16,112,32,False
+square,0,visible armor,crowd,0,0,64,0,32,32,0,0,64,0,False
+square,0,visible armor,crowd,0,1,64,0,32,32,0,0,64,0,False
+square,0,visible armor,crowd,1,0,64,0,32,32,0,0,64,0,False
+square,0,visible armor,crowd,1,1,64,0,32,32,0,0,64,0,False
+square,0,visible armor,minute,0,0,64,0,32,32,0,0,64,0,False
+square,0,visible armor,minute,0,1,64,0,32,32,0,0,64,0,False
+square,0,visible armor,minute,1,0,64,0,32,32,0,0,64,0,False
+square,0,visible armor,minute,1,1,64,0,32,32,0,0,64,0,False
+square,0,visible armor,timed,0,0,64,0,64,0,0,0,64,0,False
+square,0,visible armor,timed,0,1,64,0,64,0,0,0,64,0,False
+square,0,visible armor,timed,1,0,64,0,64,0,0,0,64,0,False
+square,0,visible armor,timed,1,1,64,0,64,0,0,0,64,0,False
+square,60,no return,crowd,0,0,112,0,0,112,0,16,112,0,False
+square,60,no return,crowd,0,1,112,80,0,32,0,16,112,0,False
+square,60,no return,crowd,1,0,112,0,0,112,0,16,112,0,False
+square,60,no return,crowd,1,1,112,80,0,32,32,16,112,32,False
+square,60,no return,minute,0,0,112,0,0,112,0,16,112,0,False
+square,60,no return,minute,0,1,112,0,0,112,0,16,112,0,False
+square,60,no return,minute,1,0,112,0,0,112,0,16,112,0,False
+square,60,no return,minute,1,1,112,0,0,112,0,16,112,0,False
+square,60,no return,timed,0,0,112,112,0,0,0,16,112,0,False
+square,60,no return,timed,0,1,112,112,0,0,0,16,112,0,False
+square,60,no return,timed,1,0,112,112,0,0,32,16,112,32,False
+square,60,no return,timed,1,1,112,112,0,0,32,16,112,32,False
+square,close,V15,crowd,0,0,336,336,0,0,0,48,336,0,False
+square,close,V15,crowd,0,1,336,336,0,0,0,48,336,0,False
+square,close,V15,crowd,1,0,336,336,0,0,160,48,336,160,False
+square,close,V15,crowd,1,1,336,336,0,0,160,48,336,160,False
+square,close,V15,minute,0,0,336,336,0,0,0,48,336,0,False
+square,close,V15,minute,0,1,336,336,0,0,0,48,336,0,False
+square,close,V15,minute,1,0,336,336,0,0,160,48,336,160,False
+square,close,V15,minute,1,1,336,336,0,0,160,48,336,160,False
+square,close,V15,timed,0,0,336,336,0,0,0,48,336,0,False
+square,close,V15,timed,0,1,336,336,0,0,0,48,336,0,False
+square,close,V15,timed,1,0,336,336,0,0,160,48,336,160,False
+square,close,V15,timed,1,1,336,336,0,0,160,48,336,160,False
+square,close,no return,crowd,0,0,112,0,0,112,0,16,112,0,False
+square,close,no return,crowd,0,1,112,80,0,32,0,16,112,0,False
+square,close,no return,crowd,1,0,112,0,0,112,0,16,112,0,False
+square,close,no return,crowd,1,1,112,80,0,32,32,16,112,32,False
+square,close,no return,minute,0,0,112,0,0,112,0,16,112,0,False
+square,close,no return,minute,0,1,112,0,0,112,0,16,112,0,False
+square,close,no return,minute,1,0,112,0,0,112,0,16,112,0,False
+square,close,no return,minute,1,1,112,0,0,112,0,16,112,0,False
+square,close,no return,timed,0,0,112,112,0,0,0,16,112,0,False
+square,close,no return,timed,0,1,112,112,0,0,0,16,112,0,False
+square,close,no return,timed,1,0,112,112,0,0,32,16,112,32,False
+square,close,no return,timed,1,1,112,112,0,0,32,16,112,32,False

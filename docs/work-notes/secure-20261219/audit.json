@@ -1,0 +1,190 @@
+{
+  "casts": [
+    6,
+    "f461cc756ef668df18457e0a055ccf9cbf4f7b4f032ef8b462b4b210015dba1d"
+  ],
+  "checks": 6576,
+  "eligible": false,
+  "equivalentInputs": 450,
+  "fields": [
+    "roadSafe",
+    "roadDead",
+    "safe",
+    "dead",
+    "stable",
+    "dying",
+    "ready",
+    "held",
+    "dispatch",
+    "stop",
+    "patrol",
+    "patrolSafe",
+    "patrolDead",
+    "patrolBack",
+    "stationSafe",
+    "stationDead",
+    "joined",
+    "court",
+    "roof",
+    "window",
+    "slots",
+    "ownSlots",
+    "care",
+    "extra",
+    "revived",
+    "minute"
+  ],
+  "files": [
+    [
+      "batches.csv.gz",
+      2192,
+      "ebe9cad48c9a4b1dbbfbdb8928feca43114717baa88696f7151382e7f2eea539"
+    ],
+    [
+      "clauses.csv",
+      44,
+      "d6f678e439ac3007a955021b9224f69afa872e26ddc51991daca09cba4eac647"
+    ],
+    [
+      "coverage.csv",
+      548,
+      "66eb88b69706d87757fbe80d811ee535d939e37f2bf4f1a64cce3af8a6227417"
+    ],
+    [
+      "focus.csv",
+      56,
+      "651b3b1f83f61d5e1ba3ee472f03e861eff58638087b5e120a054128ba89ea96"
+    ],
+    [
+      "history.csv",
+      74,
+      "c475af5b2c2f3b9fcadccd0382dbf31f96e9216cf3a9b5a3d881ba4f93f23a25"
+    ],
+    [
+      "mercy.csv",
+      80,
+      "559fe88593dca53c1462899458fc27b32279adba278f8e6480bc4ef60a9f259c"
+    ],
+    [
+      "openings.csv",
+      1144,
+      "1945cda64a4a37a8b41403e14b460d4f012f6deab978c7f0db561a6ec71b8cf8"
+    ],
+    [
+      "opposite.csv.gz",
+      28,
+      "7e9058b2214892804d9784308a568c496eafc45fedd6bca4b6b31e3880c7cfe2"
+    ],
+    [
+      "overlap.csv",
+      1260,
+      "1dbb970e18b0fb7f18f4e053972b386b36d26a65784306c05a50352a8c94d92d"
+    ],
+    [
+      "previous.csv",
+      392,
+      "475661465c5f87938c5262738acc5327cde1959ae7b9fcf89b6773a091131c04"
+    ],
+    [
+      "routes.csv.gz",
+      1096,
+      "16bb54dcf3892f53e0cf57863363693bd4b6f388aa6dae3722a2ee17d3e3b16e"
+    ],
+    [
+      "seats.csv.gz",
+      2192,
+      "87b0650e2318eddc073fa2208f898d949f100692b516a2d33028947bb45c029e"
+    ],
+    [
+      "travel.csv.gz",
+      1860,
+      "5643094c2a5b35a5e53b81d5d735185f2371afcf8c4be2c120686607f2de2171"
+    ],
+    [
+      "turns.csv.gz",
+      301,
+      "91789f99736c5c41ec505e41d98d0fbb4a0958a7b1db6ef8db2cd0df9163d225"
+    ],
+    [
+      "use.csv",
+      249,
+      "99e255ed0aaa9b3cdc647626d94c0caff89483da119a10d447c69a021fd13595"
+    ]
+  ],
+  "level": 13,
+  "normal": "flurry",
+  "physicalRuns": 379328,
+  "plans": [
+    "stay",
+    "keep",
+    "keepStay",
+    "keepBoth",
+    "stationary",
+    "step",
+    "decline",
+    "read",
+    "both",
+    "quiet",
+    "retry",
+    "quietFirst",
+    "keepQuiet",
+    "known",
+    "familiar",
+    "once",
+    "last",
+    "first",
+    "hurt"
+  ],
+  "replication": [
+    "stay",
+    "both",
+    "first",
+    "hurt",
+    "last",
+    "keepBoth",
+    "keepStay",
+    "quiet",
+    "quietFirst",
+    "medical",
+    "quietMedical",
+    "keepMedical"
+  ],
+  "resumed": 11684,
+  "routes": 548,
+  "scope": "confirmed safety at the last demonstrated location",
+  "scripts": {
+    "secure_cases.py": "755dbff1845d630f66f68dbcf7fd49c362345d2759fa5895c1b21d2759a3e1a7",
+    "secure_checks.py": "304570bd60ece252b369df42411a09cd7b405c4dae37d832f34768e83a60f1d5",
+    "secure_current.py": "c646e2b12efeb0437c4d93eb9c309bcd3b0893cf6a9b31914d224cdf78247f7a",
+    "secure_day.py": "bfdbd5d043ac0416a12bc65e9288f008f5feb58eb081ea83d440f997ba0f417e",
+    "secure_extend.py": "f775a7a76ee26b09179c263a00acae5dcecfb2c67e030668c19268f4f8e792ff",
+    "secure_features.py": "6a3e42e32ddddf800052a4809c5fc6d0ff2d62d6f29b13394bbb44d45411c8a7",
+    "secure_focus.py": "fccb990ced0503ed4dd5d5dcde586742ec4d491413f59b89a0265c1d9711adc2",
+    "secure_history.py": "d41203b350952b2a253d47c0e4b177d29d6e32b827b3995f2ee0139a0ef96e0f",
+    "secure_hold.py": "c758bd8241d3c0afb27b84adf02564a593d5358a830ad1734fd06f93719720c8",
+    "secure_pairs.py": "e534e0168222612823f379d39031649c830717f2cb9b3566a2ee2efc02d3aeda",
+    "secure_people.py": "53d922a68a9a2632aee1478eedd3bbd527c33344f304c856e3b3a5ba741e46cf",
+    "secure_portal.py": "357e96bbe8459324e40b7d1ea747e032b17f4f9058e8a1ca050ee696d918ecbd",
+    "secure_report.py": "42924257863ade7a46c5a3b7d2758921c9b519edb22797cac7ba2ef61a01f9a8",
+    "secure_station.py": "39e96b06ab195237bab15e6ff6041ae0ebfe95ad16bae11b5141bbd21029b7da",
+    "secure_summary.py": "6a19a5b27535db94c1fc5d6a90562f85dc21b9a358e67bdeb8b900de227abf00",
+    "secure_trials.py": "49be0d222096b8488d25dde9e2fc7bcedfb0fb2359e084d7751df6cf940f3f5c",
+    "secure_witness.py": "b8b69ea6bfec26ea68ba08eb08e824e87c4c31b7a58a04ef498c99d85e0ed5e8"
+  },
+  "selection": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "sources": "97ca09a8f21fb77bc2d3dad877c459f45b38b749918c2f4719d21df59d7baad6",
+  "stopLabels": [
+    "no-approach",
+    "cleared",
+    "lost-commander",
+    "offsite",
+    "incapacitated",
+    "dead",
+    "window",
+    "deadline"
+  ],
+  "whole": 626912
+}

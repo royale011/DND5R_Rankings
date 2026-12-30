@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>地精能及时叫住狼吗？ · 冒险日 1A</title>
+<style>
+:root{--ink:#153632;--muted:#48615c;--pine:#086352;--line:#cbd8cf;--paper:#fbfaf3;--rust:#974619}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.62 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{width:92%;max-width:972px;margin:auto;padding:18px 0 55px}
+nav{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px}
+nav,footer,.note,small{font-size:.92rem;color:var(--muted)}
+a{color:var(--pine);text-underline-offset:4px}p{margin:.52em 0}
+h1,h2,h3{font-family:serif;line-height:1.38;margin:0;text-wrap:balance}h1{font-size:clamp(1.73rem,5vw,2.5rem);margin:.62em 0 .2em}h2{font-size:1.36rem}h3{font-size:1.16rem;margin-top:1em}
+section{margin:18px 0;border:1px solid var(--line);background:white;padding:20px 23px;border-radius:9px}
+fieldset{margin:14px 0;border:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px;min-width:0}
+label{font-size:.92rem;font-weight:600;color:var(--pine);min-width:0}
+select{display:block;color:var(--ink);background:#fff;width:100%;font:inherit;font-weight:500;margin-top:4px;border:1px solid #9bb1a9;border-radius:5px;padding:9px 4px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.flow div{border-top:3px solid var(--pine);background:#edf4f0;padding:12px}
+.flow div:last-child{border-color:var(--rust);background:#fbf1e9}
+strong{display:block;color:var(--pine);font-weight:700;font-size:clamp(1.23rem,4.8vw,1.95rem)}.flow div:last-child strong{color:var(--rust)}
+#meaning{border-left:3px solid var(--rust);padding-left:12px}
+table{width:100%;border-collapse:collapse;font-size:.94rem;margin:.85em 0}
+td,th{text-align:right;padding:7px 4px;border-bottom:1px solid #e2e8e3}
+th:first-child{text-align:left}tbody th{font-weight:500}
+.bar{display:flex;height:16px;border-radius:3px;background:#dfe8e3;overflow:hidden}
+.bar i{background:#117463}.bar i+i{background:#9c651c}
+@media(max-width:620px){fieldset{gap:8px}fieldset label.wide{grid-column:1/-1}section{padding:13px}.flow{gap:5px}.flow div{padding:8px 5px}.flow small{font-size:.79rem}h2{font-size:1.2rem}table{font-size:.85rem}td,th{padding:6px 2px}label{font-size:.88rem}}
+.smalltitle{letter-spacing:.04em;font-size:.88rem;color:var(--pine);font-weight:650}
+h2+p{color:var(--muted)}
+.stack{display:flex;height:20px;margin-top:18px;overflow:hidden;border-radius:3px;background:#e5ebe7}
+.stack i:nth-child(1){background:#657e78}.stack i:nth-child(2){background:#00705a}.stack i:nth-child(3){background:#a65320}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;margin:.7em 0}
+.legend span::before{content:"";display:inline-block;width:11px;height:11px;margin-right:7px;background:#657e78}
+.legend span:nth-child(2)::before{background:#00705a}.legend span:nth-child(3)::before{background:#a65320}.legend span:nth-child(4)::before{background:#e5ebe7}
+.tinted{background:#eef5ef;padding:10px 14px}
+select{min-width:0} .wide{grid-column:1/-1}
+@media(max-width:580px){.legend{grid-template-columns:1fr}.flow small{font-size:.84rem}.flow div{padding:7px}}
+</style>
+<main>
+<nav><b>冒险日 1A　溪道口</b><a href="duty.html">← 查岗与回访</a><a href="branches.html">分段重掷与开局数 →</a></nav>
+<h1>地精能及时叫住狼吗？</h1>
+<p>一点意愿还不够。守卫得发现危险，赶在狼之前行动，还得让狼听从。这里先看眼前这一口，再看整支队伍最终交付了什么。</p>
+<section>
+<h2>守卫有多少机会出手？</h2>
+<p>从 18 个开局中找到了 410 条现场记录。先行队或四人队一度全部倒下，至少有一只脱链的狼能咬到身边的人。每条只看第一次出现这种情况。</p>
+<fieldset>
+<label class="wide">狼和守卫如何反应<select id="mode">
+<option value="attempt">地精想保留活口，花动作安抚一只狼</option>
+<option value="approach" selected>看不清时先走近伤员，再尝试安抚</option>
+<option value="willing">花动作指挥一只肯听话的狼</option>
+<option value="signal">全体听从已学会的简短口令</option>
+<option value="call">全体听令，守卫也可走近查看</option>
+<option value="loose">狼继续追咬，地精不干预</option>
+<option value="quiet">倒下后不追加追咬</option>
+</select></label></fieldset>
+<div aria-live="polite"><div class="flow"><div><small>能尝试</small><strong id="act"></strong></div><div><small>制止至少一只</small><strong id="some"></strong></div><div><small>全部制止</small><strong id="all"></strong></div></div>
+<p id="delay" class="tinted"></p></div>
+<p class="note">同一开局会出现在不同分工、涉水方式、调查人数和量距中。上面的次数用于检查机制，没有估计团风的发生概率。口令训练只有在对照里才假定成立。</p>
+</section>
+<section>
+<div class="smalltitle">整日对照　·　每队 64 个开局</div>
+<h2>换掉法师，任务和伤亡怎样变？</h2>
+<fieldset>
+<label>等级<select id="level"><option value="1">一级 · 原章</option><option value="2">二级 · 对照</option></select></label>
+<label>斜向移动<select id="grid"><option value="square">每格五尺</option><option value="alternating">五尺、十尺交替</option></select></label>
+<label>过溪<select id="style"><option value="scout">先观察，谨慎涉水</option><option value="wade">直接涉水</option></select></label>
+<label>队伍分工<select id="plan"><option value="split">原分工，可三人先行</option><option value="wait">先等驾驶者回来</option><option value="together">四人先送货</option><option value="team">保持整队，自选先后</option></select></label>
+</fieldset>
+<p id="gap" class="tinted" aria-live="polite"></p>
+<table><thead><tr><th>次数或人次</th><th>法师队</th><th>替补队</th></tr></thead><tbody id="paired"></tbody></table>
+<p class="note">上方反应条件也应用于本表。货车签收占 75 分，希尔达活着回村占 25 分。已确认净增按两队的已确认均分相减。调查人数四种结果在开局内等权，所以可能有小数。本人指法师或替补，队友为其余三人。死亡与安危未决单独列出。</p>
+<h3>两批开局给出的方向一致吗？</h3>
+<table><thead><tr><th>每批各 32 对</th><th>第一批</th><th>第二批</th></tr></thead><tbody id="blocks"></tbody></table>
+<p class="note">次数依次为法师队和替补队。官道受阻只数未通过伏击且没有签收的开局。其他未签收的队伍可能还留有补救机会。此处沿用原始批次，不为两队重排顺序。</p>
+<p id="variance" class="tinted"></p>
+</section>
+<section>
+<div class="smalltitle">单一开局　·　二级固定五尺，谨慎涉水，三人先行</div>
+<h2>一次自然 20 能说明多少？</h2>
+<p>魔契师离队送货。第 9 轮，最后站着的游荡者也倒下了。第 13 轮，他凭死亡豁免的自然 20 恢复 1 点生命值。原来的两队都掷出了这个结果。</p>
+<fieldset><label>从哪里重新掷骰<select id="when"><option value="down">刚倒下时</option><option value="rise">已掷出自然 20</option></select></label>
+<label>守卫怎么做<select id="guard"><option value="roam">继续搜索</option><option value="guard">留在附近看守</option><option value="secure">看守并收走武器</option></select></label></fieldset>
+<table><thead><tr><th>各续跑 128 次</th><th>法师队</th><th>替补队</th></tr></thead><tbody id="chance"></tbody></table>
+<p id="limit" class="note"></p>
+<h3>两边都已抵达首领洞，再换一批骰子</h3>
+<p>取两队在看守条件下都能进洞的第一组续跑，保留此前所有支出。另换 128 组首领战的先攻、攻防和伤害等骰子。</p>
+<div class="stack" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="legend" id="pairLabels"></div>
+<p id="end" class="tinted"></p>
+<p class="note">三次比较的起点不同。它们共用一个官道开局，不能相加或折算成额外冒险日。</p>
+</section>
+<footer>仅供核验 1A，未改动正式榜单、生还权重或风险折扣。<a href="fork.html">回看先前分工</a></footer></main>
+<script>
+const data=@@DATA@@;
+const $=id=>document.getElementById(id);
+const fmt=x=>String(Number(x.toFixed(3)));
+function row(title,a,b){
+ const tr=document.createElement('tr');
+ [title,a,b].forEach((value,i)=>{const cell=document.createElement(i?'td':'th');if(!i)cell.scope='row';cell.textContent=value;tr.append(cell)});
+ return tr;
+}
+function update(){
+ const mode=$('mode').value,t=data.scope[mode];
+ const yes=!['quiet','loose'].includes(mode);
+ for(const [id,k]of [['act','acted'],['some','halted'],['all','all']])$(id).textContent=yes?t[k]:'—';
+ $('delay').textContent=yes?'有 '+(t.n-t.possible)+' 条没有轮到能介入的守卫。另有 '+(t.possible-t.acted)+' 条虽有行动机会，但没能及时看到危险并发出指令。':
+ mode==='quiet'?'这组没有追加追咬，仍结算死亡豁免和实际恢复。':'每只符合条件的狼最多追加一次近身攻击。守卫没有尝试制止。';
+ const key=['level','style','grid','plan'].map(k=>$(k).value).join('/')+'/';
+ const r=data.scores[key+mode],base=data.scores[key+'quiet'];
+ $('gap').textContent='已确认交付净增 '+(r.gap>0?'+':'')+r.gap.toFixed(2)+' 分。与不追咬相比，两队确认死亡的人次变化分别为 '+fmt(r.dead[0]-base.dead[0])+' 和 '+fmt(r.dead[1]-base.dead[1])+'。';
+ $('paired').replaceChildren(...[['货车签收','cargo'],['希尔达回村','hostage'],['本人回村','selfAlive'],['队友回村','teamSafe'],['本人死亡','selfDead'],['队友死亡','teamDead'],['安危未决','uncertain'],['岗哨停在轮数上限','unfinished']].map(([n,k])=>row(n,...r[k].map(v=>fmt(v)))));
+ const series=data.batches[key.slice(0,-1)];
+ $('blocks').replaceChildren(...[['官道受阻','road'],['货车签收','cargo'],['希尔达回村','hostage']].map(([t,k])=>row(t,...series.map(o=>o[k].map(v=>fmt(v)).join(' / ')))),row('已确认净增',...series.map(o=>(o.gap>0?'+':'')+o.gap.toFixed(2))));
+ $('variance').textContent=series[0].gap*series[1].gap<0?'两批领先的队伍不同。合并均分不能说明这项优势稳定。':'两批没有出现一正一负。相同开局会用于不同条件，不能把它们合并算成更多样本。';
+ const arr=['full','ref'].map(v=>data.continuations[[v,$('when').value,$('guard').value].join('/')]);
+ $('chance').replaceChildren(...[['游荡者重新站起','up'],['夺回岗哨','won'],['送回希尔达','hostage']].map(([n,k])=>row(n,...arr.map(d=>d[k]))));
+ $('limit').textContent=($('when').value==='rise'?'已知游荡者重新站起，只重掷其后的岗哨战斗。':'先重掷倒地后的死亡豁免和岗哨战斗。')+'首领战的骰子在这一组中保持不变。';
+}
+const rear=data.rear;
+const parts=[['11','双方送回'],['10','仅法师队送回'],['01','仅替补队送回'],['00','双方均未确认送回']];
+parts.forEach(([k,n],i)=>{document.querySelectorAll('.stack i')[i].style.width=(rear[k]*100/128)+'%';const el=document.createElement('span');el.textContent=n+' '+rear[k]+' 次';$('pairLabels').append(el)});
+$('end').textContent='法师队共送回 '+(rear['11']+rear['10'])+' 次，替补队 '+(rear['11']+rear['01'])+' 次。差异只有 '+Math.abs(rear['10']-rear['01'])+' 次，无法据此判定强弱。';
+$('grid').value=data.primary;
+document.querySelectorAll('select').forEach(s=>s.onchange=update);update();
+</script></html>

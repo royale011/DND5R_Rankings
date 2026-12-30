@@ -1,0 +1,65 @@
+﻿study,identity,variant,mode,prior,plan,metric,first,second,refFirst,refSecond,net,label,both
+lifeline-approach,Artificer,,alternating,still,step,safe,4,4,4,8,-4,opposite-up,0
+lifeline-approach,Artificer,,alternating,still,step,dead,0,-1,0,-3,2,opposite-down,0
+lifeline-approach,Artificer,,alternating,still,step,patrol,2,0,2,2,-2,opposite-up,0
+lifeline-approach,Bard,,alternating,still,step,dead,0,-2,0,-3,1,opposite-down,0
+lifeline-approach,Cleric,,alternating,still,step,patrol,0,2,2,2,-2,opposite-up,0
+lifeline-approach,Druid,,alternating,still,step,patrol,0,2,2,2,-2,opposite-up,0
+lifeline-approach,Fighter,,alternating,still,step,safe,0,4,4,8,-8,opposite-up,0
+lifeline-approach,Fighter,,alternating,still,step,dead,0,-1,0,-3,2,opposite-down,0
+lifeline-approach,Monk,,alternating,still,step,safe,0,4,4,8,-8,opposite-up,0
+lifeline-approach,Monk,,alternating,still,step,dead,0,-1,0,-3,2,opposite-down,0
+lifeline-approach,Monk/Warrior of Mercy/XPHB,,alternating,still,step,safe,0,4,4,8,-8,opposite-up,0
+lifeline-approach,Monk/Warrior of Mercy/XPHB,,alternating,still,step,dead,0,-1,0,-3,2,opposite-down,0
+lifeline-approach,Ranger,,alternating,still,step,patrol,0,2,2,2,-2,opposite-up,0
+lifeline-approach,Rogue,,alternating,still,step,safe,0,8,4,8,-4,opposite-up,0
+lifeline-approach,Rogue,,alternating,still,step,patrol,0,2,2,2,-2,opposite-up,0
+lifeline-approach,Sorcerer,,alternating,still,step,safe,4,4,4,8,-4,opposite-up,0
+lifeline-approach,Sorcerer,,alternating,still,step,dead,0,-1,0,-3,2,opposite-down,0
+lifeline-approach,Wizard,,alternating,still,step,safe,4,4,4,8,-4,opposite-up,0
+lifeline-approach,Wizard,,alternating,still,step,dead,0,-1,0,-3,2,opposite-down,0
+lifeline-approach,Artificer,,alternating,still,seen,safe,4,4,4,8,-4,opposite-up,0
+lifeline-approach,Artificer,,alternating,still,seen,dead,0,-1,0,-3,2,opposite-down,0
+lifeline-approach,Artificer,,alternating,still,seen,patrol,2,0,2,2,-2,opposite-up,0
+lifeline-approach,Barbarian,,square,still,seen,patrol,-2,0,-4,0,2,opposite-down,0
+lifeline-approach,Bard,,alternating,still,seen,dead,0,-2,0,-3,1,opposite-down,0
+lifeline-approach,Cleric,,alternating,still,seen,patrol,0,2,2,2,-2,opposite-up,0
+lifeline-approach,Druid,,alternating,still,seen,patrol,0,2,2,2,-2,opposite-up,0
+lifeline-approach,Fighter,,alternating,still,seen,safe,0,4,4,8,-8,opposite-up,0
+lifeline-approach,Fighter,,alternating,still,seen,dead,0,-1,0,-3,2,opposite-down,0
+lifeline-approach,Monk,,alternating,still,seen,safe,0,4,4,8,-8,opposite-up,0
+lifeline-approach,Monk,,alternating,still,seen,dead,0,-1,0,-3,2,opposite-down,0
+lifeline-approach,Monk,,square,still,seen,patrol,-2,0,-4,0,2,opposite-down,0
+lifeline-approach,Monk/Warrior of Mercy/XPHB,,alternating,still,seen,safe,0,4,4,8,-8,opposite-up,0
+lifeline-approach,Monk/Warrior of Mercy/XPHB,,alternating,still,seen,dead,0,-1,0,-3,2,opposite-down,0
+lifeline-approach,Paladin,,square,still,seen,patrol,-2,0,-4,0,2,opposite-down,0
+lifeline-approach,Ranger,,alternating,still,seen,patrol,0,2,2,2,-2,opposite-up,0
+lifeline-approach,Rogue,,alternating,still,seen,safe,0,8,4,8,-4,opposite-up,0
+lifeline-approach,Rogue,,alternating,still,seen,patrol,0,2,2,2,-2,opposite-up,0
+lifeline-approach,Sorcerer,,alternating,still,seen,safe,4,4,4,8,-4,opposite-up,0
+lifeline-approach,Sorcerer,,alternating,still,seen,dead,0,-1,0,-3,2,opposite-down,0
+lifeline-approach,Wizard,,alternating,still,seen,safe,4,4,4,8,-4,opposite-up,0
+lifeline-approach,Wizard,,alternating,still,seen,dead,0,-1,0,-3,2,opposite-down,0
+lifeline-approach,Artificer,,alternating,still,thirty,safe,4,4,4,8,-4,opposite-up,0
+lifeline-approach,Artificer,,alternating,still,thirty,dead,0,-1,0,-3,2,opposite-down,0
+lifeline-approach,Artificer,,alternating,still,thirty,patrol,2,0,2,2,-2,opposite-up,0
+lifeline-approach,Barbarian,,square,still,thirty,patrol,-2,0,-4,0,2,opposite-down,0
+lifeline-approach,Bard,,alternating,still,thirty,dead,0,-2,0,-3,1,opposite-down,0
+lifeline-approach,Cleric,,alternating,still,thirty,patrol,0,2,2,2,-2,opposite-up,0
+lifeline-approach,Druid,,alternating,still,thirty,patrol,0,2,2,2,-2,opposite-up,0
+lifeline-approach,Fighter,,alternating,still,thirty,safe,0,4,4,8,-8,opposite-up,0
+lifeline-approach,Fighter,,alternating,still,thirty,dead,0,-1,0,-3,2,opposite-down,0
+lifeline-approach,Fighter,,square,still,thirty,patrol,0,-2,-4,0,2,opposite-down,0
+lifeline-approach,Monk,,alternating,still,thirty,safe,0,4,4,8,-8,opposite-up,0
+lifeline-approach,Monk,,alternating,still,thirty,dead,0,-1,0,-3,2,opposite-down,0
+lifeline-approach,Monk,,square,still,thirty,patrol,-2,0,-4,0,2,opposite-down,0
+lifeline-approach,Monk/Warrior of Mercy/XPHB,,alternating,still,thirty,safe,0,4,4,8,-8,opposite-up,0
+lifeline-approach,Monk/Warrior of Mercy/XPHB,,alternating,still,thirty,dead,0,-1,0,-3,2,opposite-down,0
+lifeline-approach,Paladin,,square,still,thirty,patrol,-2,0,-4,0,2,opposite-down,0
+lifeline-approach,Ranger,,alternating,still,thirty,patrol,0,2,2,2,-2,opposite-up,0
+lifeline-approach,Rogue,,alternating,still,thirty,safe,0,8,4,8,-4,opposite-up,0
+lifeline-approach,Rogue,,alternating,still,thirty,patrol,0,2,2,2,-2,opposite-up,0
+lifeline-approach,Sorcerer,,alternating,still,thirty,safe,4,4,4,8,-4,opposite-up,0
+lifeline-approach,Sorcerer,,alternating,still,thirty,dead,0,-1,0,-3,2,opposite-down,0
+lifeline-approach,Wizard,,alternating,still,thirty,safe,4,4,4,8,-4,opposite-up,0
+lifeline-approach,Wizard,,alternating,still,thirty,dead,0,-1,0,-3,2,opposite-down,0

@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-11",
+  "baseHead": "d199866d8bb6187e5e303aa3b5619b7f0d062fbd",
+  "rankEligible": false,
+  "complete": false,
+  "files": [
+    {
+      "path": "strength/adventure/managed_action_timing.py",
+      "beforeSha256": null,
+      "afterSha256": "ffd41ed2d4ca4581096b1a4b7f38204650718c9bf89da6b8569d4755a1a3807f"
+    },
+    {
+      "path": "strength/adventure/managed_action_timing.mjs",
+      "beforeSha256": null,
+      "afterSha256": "c0fed38bf7b0a1eec6aebd76937976c65b36b84e64f2e501f6741d4c7c564cd3"
+    },
+    {
+      "path": "strength/adventure/plague.mjs",
+      "beforeSha256": "80cd20675883fb397fb915b0f1ac8f9526f98e3ede54b8c827733f1fe19a6ad3",
+      "afterSha256": "2e3128bcc1b15ae89b60017449ce68dd24d372fe05603aedf8c65aa8947998e7"
+    },
+    {
+      "path": "strength/adventure/plague_edition.py",
+      "beforeSha256": "f2bbf5560aa65e4f66fb79cf98f32978ce5ff0206658b3ef5a4961ab0e21fa6e",
+      "afterSha256": "a02c430633c0742da4d23f29de0e2ec997e47662ded8365f28f8e0f41d061736"
+    },
+    {
+      "path": "strength/adventure/plague_policy.mjs",
+      "beforeSha256": "8574b9783335b70438b06c95b607038986b35819a214b838689b4bc5a740aebf",
+      "afterSha256": "d42a2ed57c07887d04d1d142f633ccf1a5d2831c130015ac22c6ab6fb5010296"
+    },
+    {
+      "path": "strength/adventure/plague.md",
+      "beforeSha256": "e2f0057c4e2279dab9264670adec20e45e2c4b27bd740c013f364d0db4da6d68",
+      "afterSha256": "be02ef188be25bef393a0cf0454831f8879efc19d2c5aee040026a31d3cc02fb"
+    },
+    {
+      "path": "tests/test_adventure_plague.py",
+      "beforeSha256": "132de62b8edfa6470af7e2cb7e0b2621070e9811facc311aa4f4724f40d5c33a",
+      "afterSha256": "25643bd765bcda0dd76c4ff1cf1f20433d7ee0cf87de85baf0c02e6339092dca"
+    },
+    {
+      "path": "tests/adventure_plague.mjs",
+      "beforeSha256": "0005e4241b04ef4e153c80d11e30523cf044dfb3e698b6123388429d93fb510e",
+      "afterSha256": "868b89f07db00438235723bee796c5c0cd4426a55891e40cb348db55e7482b6d"
+    },
+    {
+      "path": "tests/adventure_plague_boundaries.mjs",
+      "beforeSha256": "59fd7bb5189b7e2a246bfec71341af835d6afae830105e9fd77e556150dad906",
+      "afterSha256": "df68a4e1f79f16b70ca0a8441978297b7f12a6af12485afdc6becdf728a1fb5a"
+    },
+    {
+      "path": "tests/test_adventure_managed_action_timing.py",
+      "beforeSha256": null,
+      "afterSha256": "f926c078292e6a3b9c8e245049121350b118123ad344622e2a2780b3415f9031"
+    },
+    {
+      "path": "tests/adventure_managed_action_timing.mjs",
+      "beforeSha256": null,
+      "afterSha256": "556294a599ee252805aea0b0435a161dd1cb56c4d7711796015707d921d04d1e"
+    },
+    {
+      "path": "strength/adventure/plague_stock.mjs",
+      "beforeSha256": "4191f1c2d1a74a1bc216be0319b18da13204378929763bee3be0626f83a91fee",
+      "afterSha256": "d9c777b289cf47de686344832f022b0b834bd92437388d085695d989736b88c5"
+    }
+  ],
+  "validation": {
+    "cold": "00d2164def8a56e5c969aebffda324207fc5f50f3ce3ec98a2eb8f4c3a2435b9",
+    "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+    "cpu": [
+      9
+    ],
+    "pools": 1,
+    "coldTreeVerifiedBeforeAndAfter": true,
+    "historicalColdNotRerun": "645bfe4d216d9360d44f366ef782b51bb8f7aa14448c3e1c0cf45cf64bfd82d1",
+    "sharedInstalledSha256": {
+      "session.mjs": "8b3cfe771bf89ea118e7fdbf0fb6cb43f2637f7b73e3e87d46f800416fcc7cc7",
+      "turn_authority.mjs": "5571ea9fd6e9617dbbaaa4cd7d66dcc55556dc1debd811e6eeb9b7fc401b1504",
+      "casting_inventory.mjs": "0327c35e487d4c0d5285687166b811c6f0eb43aebdbcb9821330632923f46a2f",
+      "native_payments.mjs": "69cfa3d9c3b5db7fe57bae8cc7e3f34b4808f094e98a14813219ff92a6d29fc0",
+      "casting.mjs": "575f58549c0fcefe054dbdca0cb96de3b32c5ac566966765af3cc09a1bfb41d6"
+    },
+    "author": {
+      "test_adventure_managed_action_timing": {
+        "cold": "00d2164def8a56e5c969aebffda324207fc5f50f3ce3ec98a2eb8f4c3a2435b9",
+        "passed": [
+          8
+        ]
+      },
+      "test_adventure_plague": {
+        "cold": "00d2164def8a56e5c969aebffda324207fc5f50f3ce3ec98a2eb8f4c3a2435b9",
+        "passed": [
+          22,
+          6
+        ]
+      }
+    },
+    "independent": [
+      {
+        "id": "ticket-identity-and-revalidation",
+        "status": "pass",
+        "rejected": [
+          "foreign session",
+          "foreign actor grant/IO",
+          "relabeled ticket",
+          "same-clock inventory change",
+          "later window",
+          "spent ticket"
+        ],
+        "at": 45000,
+        "freshAt": 45006,
+        "dust": 4,
+        "additionalPaymentsOnRefusals": 0,
+        "positiveControlPayments": 1
+      },
+      {
+        "id": "effective-time-and-untrusted-data",
+        "status": "pass",
+        "ordinary": [
+          "bonus",
+          6,
+          0
+        ],
+        "intervention": [
+          "main",
+          6,
+          0
+        ],
+        "ritual": 606,
+        "road": 2400
+      },
+      {
+        "id": "move-main-move-and-bonus",
+        "status": "pass",
+        "arms": [
+          {
+            "bonusFirst": false,
+            "totalFeet": 14.142135623730951,
+            "turn": "own-turn-3",
+            "cures": [
+              [
+                "patient-b",
+                47414
+              ],
+              [
+                "patient-a",
+                47416
+              ]
+            ]
+          },
+          {
+            "bonusFirst": true,
+            "totalFeet": 14.142135623730951,
+            "turn": "own-turn-3",
+            "cures": [
+              [
+                "patient-a",
+                47414
+              ],
+              [
+                "patient-b",
+                47414
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "matched-moved-cast-slot-and-target",
+        "status": "pass",
+        "arms": [
+          {
+            "mode": "turn-point",
+            "arrived": 47414,
+            "pay": 47414,
+            "effect": 47414,
+            "rank": 6,
+            "dust": 3,
+            "hp": 2,
+            "token": "infection-1"
+          },
+          {
+            "mode": "elapsed-work",
+            "arrived": 47414,
+            "pay": 47418,
+            "effect": 47424,
+            "rank": 6,
+            "dust": 3,
+            "hp": 2,
+            "token": "infection-1"
+          }
+        ]
+      },
+      {
+        "id": "deadline-after-last-segment",
+        "status": "pass",
+        "at": 48600,
+        "order": [
+          "supply-window-closed",
+          "spell-paid",
+          "individual-cure",
+          "lesser-restoration"
+        ],
+        "timely": false
+      },
+      {
+        "id": "agency-world-event-versus-paid-gr",
+        "status": "pass",
+        "arms": [
+          {
+            "actionTiming": "elapsed-work",
+            "when": 86394,
+            "charged": 1,
+            "dust": 3,
+            "lost": true,
+            "exhaust": 1
+          },
+          {
+            "actionTiming": "turn-point",
+            "when": 86394,
+            "charged": 1,
+            "dust": 3,
+            "lost": false,
+            "exhaust": 0
+          },
+          {
+            "actionTiming": "turn-point",
+            "when": 86400,
+            "charged": 0,
+            "dust": 4,
+            "lost": false,
+            "exhaust": 1
+          }
+        ]
+      },
+      {
+        "id": "long-work-and-access",
+        "status": "pass",
+        "arms": [
+          {
+            "actionTiming": "turn-point",
+            "rest": [
+              30600,
+              21600,
+              7200
+            ],
+            "road": 14400,
+            "mendingPrice": 60,
+            "mendingEffect": "Gap",
+            "ritual": [
+              45000,
+              45606
+            ]
+          },
+          {
+            "actionTiming": "elapsed-work",
+            "rest": [
+              30600,
+              21600,
+              7200
+            ],
+            "road": 14400,
+            "mendingPrice": 60,
+            "mendingEffect": "Gap",
+            "ritual": [
+              45000,
+              45606
+            ]
+          }
+        ]
+      },
+      {
+        "id": "berry-is-two-authorizations",
+        "status": "pass",
+        "arms": [
+          {
+            "actionTiming": "turn-point",
+            "make": 45000,
+            "eat": 45000,
+            "remaining": 9,
+            "hpGain": 1
+          },
+          {
+            "actionTiming": "elapsed-work",
+            "make": 45006,
+            "eat": 45012,
+            "remaining": 9,
+            "hpGain": 1
+          }
+        ]
+      },
+      {
+        "id": "public-policy-private-world-pair",
+        "status": "pass",
+        "arms": [
+          {
+            "contaminatedFood": false,
+            "actions": 34,
+            "provisions": true,
+            "now": 48640
+          },
+          {
+            "contaminatedFood": true,
+            "actions": 34,
+            "provisions": false,
+            "now": 48640
+          }
+        ]
+      },
+      {
+        "id": "one-plan-one-paid-route",
+        "status": "pass",
+        "arms": [
+          {
+            "actionTiming": "turn-point",
+            "plan": 606,
+            "channel": "exclusive",
+            "price": 606,
+            "conAtStart": true,
+            "paid": 45000,
+            "purified": 45606,
+            "spentSlots": 0,
+            "turn": null
+          },
+          {
+            "actionTiming": "elapsed-work",
+            "plan": 606,
+            "channel": "exclusive",
+            "price": 606,
+            "conAtStart": true,
+            "paid": 45000,
+            "purified": 45606,
+            "spentSlots": 0,
+            "turn": null
+          }
+        ]
+      },
+      {
+        "id": "long-casting-needs-an-unused-first-magic-action",
+        "status": "pass",
+        "correct": "no ticket after paid main"
+      },
+      {
+        "id": "indistinguishable-meal-declarations",
+        "status": "pass",
+        "arms": [
+          {
+            "contaminatedFood": false,
+            "quote": 1200,
+            "now": 45000
+          },
+          {
+            "contaminatedFood": true,
+            "quote": 1200,
+            "now": 45000
+          }
+        ]
+      }
+    ]
+  },
+  "newPermanentCases": {
+    "tests": 6,
+    "passed": 6,
+    "skipped": 0,
+    "cold": "12b67858e4c9231db9759dfa39c407388c7df26262d8b1cd4ae3349f2c39698e",
+    "stdoutSha256": "3e1a6484231066c5bfba830efd49760740c10d137d3f39319d4e26027f76bb8e"
+  },
+  "sourcePinsPreserved": true,
+  "sharedOriginalsUnchanged": [
+    "session.mjs",
+    "turn_authority.mjs",
+    "native_payments.mjs",
+    "casting_inventory.mjs",
+    "casting.mjs"
+  ],
+  "fixedIndependentFailures": [
+    "real ritual ticket used ordinary plan",
+    "long cast could start after main spent",
+    "meal quotation disclosed hidden infection"
+  ],
+  "scope": "3B limited logistics and care: managed short actions, bound ritual Magic/concentration and actual ingestion; not full adventure or statistical ranking",
+  "note": "Build identity may reflect source registration order until its separate deterministic-order repair; each recorded package was verified before and after execution."
+}

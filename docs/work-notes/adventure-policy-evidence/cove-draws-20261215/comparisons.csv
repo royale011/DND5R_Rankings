@@ -1,0 +1,17 @@
+﻿mode,subject,continuation,strategy,runs,battle,changed,pairedVane,gainVane,lostVane,vanePendingChange,pairedPirates,gainPirates,lostPirates,piratesPendingChange
+alternating,Ref,replication,clear,128,0,0,128,0,0,0,128,0,0,0
+alternating,Ref,replication,recover,128,0,0,128,0,0,0,128,0,0,0
+alternating,Ref,watch,clear,128,0,0,128,0,0,0,128,0,0,0
+alternating,Ref,watch,recover,128,0,0,128,0,0,0,128,0,0,0
+alternating,Wizard,replication,clear,128,128,128,2,0,0,3,3,0,0,3
+alternating,Wizard,replication,recover,128,128,113,33,0,0,4,33,0,0,4
+alternating,Wizard,watch,clear,128,128,128,11,0,0,6,12,0,0,7
+alternating,Wizard,watch,recover,128,128,113,35,0,0,4,35,0,0,4
+square,Ref,replication,clear,128,0,0,128,0,0,0,128,0,0,0
+square,Ref,replication,recover,128,0,0,128,0,0,0,128,0,0,0
+square,Ref,watch,clear,128,0,0,128,0,0,0,128,0,0,0
+square,Ref,watch,recover,128,0,0,128,0,0,0,128,0,0,0
+square,Wizard,replication,clear,128,128,128,2,0,0,3,3,0,0,3
+square,Wizard,replication,recover,128,128,113,33,0,0,4,33,0,0,4
+square,Wizard,watch,clear,128,128,128,11,0,0,6,12,0,0,7
+square,Wizard,watch,recover,128,128,113,35,0,0,4,35,0,0,4

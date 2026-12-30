@@ -1,0 +1,45 @@
+﻿term,axis,weightPct,rows,changed,band,environmentRows,meanAbs,maxAbs,example,tier,direction,rankEligible
+control.0.0,自身生存与持续行动,0.4,2348,2348,160,0,0.0458046,0.1592633,build:战士 ／ 游侠：远程武器专家,4,0.1592633,False
+control.0.1,自身生存与持续行动,0.25,2348,2348,165,0,0.0440682,0.182684,Gunslinger/Spellslinger/ValdaGunslinger,4,-0.182684,False
+control.0.2,自身生存与持续行动,0.2,2348,2348,141,0,0.0343888,0.1134289,Cleric/Moon Domain/TalDoreiCampaignSettingReborn,4,-0.1134289,False
+control.0.3,自身生存与持续行动,0.15,2348,2348,81,0,0.0221761,0.0752025,Rogue/Sinner/CrookedMoon24,4,0.0752025,False
+control.1.0,队友防护、救援与恢复,0.2,2348,2166,173,0,0.0464251,0.1848697,Fighter/Banneret/FRHoF,2,-0.1848697,False
+control.1.1,队友防护、救援与恢复,0.125,2348,2165,80,0,0.0202429,0.0893752,build:诡术师游荡者 ／ 法师：技能控制混合,4,-0.0893752,False
+control.1.2,队友防护、救援与恢复,0.1,2348,2166,75,0,0.0252865,0.1019053,Paladin,1,-0.1019053,False
+control.1.3,队友防护、救援与恢复,0.075,2348,2166,45,0,0.0151758,0.0739446,Sorcerer/Clockwork Sorcery/XPHB,2,0.0739446,False
+control.2.0,控场与战场分隔,0.4,2348,2230,221,0,0.0609704,0.2167539,Fighter/Sorrow Knight/DnDBeyondDrops,4,-0.2167539,False
+control.2.1,控场与战场分隔,0.25,2348,2230,85,0,0.019945,0.0911452,Monk/Way of the Prophet/BookOfEbonTides,2,0.0911452,False
+control.2.2,控场与战场分隔,0.2,2348,2230,144,0,0.0332164,0.1321581,build:制图师奇械师 ／ 盗贼：Dora 探险支援,4,0.1321581,False
+control.2.3,控场与战场分隔,0.15,2348,2230,67,0,0.0260383,0.0813738,base:Magus/Magus2024,4,0.0813738,False
+control.3.0,魔法反制与解除,0.2,2348,2310,99,0,0.0367347,0.1565347,Druid/Circle of Flowers/FGoFD24,4,0.1565347,False
+control.3.1,魔法反制与解除,0.125,2348,2310,86,0,0.0236294,0.1126511,"[""build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台"",""Fighter2_turret""]",4,-0.1126511,False
+control.3.2,魔法反制与解除,0.1,2348,2310,56,0,0.0131225,0.068645,Psion/Metamorph/XUA2025PsionUpdate,4,-0.068645,False
+control.3.3,魔法反制与解除,0.075,2348,2310,62,0,0.0144884,0.0696207,Fighter/Sorrow Knight/DnDBeyondDrops,4,-0.0696207,False
+control.4.0,团队增益与行动支援,0.2,2348,1930,44,0,0.0092891,0.0625011,Wizard/Theurgy/War Domain/XPHB,2,-0.0625011,False
+control.4.1,团队增益与行动支援,0.125,2348,1930,35,0,0.0081386,0.0467206,Fighter/Banneret/FRHoF,4,-0.0467206,False
+control.4.2,团队增益与行动支援,0.1,2348,1928,38,0,0.0054827,0.0325493,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,4,0.0325493,False
+control.4.3,团队增益与行动支援,0.075,2348,1930,20,0,0.0032171,0.0260453,Wizard/Chronurgy Magic/EGW,4,0.0260453,False
+control.5.0,战术机动与投送,0.2,2348,1998,180,0,0.0523964,0.1974913,Fighter/Echo Knight/EGW,2,-0.1974913,False
+control.5.1,战术机动与投送,0.125,2348,1995,108,0,0.0271399,0.118982,build:制图师奇械师 ／ 盗贼：Dora 探险支援,4,0.118982,False
+control.5.2,战术机动与投送,0.1,2348,1997,95,0,0.0313844,0.1182349,Sorcerer/Haunted Sorcery/GrimHollowPG24,2,0.1182349,False
+control.5.3,战术机动与投送,0.075,2348,1995,82,0,0.0124524,0.0715371,Treasure Hunter/Burglar/TLotRR,2,-0.0715371,False
+control.6.0,侦察与情报,1.0,2348,2259,652,0,0.2357544,0.7582958,build:月亮德鲁伊 ／ 武僧：形态防御游击,4,-0.7582958,False
+control.6.1,侦察与情报,0.625,2348,2259,485,0,0.1541827,0.6064078,Druid/Circle of the Unbroken/24GriffonsSaddlebag1,1,-0.6064078,False
+control.6.2,侦察与情报,0.5,2348,2259,390,0,0.1228056,0.4156088,Monk/Warrior of Cosmic Balance/CthulhuTorchlight,2,-0.4156088,False
+control.6.3,侦察与情报,0.375,2348,2259,175,0,0.0557671,0.3452169,build:诡术师游荡者 ／ 法师：技能控制混合,4,-0.3452169,False
+control.7.0,社交与交涉,0.6,2348,2044,96,0,0.0305834,0.2871048,Wizard/Chronurgy Magic/EGW,4,-0.2871048,False
+control.7.1,社交与交涉,0.375,2348,2044,105,0,0.0221462,0.2397777,Wizard/Chronurgy Magic/EGW,4,0.2397777,False
+control.7.2,社交与交涉,0.3,2348,2044,91,0,0.0251394,0.2058043,Wizard,4,-0.2058043,False
+control.7.3,社交与交涉,0.225,2348,2044,110,0,0.030867,0.1906476,Warlord/Chieftain's Presence/KT-CLL,4,0.1906476,False
+control.8.0,环境探索与操作,0.8,2348,2332,267,0,0.0779367,0.3773191,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,4,-0.3773191,False
+control.8.1,环境探索与操作,0.5,2348,2332,210,0,0.0727555,0.2786939,build:诡术师游荡者 ／ 法师：技能控制混合,4,0.2786939,False
+control.8.2,环境探索与操作,0.4,2348,2332,176,0,0.0507823,0.2153945,build:战士 ／ 奇械师：魔法装备武器平台,4,-0.2153945,False
+control.8.3,环境探索与操作,0.3,2348,2332,208,0,0.0610257,0.2447281,build:月亮德鲁伊 ／ 武僧：形态防御游击,4,-0.2447281,False
+control.9.0,制造、补给与长期准备,0.6,2348,2299,356,0,0.1161384,0.4283202,Warlock/The Predator/HumblewoodTales,4,-0.4283202,False
+control.9.1,制造、补给与长期准备,0.375,2348,2299,202,0,0.0560085,0.4431861,Paladin/Oath of the Open Sea/TalDoreiCampaignSettingReborn,2,-0.4431861,False
+control.9.2,制造、补给与长期准备,0.3,2348,2299,178,0,0.0591166,0.2531182,Artificer/Maverick/ExploringEberron24,4,-0.2531182,False
+control.9.3,制造、补给与长期准备,0.225,2348,2299,147,0,0.0382519,0.2158098,Psion/Psi Warper/XUA2025PsionUpdate,4,-0.2158098,False
+control.10.0,战役级解题,0.6,2348,2232,247,0,0.0767661,0.394393,Monster Hunter/Occultist Guild/GrimHollowPG24,4,-0.394393,False
+control.10.1,战役级解题,0.375,2348,2232,136,0,0.0495917,0.1854876,"[""build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台"",""Fighter2_turret""]",4,0.1854876,False
+control.10.2,战役级解题,0.3,2348,2232,180,0,0.0566047,0.2201504,Sorcerer/Clockwork Sorcery/XPHB,4,0.2201504,False
+control.10.3,战役级解题,0.225,2348,2232,80,0,0.0247878,0.1420077,Druid/Circle of the City/ValdaPlayerPack2,4,0.1420077,False

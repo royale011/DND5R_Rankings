@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-11",
+  "baseHead": "34cb9237622288012c7c2767787efc18338e5801",
+  "rankEligible": false,
+  "complete": false,
+  "scope": "Read/stay/prepare, finite cargo and actual receipt, individual disease and care; no full3B, cavern rescue, combat, regional cause or recurrence resolution",
+  "files": [
+    {
+      "path": "strength/adventure/casting_inventory.mjs",
+      "beforeSha256": "aab3cf373e8e3c518cf80bf20bdab44141dbfcc663119360908b4a3205fd17a4",
+      "afterSha256": "0327c35e487d4c0d5285687166b811c6f0eb43aebdbcb9821330632923f46a2f"
+    },
+    {
+      "path": "strength/adventure/plague.mjs",
+      "beforeSha256": null,
+      "afterSha256": "80cd20675883fb397fb915b0f1ac8f9526f98e3ede54b8c827733f1fe19a6ad3"
+    },
+    {
+      "path": "strength/adventure/plague_choices.py",
+      "beforeSha256": null,
+      "afterSha256": "326ae6e21ac8cc149958a25c7a5c05dd9c5550fe84b4d152eb5a64c470e5a3cb"
+    },
+    {
+      "path": "strength/adventure/plague_disease.mjs",
+      "beforeSha256": null,
+      "afterSha256": "b6d0a6c99439e4b19826b3d9062a4207b88bcc3fa54c1db0d6189d0f9cd53ab0"
+    },
+    {
+      "path": "strength/adventure/plague_edition.py",
+      "beforeSha256": null,
+      "afterSha256": "f2bbf5560aa65e4f66fb79cf98f32978ce5ff0206658b3ef5a4961ab0e21fa6e"
+    },
+    {
+      "path": "strength/adventure/plague_policy.mjs",
+      "beforeSha256": null,
+      "afterSha256": "8574b9783335b70438b06c95b607038986b35819a214b838689b4bc5a740aebf"
+    },
+    {
+      "path": "strength/adventure/plague_rules.py",
+      "beforeSha256": null,
+      "afterSha256": "a5a380f46d5ba3d0cd05da87e2f7c456251e5c919b194b293d7b51237e01d922"
+    },
+    {
+      "path": "strength/adventure/plague_stock.mjs",
+      "beforeSha256": null,
+      "afterSha256": "4191f1c2d1a74a1bc216be0319b18da13204378929763bee3be0626f83a91fee"
+    },
+    {
+      "path": "strength/adventure/plague.md",
+      "beforeSha256": null,
+      "afterSha256": "e2f0057c4e2279dab9264670adec20e45e2c4b27bd740c013f364d0db4da6d68"
+    },
+    {
+      "path": "tests/test_adventure_plague.py",
+      "beforeSha256": null,
+      "afterSha256": "132de62b8edfa6470af7e2cb7e0b2621070e9811facc311aa4f4724f40d5c33a"
+    },
+    {
+      "path": "tests/adventure_plague.mjs",
+      "beforeSha256": null,
+      "afterSha256": "0005e4241b04ef4e153c80d11e30523cf044dfb3e698b6123388429d93fb510e"
+    },
+    {
+      "path": "tests/adventure_plague_boundaries.mjs",
+      "beforeSha256": null,
+      "afterSha256": "59fd7bb5189b7e2a246bfec71341af835d6afae830105e9fd77e556150dad906"
+    },
+    {
+      "path": "strength/adventure/allies_edition.py",
+      "beforeSha256": "d12a06435cd9add82bd6ebd19fc5d2298026a0971bb3886ac683719fa3fa97cf",
+      "afterSha256": "72a01fa8626cdcb9d36e48ca98853b64e2239de324e3469c52dd25baf8848e2b",
+      "reason": "Reviewed additive supply lane changes shared file bytes; existing derived anchors remain and joint regression follows."
+    }
+  ],
+  "validation": {
+    "jointColdPython": 2,
+    "jointSeconds": 12.09,
+    "plagueSceneNode": 22,
+    "independentBoundaryNode": 6,
+    "alliesSharedRegressionNode": 18,
+    "compatPython": 8,
+    "compatSeconds": 11.491,
+    "compatNode": 61,
+    "physicalCPU": 15,
+    "threadPools": 1,
+    "plagueCold": "645bfe4d216d9360d44f366ef782b51bb8f7aa14448c3e1c0cf45cf64bfd82d1"
+  },
+  "repairs": [
+    "Own recipient care stock is not new aid, even after actual roundtrip; genuine personal rations may be donated once.",
+    "Local movement pays actual path length, speed and available movement.",
+    "Actual Goodberry bonus-action consumption restores1HP and nutrition; ordinary meal does not silently consume it.",
+    "Actual travel beyond8hours checks rising Constitution DC; changed pace preserves travelled prefix and flags unresolved continuation."
+  ],
+  "preserved": [
+    "Known PFD effects and payment remain when another partial bundle is unresolved.",
+    "Prior infection treated before its window remains historical fulfillment after later reinfection.",
+    "Greater Restoration consumes actual selected slots/material packets; Divine Intervention stays independent.",
+    "Default party four; Druid1 only a separate source witness."
+  ],
+  "remainingTiming": "Current authored exploration occupancy may delay a short action after movement. Independent audit confirmed it; turn-economy integration follows without changing long spells or authored work.",
+  "weightsChanged": false,
+  "formalScoresChanged": false
+}

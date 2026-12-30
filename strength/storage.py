@@ -6,6 +6,7 @@ import gzip
 import hashlib
 import json
 import os
+import shutil
 import sqlite3
 import tempfile
 from contextlib import contextmanager
@@ -24,6 +25,29 @@ def checksum(path: Path) -> str:
         for chunk in iter(lambda: stream.read(1 << 20), b''):
             state.update(chunk)
     return state.hexdigest()
+
+
+def copy_snapshot(source: Path, target: Path, expected: str) -> None:
+    """Publish an independent, SHA-256 checked copy of an immutable input.
+
+    Permanent hard links prevent Windows Nextcloud placeholder conversion.
+    Never write through an existing link or expose an unfinished SQLite file.
+    """
+    if source.resolve() == target.resolve():
+        raise ValueError(('Snapshot cannot replace its source', source))
+    target.parent.mkdir(parents=True, exist_ok=True)
+    if target.is_file() and target.stat().st_nlink == 1 and checksum(target) == expected:
+        return
+    with tempfile.NamedTemporaryFile(dir=target.parent, prefix='.' + target.name + '-',
+                                     suffix='.tmp', delete=False) as stream:
+        pending = Path(stream.name)
+    try:
+        shutil.copyfile(source, pending)
+        if checksum(pending) != expected:
+            raise ValueError(('Snapshot differs from its expected SHA-256', source))
+        os.replace(pending, target)
+    finally:
+        pending.unlink(missing_ok=True)
 
 
 def csv_rows(path: Path):

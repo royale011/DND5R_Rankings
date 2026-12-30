@@ -1,0 +1,1223 @@
+{
+  "schema": 1,
+  "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+  "hashEncoding": "UTF-8 canonical JSON with sorted keys and compact separators for objectSha256; raw document bytes for documentSha256",
+  "scope": "Bard rules, selected print identities/level/casting metadata, AU feat and publication metadata; no effect execution authority",
+  "pins": {
+    "bard-class": {
+      "path": "5etools-src/data/class/class-bard.json",
+      "pointer": "/class/1",
+      "documentSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+      "objectSha256": "7d0b2de1b92f928da71afe3e37dd2d73d74833456e22a6d61cdad872e93e5279"
+    },
+    "spellcasting": {
+      "path": "5etools-src/data/class/class-bard.json",
+      "pointer": "/classFeature/29",
+      "documentSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+      "objectSha256": "788e373c6b443ddb4dceb04a7b9ec3068e5058a3f07fbef8fea738d9162f9955"
+    },
+    "magical-secrets": {
+      "path": "5etools-src/data/class/class-bard.json",
+      "pointer": "/classFeature/39",
+      "documentSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+      "objectSha256": "6f4c24731652d3ceed8c87ded2731d0439ef5b389da427d366e75bfc32acbff5"
+    },
+    "words-of-creation": {
+      "path": "5etools-src/data/class/class-bard.json",
+      "pointer": "/classFeature/45",
+      "documentSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+      "objectSha256": "d9d74660f10f96b75374e3973de04bf619326b0fc946f031360bb26d90562d0c"
+    },
+    "source-evocation-adept": {
+      "path": "5etools-src/data/feats.json",
+      "pointer": "/feat/112",
+      "documentSha256": "7463fcbe9d5f3d01428b6c3433186c6b5c405d0187d976de2c081f9edcd5fbc2",
+      "objectSha256": "96fd2d1bb2e4c0142dd68c133005417131d4e250c6a91622eaf9b9988200dd99"
+    },
+    "book-XPHB": {
+      "path": "5etools-src/data/books.json",
+      "pointer": "/book/50",
+      "documentSha256": "08d930a5ecca6e4f5213be9c0352be336a355b5fb1046d9840586330b3e54bfd",
+      "objectSha256": "86b9ffa4fe53e18d27a4d556fede908af0c66f26623354c94ce0297b24dc2fc7"
+    },
+    "book-AU": {
+      "path": "5etools-src/data/books.json",
+      "pointer": "/book/64",
+      "documentSha256": "08d930a5ecca6e4f5213be9c0352be336a355b5fb1046d9840586330b3e54bfd",
+      "objectSha256": "ac897fdcfc3a4a8ccecf4670c52143c3b11b1b8c50b95c7bb6eb5567e0191915"
+    },
+    "Aura of Vitality|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/22",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "e03a02eb2b07329e4a84bc059ff575c9a0071b4bad2dc2440822dbd37a4202a4"
+    },
+    "Chromatic Orb|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/48",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "cee4a2ebf4bfbb25e23cc770a347fa2e36321c491e2e7b500589771c00571bf1"
+    },
+    "Comprehend Languages|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/60",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "967125267246f3836de664c4659ff628a35e36a048c83f98da314c1fa61b1141"
+    },
+    "Contingency|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/74",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "69650a9e7544b66137f34dfb899b03ad4c488f5e4d5b684ee4eca0b86ef75c7c"
+    },
+    "Counterspell|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/79",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "11889b66ffcc248ebaa3740dc30e130c630a538cb5aa43795b0833fd8be5dc61"
+    },
+    "Detect Magic|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/96",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "8d2dc342103b5a1ff9feca40a7cd54b09b5e7985cd17330c5b1701330b237415"
+    },
+    "Dimension Door|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/99",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "15b4889caf4d9360e662431bfd36698fec60222841fa7048c153fe62e309eb8a"
+    },
+    "Dispel Magic|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/103",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "124d48b815d7ae1acdbdd52f7c3d1159b92f9f86dcacba89b9f6f40895741837"
+    },
+    "Dissonant Whispers|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/104",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "c320add280c1b3bfbf98a79ded6342e0def4736d87704f7c97eee03cc6b10431"
+    },
+    "Faerie Fire|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/130",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "3743efdb88075b673126a2da56c0bf7e4e1b9ce52a53ed9ffdf009177cef11d6"
+    },
+    "Fireball|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/143",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "8248a0bdf1778b059e3d5fa625538a2dabf1c531d38731db7c9c05b31e90c0e2"
+    },
+    "Forcecage|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/151",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "acad96f6838d9d4a55e79fddb58bedbb7fa0ad472ca5aea691e4a8819b456e6b"
+    },
+    "Foresight|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/152",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "729d98088699ac0066eeb92d0b26aec808cd50ef0d8ca9db792c4f38ecb5a18f"
+    },
+    "Greater Restoration|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/168",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "8b8d7f05a04f92378b05515e07c7450a108046772ac124cb640fe7a498dfbb38"
+    },
+    "Healing Word|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/180",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "741ab26ef073d5ff4c029f5ecf6797ae9735fa5a784dc81e7786358799b9c6c7"
+    },
+    "Heal|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/179",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "e827fecd686541889a3680e81c040c0911de632185cf8aa609e3b042c2528977"
+    },
+    "Hypnotic Pattern|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/191",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "d1e23684c5bcfca52aa33a652046bffe3962d7aea53c2e886c93721d5f2cc662"
+    },
+    "Invisibility|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/200",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "cbc053545e4b8e50daaa74f66887601e5903594c39378a2a522e47f2d468bc43"
+    },
+    "Mass Healing Word|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/226",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "aa89f0560c3b683d54a9a8099762d207e6f6d97b83747199c677912dc9dbdd49"
+    },
+    "Mass Heal|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/225",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "bb933aeb724a69a557f9e68c0dd79a6073032460988535afb644f9b720ce5e38"
+    },
+    "Mass Suggestion|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/227",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "4cc7772d2d160e5ab9cb7bb2211b67d7e8463b55361a715c974ce4c551358b27"
+    },
+    "Maze|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/228",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "cb504c2d8242765617a2928e30b45af837a289da13d76c8587b230280b048879"
+    },
+    "Mind Blank|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/234",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "67bf50ebdeb0dcc8b29c5141ac7e347af11a7749162a9ad5daddac19e7cfb640"
+    },
+    "Misty Step|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/241",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "9c2d9b3f95c6e8276b65313a097731b5a0b4df3bde0f8294d0a838c376a383de"
+    },
+    "Polymorph|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/264",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "bd1d678bff0508858b1bfee488d847b0ec2ab77e156af89122d53a6e21c7e109"
+    },
+    "Power Word Heal|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/266",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "e282b7ea322a371ac444c76853ca2cd35f9ede971f1d84da90d38e44f542a9e5"
+    },
+    "Power Word Kill|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/267",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "557f37f423b7878c1d40cd582070b56a62e92ff08b4a17829dfac5a197da70f9"
+    },
+    "Power Word Stun|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/268",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "284141ddd26e490a7131b7f18f3065815c3d14365734ae027c7581f3ae9fa31c"
+    },
+    "Prayer of Healing|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/269",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "a81a64bad742224118d774e9bd2fc9505bda9a2236f28624cdb89ed07d6f4840"
+    },
+    "Revivify|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/291",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "53c0cb56b7bc6f063be797a0c659e83c7755faa7821f86f9483d29f49be2df99"
+    },
+    "Shatter|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/303",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "a6a1131a6912448415bb485fc412edabce8a60ed361c4ee54e51d2a766cf4287"
+    },
+    "Shield|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/304",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "181c80566240abc9bf959575073673925771b692927c47f2617164df0c97f86f"
+    },
+    "Suggestion|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/331",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "ce6e1666bc0f11c64a63e4f3199df2102f01a4d437a81cd2726c487d44a6d669"
+    },
+    "Synaptic Static|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/345",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "959e7c1b907915e8f643628a408a580f54be76235342d49370bbb954160a267b"
+    },
+    "Teleport|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/350",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "97247c2523e710db51eed7ee2d7b964cf242d6d48506cc05c12cee175e45e1bc"
+    },
+    "True Polymorph|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/363",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "fe6ee57b290bcd459bfea66e7b08077c4a0b288a0237d7009a7569fcde24ffc8"
+    },
+    "Vitriolic Sphere|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/371",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "dd8cfcf5f29a4dd5f9246a824181e990e81c4b3623ac96f0e0aaac981aa509a7"
+    },
+    "Wall of Force|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/373",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "a54c5c0412847507fa6356b00658b221241fd8a27afadd158265c78c84093e11"
+    },
+    "Wish|XPHB": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/384",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "objectSha256": "e4ec2d1164e5b6d5d0d049ecd2ac2c2977c8dc9b8134ce83ca4c31bb380b8d61"
+    }
+  },
+  "publications": {
+    "XPHB": {
+      "name": "Player's Handbook (2024)",
+      "generalRelease": "2024-09-17",
+      "sourceRef": "book-XPHB",
+      "earliestAcquisition": "not inferred from general release",
+      "tablePermission": "explicit caller admitted book set required"
+    },
+    "AU": {
+      "name": "Arcana Unleashed",
+      "generalRelease": "2026-09-15",
+      "sourceRef": "book-AU",
+      "earliestAcquisition": "not inferred from general release",
+      "tablePermission": "explicit caller admitted book set required"
+    }
+  },
+  "spells": {
+    "Aura of Vitality|XPHB": {
+      "level": 3,
+      "school": "A",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true
+      },
+      "duration": [
+        {
+          "type": "timed",
+          "duration": {
+            "type": "minute",
+            "amount": 1
+          },
+          "concentration": true
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Aura of Vitality|XPHB"
+    },
+    "Chromatic Orb|XPHB": {
+      "level": 1,
+      "school": "V",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true,
+        "m": {
+          "text": "a diamond worth 50+ GP",
+          "cost": 5000
+        }
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Chromatic Orb|XPHB"
+    },
+    "Comprehend Languages|XPHB": {
+      "level": 1,
+      "school": "D",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true,
+        "m": "a pinch of soot and salt"
+      },
+      "duration": [
+        {
+          "type": "timed",
+          "duration": {
+            "type": "hour",
+            "amount": 1
+          }
+        }
+      ],
+      "ritual": true,
+      "sourceRef": "Comprehend Languages|XPHB"
+    },
+    "Contingency|XPHB": {
+      "level": 6,
+      "school": "A",
+      "time": [
+        {
+          "number": 10,
+          "unit": "minute"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true,
+        "m": {
+          "text": "a gem-encrusted statuette of yourself worth 1,500+ GP",
+          "cost": 150000
+        }
+      },
+      "duration": [
+        {
+          "type": "timed",
+          "duration": {
+            "type": "day",
+            "amount": 10
+          }
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Contingency|XPHB"
+    },
+    "Counterspell|XPHB": {
+      "level": 3,
+      "school": "A",
+      "time": [
+        {
+          "number": 1,
+          "unit": "reaction",
+          "condition": "which you take when you see a creature within 60 feet of yourself casting a spell with Verbal, Somatic, or Material components"
+        }
+      ],
+      "components": {
+        "s": true
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Counterspell|XPHB"
+    },
+    "Detect Magic|XPHB": {
+      "level": 1,
+      "school": "D",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true
+      },
+      "duration": [
+        {
+          "type": "timed",
+          "duration": {
+            "type": "minute",
+            "amount": 10
+          },
+          "concentration": true
+        }
+      ],
+      "ritual": true,
+      "sourceRef": "Detect Magic|XPHB"
+    },
+    "Dimension Door|XPHB": {
+      "level": 4,
+      "school": "C",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Dimension Door|XPHB"
+    },
+    "Dispel Magic|XPHB": {
+      "level": 3,
+      "school": "A",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Dispel Magic|XPHB"
+    },
+    "Dissonant Whispers|XPHB": {
+      "level": 1,
+      "school": "E",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Dissonant Whispers|XPHB"
+    },
+    "Faerie Fire|XPHB": {
+      "level": 1,
+      "school": "V",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true
+      },
+      "duration": [
+        {
+          "type": "timed",
+          "duration": {
+            "type": "minute",
+            "amount": 1
+          },
+          "concentration": true
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Faerie Fire|XPHB"
+    },
+    "Fireball|XPHB": {
+      "level": 3,
+      "school": "V",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true,
+        "m": "a ball of bat guano and sulfur"
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Fireball|XPHB"
+    },
+    "Forcecage|XPHB": {
+      "level": 7,
+      "school": "V",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true,
+        "m": {
+          "text": "ruby dust worth 1,500+ GP, which the spell consumes",
+          "cost": 150000,
+          "consume": true
+        }
+      },
+      "duration": [
+        {
+          "type": "timed",
+          "duration": {
+            "type": "hour",
+            "amount": 1
+          },
+          "concentration": true
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Forcecage|XPHB"
+    },
+    "Foresight|XPHB": {
+      "level": 9,
+      "school": "D",
+      "time": [
+        {
+          "number": 1,
+          "unit": "minute"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true,
+        "m": "a hummingbird feather"
+      },
+      "duration": [
+        {
+          "type": "timed",
+          "duration": {
+            "type": "hour",
+            "amount": 8
+          }
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Foresight|XPHB"
+    },
+    "Greater Restoration|XPHB": {
+      "level": 5,
+      "school": "A",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true,
+        "m": {
+          "text": "diamond dust worth 100+ GP, which the spell consumes",
+          "cost": 10000,
+          "consume": true
+        }
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Greater Restoration|XPHB"
+    },
+    "Healing Word|XPHB": {
+      "level": 1,
+      "school": "A",
+      "time": [
+        {
+          "number": 1,
+          "unit": "bonus"
+        }
+      ],
+      "components": {
+        "v": true
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Healing Word|XPHB"
+    },
+    "Heal|XPHB": {
+      "level": 6,
+      "school": "A",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Heal|XPHB"
+    },
+    "Hypnotic Pattern|XPHB": {
+      "level": 3,
+      "school": "I",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "s": true,
+        "m": "a pinch of confetti"
+      },
+      "duration": [
+        {
+          "type": "timed",
+          "duration": {
+            "type": "minute",
+            "amount": 1
+          },
+          "concentration": true
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Hypnotic Pattern|XPHB"
+    },
+    "Invisibility|XPHB": {
+      "level": 2,
+      "school": "I",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true,
+        "m": "an eyelash in gum arabic"
+      },
+      "duration": [
+        {
+          "type": "timed",
+          "duration": {
+            "type": "hour",
+            "amount": 1
+          },
+          "concentration": true
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Invisibility|XPHB"
+    },
+    "Mass Healing Word|XPHB": {
+      "level": 3,
+      "school": "A",
+      "time": [
+        {
+          "number": 1,
+          "unit": "bonus"
+        }
+      ],
+      "components": {
+        "v": true
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Mass Healing Word|XPHB"
+    },
+    "Mass Heal|XPHB": {
+      "level": 9,
+      "school": "A",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Mass Heal|XPHB"
+    },
+    "Mass Suggestion|XPHB": {
+      "level": 6,
+      "school": "E",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "m": "a snake's tongue"
+      },
+      "duration": [
+        {
+          "type": "timed",
+          "duration": {
+            "type": "hour",
+            "amount": 24
+          }
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Mass Suggestion|XPHB"
+    },
+    "Maze|XPHB": {
+      "level": 8,
+      "school": "C",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true
+      },
+      "duration": [
+        {
+          "type": "timed",
+          "duration": {
+            "type": "minute",
+            "amount": 10
+          },
+          "concentration": true
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Maze|XPHB"
+    },
+    "Mind Blank|XPHB": {
+      "level": 8,
+      "school": "A",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true
+      },
+      "duration": [
+        {
+          "type": "timed",
+          "duration": {
+            "type": "hour",
+            "amount": 24
+          }
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Mind Blank|XPHB"
+    },
+    "Misty Step|XPHB": {
+      "level": 2,
+      "school": "C",
+      "time": [
+        {
+          "number": 1,
+          "unit": "bonus"
+        }
+      ],
+      "components": {
+        "v": true
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Misty Step|XPHB"
+    },
+    "Polymorph|XPHB": {
+      "level": 4,
+      "school": "T",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true,
+        "m": "a caterpillar cocoon"
+      },
+      "duration": [
+        {
+          "type": "timed",
+          "duration": {
+            "type": "hour",
+            "amount": 1
+          },
+          "concentration": true
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Polymorph|XPHB"
+    },
+    "Power Word Heal|XPHB": {
+      "level": 9,
+      "school": "E",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Power Word Heal|XPHB"
+    },
+    "Power Word Kill|XPHB": {
+      "level": 9,
+      "school": "E",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Power Word Kill|XPHB"
+    },
+    "Power Word Stun|XPHB": {
+      "level": 8,
+      "school": "E",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Power Word Stun|XPHB"
+    },
+    "Prayer of Healing|XPHB": {
+      "level": 2,
+      "school": "A",
+      "time": [
+        {
+          "number": 10,
+          "unit": "minute"
+        }
+      ],
+      "components": {
+        "v": true
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Prayer of Healing|XPHB"
+    },
+    "Revivify|XPHB": {
+      "level": 3,
+      "school": "N",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true,
+        "m": {
+          "text": "a diamond worth 300+ GP, which the spell consumes",
+          "cost": 30000,
+          "consume": true
+        }
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Revivify|XPHB"
+    },
+    "Shatter|XPHB": {
+      "level": 2,
+      "school": "V",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true,
+        "m": "a chip of mica"
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Shatter|XPHB"
+    },
+    "Shield|XPHB": {
+      "level": 1,
+      "school": "A",
+      "time": [
+        {
+          "number": 1,
+          "unit": "reaction",
+          "condition": "which you take when you are hit by an attack roll or targeted by the Magic Missile spell"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true
+      },
+      "duration": [
+        {
+          "type": "timed",
+          "duration": {
+            "type": "round",
+            "amount": 1
+          }
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Shield|XPHB"
+    },
+    "Suggestion|XPHB": {
+      "level": 2,
+      "school": "E",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "m": "a drop of honey"
+      },
+      "duration": [
+        {
+          "type": "timed",
+          "duration": {
+            "type": "hour",
+            "amount": 8
+          },
+          "concentration": true
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Suggestion|XPHB"
+    },
+    "Synaptic Static|XPHB": {
+      "level": 5,
+      "school": "E",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Synaptic Static|XPHB"
+    },
+    "Teleport|XPHB": {
+      "level": 7,
+      "school": "C",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Teleport|XPHB"
+    },
+    "True Polymorph|XPHB": {
+      "level": 9,
+      "school": "T",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true,
+        "m": "a drop of mercury, a dollop of gum arabic, and a wisp of smoke"
+      },
+      "duration": [
+        {
+          "type": "timed",
+          "duration": {
+            "type": "hour",
+            "amount": 1
+          },
+          "concentration": true
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "True Polymorph|XPHB"
+    },
+    "Vitriolic Sphere|XPHB": {
+      "level": 4,
+      "school": "V",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true,
+        "m": "a drop of bile"
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Vitriolic Sphere|XPHB"
+    },
+    "Wall of Force|XPHB": {
+      "level": 5,
+      "school": "V",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true,
+        "s": true,
+        "m": "a shard of glass"
+      },
+      "duration": [
+        {
+          "type": "timed",
+          "duration": {
+            "type": "minute",
+            "amount": 10
+          },
+          "concentration": true
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Wall of Force|XPHB"
+    },
+    "Wish|XPHB": {
+      "level": 9,
+      "school": "C",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "components": {
+        "v": true
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "ritual": false,
+      "sourceRef": "Wish|XPHB"
+    }
+  },
+  "executionBound": false,
+  "rankingEligible": false
+}

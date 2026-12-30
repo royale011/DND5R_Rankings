@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>谁去接应，谁留法术位</title>
+<style>
+:root{--ink:#162e31;--leaf:#156154;--clay:#8b4527;--line:#d7dbce;--paper:#fffefa}
+*{box-sizing:border-box}
+body{background:#f0efe7;color:var(--ink);margin:0;font:16px/1.62 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1050px;margin:auto;padding:38px 5%}
+header{border-top:4px solid var(--ink);padding-top:18px}
+h1{font:700 clamp(30px,5vw,46px)/1.25 "Noto Serif CJK SC",serif;letter-spacing:.01em;margin:.4em 0}
+h2{font-size:23px;margin:0 0 8px}p{margin:8px 0 16px}
+small,.small{color:#48615c;font-size:14px}
+button,select{font:inherit;color:inherit;background:var(--paper);border:1px solid #adb9ab;border-radius:6px;padding:.55em .8em;cursor:pointer;max-width:100%}
+nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin-top:24px}
+button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+section{padding:26px 4%;background:var(--paper);border:1px solid var(--line);border-radius:12px;margin:14px 0 22px}
+label{display:block;font-weight:600}
+select{display:block;margin:6px 0 16px;width:100%;font-weight:400}
+table{width:100%;border-collapse:collapse;margin-bottom:15px}
+th,td{text-align:right;padding:11px 8px;border-bottom:1px solid var(--line);font-size:15px;vertical-align:middle}
+th{color:#3a5753;font-size:14px}
+tr td:first-child,tr th:first-child{text-align:left;padding-left:0;width:28%}
+tr td:last-child,tr th:last-child{padding-right:0}
+.highlight td{color:var(--leaf);font-weight:700;background:#eaf3ed}
+aside{color:#563c28;background:#faf0de;padding:15px 18px;border-left:4px solid #c77d43;margin-top:10px}
+[hidden]{display:none!important}
+a{color:#165b50;text-underline-offset:3px}
+.track{display:flex;align-items:center;gap:10px;margin:14px 0}
+.track>span{min-width:82px;text-align:right}
+.scale{flex:1;background:#eee9dd;border-radius:3px;height:17px}
+.bar{border-radius:3px;height:100%;background:var(--leaf)}
+@media(max-width:650px){main{padding:18px 3%}nav{grid-template-columns:1fr 1fr}th,td{font-size:13px;padding:10px 3px}section{padding:18px 3%}select{font-size:14px}aside{font-size:14px}tr td:first-child,tr th:first-child{width:27%}}
+</style>
+<main>
+<header><small>5R　/　冒险日复核　/　2026 年 12 月 28 日</small>
+<h1>谁去接应，谁留法术位</h1>
+<p>同一支队伍多了一项能力，会提前改计划吗？先看本职用同一套打法能做多少，再看子职实际增加了什么。</p>
+</header>
+<nav aria-label="选择案例">
+<button type="button" data-day="3A">3A　分守两路</button>
+<button type="button" data-day="2A">2A　保护居民</button>
+<button type="button" data-day="2E">2E　保留法术位</button>
+<button type="button" data-day="4C">4C　交涉过境</button>
+</nav>
+<section>
+<h2 id="title"></h2>
+<p id="question"></p>
+<label id="which" hidden>选取开局
+<select id="group">
+<option value="doors">两批对照 · 256 条</option>
+<option value="fresh">另外的开局 · 64 条</option>
+<option value="2E">同一开局的 52 种后续</option>
+</select></label>
+<div aria-live="polite">
+<p class="small" id="note"></p>
+<table><thead id="keys"></thead><tbody id="entries"></tbody></table>
+<aside id="lesson"></aside></div>
+</section>
+<section><h2>本职记录能省下多少计算</h2>
+<div id="clock"></div><div id="chart"></div>
+<p class="small" id="scope"></p>
+</section>
+<p class="small">本次只测指定队伍和已接入的能力。结局未明的保留区间，不按出现次数调整评分权重。这些结果没有进入正式榜单。</p>
+<p><a href="roads.csv">山路逐条记录</a>　<a href="town.csv">城镇逐条记录</a>　<a href="gates.csv">地城分组</a>　<a href="cost.csv">计算量</a></p>
+</main>
+<script>
+const model=__DATA__;
+const el=id=>document.getElementById(id),read=model.readings;
+let day='3A';
+const fmt=n=>String(Number(n.toFixed(2)));
+const interval=v=>v[0]===v[1]?fmt(v[0]):fmt(v[0])+'–'+fmt(v[1]);
+const line=(labels,key)=>'<tr'+(key==='team'||key==='team-care'?' class="highlight"':'')+'>'+labels.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
+function table(labels,rows){
+ el('keys').innerHTML='<tr>'+labels.map(k=>'<th scope="col">'+k+'</th>').join('')+'</tr>';
+ el('entries').innerHTML=rows.map(([k,...values])=>line(values,k)).join('');
+}
+function show(){
+ const write=(id,s)=>el(id).textContent=s;
+ const describe=(t,q,n,lesson)=>{for(const [i,v] of Object.entries({title:t,question:q,note:n,lesson}))write(i,v)};
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.day===day?'true':'false'));
+ el('which').hidden=day!=='2E';
+ const keys=['parent','fixed','orders','team'];
+ if(day==='3A'){
+  describe('另一路有人能救人，是否就该分队？','等正路打完再调岗，或从营地就分守两个路口。天界宗主的治疗之光让魔契师能在自己的回合救起同伴。','8 个开局，每次都测两股敌军同路和分路，共 16 场。得分按截击和交回地图计算。','提前分队让交图更稳定，却会减少正路的战力。比较同一部署下的两行，可以看到治疗本身的价值。');
+  table(['部署','拦下 / 32','交图 / 16','任务均分'],keys.map((k,i)=>{const v=read.roads[k];return [k,['临时调岗','临时＋治疗','提前分队','提前＋治疗'][i],v.held,v.map,interval(v.range)]}));
+ }else if(day==='2A'){
+  describe('治疗增强后，援助术优先保护谁？','队员和居民都在可选范围时，比较优先保护队员和优先保护居民。保留治疗真言、伤势与后续救援。','48 个开局，两种量距，共 96 条原队记录。人次为各次累计。最后一列是队伍死亡人次。','18 条路线改了保护对象，之后没用到增强治疗。其中 5 条的任务或生还结果发生变化。普通牧师也能做出这项选择。');
+  table(['优先目标','居民脱险','保住遗物','队员死亡'],keys.map((k,i)=>{const v=read.town[k];return [k,['队员','队员＋增强','居民','居民＋增强'][i],interval(v.goals.residents),interval(v.goals.relic),v.dead]}));
+ }else if(day==='4C'){
+  describe('谁最适合交涉？','出发前选择代表。魂刃只有在熟练检定失败后才会补骰，成功扭转失败才消耗灵能骰。','两种初始资源各测全部 20 个 d20 骰面。魂刃亲自交涉时再逐个核对 12 个可能的补骰点数。','同伴继续交涉时，魂刃没有补骰机会。只换成普通游荡者，反而会降低成功率。');
+  table(['代表','谈成降价','平均过境人数'],keys.map((k,i)=>{const v=read.speaker[k];return [k,['魔契师','魔契师，魂刃在队','普通游荡者','魂刃'][i],fmt(v.lowerPrice/v.count*100)+'%',String(v.people)]}));
+ }else{
+  const pick=el('group').value;
+  describe('二环留给以后，眼前能撑住吗？','比较优先二环、尽可能留二环、自己重伤且眼前有敌人时改用二环。增强指生命领域的治疗加成。',pick==='2E'?'只有一个共同开局。后援通过、两处节点都失效且通路可用，才算全部完成。':(pick==='doors'?'64 个种子':'另外 16 个种子')+' × 两个等级 × 两套量距。每行均核对同一批记录。',pick==='fresh'?'三种用槽方式在各自职业内完成数相同，伤亡仍有差异。':pick==='doors'?'增强治疗并按伤势留槽时，多完成的两条来自同一开局的两种量距。':'先前的伤势有时会让后续巡逻根本不发生。后援通过也不保证两处节点都已处理。');
+  const tags=['parent','orders','orders-care','fixed','team','team-care'];
+  table(['用槽选择','后援通过','全部完成','死亡人次'],tags.map((k,i)=>{const v=read[pick][k];return [k,['二环','留二环','按伤势','二环＋增强','留二环＋增强','按伤势＋增强'][i],v.passage,v.complete,v.deaths]}));
+ }
+ const t=model.time[day];
+ const [base,newer,context,limit]=t?[t.baseline,t.reuse,'新角色提交后，'+t.count+' 条里分别执行 '+t.ran+' 条。','16 个物理核心，计入读取与还原。两种运行顺序取平均，未计初次建表。']:day==='4C'?[model.other.direct,model.other.group,'保留 480 份结果。168 份符合已有记录，312 份重新交涉。按到达状态和剩余资源合并后续。','同一受控情景，整批对照。仅比较交涉到过境这段。']:[null,null,'普通牧师和生命领域在这里都可能提前改变行动，无法直接跳过。','后续选择是否能合并仍要按本次实际经历检查。不能把一个开局的时间套给独立开局。'];
+ write('clock',context);write('scope',limit);
+ el('chart').innerHTML=t||base?[['独立',base],['复用',newer]].map(([k,v])=>'<div class="track">'+k+'<div class="scale"><div class="bar" style="width:'+100*v/base+'%"></div></div><span>'+v.toFixed(2)+' 秒</span></div>').join(''):'';
+}
+for (const b of document.querySelectorAll('button'))b.onclick=()=>{day=b.dataset.day;show()};
+el('group').oninput=show;show();
+</script></html>

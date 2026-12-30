@@ -1,0 +1,638 @@
+{
+  "schema": 1,
+  "scope": "conditional complete ordinary Bard growth candidates; not a population model or rating",
+  "createdOn": "2026-12-11",
+  "samplePeriod": null,
+  "probabilityModel": null,
+  "rankingEligible": false,
+  "species": "preserve authenticated original source selection",
+  "ordinarySource": "XPHB Bard Spellcasting and Magical Secrets; actual bard_growth owns eligibility",
+  "commonPrefixThrough": 9,
+  "lowRankGrouping": [
+    1,
+    2,
+    3
+  ],
+  "candidates": [
+    {
+      "id": "low_coverage",
+      "label": "低环恢复与防护先补缺",
+      "family": "standard",
+      "condition": "在十级选择前已知队伍未由他人承担 Prayer of Healing/复苏支持；角色决定优先补自己的防护和恢复候选。不是所有队伍的默认选择。",
+      "evidence": [
+        "reddit-favorites-2026",
+        "reddit-glamour-plan-2026",
+        "reddit-multiclass-2026"
+      ],
+      "requiredBooks": [
+        "XPHB"
+      ],
+      "conditionsExecutionBound": false,
+      "probability": null,
+      "growth": [
+        {
+          "bardLevel": 1,
+          "add": [
+            "Healing Word|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Comprehend Languages|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 2,
+          "add": [
+            "Detect Magic|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 3,
+          "add": [
+            "Suggestion|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 4,
+          "add": [
+            "Invisibility|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 5,
+          "add": [
+            "Hypnotic Pattern|XPHB",
+            "Dispel Magic|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 6,
+          "add": [
+            "Mass Healing Word|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 7,
+          "add": [
+            "Dimension Door|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 8,
+          "add": [
+            "Polymorph|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 9,
+          "add": [
+            "Greater Restoration|XPHB",
+            "Synaptic Static|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 10,
+          "add": [
+            "Prayer of Healing|XPHB"
+          ],
+          "replace": [
+            {
+              "remove": "Comprehend Languages|XPHB",
+              "add": "Shield|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 11,
+          "add": [
+            "Wall of Force|XPHB"
+          ],
+          "replace": [
+            {
+              "remove": "Dissonant Whispers|XPHB",
+              "add": "Revivify|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 12,
+          "add": [],
+          "replace": [
+            {
+              "remove": "Mass Healing Word|XPHB",
+              "add": "Aura of Vitality|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 13,
+          "add": [
+            "Teleport|XPHB"
+          ],
+          "replace": [
+            {
+              "remove": "Faerie Fire|XPHB",
+              "add": "Counterspell|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 14,
+          "add": [],
+          "replace": [
+            {
+              "remove": "Invisibility|XPHB",
+              "add": "Misty Step|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 15,
+          "add": [
+            "Mind Blank|XPHB"
+          ],
+          "replace": [
+            {
+              "remove": "Suggestion|XPHB",
+              "add": "Heal|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 16,
+          "add": [],
+          "replace": [
+            {
+              "remove": "Detect Magic|XPHB",
+              "add": "Mass Suggestion|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 17,
+          "add": [
+            "Wish|XPHB"
+          ],
+          "replace": [
+            {
+              "remove": "Hypnotic Pattern|XPHB",
+              "add": "Foresight|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 18,
+          "add": [
+            "True Polymorph|XPHB"
+          ],
+          "replace": [
+            {
+              "remove": "Greater Restoration|XPHB",
+              "add": "Contingency|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 19,
+          "add": [
+            "Forcecage|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 20,
+          "add": [
+            "Power Word Stun|XPHB"
+          ],
+          "replace": []
+        }
+      ],
+      "completionBasis": "研究者依据已读用途/讨论补成完整合法联合候选；任何来源都未提供或验证这份完整1–20人物清单。",
+      "unchosenAlternatives": "未选法术仍可能适合别的任务/队伍；这不是穷举、最优解或职业上限。"
+    },
+    {
+      "id": "control_shared_support",
+      "label": "已知队友承担恢复，保留控制与高环",
+      "family": "standard",
+      "condition": "在十级选择前已知一名队友已合法取得且愿意承担 Prayer of Healing 等恢复岗位；本文不因此授予本人法术或保证队友未来到场/资源。",
+      "evidence": [
+        "reddit-favorites-2026",
+        "reddit-glamour-plan-2026",
+        "ddb-opportunity-cost"
+      ],
+      "requiredBooks": [
+        "XPHB"
+      ],
+      "conditionsExecutionBound": false,
+      "probability": null,
+      "growth": [
+        {
+          "bardLevel": 1,
+          "add": [
+            "Healing Word|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Comprehend Languages|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 2,
+          "add": [
+            "Detect Magic|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 3,
+          "add": [
+            "Suggestion|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 4,
+          "add": [
+            "Invisibility|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 5,
+          "add": [
+            "Hypnotic Pattern|XPHB",
+            "Dispel Magic|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 6,
+          "add": [
+            "Mass Healing Word|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 7,
+          "add": [
+            "Dimension Door|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 8,
+          "add": [
+            "Polymorph|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 9,
+          "add": [
+            "Greater Restoration|XPHB",
+            "Synaptic Static|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 10,
+          "add": [
+            "Wall of Force|XPHB"
+          ],
+          "replace": [
+            {
+              "remove": "Mass Healing Word|XPHB",
+              "add": "Counterspell|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 11,
+          "add": [
+            "Mass Suggestion|XPHB"
+          ],
+          "replace": [
+            {
+              "remove": "Comprehend Languages|XPHB",
+              "add": "Shield|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 12,
+          "add": [],
+          "replace": [
+            {
+              "remove": "Dissonant Whispers|XPHB",
+              "add": "Misty Step|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 13,
+          "add": [
+            "Forcecage|XPHB"
+          ],
+          "replace": [
+            {
+              "remove": "Faerie Fire|XPHB",
+              "add": "Teleport|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 14,
+          "add": [],
+          "replace": [
+            {
+              "remove": "Invisibility|XPHB",
+              "add": "Contingency|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 15,
+          "add": [
+            "Mind Blank|XPHB"
+          ],
+          "replace": [
+            {
+              "remove": "Suggestion|XPHB",
+              "add": "Maze|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 16,
+          "add": [],
+          "replace": []
+        },
+        {
+          "bardLevel": 17,
+          "add": [
+            "Wish|XPHB"
+          ],
+          "replace": [
+            {
+              "remove": "Hypnotic Pattern|XPHB",
+              "add": "Foresight|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 18,
+          "add": [
+            "True Polymorph|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 19,
+          "add": [
+            "Mass Heal|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 20,
+          "add": [
+            "Power Word Stun|XPHB"
+          ],
+          "replace": []
+        }
+      ],
+      "completionBasis": "研究者依据已读用途/讨论补成完整合法联合候选；任何来源都未提供或验证这份完整1–20人物清单。",
+      "unchosenAlternatives": "未选法术仍可能适合别的任务/队伍；这不是穷举、最优解或职业上限。"
+    },
+    {
+      "id": "adept_at8_coverage",
+      "label": "已付八级塑能专家，独立授予改变新增名额用途",
+      "family": "evocation-adept-at8",
+      "condition": "允许且已取得 AU 的明确当前环境；使用原生成器 featAt=8 的付费分支。社区早期帖子不证明 AU 携带率。Wall of Force 已由独立授予准备，普通新位可用于 Prayer of Healing。",
+      "evidence": [
+        "reddit-favorites-2026",
+        "rpgbot-bard-2024",
+        "source-evocation-adept"
+      ],
+      "requiredBooks": [
+        "XPHB",
+        "AU"
+      ],
+      "conditionsExecutionBound": false,
+      "probability": null,
+      "growth": [
+        {
+          "bardLevel": 1,
+          "add": [
+            "Healing Word|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Comprehend Languages|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 2,
+          "add": [
+            "Detect Magic|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 3,
+          "add": [
+            "Suggestion|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 4,
+          "add": [
+            "Invisibility|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 5,
+          "add": [
+            "Hypnotic Pattern|XPHB",
+            "Dispel Magic|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 6,
+          "add": [
+            "Mass Healing Word|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 7,
+          "add": [
+            "Dimension Door|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 8,
+          "add": [
+            "Polymorph|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 9,
+          "add": [
+            "Greater Restoration|XPHB",
+            "Synaptic Static|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 10,
+          "add": [
+            "Prayer of Healing|XPHB"
+          ],
+          "replace": [
+            {
+              "remove": "Comprehend Languages|XPHB",
+              "add": "Shield|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 11,
+          "add": [
+            "Mass Suggestion|XPHB"
+          ],
+          "replace": [
+            {
+              "remove": "Dissonant Whispers|XPHB",
+              "add": "Revivify|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 12,
+          "add": [],
+          "replace": [
+            {
+              "remove": "Mass Healing Word|XPHB",
+              "add": "Aura of Vitality|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 13,
+          "add": [
+            "Teleport|XPHB"
+          ],
+          "replace": [
+            {
+              "remove": "Faerie Fire|XPHB",
+              "add": "Counterspell|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 14,
+          "add": [],
+          "replace": [
+            {
+              "remove": "Invisibility|XPHB",
+              "add": "Misty Step|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 15,
+          "add": [
+            "Mind Blank|XPHB"
+          ],
+          "replace": [
+            {
+              "remove": "Suggestion|XPHB",
+              "add": "Heal|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 16,
+          "add": [],
+          "replace": [
+            {
+              "remove": "Detect Magic|XPHB",
+              "add": "Contingency|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 17,
+          "add": [
+            "Wish|XPHB"
+          ],
+          "replace": [
+            {
+              "remove": "Hypnotic Pattern|XPHB",
+              "add": "Foresight|XPHB"
+            }
+          ]
+        },
+        {
+          "bardLevel": 18,
+          "add": [
+            "True Polymorph|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 19,
+          "add": [
+            "Forcecage|XPHB"
+          ],
+          "replace": []
+        },
+        {
+          "bardLevel": 20,
+          "add": [
+            "Power Word Stun|XPHB"
+          ],
+          "replace": []
+        }
+      ],
+      "completionBasis": "研究者依据已读用途/讨论补成完整合法联合候选；任何来源都未提供或验证这份完整1–20人物清单。",
+      "unchosenAlternatives": "未选法术仍可能适合别的任务/队伍；这不是穷举、最优解或职业上限。"
+    }
+  ],
+  "unboundAlternatives": [
+    {
+      "id": "magic-initiate-shield",
+      "requires": "真实背景/Origin feat/取得槽及法术选择记录；属性、技能与其他赠予的同一来源约束",
+      "scope": "候选条件，未生成原生人物，不免费转成已知 Shield"
+    },
+    {
+      "id": "lore-or-glamour-grants",
+      "requires": "明确子职/取得等级/独立授予与替换条文及实际选择",
+      "scope": "未复制社区帖的精灵、子职或多职权限给基础诗人"
+    },
+    {
+      "id": "magical-secrets-cantrips",
+      "requires": "该戏法取得范围的已核规则/项目解释",
+      "scope": "本包只处理普通1环以上；不采纳帖内免费取得跨表戏法的主张"
+    },
+    {
+      "id": "live-level-up-after-information",
+      "requires": "真实获知情报、升级事件及当次名额/时间机会",
+      "scope": "现行 bard_growth 为明确初始分支；没有同日免费换表或新的动态升级 API"
+    }
+  ]
+}

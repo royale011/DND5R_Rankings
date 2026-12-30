@@ -1,0 +1,4955 @@
+{
+  "changes": [
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "Cleric",
+      "heal",
+      {
+        "00": 298,
+        "01": 12,
+        "11": 262,
+        "deathChange": -2,
+        "slotChange": 46
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "Cleric",
+      "individual",
+      {
+        "00": 291,
+        "01": 7,
+        "11": 274,
+        "deathChange": -1,
+        "slotChange": -38
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "Cleric",
+      "shared",
+      {
+        "00": 291,
+        "11": 281,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "Ref",
+      "heal",
+      {
+        "00": 422,
+        "01": 5,
+        "11": 145,
+        "deathChange": -1,
+        "slotChange": 32
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "Ref",
+      "individual",
+      {
+        "00": 410,
+        "01": 12,
+        "11": 150,
+        "deathChange": 0,
+        "slotChange": -22
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "Ref",
+      "shared",
+      {
+        "00": 410,
+        "11": 162,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "Cleric",
+      "heal",
+      {
+        "00": 315,
+        "01": 11,
+        "10": 2,
+        "11": 244,
+        "deathChange": -4,
+        "slotChange": 53
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "Cleric",
+      "individual",
+      {
+        "00": 309,
+        "01": 8,
+        "11": 255,
+        "deathChange": -2,
+        "slotChange": -44
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "Cleric",
+      "shared",
+      {
+        "00": 309,
+        "11": 263,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "Ref",
+      "heal",
+      {
+        "00": 408,
+        "01": 7,
+        "11": 157,
+        "deathChange": -3,
+        "slotChange": 36
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "Ref",
+      "individual",
+      {
+        "00": 394,
+        "01": 14,
+        "11": 164,
+        "deathChange": -1,
+        "slotChange": -29
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "Ref",
+      "shared",
+      {
+        "00": 394,
+        "11": 178,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "Cleric",
+      "heal",
+      {
+        "00": 187,
+        "01": 15,
+        "10": 1,
+        "11": 369,
+        "deathChange": -2,
+        "slotChange": 76
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "Cleric",
+      "individual",
+      {
+        "00": 182,
+        "01": 6,
+        "11": 384,
+        "deathChange": -1,
+        "slotChange": -65
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "Cleric",
+      "shared",
+      {
+        "00": 182,
+        "11": 390,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "Ref",
+      "heal",
+      {
+        "00": 330,
+        "01": 12,
+        "11": 230,
+        "deathChange": -3,
+        "slotChange": 54
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "Ref",
+      "individual",
+      {
+        "00": 315,
+        "01": 15,
+        "11": 242,
+        "deathChange": -3,
+        "slotChange": -41
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "Ref",
+      "shared",
+      {
+        "00": 314,
+        "01": 1,
+        "11": 257,
+        "deathChange": 0,
+        "slotChange": 1
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "Cleric",
+      "heal",
+      {
+        "00": 197,
+        "01": 18,
+        "10": 1,
+        "11": 356,
+        "deathChange": -1,
+        "slotChange": 76
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "Cleric",
+      "individual",
+      {
+        "00": 194,
+        "01": 4,
+        "10": 1,
+        "11": 373,
+        "deathChange": -1,
+        "slotChange": -58
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "Cleric",
+      "shared",
+      {
+        "00": 195,
+        "11": 377,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "Ref",
+      "heal",
+      {
+        "00": 320,
+        "01": 12,
+        "11": 240,
+        "deathChange": -2,
+        "slotChange": 61
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "Ref",
+      "individual",
+      {
+        "00": 308,
+        "01": 12,
+        "11": 252,
+        "deathChange": -2,
+        "slotChange": -48
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "Ref",
+      "shared",
+      {
+        "00": 308,
+        "11": 264,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "Cleric",
+      "heal",
+      {
+        "00": 289,
+        "01": 12,
+        "11": 271,
+        "deathChange": -2,
+        "slotChange": 46
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "Cleric",
+      "individual",
+      {
+        "00": 283,
+        "01": 6,
+        "11": 283,
+        "deathChange": -2,
+        "slotChange": -36
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "Cleric",
+      "shared",
+      {
+        "00": 283,
+        "11": 289,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "Ref",
+      "heal",
+      {
+        "00": 397,
+        "01": 6,
+        "11": 169,
+        "deathChange": -2,
+        "slotChange": 32
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "Ref",
+      "individual",
+      {
+        "00": 392,
+        "01": 5,
+        "11": 175,
+        "deathChange": 0,
+        "slotChange": -14
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "Ref",
+      "shared",
+      {
+        "00": 391,
+        "01": 1,
+        "11": 180,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "Cleric",
+      "heal",
+      {
+        "00": 299,
+        "01": 13,
+        "10": 1,
+        "11": 259,
+        "deathChange": -3,
+        "slotChange": 51
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "Cleric",
+      "individual",
+      {
+        "00": 296,
+        "01": 4,
+        "11": 272,
+        "deathChange": 0,
+        "slotChange": -37
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "Cleric",
+      "shared",
+      {
+        "00": 296,
+        "11": 276,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "Ref",
+      "heal",
+      {
+        "00": 390,
+        "01": 7,
+        "11": 175,
+        "deathChange": -2,
+        "slotChange": 35
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "Ref",
+      "individual",
+      {
+        "00": 382,
+        "01": 8,
+        "11": 182,
+        "deathChange": 0,
+        "slotChange": -20
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "Ref",
+      "shared",
+      {
+        "00": 382,
+        "11": 190,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "Cleric",
+      "heal",
+      {
+        "00": 181,
+        "01": 17,
+        "10": 1,
+        "11": 373,
+        "deathChange": -2,
+        "slotChange": 72
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "Cleric",
+      "individual",
+      {
+        "00": 178,
+        "01": 4,
+        "11": 390,
+        "deathChange": -1,
+        "slotChange": -60
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "Cleric",
+      "shared",
+      {
+        "00": 178,
+        "11": 394,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "Ref",
+      "heal",
+      {
+        "00": 300,
+        "01": 14,
+        "11": 258,
+        "deathChange": -3,
+        "slotChange": 60
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "Ref",
+      "individual",
+      {
+        "00": 285,
+        "01": 15,
+        "11": 272,
+        "deathChange": -2,
+        "slotChange": -32
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "Ref",
+      "shared",
+      {
+        "00": 284,
+        "01": 1,
+        "11": 287,
+        "deathChange": 0,
+        "slotChange": 1
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "Cleric",
+      "heal",
+      {
+        "00": 193,
+        "01": 18,
+        "10": 2,
+        "11": 359,
+        "deathChange": -1,
+        "slotChange": 69
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "Cleric",
+      "individual",
+      {
+        "00": 191,
+        "01": 4,
+        "10": 1,
+        "11": 376,
+        "deathChange": -1,
+        "slotChange": -54
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "Cleric",
+      "shared",
+      {
+        "00": 192,
+        "11": 380,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "Ref",
+      "heal",
+      {
+        "00": 302,
+        "01": 14,
+        "11": 256,
+        "deathChange": -2,
+        "slotChange": 58
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "Ref",
+      "individual",
+      {
+        "00": 290,
+        "01": 12,
+        "11": 270,
+        "deathChange": -2,
+        "slotChange": -37
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "Ref",
+      "shared",
+      {
+        "00": 290,
+        "11": 282,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "Cleric",
+      "heal",
+      {
+        "00": 304,
+        "01": 12,
+        "11": 256,
+        "deathChange": -2,
+        "slotChange": 48
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "Cleric",
+      "individual",
+      {
+        "00": 296,
+        "01": 8,
+        "11": 268,
+        "deathChange": -1,
+        "slotChange": -37
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "Cleric",
+      "shared",
+      {
+        "00": 296,
+        "11": 276,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "Ref",
+      "heal",
+      {
+        "00": 430,
+        "01": 6,
+        "11": 136,
+        "deathChange": 0,
+        "slotChange": 28
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "Ref",
+      "individual",
+      {
+        "00": 420,
+        "01": 10,
+        "11": 142,
+        "deathChange": 0,
+        "slotChange": -19
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "Ref",
+      "shared",
+      {
+        "00": 420,
+        "11": 152,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "Cleric",
+      "heal",
+      {
+        "00": 323,
+        "01": 11,
+        "10": 2,
+        "11": 236,
+        "deathChange": -4,
+        "slotChange": 52
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "Cleric",
+      "individual",
+      {
+        "00": 319,
+        "01": 6,
+        "11": 247,
+        "deathChange": -2,
+        "slotChange": -41
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "Cleric",
+      "shared",
+      {
+        "00": 319,
+        "11": 253,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "Ref",
+      "heal",
+      {
+        "00": 426,
+        "01": 4,
+        "11": 142,
+        "deathChange": -1,
+        "slotChange": 29
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "Ref",
+      "individual",
+      {
+        "00": 417,
+        "01": 9,
+        "11": 146,
+        "deathChange": 0,
+        "slotChange": -22
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "Ref",
+      "shared",
+      {
+        "00": 417,
+        "11": 155,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "Cleric",
+      "heal",
+      {
+        "00": 193,
+        "01": 13,
+        "10": 1,
+        "11": 365,
+        "deathChange": -2,
+        "slotChange": 72
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "Cleric",
+      "individual",
+      {
+        "00": 189,
+        "01": 5,
+        "11": 378,
+        "deathChange": -1,
+        "slotChange": -63
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "Cleric",
+      "shared",
+      {
+        "00": 189,
+        "11": 383,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "Ref",
+      "heal",
+      {
+        "00": 330,
+        "01": 13,
+        "11": 229,
+        "deathChange": 0,
+        "slotChange": 50
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "Ref",
+      "individual",
+      {
+        "00": 319,
+        "01": 11,
+        "11": 242,
+        "deathChange": -4,
+        "slotChange": -37
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "Ref",
+      "shared",
+      {
+        "00": 318,
+        "01": 1,
+        "11": 253,
+        "deathChange": 0,
+        "slotChange": 1
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "Cleric",
+      "heal",
+      {
+        "00": 199,
+        "01": 16,
+        "10": 1,
+        "11": 356,
+        "deathChange": -1,
+        "slotChange": 72
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "Cleric",
+      "individual",
+      {
+        "00": 196,
+        "01": 4,
+        "10": 1,
+        "11": 371,
+        "deathChange": -1,
+        "slotChange": -56
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "Cleric",
+      "shared",
+      {
+        "00": 197,
+        "11": 375,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "Ref",
+      "heal",
+      {
+        "00": 325,
+        "01": 15,
+        "11": 232,
+        "deathChange": -1,
+        "slotChange": 58
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "Ref",
+      "individual",
+      {
+        "00": 316,
+        "01": 9,
+        "11": 247,
+        "deathChange": -3,
+        "slotChange": -44
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "Ref",
+      "shared",
+      {
+        "00": 316,
+        "11": 256,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "Cleric",
+      "heal",
+      {
+        "00": 296,
+        "01": 12,
+        "11": 264,
+        "deathChange": -2,
+        "slotChange": 48
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "Cleric",
+      "individual",
+      {
+        "00": 290,
+        "01": 6,
+        "11": 276,
+        "deathChange": -2,
+        "slotChange": -37
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "Cleric",
+      "shared",
+      {
+        "00": 290,
+        "11": 282,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "Ref",
+      "heal",
+      {
+        "00": 416,
+        "01": 6,
+        "11": 150,
+        "deathChange": 0,
+        "slotChange": 28
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "Ref",
+      "individual",
+      {
+        "00": 413,
+        "01": 3,
+        "11": 156,
+        "deathChange": 0,
+        "slotChange": -16
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "Ref",
+      "shared",
+      {
+        "00": 413,
+        "11": 159,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "Cleric",
+      "heal",
+      {
+        "00": 307,
+        "01": 13,
+        "10": 1,
+        "11": 251,
+        "deathChange": -3,
+        "slotChange": 50
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "Cleric",
+      "individual",
+      {
+        "00": 306,
+        "01": 2,
+        "11": 264,
+        "deathChange": 0,
+        "slotChange": -34
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "Cleric",
+      "shared",
+      {
+        "00": 306,
+        "11": 266,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "Ref",
+      "heal",
+      {
+        "00": 415,
+        "01": 4,
+        "11": 153,
+        "deathChange": 0,
+        "slotChange": 27
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "Ref",
+      "individual",
+      {
+        "00": 410,
+        "01": 5,
+        "11": 157,
+        "deathChange": 0,
+        "slotChange": -18
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "Ref",
+      "shared",
+      {
+        "00": 410,
+        "11": 162,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "Cleric",
+      "heal",
+      {
+        "00": 190,
+        "01": 14,
+        "10": 1,
+        "11": 367,
+        "deathChange": -2,
+        "slotChange": 66
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "Cleric",
+      "individual",
+      {
+        "00": 187,
+        "01": 4,
+        "11": 381,
+        "deathChange": -1,
+        "slotChange": -58
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "Cleric",
+      "shared",
+      {
+        "00": 187,
+        "11": 385,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "Ref",
+      "heal",
+      {
+        "00": 312,
+        "01": 13,
+        "11": 247,
+        "deathChange": 0,
+        "slotChange": 54
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "Ref",
+      "individual",
+      {
+        "00": 300,
+        "01": 12,
+        "11": 260,
+        "deathChange": -3,
+        "slotChange": -34
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "Ref",
+      "shared",
+      {
+        "00": 299,
+        "01": 1,
+        "11": 272,
+        "deathChange": 0,
+        "slotChange": 1
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "Cleric",
+      "heal",
+      {
+        "00": 195,
+        "01": 17,
+        "10": 1,
+        "11": 359,
+        "deathChange": -1,
+        "slotChange": 68
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "Cleric",
+      "individual",
+      {
+        "00": 193,
+        "01": 3,
+        "10": 1,
+        "11": 375,
+        "deathChange": -1,
+        "slotChange": -54
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "Cleric",
+      "shared",
+      {
+        "00": 194,
+        "11": 378,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "Ref",
+      "heal",
+      {
+        "00": 312,
+        "01": 16,
+        "11": 244,
+        "deathChange": -1,
+        "slotChange": 61
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "Ref",
+      "individual",
+      {
+        "00": 302,
+        "01": 10,
+        "11": 260,
+        "deathChange": -3,
+        "slotChange": -43
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "Ref",
+      "shared",
+      {
+        "00": 302,
+        "11": 270,
+        "deathChange": 0,
+        "slotChange": 0
+      }
+    ]
+  ],
+  "eligible": false,
+  "extra": "ecbb766c3d67c6cd1a56cb2a33c727c00797586a7d923e298749b50c4488db2a",
+  "geometry": {
+    "alternating": {
+      "balances": 8432,
+      "replayed": 4520,
+      "steps": 89952
+    },
+    "square": {
+      "balances": 8715,
+      "replayed": 4665,
+      "steps": 92259
+    }
+  },
+  "observed": {
+    "close-carry-first": "65ce64636d78b0b72fcf8f6e848f1e2521e62ee2b3cfa78dcea60a7602b66ed4",
+    "close-carry-rested": "dfabac34a82957c9f81506ba68873f5fb84784a7bbbf469d9e128b31e46cbcee",
+    "close-heal-first": "9284c4a865743781fd6779728b773fd28800bdfe65f05da066dba49e26b34d8d",
+    "close-heal-rested": "1fc6b5fd1f270dff6c0614dc9906a146d6722d334b76fad8c750236cec285f2b",
+    "close-individual-first": "f851fd87f118e2faaf5123c367170c7fb9c400578f8f2d4a02a5e44a39ef6dac",
+    "close-individual-rested": "39e90dbe48122c7ea38164afbe18f6d252ea9c89cb9fba4f1b4c1c462213f359",
+    "close-move-first": "48b984b61ef89d741a4d814efb5e6af2f947897fd37bf3a9b5231a4dd45f4b68",
+    "close-move-rested": "a8bb480a0a0bb2154f676c984d6eed213636071f140f0f30eb8d4dccbb299777",
+    "close-retain-first": "9021310b8fa2a6fe6b17d5243e283818e3c7414d2bfa38f718494437a486b018",
+    "close-retain-rested": "72c2c8c3af2462de225e70f15404ee1aaf9a7eb86727ab0975c8ab0ce655b41b",
+    "close-shared-first": "4222d347f81950193cf9243da316ab1edff3210795017cd51db8f86585dba795",
+    "close-shared-rested": "c9c52eed97b7b30c73881e521ba0e7d0b8cc8d2390be1767e1aa1ec2fd7f5881",
+    "close-torches-first": "746192d6e438b007ba99cc526146d1e824177e258115ed644ffa89127c74d818",
+    "close-torches-rested": "18a22c718d27581740d4b9a3f7e6b4389fea84c10ed9e2fb0d40e1237f64b35a",
+    "ranged-carry-first": "59aaaac183e32bc81fbe17b8a3f96645b5a9715639b3d11d20b32eef86146fb9",
+    "ranged-carry-rested": "a504b27ec625d75046d6883e5c37dda334eefea78e185f4acc68f7c012352e2b",
+    "ranged-heal-first": "61b668fba38063b253d64c5e23c3593cafd8933dcd8faabd8f95f51ee99e9e45",
+    "ranged-heal-rested": "813d8ad27d5008110e69f713eab049c11d5c56b5b0fd5f2abc02174154c46af7",
+    "ranged-individual-first": "3bc4f7218d657add920c036ae1fe645ff6695e99b95d4e5f9bd911596247331b",
+    "ranged-individual-rested": "337e6deeb3a47ad92b7dd82b46f69810e675707e47a90ed17444240a660bebc5",
+    "ranged-move-first": "c425cbff9365e50a3259bef8b61a0fa7c963bea59227e400c64807f9efc88543",
+    "ranged-move-rested": "4622f246cbbd374ae28cef4a7944d7766439842d2ba8c8fbc5179eb7c60d27b9",
+    "ranged-retain-first": "1321dc60787f488163a1a30b5b519c49b90011ab7ab9db9de622a5ddd198262c",
+    "ranged-retain-rested": "d864d6594deae26ac36eb65a2fe2658525fa9bcac01b9b3c3ab22410bb981b17",
+    "ranged-shared-first": "8eff63aa655afbdcc8cbe491d931fafeb6467c1b4279b25b1771db72c9dbbc72",
+    "ranged-shared-rested": "4e288b059bfa88eedb931fd00ae726d8732a568b52177fa3e28c39e90cc8d1c8",
+    "ranged-torches-first": "37cf696d62a73c567d77af6ae53ca12d14eacf169eef974827d39e76683bf73d",
+    "ranged-torches-rested": "7b5bf0c7caedee6b20116a121accb67781069541dde8d6495c055c59a0825deb"
+  },
+  "pairs": [
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "retain",
+      "upper",
+      {
+        "00": 265,
+        "01": 45,
+        "10": 162,
+        "11": 100
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "retain",
+      "awakened",
+      {
+        "00": 469,
+        "01": 39,
+        "10": 51,
+        "11": 13
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "retain",
+      "returned-upper",
+      {
+        "00": 505,
+        "01": 25,
+        "10": 33,
+        "11": 9
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "retain",
+      "secondDeaths",
+      {
+        "00": 568,
+        "01": 1,
+        "10": 3
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "heal",
+      "upper",
+      {
+        "00": 254,
+        "01": 44,
+        "10": 168,
+        "11": 106
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "heal",
+      "awakened",
+      {
+        "00": 469,
+        "01": 39,
+        "10": 51,
+        "11": 13
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "heal",
+      "returned-upper",
+      {
+        "00": 489,
+        "01": 29,
+        "10": 44,
+        "11": 10
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "heal",
+      "secondDeaths",
+      {
+        "00": 571,
+        "10": 1
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "individual",
+      "upper",
+      {
+        "00": 241,
+        "01": 50,
+        "10": 169,
+        "11": 112
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "individual",
+      "awakened",
+      {
+        "00": 469,
+        "01": 39,
+        "10": 51,
+        "11": 13
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "individual",
+      "returned-upper",
+      {
+        "00": 473,
+        "01": 38,
+        "10": 48,
+        "11": 13
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "individual",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "shared",
+      "upper",
+      {
+        "00": 241,
+        "01": 50,
+        "10": 169,
+        "11": 112
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "shared",
+      "awakened",
+      {
+        "00": 469,
+        "01": 39,
+        "10": 51,
+        "11": 13
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "shared",
+      "returned-upper",
+      {
+        "00": 473,
+        "01": 38,
+        "10": 48,
+        "11": 13
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "square",
+      "shared",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "retain",
+      "upper",
+      {
+        "00": 264,
+        "01": 62,
+        "10": 151,
+        "11": 95
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "retain",
+      "awakened",
+      {
+        "00": 451,
+        "01": 54,
+        "10": 59,
+        "11": 8
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "retain",
+      "returned-upper",
+      {
+        "00": 490,
+        "01": 36,
+        "10": 42,
+        "11": 4
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "retain",
+      "secondDeaths",
+      {
+        "00": 563,
+        "01": 4,
+        "10": 5
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "heal",
+      "upper",
+      {
+        "00": 254,
+        "01": 63,
+        "10": 154,
+        "11": 101
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "heal",
+      "awakened",
+      {
+        "00": 451,
+        "01": 54,
+        "10": 59,
+        "11": 8
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "heal",
+      "returned-upper",
+      {
+        "00": 474,
+        "01": 43,
+        "10": 51,
+        "11": 4
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "heal",
+      "secondDeaths",
+      {
+        "00": 569,
+        "01": 1,
+        "10": 2
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "individual",
+      "upper",
+      {
+        "00": 240,
+        "01": 69,
+        "10": 154,
+        "11": 109
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "individual",
+      "awakened",
+      {
+        "00": 451,
+        "01": 54,
+        "10": 59,
+        "11": 8
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "individual",
+      "returned-upper",
+      {
+        "00": 455,
+        "01": 54,
+        "10": 56,
+        "11": 7
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "individual",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "shared",
+      "upper",
+      {
+        "00": 240,
+        "01": 69,
+        "10": 154,
+        "11": 109
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "shared",
+      "awakened",
+      {
+        "00": 451,
+        "01": 54,
+        "10": 59,
+        "11": 8
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "shared",
+      "returned-upper",
+      {
+        "00": 455,
+        "01": 54,
+        "10": 56,
+        "11": 7
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "XMM",
+      "alternating",
+      "shared",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "retain",
+      "upper",
+      {
+        "00": 147,
+        "01": 55,
+        "10": 195,
+        "11": 175
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "retain",
+      "awakened",
+      {
+        "00": 411,
+        "01": 69,
+        "10": 73,
+        "11": 19
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "retain",
+      "returned-upper",
+      {
+        "00": 460,
+        "01": 45,
+        "10": 56,
+        "11": 11
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "retain",
+      "secondDeaths",
+      {
+        "00": 565,
+        "01": 4,
+        "10": 2,
+        "11": 1
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "heal",
+      "upper",
+      {
+        "00": 132,
+        "01": 56,
+        "10": 198,
+        "11": 186
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "heal",
+      "awakened",
+      {
+        "00": 411,
+        "01": 69,
+        "10": 73,
+        "11": 19
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "heal",
+      "returned-upper",
+      {
+        "00": 436,
+        "01": 55,
+        "10": 68,
+        "11": 13
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "heal",
+      "secondDeaths",
+      {
+        "00": 569,
+        "01": 2,
+        "10": 1
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "individual",
+      "upper",
+      {
+        "00": 124,
+        "01": 58,
+        "10": 191,
+        "11": 199
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "individual",
+      "awakened",
+      {
+        "00": 411,
+        "01": 69,
+        "10": 73,
+        "11": 19
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "individual",
+      "returned-upper",
+      {
+        "00": 418,
+        "01": 67,
+        "10": 71,
+        "11": 16
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "individual",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "shared",
+      "upper",
+      {
+        "00": 123,
+        "01": 59,
+        "10": 191,
+        "11": 199
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "shared",
+      "awakened",
+      {
+        "00": 411,
+        "01": 69,
+        "10": 73,
+        "11": 19
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "shared",
+      "returned-upper",
+      {
+        "00": 417,
+        "01": 68,
+        "10": 71,
+        "11": 16
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "square",
+      "shared",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "retain",
+      "upper",
+      {
+        "00": 156,
+        "01": 59,
+        "10": 176,
+        "11": 181
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "retain",
+      "awakened",
+      {
+        "00": 421,
+        "01": 63,
+        "10": 68,
+        "11": 20
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "retain",
+      "returned-upper",
+      {
+        "00": 466,
+        "01": 44,
+        "10": 49,
+        "11": 13
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "retain",
+      "secondDeaths",
+      {
+        "00": 567,
+        "01": 3,
+        "10": 2
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "heal",
+      "upper",
+      {
+        "00": 139,
+        "01": 59,
+        "10": 181,
+        "11": 193
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "heal",
+      "awakened",
+      {
+        "00": 421,
+        "01": 63,
+        "10": 68,
+        "11": 20
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "heal",
+      "returned-upper",
+      {
+        "00": 440,
+        "01": 53,
+        "10": 63,
+        "11": 16
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "heal",
+      "secondDeaths",
+      {
+        "00": 570,
+        "01": 1,
+        "10": 1
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "individual",
+      "upper",
+      {
+        "00": 130,
+        "01": 65,
+        "10": 178,
+        "11": 199
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "individual",
+      "awakened",
+      {
+        "00": 421,
+        "01": 63,
+        "10": 68,
+        "11": 20
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "individual",
+      "returned-upper",
+      {
+        "00": 428,
+        "01": 62,
+        "10": 63,
+        "11": 19
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "individual",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "shared",
+      "upper",
+      {
+        "00": 130,
+        "01": 65,
+        "10": 178,
+        "11": 199
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "shared",
+      "awakened",
+      {
+        "00": 421,
+        "01": 63,
+        "10": 68,
+        "11": 20
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "shared",
+      "returned-upper",
+      {
+        "00": 428,
+        "01": 62,
+        "10": 63,
+        "11": 19
+      }
+    ],
+    [
+      "ranged",
+      "first",
+      "MM",
+      "alternating",
+      "shared",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "retain",
+      "upper",
+      {
+        "00": 241,
+        "01": 60,
+        "10": 162,
+        "11": 109
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "retain",
+      "awakened",
+      {
+        "00": 462,
+        "01": 43,
+        "10": 53,
+        "11": 14
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "retain",
+      "returned-upper",
+      {
+        "00": 502,
+        "01": 26,
+        "10": 34,
+        "11": 10
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "retain",
+      "secondDeaths",
+      {
+        "00": 567,
+        "01": 1,
+        "10": 2,
+        "11": 2
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "heal",
+      "upper",
+      {
+        "00": 232,
+        "01": 57,
+        "10": 165,
+        "11": 118
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "heal",
+      "awakened",
+      {
+        "00": 462,
+        "01": 43,
+        "10": 53,
+        "11": 14
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "heal",
+      "returned-upper",
+      {
+        "00": 486,
+        "01": 30,
+        "10": 44,
+        "11": 12
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "heal",
+      "secondDeaths",
+      {
+        "00": 570,
+        "10": 1,
+        "11": 1
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "individual",
+      "upper",
+      {
+        "00": 224,
+        "01": 59,
+        "10": 168,
+        "11": 121
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "individual",
+      "awakened",
+      {
+        "00": 462,
+        "01": 43,
+        "10": 53,
+        "11": 14
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "individual",
+      "returned-upper",
+      {
+        "00": 476,
+        "01": 34,
+        "10": 49,
+        "11": 13
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "individual",
+      "secondDeaths",
+      {
+        "00": 571,
+        "01": 1
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "shared",
+      "upper",
+      {
+        "00": 224,
+        "01": 59,
+        "10": 167,
+        "11": 122
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "shared",
+      "awakened",
+      {
+        "00": 462,
+        "01": 43,
+        "10": 53,
+        "11": 14
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "shared",
+      "returned-upper",
+      {
+        "00": 475,
+        "01": 35,
+        "10": 49,
+        "11": 13
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "square",
+      "shared",
+      "secondDeaths",
+      {
+        "00": 571,
+        "01": 1
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "retain",
+      "upper",
+      {
+        "00": 244,
+        "01": 68,
+        "10": 153,
+        "11": 107
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "retain",
+      "awakened",
+      {
+        "00": 452,
+        "01": 53,
+        "10": 59,
+        "11": 8
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "retain",
+      "returned-upper",
+      {
+        "00": 499,
+        "01": 29,
+        "10": 37,
+        "11": 7
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "retain",
+      "secondDeaths",
+      {
+        "00": 567,
+        "01": 2,
+        "10": 3
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "heal",
+      "upper",
+      {
+        "00": 236,
+        "01": 64,
+        "10": 154,
+        "11": 118
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "heal",
+      "awakened",
+      {
+        "00": 452,
+        "01": 53,
+        "10": 59,
+        "11": 8
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "heal",
+      "returned-upper",
+      {
+        "00": 480,
+        "01": 36,
+        "10": 49,
+        "11": 7
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "heal",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "individual",
+      "upper",
+      {
+        "00": 228,
+        "01": 68,
+        "10": 154,
+        "11": 122
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "individual",
+      "awakened",
+      {
+        "00": 452,
+        "01": 53,
+        "10": 59,
+        "11": 8
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "individual",
+      "returned-upper",
+      {
+        "00": 469,
+        "01": 43,
+        "10": 52,
+        "11": 8
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "individual",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "shared",
+      "upper",
+      {
+        "00": 228,
+        "01": 68,
+        "10": 154,
+        "11": 122
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "shared",
+      "awakened",
+      {
+        "00": 452,
+        "01": 53,
+        "10": 59,
+        "11": 8
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "shared",
+      "returned-upper",
+      {
+        "00": 469,
+        "01": 43,
+        "10": 52,
+        "11": 8
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "XMM",
+      "alternating",
+      "shared",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "retain",
+      "upper",
+      {
+        "00": 134,
+        "01": 64,
+        "10": 180,
+        "11": 194
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "retain",
+      "awakened",
+      {
+        "00": 407,
+        "01": 75,
+        "10": 71,
+        "11": 19
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "retain",
+      "returned-upper",
+      {
+        "00": 463,
+        "01": 46,
+        "10": 53,
+        "11": 10
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "retain",
+      "secondDeaths",
+      {
+        "00": 564,
+        "01": 4,
+        "10": 3,
+        "11": 1
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "heal",
+      "upper",
+      {
+        "00": 119,
+        "01": 63,
+        "10": 181,
+        "11": 209
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "heal",
+      "awakened",
+      {
+        "00": 407,
+        "01": 75,
+        "10": 71,
+        "11": 19
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "heal",
+      "returned-upper",
+      {
+        "00": 435,
+        "01": 58,
+        "10": 67,
+        "11": 12
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "heal",
+      "secondDeaths",
+      {
+        "00": 568,
+        "01": 2,
+        "10": 2
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "individual",
+      "upper",
+      {
+        "00": 115,
+        "01": 63,
+        "10": 170,
+        "11": 224
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "individual",
+      "awakened",
+      {
+        "00": 407,
+        "01": 75,
+        "10": 71,
+        "11": 19
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "individual",
+      "returned-upper",
+      {
+        "00": 420,
+        "01": 69,
+        "10": 67,
+        "11": 16
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "individual",
+      "secondDeaths",
+      {
+        "00": 570,
+        "01": 1,
+        "10": 1
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "shared",
+      "upper",
+      {
+        "00": 114,
+        "01": 64,
+        "10": 170,
+        "11": 224
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "shared",
+      "awakened",
+      {
+        "00": 407,
+        "01": 75,
+        "10": 71,
+        "11": 19
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "shared",
+      "returned-upper",
+      {
+        "00": 419,
+        "01": 70,
+        "10": 67,
+        "11": 16
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "square",
+      "shared",
+      "secondDeaths",
+      {
+        "00": 570,
+        "01": 1,
+        "10": 1
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "retain",
+      "upper",
+      {
+        "00": 146,
+        "01": 65,
+        "10": 170,
+        "11": 191
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "retain",
+      "awakened",
+      {
+        "00": 424,
+        "01": 64,
+        "10": 65,
+        "11": 19
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "retain",
+      "returned-upper",
+      {
+        "00": 475,
+        "01": 40,
+        "10": 47,
+        "11": 10
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "retain",
+      "secondDeaths",
+      {
+        "00": 567,
+        "01": 3,
+        "10": 2
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "heal",
+      "upper",
+      {
+        "00": 129,
+        "01": 66,
+        "10": 173,
+        "11": 204
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "heal",
+      "awakened",
+      {
+        "00": 424,
+        "01": 64,
+        "10": 65,
+        "11": 19
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "heal",
+      "returned-upper",
+      {
+        "00": 448,
+        "01": 51,
+        "10": 60,
+        "11": 13
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "heal",
+      "secondDeaths",
+      {
+        "00": 570,
+        "01": 1,
+        "10": 1
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "individual",
+      "upper",
+      {
+        "00": 122,
+        "01": 70,
+        "10": 168,
+        "11": 212
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "individual",
+      "awakened",
+      {
+        "00": 424,
+        "01": 64,
+        "10": 65,
+        "11": 19
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "individual",
+      "returned-upper",
+      {
+        "00": 435,
+        "01": 61,
+        "10": 61,
+        "11": 15
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "individual",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "shared",
+      "upper",
+      {
+        "00": 122,
+        "01": 70,
+        "10": 168,
+        "11": 212
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "shared",
+      "awakened",
+      {
+        "00": 424,
+        "01": 64,
+        "10": 65,
+        "11": 19
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "shared",
+      "returned-upper",
+      {
+        "00": 435,
+        "01": 61,
+        "10": 61,
+        "11": 15
+      }
+    ],
+    [
+      "ranged",
+      "rested",
+      "MM",
+      "alternating",
+      "shared",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "retain",
+      "upper",
+      {
+        "00": 277,
+        "01": 39,
+        "10": 159,
+        "11": 97
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "retain",
+      "awakened",
+      {
+        "00": 468,
+        "01": 36,
+        "10": 59,
+        "11": 9
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "retain",
+      "returned-upper",
+      {
+        "00": 506,
+        "01": 21,
+        "10": 39,
+        "11": 6
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "retain",
+      "secondDeaths",
+      {
+        "00": 569,
+        "10": 3
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "heal",
+      "upper",
+      {
+        "00": 265,
+        "01": 39,
+        "10": 165,
+        "11": 103
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "heal",
+      "awakened",
+      {
+        "00": 468,
+        "01": 36,
+        "10": 59,
+        "11": 9
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "heal",
+      "returned-upper",
+      {
+        "00": 488,
+        "01": 27,
+        "10": 51,
+        "11": 6
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "heal",
+      "secondDeaths",
+      {
+        "00": 571,
+        "10": 1
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "individual",
+      "upper",
+      {
+        "00": 251,
+        "01": 45,
+        "10": 169,
+        "11": 107
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "individual",
+      "awakened",
+      {
+        "00": 468,
+        "01": 36,
+        "10": 59,
+        "11": 9
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "individual",
+      "returned-upper",
+      {
+        "00": 473,
+        "01": 34,
+        "10": 56,
+        "11": 9
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "individual",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "shared",
+      "upper",
+      {
+        "00": 251,
+        "01": 45,
+        "10": 169,
+        "11": 107
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "shared",
+      "awakened",
+      {
+        "00": 468,
+        "01": 36,
+        "10": 59,
+        "11": 9
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "shared",
+      "returned-upper",
+      {
+        "00": 473,
+        "01": 34,
+        "10": 56,
+        "11": 9
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "square",
+      "shared",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "retain",
+      "upper",
+      {
+        "00": 276,
+        "01": 58,
+        "10": 154,
+        "11": 84
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "retain",
+      "awakened",
+      {
+        "00": 468,
+        "01": 44,
+        "10": 57,
+        "11": 3
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "retain",
+      "returned-upper",
+      {
+        "00": 497,
+        "01": 33,
+        "10": 41,
+        "11": 1
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "retain",
+      "secondDeaths",
+      {
+        "00": 566,
+        "01": 1,
+        "10": 5
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "heal",
+      "upper",
+      {
+        "00": 268,
+        "01": 57,
+        "10": 158,
+        "11": 89
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "heal",
+      "awakened",
+      {
+        "00": 468,
+        "01": 44,
+        "10": 57,
+        "11": 3
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "heal",
+      "returned-upper",
+      {
+        "00": 484,
+        "01": 37,
+        "10": 50,
+        "11": 1
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "heal",
+      "secondDeaths",
+      {
+        "00": 570,
+        "10": 2
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "individual",
+      "upper",
+      {
+        "00": 258,
+        "01": 61,
+        "10": 159,
+        "11": 94
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "individual",
+      "awakened",
+      {
+        "00": 468,
+        "01": 44,
+        "10": 57,
+        "11": 3
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "individual",
+      "returned-upper",
+      {
+        "00": 471,
+        "01": 44,
+        "10": 54,
+        "11": 3
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "individual",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "shared",
+      "upper",
+      {
+        "00": 258,
+        "01": 61,
+        "10": 159,
+        "11": 94
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "shared",
+      "awakened",
+      {
+        "00": 468,
+        "01": 44,
+        "10": 57,
+        "11": 3
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "shared",
+      "returned-upper",
+      {
+        "00": 471,
+        "01": 44,
+        "10": 54,
+        "11": 3
+      }
+    ],
+    [
+      "close",
+      "first",
+      "XMM",
+      "alternating",
+      "shared",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "retain",
+      "upper",
+      {
+        "00": 157,
+        "01": 49,
+        "10": 186,
+        "11": 180
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "retain",
+      "awakened",
+      {
+        "00": 421,
+        "01": 64,
+        "10": 68,
+        "11": 19
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "retain",
+      "returned-upper",
+      {
+        "00": 467,
+        "01": 40,
+        "10": 53,
+        "11": 12
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "retain",
+      "secondDeaths",
+      {
+        "00": 567,
+        "01": 2,
+        "10": 2,
+        "11": 1
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "heal",
+      "upper",
+      {
+        "00": 145,
+        "01": 49,
+        "10": 185,
+        "11": 193
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "heal",
+      "awakened",
+      {
+        "00": 421,
+        "01": 64,
+        "10": 68,
+        "11": 19
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "heal",
+      "returned-upper",
+      {
+        "00": 444,
+        "01": 51,
+        "10": 63,
+        "11": 14
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "heal",
+      "secondDeaths",
+      {
+        "00": 569,
+        "01": 2,
+        "11": 1
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "individual",
+      "upper",
+      {
+        "00": 140,
+        "01": 49,
+        "10": 179,
+        "11": 204
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "individual",
+      "awakened",
+      {
+        "00": 421,
+        "01": 64,
+        "10": 68,
+        "11": 19
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "individual",
+      "returned-upper",
+      {
+        "00": 430,
+        "01": 60,
+        "10": 66,
+        "11": 16
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "individual",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "shared",
+      "upper",
+      {
+        "00": 139,
+        "01": 50,
+        "10": 179,
+        "11": 204
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "shared",
+      "awakened",
+      {
+        "00": 421,
+        "01": 64,
+        "10": 68,
+        "11": 19
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "shared",
+      "returned-upper",
+      {
+        "00": 429,
+        "01": 61,
+        "10": 66,
+        "11": 16
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "square",
+      "shared",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "retain",
+      "upper",
+      {
+        "00": 163,
+        "01": 52,
+        "10": 177,
+        "11": 180
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "retain",
+      "awakened",
+      {
+        "00": 431,
+        "01": 57,
+        "10": 65,
+        "11": 19
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "retain",
+      "returned-upper",
+      {
+        "00": 474,
+        "01": 38,
+        "10": 49,
+        "11": 11
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "retain",
+      "secondDeaths",
+      {
+        "00": 568,
+        "01": 2,
+        "10": 1,
+        "11": 1
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "heal",
+      "upper",
+      {
+        "00": 149,
+        "01": 51,
+        "10": 176,
+        "11": 196
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "heal",
+      "awakened",
+      {
+        "00": 431,
+        "01": 57,
+        "10": 65,
+        "11": 19
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "heal",
+      "returned-upper",
+      {
+        "00": 448,
+        "01": 49,
+        "10": 60,
+        "11": 15
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "heal",
+      "secondDeaths",
+      {
+        "00": 570,
+        "01": 1,
+        "11": 1
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "individual",
+      "upper",
+      {
+        "00": 145,
+        "01": 52,
+        "10": 171,
+        "11": 204
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "individual",
+      "awakened",
+      {
+        "00": 431,
+        "01": 57,
+        "10": 65,
+        "11": 19
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "individual",
+      "returned-upper",
+      {
+        "00": 438,
+        "01": 56,
+        "10": 61,
+        "11": 17
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "individual",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "shared",
+      "upper",
+      {
+        "00": 145,
+        "01": 52,
+        "10": 171,
+        "11": 204
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "shared",
+      "awakened",
+      {
+        "00": 431,
+        "01": 57,
+        "10": 65,
+        "11": 19
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "shared",
+      "returned-upper",
+      {
+        "00": 438,
+        "01": 56,
+        "10": 61,
+        "11": 17
+      }
+    ],
+    [
+      "close",
+      "first",
+      "MM",
+      "alternating",
+      "shared",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "retain",
+      "upper",
+      {
+        "00": 258,
+        "01": 50,
+        "10": 164,
+        "11": 100
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "retain",
+      "awakened",
+      {
+        "00": 470,
+        "01": 34,
+        "10": 55,
+        "11": 13
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "retain",
+      "returned-upper",
+      {
+        "00": 506,
+        "01": 20,
+        "10": 39,
+        "11": 7
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "retain",
+      "secondDeaths",
+      {
+        "00": 568,
+        "10": 2,
+        "11": 2
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "heal",
+      "upper",
+      {
+        "00": 248,
+        "01": 48,
+        "10": 168,
+        "11": 108
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "heal",
+      "awakened",
+      {
+        "00": 470,
+        "01": 34,
+        "10": 55,
+        "11": 13
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "heal",
+      "returned-upper",
+      {
+        "00": 489,
+        "01": 25,
+        "10": 50,
+        "11": 8
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "heal",
+      "secondDeaths",
+      {
+        "00": 569,
+        "01": 1,
+        "10": 1,
+        "11": 1
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "individual",
+      "upper",
+      {
+        "00": 241,
+        "01": 49,
+        "10": 172,
+        "11": 110
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "individual",
+      "awakened",
+      {
+        "00": 470,
+        "01": 34,
+        "10": 55,
+        "11": 13
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "individual",
+      "returned-upper",
+      {
+        "00": 481,
+        "01": 27,
+        "10": 55,
+        "11": 9
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "individual",
+      "secondDeaths",
+      {
+        "00": 570,
+        "01": 2
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "shared",
+      "upper",
+      {
+        "00": 241,
+        "01": 49,
+        "10": 172,
+        "11": 110
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "shared",
+      "awakened",
+      {
+        "00": 470,
+        "01": 34,
+        "10": 55,
+        "11": 13
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "shared",
+      "returned-upper",
+      {
+        "00": 481,
+        "01": 27,
+        "10": 55,
+        "11": 9
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "square",
+      "shared",
+      "secondDeaths",
+      {
+        "00": 570,
+        "01": 2
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "retain",
+      "upper",
+      {
+        "00": 259,
+        "01": 61,
+        "10": 160,
+        "11": 92
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "retain",
+      "awakened",
+      {
+        "00": 472,
+        "01": 41,
+        "10": 51,
+        "11": 8
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "retain",
+      "returned-upper",
+      {
+        "00": 505,
+        "01": 27,
+        "10": 35,
+        "11": 5
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "retain",
+      "secondDeaths",
+      {
+        "00": 569,
+        "10": 2,
+        "11": 1
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "heal",
+      "upper",
+      {
+        "00": 250,
+        "01": 58,
+        "10": 165,
+        "11": 99
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "heal",
+      "awakened",
+      {
+        "00": 472,
+        "01": 41,
+        "10": 51,
+        "11": 8
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "heal",
+      "returned-upper",
+      {
+        "00": 489,
+        "01": 31,
+        "10": 47,
+        "11": 5
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "heal",
+      "secondDeaths",
+      {
+        "00": 571,
+        "01": 1
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "individual",
+      "upper",
+      {
+        "00": 245,
+        "01": 61,
+        "10": 165,
+        "11": 101
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "individual",
+      "awakened",
+      {
+        "00": 472,
+        "01": 41,
+        "10": 51,
+        "11": 8
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "individual",
+      "returned-upper",
+      {
+        "00": 483,
+        "01": 35,
+        "10": 48,
+        "11": 6
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "individual",
+      "secondDeaths",
+      {
+        "00": 571,
+        "01": 1
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "shared",
+      "upper",
+      {
+        "00": 245,
+        "01": 61,
+        "10": 165,
+        "11": 101
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "shared",
+      "awakened",
+      {
+        "00": 472,
+        "01": 41,
+        "10": 51,
+        "11": 8
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "shared",
+      "returned-upper",
+      {
+        "00": 483,
+        "01": 35,
+        "10": 48,
+        "11": 6
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "XMM",
+      "alternating",
+      "shared",
+      "secondDeaths",
+      {
+        "00": 571,
+        "01": 1
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "retain",
+      "upper",
+      {
+        "00": 147,
+        "01": 57,
+        "10": 178,
+        "11": 190
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "retain",
+      "awakened",
+      {
+        "00": 422,
+        "01": 66,
+        "10": 66,
+        "11": 18
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "retain",
+      "returned-upper",
+      {
+        "00": 472,
+        "01": 40,
+        "10": 50,
+        "11": 10
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "retain",
+      "secondDeaths",
+      {
+        "00": 566,
+        "01": 2,
+        "10": 3,
+        "11": 1
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "heal",
+      "upper",
+      {
+        "00": 136,
+        "01": 55,
+        "10": 176,
+        "11": 205
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "heal",
+      "awakened",
+      {
+        "00": 422,
+        "01": 66,
+        "10": 66,
+        "11": 18
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "heal",
+      "returned-upper",
+      {
+        "00": 448,
+        "01": 51,
+        "10": 61,
+        "11": 12
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "heal",
+      "secondDeaths",
+      {
+        "00": 568,
+        "01": 2,
+        "10": 1,
+        "11": 1
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "individual",
+      "upper",
+      {
+        "00": 133,
+        "01": 54,
+        "10": 167,
+        "11": 218
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "individual",
+      "awakened",
+      {
+        "00": 422,
+        "01": 66,
+        "10": 66,
+        "11": 18
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "individual",
+      "returned-upper",
+      {
+        "00": 435,
+        "01": 60,
+        "10": 62,
+        "11": 15
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "individual",
+      "secondDeaths",
+      {
+        "00": 570,
+        "01": 1,
+        "10": 1
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "shared",
+      "upper",
+      {
+        "00": 132,
+        "01": 55,
+        "10": 167,
+        "11": 218
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "shared",
+      "awakened",
+      {
+        "00": 422,
+        "01": 66,
+        "10": 66,
+        "11": 18
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "shared",
+      "returned-upper",
+      {
+        "00": 434,
+        "01": 61,
+        "10": 62,
+        "11": 15
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "square",
+      "shared",
+      "secondDeaths",
+      {
+        "00": 570,
+        "01": 1,
+        "10": 1
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "retain",
+      "upper",
+      {
+        "00": 154,
+        "01": 58,
+        "10": 174,
+        "11": 186
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "retain",
+      "awakened",
+      {
+        "00": 433,
+        "01": 58,
+        "10": 60,
+        "11": 21
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "retain",
+      "returned-upper",
+      {
+        "00": 481,
+        "01": 36,
+        "10": 45,
+        "11": 10
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "retain",
+      "secondDeaths",
+      {
+        "00": 568,
+        "01": 2,
+        "10": 1,
+        "11": 1
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "heal",
+      "upper",
+      {
+        "00": 138,
+        "01": 58,
+        "10": 174,
+        "11": 202
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "heal",
+      "awakened",
+      {
+        "00": 433,
+        "01": 58,
+        "10": 60,
+        "11": 21
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "heal",
+      "returned-upper",
+      {
+        "00": 453,
+        "01": 48,
+        "10": 57,
+        "11": 14
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "heal",
+      "secondDeaths",
+      {
+        "00": 570,
+        "01": 1,
+        "11": 1
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "individual",
+      "upper",
+      {
+        "00": 135,
+        "01": 59,
+        "10": 167,
+        "11": 211
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "individual",
+      "awakened",
+      {
+        "00": 433,
+        "01": 58,
+        "10": 60,
+        "11": 21
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "individual",
+      "returned-upper",
+      {
+        "00": 443,
+        "01": 56,
+        "10": 57,
+        "11": 16
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "individual",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "shared",
+      "upper",
+      {
+        "00": 135,
+        "01": 59,
+        "10": 167,
+        "11": 211
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "shared",
+      "awakened",
+      {
+        "00": 433,
+        "01": 58,
+        "10": 60,
+        "11": 21
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "shared",
+      "returned-upper",
+      {
+        "00": 443,
+        "01": 56,
+        "10": 57,
+        "11": 16
+      }
+    ],
+    [
+      "close",
+      "rested",
+      "MM",
+      "alternating",
+      "shared",
+      "secondDeaths",
+      {
+        "00": 572
+      }
+    ]
+  ],
+  "predecessor": "ca4c8d6e43378ff8c155cc419d9303037581601dbe371626f61e190c5bfc1e5b",
+  "primary": "square",
+  "quarantined": {},
+  "full": "feffc831a180d886bc2f0d20c381348d5e02deb90992e5f11abe0fc3c5331ccd"
+}

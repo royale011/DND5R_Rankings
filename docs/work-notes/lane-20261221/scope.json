@@ -1,0 +1,25 @@
+{
+  "basis": {
+    "audit.json": "b0f571b0637e50542cb7c0ec209161dd369fb98038cffc08002fb74312734a17",
+    "below.json": "e070fdc55d187ef9f90ceaf5165f54c97cf2fcae2e841d4f01ecdaee97a8104b",
+    "cross.json": "961da89a00913a01369d295e75f0dde9efd880a87d322a5643c8a6e3dd6b2bb7",
+    "high.json": "8f60fb96783726dcf327b1a5a2ca82216960526952d7cb799a98178d51730407",
+    "lane_directions.py": "e704e8e4fadcdfc171d10709ca891baea207576e8867bc7734d98797e75757f0",
+    "obstruction.json": "58daff542c22a165a089557281cb7183d2acbd63b87f84346cfc5f191810b656",
+    "third.json": "2dea608fd6d5a1cd0a6f89d66da248e797e176e4e7c88944146dab82a81d22af"
+  },
+  "files": [
+    [
+      "directions.csv",
+      112,
+      "4b8798ca42fa2b5cfb6973eb0d7c579a3733a89ff70f2eaaa65a836ebf5fcc70"
+    ],
+    [
+      "cumulative.csv",
+      205,
+      "c8375c724c8a83df72784bcf85615fb7ae1e34fc7f9cbd722efa4bdf0198bd1d"
+    ]
+  ],
+  "primary": "square",
+  "rankEligible": false
+}

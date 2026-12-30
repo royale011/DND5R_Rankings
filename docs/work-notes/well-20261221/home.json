@@ -1,0 +1,84 @@
+{
+  "basis": {
+    "clearance.json": "adf86ea76e0dce11cb79ac19962919126d1d3c10fe8cd5e26d93faeccb7d8da5",
+    "well_home.py": "039b11fdfc5833f1238e52ebeffd887c66d25cfd17c470d0a55dede763fdb654"
+  },
+  "files": [
+    [
+      "home.csv.gz",
+      2537,
+      "7baeb6218c9925b56da387faa0e6dedf2744aa0f6e0461a80ada395b1ee55421"
+    ],
+    [
+      "routes.csv.gz",
+      22528,
+      "511e67b51d4d02e83f66de2624b0fc4e5e5489c6b08c81effe4e6b4b539374d9"
+    ],
+    [
+      "current.csv",
+      384,
+      "afcee15725d74375c5fc81bf30f2197511e61c5d7c0cf858b0c6a2ae7f3843c3"
+    ],
+    [
+      "paired-current.csv",
+      192,
+      "5e00f2d6019eecf0bc8cee0e138001c622f830527cdb90e937a69f7a2f15f890"
+    ],
+    [
+      "effects-current.csv",
+      168,
+      "d9933178bd453a3b5960b6f44ed91479a0be8a7ab9e6ad2dc2bcccf82442a3aa"
+    ],
+    [
+      "history-current.csv",
+      233,
+      "f57e14f469a4f0ddfe6907ceb8dabf42dda7d25b750c9b11648a2255030921cb"
+    ]
+  ],
+  "geometry": {
+    "bump": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "cover": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "exit": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "hands": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "noAid": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "open": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "reserve": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "sides": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "hashes": {
+    "full": "f8473ec3e0efe80af33d7360dff709da21c6a113e5c6969bb0c50319fb65d705",
+    "ref": "9ebf1195f7e793b6bfffa4155cfb3fcf79568bbcf3a8d9cf37d40c967d7fce1c"
+  },
+  "primary": "square",
+  "programs": {
+    "1": "368bd78112d89ed8d147e03f15b6c9c787b320cb05dbd4bd365f67f4c79ea7f0",
+    "2": "c4f79c9cc78506cb9dbe8d0a556562ff4831095e9e37b70ce4e5cd35b64f0fae",
+    "main": "fb954c00d0e57f8fbc0a3eea7bbe9c39867ba139fd28ea4b4de859d90f4a73f0"
+  },
+  "rankEligible": false,
+  "trials": 808
+}

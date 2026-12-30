@@ -1,0 +1,516 @@
+﻿study,grid,seat,plan,seed,arm,reason,alarmAt,alarmFeet,direct,around,withinDirect,withinPassage,downHere,downCell,downAt,rangeFromShore,within60,within120,canCall,ownTurn,start,end,loud,priorDistance,laterDistance,priorReach,laterReach
+watch,square,Druid,survey,316412009,pace-search,behaviour-control,41246,400,225,330,1,1,1,98,41252,155,0,0,1,41246,74,98,500,290,170,1,1
+watch,square,Druid,survey,316412009,search,behaviour-control,41240,400,225,330,1,1,1,93,41246,165,0,0,1,41240,69,93,500,315,195,1,1
+watch,square,Druid,survey,316412009,local-search,behaviour-control,41240,0,225,330,0,0,0,,,,0,0,1,41240,69,93,500,315,195,1,1
+watch,square,Druid,quiet,316412009,pace-search,behaviour-control,41252,400,225,330,1,1,1,98,41258,155,0,0,1,41252,74,98,500,290,170,1,1
+watch,square,Druid,quiet,316412009,search,behaviour-control,41246,400,225,330,1,1,1,93,41252,165,0,0,1,41246,69,93,500,315,195,1,1
+watch,square,Druid,quiet,316412009,local-search,behaviour-control,41246,0,225,330,0,0,0,,,,0,0,1,41246,69,93,500,315,195,1,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412009,pace-search,behaviour-control,41246,400,225,330,1,1,1,98,41252,155,0,0,1,41246,74,98,500,290,170,1,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412009,search,behaviour-control,41240,400,225,330,1,1,1,93,41246,165,0,0,1,41240,69,93,500,315,195,1,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412009,local-search,behaviour-control,41240,0,225,330,0,0,0,,,,0,0,1,41240,69,93,500,315,195,1,1
+watch,square,Druid,survey,316412012,usual,visible-aura,41180,300,205,360,1,0,1,84,41186,185,0,0,1,41180,60,84,300,360,240,0,1
+watch,square,Druid,survey,316412012,departure,visible-aura,41180,300,205,360,1,0,1,84,41186,185,0,0,1,41180,60,84,300,360,240,0,1
+watch,square,Druid,survey,316412012,remain,visible-aura,41180,300,205,360,1,0,1,84,41186,185,0,0,1,41180,60,84,300,360,240,0,1
+watch,square,Druid,survey,316412012,early,visible-aura,41180,300,205,360,1,0,1,84,41186,185,0,0,1,41180,60,84,300,360,240,0,1
+watch,square,Druid,survey,316412012,search,behaviour-control,41180,300,210,360,1,0,1,60,41180,235,0,0,0,,,,,,,0,0
+watch,square,Druid,survey,316412012,at-post,behaviour-control,41180,300,210,360,1,0,1,60,41180,235,0,0,0,,,,,,,0,0
+watch,square,Druid,survey,316412012,local,visible-aura,41180,0,205,360,0,0,0,,,,0,0,1,41180,60,84,300,360,240,0,1
+watch,square,Druid,survey,316412012,voice,visible-aura,41180,60,205,360,0,0,0,,,,0,0,1,41180,60,84,300,360,240,0,1
+watch,square,Druid,survey,316412012,local-search,behaviour-control,41180,0,210,360,0,0,1,60,41180,235,0,0,0,,,,,,,0,0
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412012,usual,visible-aura,41180,300,205,360,1,0,1,108,41192,120,0,1,1,41180,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412012,departure,visible-aura,41180,300,205,360,1,0,1,108,41192,120,0,1,1,41180,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412012,remain,visible-aura,41180,300,205,360,1,0,1,108,41192,120,0,1,1,41180,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412012,early,visible-aura,41180,300,205,360,1,0,1,108,41192,120,0,1,1,41180,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412012,search,behaviour-control,41180,300,210,360,1,0,1,84,41186,185,0,0,1,41180,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412012,at-post,behaviour-control,41180,300,210,360,1,0,1,84,41186,185,0,0,1,41180,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412012,local,visible-aura,41180,0,205,360,0,0,0,,,,0,0,1,41180,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412012,voice,visible-aura,41180,60,205,360,0,0,0,,,,0,0,1,41180,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412012,local-search,behaviour-control,41180,0,210,360,0,0,0,,,,0,0,1,41180,60,84,300,360,240,0,1
+watch,square,Druid,survey,316412014,search,behaviour-control,41150,300,210,360,1,0,1,84,41156,185,0,0,1,41150,60,84,250,360,240,0,1
+watch,square,Druid,survey,316412014,at-post,behaviour-control,41150,300,210,360,1,0,1,84,41156,185,0,0,1,41150,60,84,250,360,240,0,1
+watch,square,Druid,survey,316412014,local-search,behaviour-control,41150,0,210,360,0,0,0,,,,0,0,1,41150,60,84,250,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412014,search,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,1,41150,60,84,250,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412014,at-post,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,1,41150,60,84,250,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412014,local-search,behaviour-control,41150,0,210,360,0,0,0,,,,0,0,1,41150,60,84,250,360,240,0,1
+watch,square,Druid,quiet,316412019,pace-search,behaviour-control,41228,100,225,330,0,0,0,,,,0,0,1,41228,74,98,250,290,170,0,1
+watch,square,Druid,quiet,316412019,search,behaviour-control,41222,100,225,330,0,0,0,,,,0,0,1,41222,69,93,250,315,195,0,1
+watch,square,Druid,quiet,316412019,local-search,behaviour-control,41222,0,225,330,0,0,0,,,,0,0,1,41222,69,93,250,315,195,0,1
+watch,square,Druid/Circle of the Moon/XPHB,quiet,316412019,pace-search,behaviour-control,41228,100,225,330,0,0,0,,,,0,0,1,41228,74,98,250,290,170,0,1
+watch,square,Druid/Circle of the Moon/XPHB,quiet,316412019,search,behaviour-control,41222,100,225,330,0,0,0,,,,0,0,1,41222,69,93,250,315,195,0,1
+watch,square,Druid/Circle of the Moon/XPHB,quiet,316412019,local-search,behaviour-control,41222,0,225,330,0,0,0,,,,0,0,1,41222,69,93,250,315,195,0,1
+watch,square,Druid,survey,316412021,early,visible-aura,41150,250,205,360,1,0,1,60,41150,235,0,0,0,,,,,,,0,0
+watch,square,Druid,survey,316412021,search,behaviour-control,41150,250,210,360,1,0,1,84,41156,185,0,0,1,41150,60,84,300,360,240,0,1
+watch,square,Druid,survey,316412021,at-post,behaviour-control,41150,250,210,360,1,0,1,84,41156,185,0,0,1,41150,60,84,300,360,240,0,1
+watch,square,Druid,survey,316412021,local-search,behaviour-control,41150,0,210,360,0,0,0,,,,0,0,1,41150,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412021,early,visible-aura,41150,250,205,360,1,0,1,60,41150,235,0,0,0,,,,,,,0,0
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412021,search,behaviour-control,41150,250,210,360,1,0,0,,,,0,0,1,41150,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412021,at-post,behaviour-control,41150,250,210,360,1,0,0,,,,0,0,1,41150,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412021,local-search,behaviour-control,41150,0,210,360,0,0,0,,,,0,0,1,41150,60,84,300,360,240,0,1
+watch,square,Druid,survey,316412023,search,behaviour-control,41150,300,210,360,1,0,1,84,41156,185,0,0,1,41150,60,84,400,360,240,1,1
+watch,square,Druid,survey,316412023,at-post,behaviour-control,41150,300,210,360,1,0,1,84,41156,185,0,0,1,41150,60,84,400,360,240,1,1
+watch,square,Druid,survey,316412023,local-search,behaviour-control,41150,0,210,360,0,0,0,,,,0,0,1,41150,60,84,400,360,240,1,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412023,search,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,1,41150,60,84,400,360,240,1,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412023,at-post,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,1,41150,60,84,400,360,240,1,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412023,local-search,behaviour-control,41150,0,210,360,0,0,0,,,,0,0,1,41150,60,84,400,360,240,1,1
+watch,square,Druid,survey,316412029,usual,repeat,41198,300,225,330,1,0,1,93,41198,165,0,0,1,41198,69,93,250,315,195,0,1
+watch,square,Druid,survey,316412029,approach,repeat,41198,300,225,330,1,0,1,93,41198,165,0,0,1,41198,69,93,250,315,195,0,1
+watch,square,Druid,survey,316412029,departure,repeat,41204,300,225,330,1,0,1,98,41204,155,0,0,1,41204,74,98,250,290,170,0,1
+watch,square,Druid,survey,316412029,pace,repeat,41204,300,225,330,1,0,1,98,41204,155,0,0,1,41204,74,98,250,290,170,0,1
+watch,square,Druid,survey,316412029,pace-search,repeat,41204,300,225,330,1,0,1,98,41204,155,0,0,1,41204,74,98,250,290,170,0,1
+watch,square,Druid,survey,316412029,early,repeat,41198,300,225,330,1,0,1,93,41198,165,0,0,1,41198,69,93,250,315,195,0,1
+watch,square,Druid,survey,316412029,unprepared,repeat,41198,300,225,330,1,0,1,93,41198,165,0,0,1,41198,69,93,250,315,195,0,1
+watch,square,Druid,survey,316412029,narrow,repeat,41198,300,225,330,1,0,1,93,41198,165,0,0,1,41198,69,93,250,315,195,0,1
+watch,square,Druid,survey,316412029,search,behaviour-control,41150,300,210,360,1,0,1,84,41156,185,0,0,1,41150,60,84,250,360,240,0,1
+watch,square,Druid,survey,316412029,at-post,behaviour-control,41150,300,210,360,1,0,1,84,41156,185,0,0,1,41150,60,84,250,360,240,0,1
+watch,square,Druid,survey,316412029,local,repeat,41198,0,225,330,0,0,0,,,,0,0,1,41198,69,93,250,315,195,0,1
+watch,square,Druid,survey,316412029,voice,repeat,41198,60,225,330,0,0,0,,,,0,0,1,41198,69,93,250,315,195,0,1
+watch,square,Druid,survey,316412029,local-search,behaviour-control,41150,0,210,360,0,0,0,,,,0,0,1,41150,60,84,250,360,240,0,1
+watch,square,Druid,quiet,316412029,pace-search,behaviour-control,41210,300,225,330,1,0,1,98,41210,155,0,0,1,41210,74,98,250,290,170,0,1
+watch,square,Druid,quiet,316412029,search,behaviour-control,41204,300,225,330,1,0,1,93,41204,165,0,0,1,41204,69,93,250,315,195,0,1
+watch,square,Druid,quiet,316412029,local-search,behaviour-control,41204,0,225,330,0,0,0,,,,0,0,1,41204,69,93,250,315,195,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412029,usual,repeat,41198,300,225,330,1,0,1,93,41204,165,0,0,1,41198,69,93,250,315,195,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412029,approach,repeat,41198,300,225,330,1,0,1,93,41204,165,0,0,1,41198,69,93,250,315,195,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412029,departure,repeat,41204,300,225,330,1,0,1,98,41210,155,0,0,1,41204,74,98,250,290,170,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412029,pace,repeat,41204,300,225,330,1,0,1,98,41210,155,0,0,1,41204,74,98,250,290,170,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412029,pace-search,repeat,41204,300,225,330,1,0,1,98,41210,155,0,0,1,41204,74,98,250,290,170,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412029,early,repeat,41198,300,225,330,1,0,1,93,41204,165,0,0,1,41198,69,93,250,315,195,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412029,unprepared,repeat,41198,300,225,330,1,0,1,93,41204,165,0,0,1,41198,69,93,250,315,195,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412029,narrow,repeat,41198,300,225,330,1,0,1,93,41204,165,0,0,1,41198,69,93,250,315,195,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412029,search,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,1,41150,60,84,250,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412029,at-post,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,1,41150,60,84,250,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412029,local,repeat,41198,0,225,330,0,0,0,,,,0,0,1,41198,69,93,250,315,195,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412029,voice,repeat,41198,60,225,330,0,0,0,,,,0,0,1,41198,69,93,250,315,195,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,316412029,local-search,behaviour-control,41150,0,210,360,0,0,0,,,,0,0,1,41150,60,84,250,360,240,0,1
+watch,square,Druid,survey,326412003,pace-search,behaviour-control,41216,200,225,330,0,0,1,98,41222,155,0,0,1,41216,74,98,450,290,170,1,1
+watch,square,Druid,survey,326412003,search,behaviour-control,41210,200,225,330,0,0,1,93,41216,165,0,0,1,41210,69,93,450,315,195,1,1
+watch,square,Druid,survey,326412003,local-search,behaviour-control,41210,0,225,330,0,0,0,,,,0,0,1,41210,69,93,450,315,195,1,1
+watch,square,Druid,quiet,326412003,pace-search,behaviour-control,41216,200,225,330,0,0,1,98,41222,155,0,0,1,41216,74,98,450,290,170,1,1
+watch,square,Druid,quiet,326412003,search,behaviour-control,41210,200,225,330,0,0,1,93,41216,165,0,0,1,41210,69,93,450,315,195,1,1
+watch,square,Druid,quiet,326412003,local-search,behaviour-control,41210,0,225,330,0,0,0,,,,0,0,1,41210,69,93,450,315,195,1,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412003,pace-search,behaviour-control,41216,200,225,330,0,0,0,,,,0,0,1,41216,74,98,450,290,170,1,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412003,search,behaviour-control,41210,200,225,330,0,0,0,,,,0,0,1,41210,69,93,450,315,195,1,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412003,local-search,behaviour-control,41210,0,225,330,0,0,0,,,,0,0,1,41210,69,93,450,315,195,1,1
+watch,square,Druid/Circle of the Moon/XPHB,quiet,326412003,pace-search,behaviour-control,41210,200,225,330,0,0,0,,,,0,0,1,41210,74,98,450,290,170,1,1
+watch,square,Druid/Circle of the Moon/XPHB,quiet,326412003,search,behaviour-control,41204,200,225,330,0,0,0,,,,0,0,1,41204,69,93,450,315,195,1,1
+watch,square,Druid/Circle of the Moon/XPHB,quiet,326412003,local-search,behaviour-control,41204,0,225,330,0,0,0,,,,0,0,1,41204,69,93,450,315,195,1,1
+watch,square,Druid,quiet,326412011,search,behaviour-control,41156,350,210,360,1,0,1,84,41162,185,0,0,1,41156,60,84,300,360,240,0,1
+watch,square,Druid,quiet,326412011,at-post,behaviour-control,41156,350,210,360,1,0,1,84,41162,185,0,0,1,41156,60,84,300,360,240,0,1
+watch,square,Druid,quiet,326412011,local-search,behaviour-control,41156,0,210,360,0,0,0,,,,0,0,1,41156,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,quiet,326412011,search,behaviour-control,41156,350,210,360,1,0,0,,,,0,0,1,41156,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,quiet,326412011,at-post,behaviour-control,41156,350,210,360,1,0,0,,,,0,0,1,41156,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,quiet,326412011,local-search,behaviour-control,41156,0,210,360,0,0,0,,,,0,0,1,41156,60,84,300,360,240,0,1
+watch,square,Druid,survey,326412017,pace-search,behaviour-control,41234,300,225,330,1,0,1,98,41246,155,0,0,1,41240,74,98,550,290,170,1,1
+watch,square,Druid,survey,326412017,search,behaviour-control,41228,300,225,330,1,0,1,93,41240,165,0,0,1,41234,69,93,550,315,195,1,1
+watch,square,Druid,survey,326412017,local-search,behaviour-control,41228,0,225,330,0,0,0,,,,0,0,1,41234,69,93,550,315,195,1,1
+watch,square,Druid,quiet,326412017,pace-search,behaviour-control,41240,300,225,330,1,0,1,98,41252,155,0,0,1,41246,74,98,550,290,170,1,1
+watch,square,Druid,quiet,326412017,search,behaviour-control,41234,300,225,330,1,0,1,93,41246,165,0,0,1,41240,69,93,550,315,195,1,1
+watch,square,Druid,quiet,326412017,local-search,behaviour-control,41234,0,225,330,0,0,0,,,,0,0,1,41240,69,93,550,315,195,1,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412017,pace-search,behaviour-control,41234,300,225,330,1,0,0,,,,0,0,1,41240,74,98,550,290,170,1,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412017,search,behaviour-control,41228,300,225,330,1,0,1,93,41240,165,0,0,1,41234,69,93,550,315,195,1,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412017,local-search,behaviour-control,41228,0,225,330,0,0,0,,,,0,0,1,41234,69,93,550,315,195,1,1
+watch,square,Druid,survey,326412018,pace-search,behaviour-control,41210,350,225,330,1,1,1,98,41216,155,0,0,1,41210,74,98,350,290,170,1,1
+watch,square,Druid,survey,326412018,search,behaviour-control,41204,350,225,330,1,1,1,93,41210,165,0,0,1,41204,69,93,350,315,195,1,1
+watch,square,Druid,survey,326412018,local-search,behaviour-control,41204,0,225,330,0,0,0,,,,0,0,1,41204,69,93,350,315,195,1,1
+watch,square,Druid,quiet,326412018,pace-search,behaviour-control,41210,350,225,330,1,1,1,98,41216,155,0,0,1,41210,74,98,350,290,170,1,1
+watch,square,Druid,quiet,326412018,search,behaviour-control,41204,350,225,330,1,1,1,93,41210,165,0,0,1,41204,69,93,350,315,195,1,1
+watch,square,Druid,quiet,326412018,local-search,behaviour-control,41204,0,225,330,0,0,0,,,,0,0,1,41204,69,93,350,315,195,1,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412018,pace-search,behaviour-control,41210,350,225,330,1,1,1,98,41216,155,0,0,1,41210,74,98,350,290,170,1,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412018,search,behaviour-control,41204,350,225,330,1,1,1,93,41210,165,0,0,1,41204,69,93,350,315,195,1,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412018,local-search,behaviour-control,41204,0,225,330,0,0,0,,,,0,0,1,41204,69,93,350,315,195,1,1
+watch,square,Druid,survey,326412020,usual,visible-aura,41156,300,205,360,1,0,1,84,41162,185,0,0,1,41156,60,84,300,360,240,0,1
+watch,square,Druid,survey,326412020,departure,visible-aura,41156,300,205,360,1,0,1,84,41162,185,0,0,1,41156,60,84,300,360,240,0,1
+watch,square,Druid,survey,326412020,remain,visible-aura,41156,300,205,360,1,0,1,84,41162,185,0,0,1,41156,60,84,300,360,240,0,1
+watch,square,Druid,survey,326412020,early,visible-aura,41156,300,205,360,1,0,1,84,41162,185,0,0,1,41156,60,84,300,360,240,0,1
+watch,square,Druid,survey,326412020,search,behaviour-control,41156,300,210,360,1,0,1,60,41156,235,0,0,0,,,,,,,0,0
+watch,square,Druid,survey,326412020,at-post,behaviour-control,41156,300,210,360,1,0,1,60,41156,235,0,0,0,,,,,,,0,0
+watch,square,Druid,survey,326412020,local,visible-aura,41156,0,205,360,0,0,0,,,,0,0,1,41156,60,84,300,360,240,0,1
+watch,square,Druid,survey,326412020,voice,visible-aura,41156,60,205,360,0,0,0,,,,0,0,1,41156,60,84,300,360,240,0,1
+watch,square,Druid,survey,326412020,local-search,behaviour-control,41156,0,210,360,0,0,1,60,41156,235,0,0,0,,,,,,,0,0
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412020,usual,visible-aura,41156,300,205,360,1,0,0,,,,0,0,1,41156,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412020,departure,visible-aura,41156,300,205,360,1,0,0,,,,0,0,1,41156,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412020,remain,visible-aura,41156,300,205,360,1,0,0,,,,0,0,1,41156,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412020,early,visible-aura,41156,300,205,360,1,0,0,,,,0,0,1,41156,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412020,search,behaviour-control,41156,300,210,360,1,0,0,,,,0,0,1,41156,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412020,at-post,behaviour-control,41156,300,210,360,1,0,0,,,,0,0,1,41156,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412020,local,visible-aura,41156,0,205,360,0,0,0,,,,0,0,1,41156,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412020,voice,visible-aura,41156,60,205,360,0,0,0,,,,0,0,1,41156,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412020,local-search,behaviour-control,41156,0,210,360,0,0,0,,,,0,0,1,41156,60,84,300,360,240,0,1
+watch,square,Druid,survey,326412024,usual,visible-aura,41174,450,205,360,1,1,1,60,41174,235,0,0,0,,,,,,,0,0
+watch,square,Druid,survey,326412024,departure,visible-aura,41174,450,205,360,1,1,1,60,41174,235,0,0,0,,,,,,,0,0
+watch,square,Druid,survey,326412024,remain,visible-aura,41174,450,205,360,1,1,1,60,41174,235,0,0,0,,,,,,,0,0
+watch,square,Druid,survey,326412024,early,visible-aura,41174,450,205,360,1,1,1,60,41174,235,0,0,0,,,,,,,0,0
+watch,square,Druid,survey,326412024,search,visible-aura,41174,450,205,360,1,1,1,60,41174,235,0,0,0,,,,,,,0,0
+watch,square,Druid,survey,326412024,at-post,visible-aura,41174,450,205,360,1,1,1,60,41174,235,0,0,0,,,,,,,0,0
+watch,square,Druid,survey,326412024,local,visible-aura,41174,0,205,360,0,0,1,60,41174,235,0,0,0,,,,,,,0,0
+watch,square,Druid,survey,326412024,voice,visible-aura,41174,90,205,360,0,0,1,60,41174,235,0,0,0,,,,,,,0,0
+watch,square,Druid,survey,326412024,local-search,visible-aura,41174,0,205,360,0,0,1,60,41174,235,0,0,0,,,,,,,0,0
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412024,usual,visible-aura,41174,450,205,360,1,1,0,,,,0,0,1,41174,60,84,350,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412024,departure,visible-aura,41174,450,205,360,1,1,0,,,,0,0,1,41174,60,84,350,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412024,remain,visible-aura,41174,450,205,360,1,1,0,,,,0,0,1,41174,60,84,350,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412024,early,visible-aura,41174,450,205,360,1,1,0,,,,0,0,1,41174,60,84,350,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412024,search,visible-aura,41174,450,205,360,1,1,0,,,,0,0,1,41174,60,84,350,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412024,at-post,visible-aura,41174,450,205,360,1,1,0,,,,0,0,1,41174,60,84,350,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412024,local,visible-aura,41174,0,205,360,0,0,0,,,,0,0,1,41174,60,84,350,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412024,voice,visible-aura,41174,90,205,360,0,0,0,,,,0,0,1,41174,60,84,350,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,survey,326412024,local-search,visible-aura,41174,0,205,360,0,0,0,,,,0,0,1,41174,60,84,350,360,240,0,1
+watch,square,Druid,quiet,326412028,early,visible-aura,41174,400,205,360,1,1,1,84,41174,185,0,0,1,41174,60,84,300,360,240,0,1
+watch,square,Druid,quiet,326412028,search,behaviour-control,41168,400,210,360,1,1,1,84,41174,185,0,0,1,41174,60,84,300,360,240,0,1
+watch,square,Druid,quiet,326412028,at-post,behaviour-control,41168,400,210,360,1,1,1,84,41174,185,0,0,1,41174,60,84,300,360,240,0,1
+watch,square,Druid,quiet,326412028,local-search,behaviour-control,41168,0,210,360,0,0,0,,,,0,0,1,41174,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,quiet,326412028,early,visible-aura,41174,400,205,360,1,1,0,,,,0,0,1,41174,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,quiet,326412028,search,behaviour-control,41168,400,210,360,1,1,0,,,,0,0,1,41174,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,quiet,326412028,at-post,behaviour-control,41168,400,210,360,1,1,0,,,,0,0,1,41174,60,84,300,360,240,0,1
+watch,square,Druid/Circle of the Moon/XPHB,quiet,326412028,local-search,behaviour-control,41168,0,210,360,0,0,0,,,,0,0,1,41174,60,84,300,360,240,0,1
+watch,square,Druid,quiet,326412029,early,visible-aura,41162,400,205,360,1,1,1,84,41168,185,0,0,1,41168,60,84,200,360,240,0,0
+watch,square,Druid,quiet,326412029,search,behaviour-control,41162,400,210,360,1,1,1,84,41168,185,0,0,1,41168,60,84,200,360,240,0,0
+watch,square,Druid,quiet,326412029,at-post,behaviour-control,41162,400,210,360,1,1,1,84,41168,185,0,0,1,41168,60,84,200,360,240,0,0
+watch,square,Druid,quiet,326412029,local-search,behaviour-control,41162,0,210,360,0,0,0,,,,0,0,1,41168,60,84,200,360,240,0,0
+watch,square,Druid/Circle of the Moon/XPHB,quiet,326412029,early,visible-aura,41162,400,205,360,1,1,1,108,41174,120,0,1,1,41168,60,84,200,360,240,0,0
+watch,square,Druid/Circle of the Moon/XPHB,quiet,326412029,search,behaviour-control,41162,400,210,360,1,1,1,108,41174,120,0,1,1,41168,60,84,200,360,240,0,0
+watch,square,Druid/Circle of the Moon/XPHB,quiet,326412029,at-post,behaviour-control,41162,400,210,360,1,1,1,108,41174,120,0,1,1,41168,60,84,200,360,240,0,0
+watch,square,Druid/Circle of the Moon/XPHB,quiet,326412029,local-search,behaviour-control,41162,0,210,360,0,0,0,,,,0,0,1,41168,60,84,200,360,240,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412012,usual,visible-aura,41180,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412012,departure,visible-aura,41180,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412012,remain,visible-aura,41180,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412012,early,visible-aura,41180,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412012,narrow,visible-aura,41180,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412012,search,behaviour-control,41180,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412012,at-post,behaviour-control,41180,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412012,local,visible-aura,41180,0,205,360,0,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412012,voice,visible-aura,41180,60,205,360,0,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412012,local-search,behaviour-control,41180,0,210,360,0,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412014,search,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412014,at-post,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412014,local-search,behaviour-control,41150,0,210,360,0,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412021,early,visible-aura,41150,250,205,360,1,0,1,60,41150,235,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412021,search,behaviour-control,41150,250,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412021,at-post,behaviour-control,41150,250,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412021,local-search,behaviour-control,41150,0,210,360,0,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412023,search,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412023,at-post,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412023,local-search,behaviour-control,41150,0,210,360,0,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412029,search,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412029,at-post,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,316412029,local-search,behaviour-control,41150,0,210,360,0,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,326412020,usual,visible-aura,41156,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,326412020,departure,visible-aura,41156,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,326412020,remain,visible-aura,41156,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,326412020,early,visible-aura,41156,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,326412020,narrow,visible-aura,41156,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,326412020,search,behaviour-control,41156,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,326412020,at-post,behaviour-control,41156,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,326412020,local,visible-aura,41156,0,205,360,0,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,326412020,voice,visible-aura,41156,60,205,360,0,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,326412020,local-search,behaviour-control,41156,0,210,360,0,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,326412024,usual,visible-aura,41174,450,205,360,1,1,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,326412024,departure,visible-aura,41174,450,205,360,1,1,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,326412024,remain,visible-aura,41174,450,205,360,1,1,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,326412024,early,visible-aura,41174,450,205,360,1,1,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,326412024,narrow,visible-aura,41174,450,205,360,1,1,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,326412024,search,visible-aura,41174,450,205,360,1,1,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,326412024,at-post,visible-aura,41174,450,205,360,1,1,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,326412024,local,visible-aura,41174,0,205,360,0,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,326412024,voice,visible-aura,41174,90,205,360,0,0,0,,,,0,0,0,,,,,,,0,0
+watch,square,Wizard/Transmuter/AU,survey,326412024,local-search,visible-aura,41174,0,205,360,0,0,0,,,,0,0,0,,,,,,,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412009,pace-search,behaviour-control,41282,400,290,400,1,1,1,92,41288,230,0,0,1,41282,71,92,500,365,245,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412009,search,behaviour-control,41270,400,260,430,1,0,1,88,41276,250,0,0,1,41270,67,88,500,390,270,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412009,at-post,behaviour-control,41270,400,260,430,1,0,1,88,41276,250,0,0,1,41270,67,88,500,390,270,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412009,local-search,behaviour-control,41270,0,260,430,0,0,0,,,,0,0,1,41270,67,88,500,390,270,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,316412009,pace-search,behaviour-control,41288,400,290,400,1,1,1,92,41294,230,0,0,1,41288,71,92,500,365,245,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,316412009,search,behaviour-control,41276,400,260,430,1,0,1,88,41282,250,0,0,1,41276,67,88,500,390,270,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,316412009,at-post,behaviour-control,41276,400,260,430,1,0,1,88,41282,250,0,0,1,41276,67,88,500,390,270,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,316412009,local-search,behaviour-control,41276,0,260,430,0,0,0,,,,0,0,1,41276,67,88,500,390,270,1,1
+watch,alternating,Druid,survey,316412012,search,behaviour-control,41210,300,260,430,1,0,1,93,41222,225,0,0,1,41210,51,72,300,475,360,0,0
+watch,alternating,Druid,survey,316412012,at-post,behaviour-control,41210,300,260,430,1,0,1,93,41222,225,0,0,1,41210,51,72,300,475,360,0,0
+watch,alternating,Druid,survey,316412012,local-search,behaviour-control,41210,0,260,430,0,0,0,,,,0,0,1,41210,51,72,300,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412012,search,behaviour-control,41210,300,260,430,1,0,0,,,,0,0,1,41210,51,72,300,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412012,at-post,behaviour-control,41210,300,260,430,1,0,0,,,,0,0,1,41210,51,72,300,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412012,local-search,behaviour-control,41210,0,260,430,0,0,0,,,,0,0,1,41210,51,72,300,475,360,0,0
+watch,alternating,Druid,survey,316412014,search,behaviour-control,41180,300,260,430,1,0,1,93,41192,225,0,0,1,41180,51,72,250,475,360,0,0
+watch,alternating,Druid,survey,316412014,at-post,behaviour-control,41180,300,260,430,1,0,1,93,41192,225,0,0,1,41180,51,72,250,475,360,0,0
+watch,alternating,Druid,survey,316412014,local-search,behaviour-control,41180,0,260,430,0,0,0,,,,0,0,1,41180,51,72,250,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412014,search,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,1,41180,51,72,250,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412014,at-post,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,1,41180,51,72,250,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412014,local-search,behaviour-control,41180,0,260,430,0,0,0,,,,0,0,1,41180,51,72,250,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,316412019,pace-search,behaviour-control,41264,100,290,400,0,0,0,,,,0,0,1,41264,71,92,250,365,245,0,1
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,316412019,search,behaviour-control,41252,100,260,430,0,0,0,,,,0,0,1,41252,67,88,250,390,270,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,316412019,at-post,behaviour-control,41252,100,260,430,0,0,0,,,,0,0,1,41252,67,88,250,390,270,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,316412019,local-search,behaviour-control,41252,0,260,430,0,0,0,,,,0,0,1,41252,67,88,250,390,270,0,0
+watch,alternating,Druid,survey,316412021,search,behaviour-control,41180,250,260,430,0,0,1,93,41192,225,0,0,1,41180,51,72,300,475,360,0,0
+watch,alternating,Druid,survey,316412021,at-post,behaviour-control,41180,250,260,430,0,0,1,93,41192,225,0,0,1,41180,51,72,300,475,360,0,0
+watch,alternating,Druid,survey,316412021,local-search,behaviour-control,41180,0,260,430,0,0,0,,,,0,0,1,41180,51,72,300,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412021,search,behaviour-control,41180,250,260,430,0,0,0,,,,0,0,1,41180,51,72,300,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412021,at-post,behaviour-control,41180,250,260,430,0,0,0,,,,0,0,1,41180,51,72,300,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412021,local-search,behaviour-control,41180,0,260,430,0,0,0,,,,0,0,1,41180,51,72,300,475,360,0,0
+watch,alternating,Druid,survey,316412023,search,behaviour-control,41180,300,260,430,1,0,1,93,41192,225,0,0,1,41180,51,72,400,475,360,0,1
+watch,alternating,Druid,survey,316412023,at-post,behaviour-control,41180,300,260,430,1,0,1,93,41192,225,0,0,1,41180,51,72,400,475,360,0,1
+watch,alternating,Druid,survey,316412023,local-search,behaviour-control,41180,0,260,430,0,0,0,,,,0,0,1,41180,51,72,400,475,360,0,1
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412023,search,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,1,41180,51,72,400,475,360,0,1
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412023,at-post,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,1,41180,51,72,400,475,360,0,1
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412023,local-search,behaviour-control,41180,0,260,430,0,0,0,,,,0,0,1,41180,51,72,400,475,360,0,1
+watch,alternating,Druid,quiet,316412024,pace-search,behaviour-control,41252,500,290,400,1,1,1,92,41258,230,0,0,1,41252,71,92,550,365,245,1,1
+watch,alternating,Druid,quiet,316412024,early,visible-aura,41240,500,285,405,1,1,1,88,41246,250,0,0,1,41240,67,88,550,390,270,1,1
+watch,alternating,Druid,quiet,316412024,search,behaviour-control,41240,500,260,430,1,1,1,88,41246,250,0,0,1,41240,67,88,550,390,270,1,1
+watch,alternating,Druid,quiet,316412024,at-post,behaviour-control,41240,500,260,430,1,1,1,88,41246,250,0,0,1,41240,67,88,550,390,270,1,1
+watch,alternating,Druid,quiet,316412024,local-search,behaviour-control,41240,0,260,430,0,0,0,,,,0,0,1,41240,67,88,550,390,270,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,316412024,pace-search,behaviour-control,41252,500,290,400,1,1,0,,,,0,0,1,41252,71,92,550,365,245,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,316412024,early,visible-aura,41240,500,285,405,1,1,0,,,,0,0,1,41240,67,88,550,390,270,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,316412024,search,behaviour-control,41240,500,260,430,1,1,0,,,,0,0,1,41240,67,88,550,390,270,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,316412024,at-post,behaviour-control,41240,500,260,430,1,1,0,,,,0,0,1,41240,67,88,550,390,270,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,316412024,local-search,behaviour-control,41240,0,260,430,0,0,0,,,,0,0,1,41240,67,88,550,390,270,1,1
+watch,alternating,Druid,survey,316412029,usual,repeat,41228,300,260,430,1,0,1,88,41228,250,0,0,1,41228,67,88,250,390,270,0,0
+watch,alternating,Druid,survey,316412029,approach,repeat,41234,300,260,430,1,0,1,88,41234,250,0,0,1,41234,67,88,250,390,270,0,0
+watch,alternating,Druid,survey,316412029,departure,repeat,41234,300,290,400,1,0,1,92,41234,230,0,0,1,41234,71,92,250,365,245,0,1
+watch,alternating,Druid,survey,316412029,pace,repeat,41240,300,290,400,1,0,1,92,41240,230,0,0,1,41240,71,92,250,365,245,0,1
+watch,alternating,Druid,survey,316412029,pace-search,repeat,41240,300,290,400,1,0,1,92,41240,230,0,0,1,41240,71,92,250,365,245,0,1
+watch,alternating,Druid,survey,316412029,remain,repeat,41228,300,260,430,1,0,1,88,41228,250,0,0,1,41228,67,88,250,390,270,0,0
+watch,alternating,Druid,survey,316412029,early,repeat,41228,300,260,430,1,0,1,88,41228,250,0,0,1,41228,67,88,250,390,270,0,0
+watch,alternating,Druid,survey,316412029,unprepared,repeat,41228,300,260,430,1,0,1,88,41228,250,0,0,1,41228,67,88,250,390,270,0,0
+watch,alternating,Druid,survey,316412029,narrow,repeat,41228,300,260,430,1,0,1,88,41228,250,0,0,1,41228,67,88,250,390,270,0,0
+watch,alternating,Druid,survey,316412029,search,behaviour-control,41180,300,260,430,1,0,1,93,41192,225,0,0,1,41180,51,72,250,475,360,0,0
+watch,alternating,Druid,survey,316412029,at-post,behaviour-control,41180,300,260,430,1,0,1,93,41192,225,0,0,1,41180,51,72,250,475,360,0,0
+watch,alternating,Druid,survey,316412029,local,repeat,41228,0,260,430,0,0,0,,,,0,0,1,41228,67,88,250,390,270,0,0
+watch,alternating,Druid,survey,316412029,voice,repeat,41228,60,260,430,0,0,0,,,,0,0,1,41228,67,88,250,390,270,0,0
+watch,alternating,Druid,survey,316412029,local-search,behaviour-control,41180,0,260,430,0,0,0,,,,0,0,1,41180,51,72,250,475,360,0,0
+watch,alternating,Druid,quiet,316412029,pace-search,behaviour-control,41246,300,290,400,1,0,1,92,41246,230,0,0,1,41246,71,92,250,365,245,0,1
+watch,alternating,Druid,quiet,316412029,search,behaviour-control,41234,300,260,430,1,0,1,88,41234,250,0,0,1,41234,67,88,250,390,270,0,0
+watch,alternating,Druid,quiet,316412029,at-post,behaviour-control,41234,300,260,430,1,0,1,88,41234,250,0,0,1,41234,67,88,250,390,270,0,0
+watch,alternating,Druid,quiet,316412029,local-search,behaviour-control,41234,0,260,430,0,0,0,,,,0,0,1,41234,67,88,250,390,270,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412029,usual,repeat,41228,300,260,430,1,0,1,88,41234,250,0,0,1,41228,67,88,250,390,270,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412029,approach,repeat,41234,300,260,430,1,0,1,88,41240,250,0,0,1,41234,67,88,250,390,270,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412029,departure,repeat,41234,300,290,400,1,0,1,92,41240,230,0,0,1,41234,71,92,250,365,245,0,1
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412029,pace,repeat,41240,300,290,400,1,0,1,92,41246,230,0,0,1,41240,71,92,250,365,245,0,1
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412029,pace-search,repeat,41240,300,290,400,1,0,1,92,41246,230,0,0,1,41240,71,92,250,365,245,0,1
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412029,remain,repeat,41228,300,260,430,1,0,1,88,41234,250,0,0,1,41228,67,88,250,390,270,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412029,early,repeat,41228,300,260,430,1,0,1,88,41234,250,0,0,1,41228,67,88,250,390,270,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412029,unprepared,repeat,41228,300,260,430,1,0,1,88,41234,250,0,0,1,41228,67,88,250,390,270,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412029,narrow,repeat,41228,300,260,430,1,0,1,88,41234,250,0,0,1,41228,67,88,250,390,270,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412029,search,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,1,41180,51,72,250,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412029,at-post,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,1,41180,51,72,250,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412029,local,repeat,41228,0,260,430,0,0,0,,,,0,0,1,41228,67,88,250,390,270,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412029,voice,repeat,41228,60,260,430,0,0,0,,,,0,0,1,41228,67,88,250,390,270,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,316412029,local-search,behaviour-control,41180,0,260,430,0,0,0,,,,0,0,1,41180,51,72,250,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,326412003,pace-search,behaviour-control,41252,200,290,400,0,0,1,92,41258,230,0,0,1,41252,71,92,450,365,245,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,326412003,search,behaviour-control,41240,200,260,430,0,0,0,,,,0,0,1,41240,67,88,450,390,270,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,326412003,at-post,behaviour-control,41240,200,260,430,0,0,0,,,,0,0,1,41240,67,88,450,390,270,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,326412003,local-search,behaviour-control,41240,0,260,430,0,0,0,,,,0,0,1,41240,67,88,450,390,270,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,326412003,pace-search,behaviour-control,41246,200,290,400,0,0,1,92,41252,230,0,0,1,41246,71,92,450,365,245,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,326412003,search,behaviour-control,41234,200,260,430,0,0,0,,,,0,0,1,41234,67,88,450,390,270,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,326412003,at-post,behaviour-control,41234,200,260,430,0,0,0,,,,0,0,1,41234,67,88,450,390,270,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,326412003,local-search,behaviour-control,41234,0,260,430,0,0,0,,,,0,0,1,41234,67,88,450,390,270,1,1
+watch,alternating,Druid,quiet,326412011,search,behaviour-control,41186,350,260,430,1,0,1,93,41198,225,0,0,1,41186,51,72,300,475,360,0,0
+watch,alternating,Druid,quiet,326412011,at-post,behaviour-control,41186,350,260,430,1,0,1,93,41198,225,0,0,1,41186,51,72,300,475,360,0,0
+watch,alternating,Druid,quiet,326412011,local-search,behaviour-control,41186,0,260,430,0,0,0,,,,0,0,1,41186,51,72,300,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,326412011,search,behaviour-control,41186,350,260,430,1,0,0,,,,0,0,1,41186,51,72,300,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,326412011,at-post,behaviour-control,41186,350,260,430,1,0,0,,,,0,0,1,41186,51,72,300,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,326412011,local-search,behaviour-control,41186,0,260,430,0,0,0,,,,0,0,1,41186,51,72,300,475,360,0,0
+watch,alternating,Druid,survey,326412017,pace-search,behaviour-control,41270,300,290,400,1,0,1,92,41282,230,0,0,1,41276,71,92,550,365,245,1,1
+watch,alternating,Druid,survey,326412017,early,visible-aura,41258,300,285,405,1,0,1,88,41270,250,0,0,1,41264,67,88,550,390,270,1,1
+watch,alternating,Druid,survey,326412017,search,behaviour-control,41258,300,260,430,1,0,1,88,41270,250,0,0,1,41264,67,88,550,390,270,1,1
+watch,alternating,Druid,survey,326412017,at-post,behaviour-control,41258,300,260,430,1,0,1,88,41270,250,0,0,1,41264,67,88,550,390,270,1,1
+watch,alternating,Druid,survey,326412017,local-search,behaviour-control,41258,0,260,430,0,0,0,,,,0,0,1,41264,67,88,550,390,270,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,326412017,pace-search,behaviour-control,41270,300,290,400,1,0,0,,,,0,0,1,41276,71,92,550,365,245,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,326412017,early,visible-aura,41258,300,285,405,1,0,0,,,,0,0,1,41264,67,88,550,390,270,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,326412017,search,behaviour-control,41258,300,260,430,1,0,0,,,,0,0,1,41264,67,88,550,390,270,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,326412017,at-post,behaviour-control,41258,300,260,430,1,0,0,,,,0,0,1,41264,67,88,550,390,270,1,1
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,326412017,local-search,behaviour-control,41258,0,260,430,0,0,0,,,,0,0,1,41264,67,88,550,390,270,1,1
+watch,alternating,Druid,survey,326412018,pace-search,behaviour-control,41246,350,290,400,1,0,1,92,41252,230,0,0,1,41246,71,92,350,365,245,0,1
+watch,alternating,Druid,survey,326412018,search,behaviour-control,41234,350,260,430,1,0,1,88,41240,250,0,0,1,41234,67,88,350,390,270,0,1
+watch,alternating,Druid,survey,326412018,at-post,behaviour-control,41234,350,260,430,1,0,1,88,41240,250,0,0,1,41234,67,88,350,390,270,0,1
+watch,alternating,Druid,survey,326412018,local-search,behaviour-control,41234,0,260,430,0,0,0,,,,0,0,1,41234,67,88,350,390,270,0,1
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,326412018,pace-search,behaviour-control,41246,350,290,400,1,0,0,,,,0,0,1,41246,71,92,350,365,245,0,1
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,326412018,search,behaviour-control,41234,350,260,430,1,0,0,,,,0,0,1,41234,67,88,350,390,270,0,1
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,326412018,at-post,behaviour-control,41234,350,260,430,1,0,0,,,,0,0,1,41234,67,88,350,390,270,0,1
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,326412018,local-search,behaviour-control,41234,0,260,430,0,0,0,,,,0,0,1,41234,67,88,350,390,270,0,1
+watch,alternating,Druid,survey,326412020,search,behaviour-control,41186,300,260,430,1,0,1,51,41186,305,0,0,0,,,,,,,0,0
+watch,alternating,Druid,survey,326412020,at-post,behaviour-control,41186,300,260,430,1,0,1,51,41186,305,0,0,0,,,,,,,0,0
+watch,alternating,Druid,survey,326412020,local-search,behaviour-control,41186,0,260,430,0,0,1,51,41186,305,0,0,0,,,,,,,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,326412020,search,behaviour-control,41186,300,260,430,1,0,0,,,,0,0,1,41186,51,72,300,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,326412020,at-post,behaviour-control,41186,300,260,430,1,0,0,,,,0,0,1,41186,51,72,300,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,326412020,local-search,behaviour-control,41186,0,260,430,0,0,0,,,,0,0,1,41186,51,72,300,475,360,0,0
+watch,alternating,Druid,survey,326412024,search,behaviour-control,41204,450,260,430,1,1,1,93,41216,225,0,0,1,41204,51,72,350,475,360,0,0
+watch,alternating,Druid,survey,326412024,at-post,behaviour-control,41204,450,260,430,1,1,1,93,41216,225,0,0,1,41204,51,72,350,475,360,0,0
+watch,alternating,Druid,survey,326412024,local-search,behaviour-control,41204,0,260,430,0,0,0,,,,0,0,1,41204,51,72,350,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,326412024,search,behaviour-control,41204,450,260,430,1,1,0,,,,0,0,1,41204,51,72,350,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,326412024,at-post,behaviour-control,41204,450,260,430,1,1,0,,,,0,0,1,41204,51,72,350,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,survey,326412024,local-search,behaviour-control,41204,0,260,430,0,0,0,,,,0,0,1,41204,51,72,350,475,360,0,0
+watch,alternating,Druid,quiet,326412028,search,behaviour-control,41198,400,260,430,1,0,1,93,41210,225,0,0,1,41204,51,72,300,475,360,0,0
+watch,alternating,Druid,quiet,326412028,at-post,behaviour-control,41198,400,260,430,1,0,1,93,41210,225,0,0,1,41204,51,72,300,475,360,0,0
+watch,alternating,Druid,quiet,326412028,local-search,behaviour-control,41198,0,260,430,0,0,0,,,,0,0,1,41204,51,72,300,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,326412028,search,behaviour-control,41198,400,260,430,1,0,0,,,,0,0,1,41204,51,72,300,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,326412028,at-post,behaviour-control,41198,400,260,430,1,0,0,,,,0,0,1,41204,51,72,300,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,326412028,local-search,behaviour-control,41198,0,260,430,0,0,0,,,,0,0,1,41204,51,72,300,475,360,0,0
+watch,alternating,Druid,quiet,326412029,search,behaviour-control,41192,400,260,430,1,0,1,93,41204,225,0,0,1,41198,51,72,200,475,360,0,0
+watch,alternating,Druid,quiet,326412029,at-post,behaviour-control,41192,400,260,430,1,0,1,93,41204,225,0,0,1,41198,51,72,200,475,360,0,0
+watch,alternating,Druid,quiet,326412029,local-search,behaviour-control,41192,0,260,430,0,0,0,,,,0,0,1,41198,51,72,200,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,326412029,search,behaviour-control,41192,400,260,430,1,0,0,,,,0,0,1,41198,51,72,200,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,326412029,at-post,behaviour-control,41192,400,260,430,1,0,0,,,,0,0,1,41198,51,72,200,475,360,0,0
+watch,alternating,Druid/Circle of the Moon/XPHB,quiet,326412029,local-search,behaviour-control,41192,0,260,430,0,0,0,,,,0,0,1,41198,51,72,200,475,360,0,0
+watch,alternating,Wizard/Transmuter/AU,survey,316412012,search,behaviour-control,41210,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,alternating,Wizard/Transmuter/AU,survey,316412012,at-post,behaviour-control,41210,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,alternating,Wizard/Transmuter/AU,survey,316412012,local-search,behaviour-control,41210,0,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+watch,alternating,Wizard/Transmuter/AU,survey,316412014,search,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,alternating,Wizard/Transmuter/AU,survey,316412014,at-post,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,alternating,Wizard/Transmuter/AU,survey,316412014,local-search,behaviour-control,41180,0,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+watch,alternating,Wizard/Transmuter/AU,survey,316412021,search,behaviour-control,41180,250,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+watch,alternating,Wizard/Transmuter/AU,survey,316412021,at-post,behaviour-control,41180,250,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+watch,alternating,Wizard/Transmuter/AU,survey,316412021,local-search,behaviour-control,41180,0,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+watch,alternating,Wizard/Transmuter/AU,survey,316412023,search,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,alternating,Wizard/Transmuter/AU,survey,316412023,at-post,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,alternating,Wizard/Transmuter/AU,survey,316412023,local-search,behaviour-control,41180,0,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+watch,alternating,Wizard/Transmuter/AU,survey,316412029,search,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,alternating,Wizard/Transmuter/AU,survey,316412029,at-post,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,alternating,Wizard/Transmuter/AU,survey,316412029,local-search,behaviour-control,41180,0,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+watch,alternating,Wizard/Transmuter/AU,survey,326412020,search,behaviour-control,41186,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,alternating,Wizard/Transmuter/AU,survey,326412020,at-post,behaviour-control,41186,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+watch,alternating,Wizard/Transmuter/AU,survey,326412020,local-search,behaviour-control,41186,0,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+watch,alternating,Wizard/Transmuter/AU,survey,326412024,search,behaviour-control,41204,450,260,430,1,1,0,,,,0,0,0,,,,,,,0,0
+watch,alternating,Wizard/Transmuter/AU,survey,326412024,at-post,behaviour-control,41204,450,260,430,1,1,0,,,,0,0,0,,,,,,,0,0
+watch,alternating,Wizard/Transmuter/AU,survey,326412024,local-search,behaviour-control,41204,0,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+holdout,square,Druid,survey,336412004,usual,visible-aura,41168,350,205,360,1,0,1,84,41174,185,0,0,1,41168,60,84,600,360,240,1,1
+holdout,square,Druid,survey,336412034,usual,visible-aura,41198,450,225,335,1,1,1,93,41204,165,0,0,1,41204,69,93,350,315,195,1,1
+holdout,square,Druid,survey,346412011,usual,visible-aura,41150,400,205,360,1,1,1,84,41156,185,0,0,1,41150,60,84,550,360,240,1,1
+holdout,square,Druid,survey,346412020,usual,repeat,41216,350,225,330,1,1,1,93,41222,165,0,0,1,41216,69,93,300,315,195,0,1
+holdout,square,Druid,survey,346412054,usual,visible-aura,41204,400,225,335,1,1,1,93,41210,165,0,0,1,41204,69,93,500,315,195,1,1
+holdout,square,Druid,survey,346412057,usual,visible-aura,41150,500,205,360,1,1,1,84,41156,185,0,0,1,41150,60,84,250,360,240,0,1
+holdout,alternating,Druid,survey,336412004,usual,repeat,41246,350,260,430,1,0,1,88,41252,250,0,0,1,41246,67,88,600,390,270,1,1
+holdout,alternating,Druid,survey,336412034,usual,visible-aura,41228,450,285,405,1,1,1,88,41234,250,0,0,1,41234,67,88,350,390,270,0,1
+holdout,alternating,Druid,survey,336412045,usual,repeat,41258,450,260,430,1,1,1,88,41264,250,0,0,1,41258,67,88,250,390,270,0,0
+holdout,alternating,Druid,survey,346412020,usual,repeat,41246,350,260,430,1,0,1,88,41252,250,0,0,1,41246,67,88,300,390,270,0,1
+reach,square,Druid,survey,326412017,usual,visible-aura,41228,300,225,335,1,0,1,93,41240,165,0,0,1,41234,69,93,550,315,195,1,1
+reach,square,Druid,survey,326412017,approach,visible-aura,41228,300,225,335,1,0,1,93,41240,165,0,0,1,41234,69,93,550,315,195,1,1
+reach,square,Druid,survey,326412017,early,visible-aura,41228,300,225,335,1,0,1,93,41240,165,0,0,1,41234,69,93,550,315,195,1,1
+reach,square,Druid,survey,326412017,local,visible-aura,41228,0,225,335,0,0,0,,,,0,0,1,41234,69,93,550,315,195,1,1
+reach,square,Druid,survey,326412017,voice,visible-aura,41228,60,225,335,0,0,0,,,,0,0,1,41234,69,93,550,315,195,1,1
+reach,square,Druid,quiet,326412017,usual,visible-aura,41234,300,225,335,1,0,1,93,41246,165,0,0,1,41240,69,93,550,315,195,1,1
+reach,square,Druid,quiet,326412017,approach,visible-aura,41234,300,225,335,1,0,1,93,41246,165,0,0,1,41240,69,93,550,315,195,1,1
+reach,square,Druid,quiet,326412017,early,visible-aura,41234,300,225,335,1,0,1,93,41246,165,0,0,1,41240,69,93,550,315,195,1,1
+reach,square,Druid,quiet,326412017,local,visible-aura,41234,0,225,335,0,0,0,,,,0,0,1,41240,69,93,550,315,195,1,1
+reach,square,Druid,quiet,326412017,voice,visible-aura,41234,60,225,335,0,0,0,,,,0,0,1,41240,69,93,550,315,195,1,1
+reach,square,Druid/Circle of the Moon/XPHB,survey,326412017,usual,visible-aura,41228,300,225,335,1,0,1,93,41240,165,0,0,1,41234,69,93,550,315,195,1,1
+reach,square,Druid/Circle of the Moon/XPHB,survey,326412017,approach,visible-aura,41228,300,225,335,1,0,1,93,41240,165,0,0,1,41234,69,93,550,315,195,1,1
+reach,square,Druid/Circle of the Moon/XPHB,survey,326412017,early,visible-aura,41228,300,225,335,1,0,1,93,41240,165,0,0,1,41234,69,93,550,315,195,1,1
+reach,square,Druid/Circle of the Moon/XPHB,survey,326412017,local,visible-aura,41228,0,225,335,0,0,0,,,,0,0,1,41234,69,93,550,315,195,1,1
+reach,square,Druid/Circle of the Moon/XPHB,survey,326412017,voice,visible-aura,41228,60,225,335,0,0,0,,,,0,0,1,41234,69,93,550,315,195,1,1
+bard,square,Wizard,owl,316412012,usual,visible-aura,41180,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,316412012,remain,visible-aura,41180,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,316412012,early,visible-aura,41180,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,316412012,narrow,visible-aura,41180,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,316412012,search,behaviour-control,41180,300,210,360,1,0,1,60,41180,235,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,316412012,at-post,behaviour-control,41180,300,210,360,1,0,1,60,41180,235,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,316412012,local,visible-aura,41180,0,205,360,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,316412012,voice,visible-aura,41180,60,205,360,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,316412012,local-search,behaviour-control,41180,0,210,360,0,0,1,60,41180,235,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,316412014,search,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,316412014,at-post,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,316412014,local-search,behaviour-control,41150,0,210,360,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,316412021,early,visible-aura,41150,250,205,360,1,0,1,60,41150,235,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,316412021,search,behaviour-control,41150,250,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,316412021,at-post,behaviour-control,41150,250,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,316412021,local-search,behaviour-control,41150,0,210,360,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,316412023,search,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,316412023,at-post,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,316412023,local-search,behaviour-control,41150,0,210,360,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,316412029,search,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,316412029,at-post,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,316412029,local-search,behaviour-control,41150,0,210,360,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,326412020,usual,visible-aura,41156,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,326412020,remain,visible-aura,41156,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,326412020,early,visible-aura,41156,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,326412020,narrow,visible-aura,41156,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,326412020,search,behaviour-control,41156,300,210,360,1,0,1,60,41156,235,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,326412020,at-post,behaviour-control,41156,300,210,360,1,0,1,60,41156,235,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,326412020,local,visible-aura,41156,0,205,360,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,326412020,voice,visible-aura,41156,60,205,360,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,326412020,local-search,behaviour-control,41156,0,210,360,0,0,1,60,41156,235,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,326412024,usual,visible-aura,41174,450,205,360,1,1,1,60,41174,235,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,326412024,remain,visible-aura,41174,450,205,360,1,1,1,60,41174,235,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,326412024,early,visible-aura,41174,450,205,360,1,1,1,60,41174,235,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,326412024,narrow,visible-aura,41174,450,205,360,1,1,1,60,41174,235,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,326412024,search,visible-aura,41174,450,205,360,1,1,1,60,41174,235,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,326412024,at-post,visible-aura,41174,450,205,360,1,1,1,60,41174,235,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,326412024,local,visible-aura,41174,0,205,360,0,0,1,60,41174,235,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,326412024,voice,visible-aura,41174,90,205,360,0,0,1,60,41174,235,0,0,0,,,,,,,0,0
+bard,square,Wizard,owl,326412024,local-search,visible-aura,41174,0,205,360,0,0,1,60,41174,235,0,0,0,,,,,,,0,0
+bard,alternating,Wizard,owl,316412012,search,behaviour-control,41210,300,260,430,1,0,1,51,41210,305,0,0,0,,,,,,,0,0
+bard,alternating,Wizard,owl,316412012,at-post,behaviour-control,41210,300,260,430,1,0,1,51,41210,305,0,0,0,,,,,,,0,0
+bard,alternating,Wizard,owl,316412012,local-search,behaviour-control,41210,0,260,430,0,0,1,51,41210,305,0,0,0,,,,,,,0,0
+bard,alternating,Wizard,owl,316412014,search,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Wizard,owl,316412014,at-post,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Wizard,owl,316412014,local-search,behaviour-control,41180,0,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Wizard,owl,316412021,search,behaviour-control,41180,250,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Wizard,owl,316412021,at-post,behaviour-control,41180,250,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Wizard,owl,316412021,local-search,behaviour-control,41180,0,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Wizard,owl,316412023,search,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Wizard,owl,316412023,at-post,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Wizard,owl,316412023,local-search,behaviour-control,41180,0,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Wizard,owl,316412029,search,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Wizard,owl,316412029,at-post,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Wizard,owl,316412029,local-search,behaviour-control,41180,0,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Wizard,owl,326412020,search,behaviour-control,41186,300,260,430,1,0,1,51,41186,305,0,0,0,,,,,,,0,0
+bard,alternating,Wizard,owl,326412020,at-post,behaviour-control,41186,300,260,430,1,0,1,51,41186,305,0,0,0,,,,,,,0,0
+bard,alternating,Wizard,owl,326412020,local-search,behaviour-control,41186,0,260,430,0,0,1,51,41186,305,0,0,0,,,,,,,0,0
+bard,alternating,Wizard,owl,326412024,search,behaviour-control,41204,450,260,430,1,1,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Wizard,owl,326412024,at-post,behaviour-control,41204,450,260,430,1,1,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Wizard,owl,326412024,local-search,behaviour-control,41204,0,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412012,usual,visible-aura,41180,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412012,remain,visible-aura,41180,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412012,early,visible-aura,41180,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412012,narrow,visible-aura,41180,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412012,search,behaviour-control,41180,300,210,360,1,0,1,60,41180,235,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412012,at-post,behaviour-control,41180,300,210,360,1,0,1,60,41180,235,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412012,local,visible-aura,41180,0,205,360,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412012,voice,visible-aura,41180,60,205,360,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412012,local-search,behaviour-control,41180,0,210,360,0,0,1,60,41180,235,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412014,search,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412014,at-post,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412014,local-search,behaviour-control,41150,0,210,360,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412021,early,visible-aura,41150,250,205,360,1,0,1,60,41150,235,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412021,search,behaviour-control,41150,250,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412021,at-post,behaviour-control,41150,250,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412021,local-search,behaviour-control,41150,0,210,360,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412023,search,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412023,at-post,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412023,local-search,behaviour-control,41150,0,210,360,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412029,search,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412029,at-post,behaviour-control,41150,300,210,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,316412029,local-search,behaviour-control,41150,0,210,360,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,326412020,usual,visible-aura,41156,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,326412020,remain,visible-aura,41156,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,326412020,early,visible-aura,41156,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,326412020,narrow,visible-aura,41156,300,205,360,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,326412020,search,behaviour-control,41156,300,210,360,1,0,1,60,41156,235,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,326412020,at-post,behaviour-control,41156,300,210,360,1,0,1,60,41156,235,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,326412020,local,visible-aura,41156,0,205,360,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,326412020,voice,visible-aura,41156,60,205,360,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,326412020,local-search,behaviour-control,41156,0,210,360,0,0,1,60,41156,235,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,326412024,usual,visible-aura,41174,450,205,360,1,1,1,60,41174,235,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,326412024,remain,visible-aura,41174,450,205,360,1,1,1,60,41174,235,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,326412024,early,visible-aura,41174,450,205,360,1,1,1,60,41174,235,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,326412024,narrow,visible-aura,41174,450,205,360,1,1,1,60,41174,235,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,326412024,search,visible-aura,41174,450,205,360,1,1,1,60,41174,235,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,326412024,at-post,visible-aura,41174,450,205,360,1,1,1,60,41174,235,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,326412024,local,visible-aura,41174,0,205,360,0,0,1,60,41174,235,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,326412024,voice,visible-aura,41174,90,205,360,0,0,1,60,41174,235,0,0,0,,,,,,,0,0
+bard,square,Ref,owl,326412024,local-search,visible-aura,41174,0,205,360,0,0,1,60,41174,235,0,0,0,,,,,,,0,0
+bard,alternating,Ref,owl,316412012,search,behaviour-control,41210,300,260,430,1,0,1,51,41210,305,0,0,0,,,,,,,0,0
+bard,alternating,Ref,owl,316412012,at-post,behaviour-control,41210,300,260,430,1,0,1,51,41210,305,0,0,0,,,,,,,0,0
+bard,alternating,Ref,owl,316412012,local-search,behaviour-control,41210,0,260,430,0,0,1,51,41210,305,0,0,0,,,,,,,0,0
+bard,alternating,Ref,owl,316412014,search,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Ref,owl,316412014,at-post,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Ref,owl,316412014,local-search,behaviour-control,41180,0,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Ref,owl,316412021,search,behaviour-control,41180,250,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Ref,owl,316412021,at-post,behaviour-control,41180,250,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Ref,owl,316412021,local-search,behaviour-control,41180,0,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Ref,owl,316412023,search,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Ref,owl,316412023,at-post,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Ref,owl,316412023,local-search,behaviour-control,41180,0,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Ref,owl,316412029,search,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Ref,owl,316412029,at-post,behaviour-control,41180,300,260,430,1,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Ref,owl,316412029,local-search,behaviour-control,41180,0,260,430,0,0,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Ref,owl,326412020,search,behaviour-control,41186,300,260,430,1,0,1,51,41186,305,0,0,0,,,,,,,0,0
+bard,alternating,Ref,owl,326412020,at-post,behaviour-control,41186,300,260,430,1,0,1,51,41186,305,0,0,0,,,,,,,0,0
+bard,alternating,Ref,owl,326412020,local-search,behaviour-control,41186,0,260,430,0,0,1,51,41186,305,0,0,0,,,,,,,0,0
+bard,alternating,Ref,owl,326412024,search,behaviour-control,41204,450,260,430,1,1,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Ref,owl,326412024,at-post,behaviour-control,41204,450,260,430,1,1,0,,,,0,0,0,,,,,,,0,0
+bard,alternating,Ref,owl,326412024,local-search,behaviour-control,41204,0,260,430,0,0,0,,,,0,0,0,,,,,,,0,0

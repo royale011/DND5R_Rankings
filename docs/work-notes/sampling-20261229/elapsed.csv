@@ -1,0 +1,45 @@
+﻿identity,execution,mode,confirm,levels,seconds,setup,workerSelection,workerConfirmation,rankEligible
+Cleric/Life Domain/XPHB,actual,exact,819200,2048/2048/2048/2048,8.9639,0.0401,36.701,81.5016,False
+Cleric/Life Domain/XPHB,actual,quarter,204800,512/512/512/512,5.5488,0.0361,44.6055,26.157,False
+Cleric/Life Domain/XPHB,actual,guard,491520,1024/2048/1024/512,10.8107,0.0374,45.235,72.349,False
+Fighter/Battle Master/XPHB,actual,exact,1638400,2048/2048/2048/2048,14.5849,0.0552,66.5796,143.5643,False
+Fighter/Battle Master/XPHB,actual,quarter,409600,512/512/512/512,8.5253,0.0454,75.5686,45.0324,False
+Fighter/Battle Master/XPHB,actual,guard,716800,512/2048/256/512,12.7986,0.0455,78.3108,84.1412,False
+Monk/Warrior of Mercy/XPHB,actual,quarter,204800,512/512/512/512,5.3577,0.027,41.791,20.4621,False
+Monk/Warrior of Mercy/XPHB,actual,guard,512000,2048/2048/512/512,9.551,0.0247,42.7676,52.6915,False
+Monk/Warrior of Mercy/XPHB,actual,exact,819200,2048/2048/2048/2048,8.348,0.0243,36.0954,63.0492,False
+Rogue/Thief/XPHB,actual,guard,552960,256/512/256/2048,13.2471,0.0451,71.2259,67.9752,False
+Rogue/Thief/XPHB,actual,exact,1638400,2048/2048/2048/2048,13.0294,0.0478,58.3026,129.3148,False
+Rogue/Thief/XPHB,actual,quarter,409600,512/512/512/512,7.8693,0.0456,70.0812,41.059,False
+Cleric/Life Domain/XPHB,resident,guard,491520,1024/2048/1024/512,7.1322,0.041,24.9848,46.2191,False
+Cleric/Life Domain/XPHB,resident,quarter,204800,512/512/512/512,5.1546,0.0385,24.7971,28.4007,False
+Cleric/Life Domain/XPHB,resident,exact,819200,2048/2048/2048/2048,10.3228,0.0356,21.6383,82.3923,False
+Cleric/Life Domain/XPHB,resident,repeat,737280,2048/2048/2048/1024,8.3777,0.0444,24.5949,63.8214,False
+Fighter/Battle Master/XPHB,resident,guard,716800,512/2048/256/512,9.0053,0.0476,45.779,55.2611,False
+Fighter/Battle Master/XPHB,resident,quarter,409600,512/512/512/512,7.7653,0.0505,46.0461,45.1352,False
+Fighter/Battle Master/XPHB,resident,exact,1638400,2048/2048/2048/2048,15.1717,0.0648,39.5795,143.9772,False
+Fighter/Battle Master/XPHB,resident,repeat,942080,1024/2048/512/1024,11.1522,0.0467,45.703,79.5347,False
+Monk/Warrior of Mercy/XPHB,resident,exact,819200,2048/2048/2048/2048,9.2741,0.0253,21.8268,65.1748,False
+Monk/Warrior of Mercy/XPHB,resident,guard,512000,2048/2048/512/512,6.435,0.045,24.0521,33.2316,False
+Monk/Warrior of Mercy/XPHB,resident,quarter,204800,512/512/512/512,5.0432,0.0265,24.4153,21.4371,False
+Monk/Warrior of Mercy/XPHB,resident,repeat,614400,2048/2048/1024/1024,7.3227,0.0302,24.1159,44.1929,False
+Rogue/Thief/XPHB,resident,quarter,409600,512/512/512/512,7.4772,0.0486,40.3541,45.562,False
+Rogue/Thief/XPHB,resident,exact,1638400,2048/2048/2048/2048,14.315,0.0601,34.6002,134.796,False
+Rogue/Thief/XPHB,resident,guard,552960,256/512/256/2048,9.586,0.0488,41.2694,53.318,False
+Rogue/Thief/XPHB,resident,repeat,1269760,2048/2048/512/2048,12.4328,0.0503,40.0943,93.0669,False
+Cleric/Life Domain/XPHB,confirm,risk,737280,2048/2048/2048/1024,7.4102,0.0404,25.1476,66.0877,False
+Cleric/Life Domain/XPHB,confirm,exact,819200,2048/2048/2048/2048,8.2731,0.0351,22.4025,85.7774,False
+Fighter/Battle Master/XPHB,confirm,exact,1638400,2048/2048/2048/2048,13.2363,0.0605,40.3386,147.9272,False
+Fighter/Battle Master/XPHB,confirm,risk,1003520,1024/2048/512/1024,11.0475,0.0462,46.26,84.7699,False
+Monk/Warrior of Mercy/XPHB,confirm,risk,641024,2048/2048/1024/1024,7.0713,0.0247,25.443,46.8845,False
+Monk/Warrior of Mercy/XPHB,confirm,exact,819200,2048/2048/2048/2048,7.188,0.0315,22.1582,66.7415,False
+Rogue/Thief/XPHB,confirm,risk,1282048,2048/2048/512/2048,11.2496,0.0574,40.9966,97.7111,False
+Rogue/Thief/XPHB,confirm,exact,1638400,2048/2048/2048/2048,11.9915,0.0471,35.0556,138.8808,False
+Rogue/Thief/XPHB,reverse,exact,1638400,2048/2048/2048/2048,11.9641,0.0487,34.9549,138.5023,False
+Rogue/Thief/XPHB,reverse,risk,1282048,2048/2048/512/2048,11.2967,0.0565,41.3472,97.3023,False
+Monk/Warrior of Mercy/XPHB,reverse,exact,819200,2048/2048/2048/2048,7.0778,0.024,22.2876,66.4918,False
+Monk/Warrior of Mercy/XPHB,reverse,risk,641024,2048/2048/1024/1024,7.1009,0.0239,25.2814,47.0813,False
+Fighter/Battle Master/XPHB,reverse,risk,1003520,1024/2048/512/1024,10.8427,0.0538,46.9328,87.1196,False
+Fighter/Battle Master/XPHB,reverse,exact,1638400,2048/2048/2048/2048,13.2597,0.0547,40.5841,149.3606,False
+Cleric/Life Domain/XPHB,reverse,exact,819200,2048/2048/2048/2048,8.2935,0.0367,22.5948,85.688,False
+Cleric/Life Domain/XPHB,reverse,risk,737280,2048/2048/2048/1024,7.4606,0.0392,25.6146,67.063,False

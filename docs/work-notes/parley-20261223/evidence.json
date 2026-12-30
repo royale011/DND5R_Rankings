@@ -1,0 +1,97 @@
+{
+  "codes": {
+    "dodge": "6ddf5cf4a68bbddc926df9e728297fc45f639566ea72ca51be725585b04419d5",
+    "obstruction": "e2959081530d2b2302145daf6f9a891a20f2424b3c5806b01dde27293cbdcb20",
+    "pressure": "82b7e20e9654d094485ceda56e3b8fd28cc9debb8f5d4200843207067fb712c2",
+    "relief": "1eb75d441aab960a873a4885ad363161a6931eda1780ad7749e290ad65c8ae6d",
+    "shelf": "4c0a5761a509e29b6afcdfe32d3791e1b0645ccf47bfbdad5bd9c5db88a249e4",
+    "terms": "a9d2a6703d256ceaa883c70776fc3586ecb150e0f77eae0e0855450a8d2fc4c4"
+  },
+  "drivers": {
+    "dodge": "878bf51ce2cd5597fc8923cd039a429197429b2806552aabaf2b17a16ab43a88",
+    "obstruction": "54296dc99242ff5eebb5941b9d6e2360055d6e619c8835874275db6667c4f27b",
+    "pressure": "878bf51ce2cd5597fc8923cd039a429197429b2806552aabaf2b17a16ab43a88",
+    "relief": "878bf51ce2cd5597fc8923cd039a429197429b2806552aabaf2b17a16ab43a88",
+    "shelf": "8244f8b8ecaec2c1b9de3c616e8a69cd0315f5536948aba266977ebf398cb58d",
+    "terms": "54296dc99242ff5eebb5941b9d6e2360055d6e619c8835874275db6667c4f27b"
+  },
+  "files": {
+    "terms.mjs": "b96ffc4fa8ce28751dffb0c2955cca01ec8bd1439c1e323ac949907df995ca88",
+    "terms.py": "07d2f78c19f01965d2531a9c3a593b9155da1f4a0b56a46582639c9396196b01",
+    "terms_policy.js.inc": "8fa18f14174f3239cb9a1cb59d1c524428cced74908d7aca8ec2d7684088fb97",
+    "terms_room.js.inc": "14b437fb99c3691166039b30395c89ff772853f3af7cc6946e494d510595a4e6",
+    "truce_audit.py": "f1e1ebccbdbc5d6d1bc28c9223821563d63ee155102e1e356f9bae95b741b714",
+    "truce_exit.py": "2738a58bd7af53a7e172cf506eab3cfeb5e17d2f115661c18a73b08cfd76040b",
+    "truce_groups.py": "5b99e84eead79aab7f873e3b77854d1f7d726e3ccbcaca8671acb724f02c18b4",
+    "truce_patience.py": "5de98f85666b614f15fd50f1e8b03c1ee6cc0708f89c96c364145cbc68ab52f7",
+    "truce_pressure.py": "97478731ce188f18d455fe80ee471dd7ea30371c678ac922d2308e2a1d791059",
+    "truce_relief.py": "2ec13068224b9bee2fe2da85c4968f38d8ee08724c5a0309009dd77b0a29c46a",
+    "truce_report.py": "74a5bd5d87ff6abb691e94fa61bd2bd030d2af3979be0ef8c491f8ed3105319c",
+    "truce_shelf.js.inc": "6c27b83f001dcfd9a6272ba2b1553c1b638baf81e0d953dc90e2f05c4bf33da4",
+    "truce_shelf.py": "c3691eee96583ab2eba713f6779d447c5d87a4d33b10ceba76b3fa3b40d23323",
+    "truce_visit.js.inc": "0781450236ad8e2b1e2158b6e532c6e263df7593e11c61844849dc3542a16f1c"
+  },
+  "inputs": {
+    "actions.json#/action/21": "de4ece3fff7adf4f0b08a4ee6f16168d3c563c1344c17e76ca622567e82e5c88",
+    "actions.json#/action/27": "46c1d269efb45157c49374b936109d538109a97bcf92619366ee2b2cb5bae033",
+    "actions.json#/action/9": "db2cdea57bc1a1dddc7d87db4446222005754240dabce07d696dded9b4a0e589",
+    "adventure/adventure-tftyp-dit.json#/adventureData/0/data/1/entries/15/entries/5/entries/1": "964414ed359e95e127b9beabfef6d9b3d5f42a4ec3727f34f0a08b8c456cc1f0",
+    "adventure/adventure-tftyp-dit.json#/adventureData/0/data/1/entries/5/entries/4/entries/3": "4f47aab11fd3212f4dfb59f4f4dc5d3b0313043dc08f0b5aba04f7698172e074",
+    "adventure/adventure-tftyp-dit.json#/adventureData/0/data/1/entries/5/entries/4/entries/4/entries/3": "7a3e619e692a7d0b87a5a9489b36867131b1bc1d2d0abd3658914b9a2a88edd1",
+    "adventure/adventure-tftyp-dit.json#/adventureData/0/data/1/entries/5/entries/4/entries/4/entries/4": "eb84358a8cdf2a099f60fddd62a3b33f135cffc24b373e505ec36ac31c477b19",
+    "adventure/adventure-tftyp-dit.json#/adventureData/0/data/1/entries/5/entries/4/entries/4/entries/6": "94a2b561e24c5afcc7b174c5a410b3a8dc5f851f5b215cad4280ac3e3c3db684",
+    "adventure/adventure-tftyp-dit.json#/adventureData/0/data/1/entries/5/entries/4/entries/5/entries/4": "b0246766e3a58b99cfdd64307a1720a387a658937a05331f697024bd8fb76c5f",
+    "adventure/adventure-tftyp-dit.json#/adventureData/0/data/1/entries/5/entries/4/entries/6/entries/1": "3353cbb586cdd4f267daeecdacf2dbf5971d5081bbfb9494061361d5eb127482",
+    "adventure/adventure-tftyp-dit.json#/adventureData/0/data/1/entries/5/entries/7": "5b2bcb48acd3a60abfd3e6820a9b2482705d20935a21d01717eae47d62b34d91",
+    "adventure/adventure-tftyp-dit.json#/adventureData/0/data/1/entries/5/entries/9": "c099451634a91dc84679f5a1133473091a1dd47af5dd1b43e19b5215a58a9cd1",
+    "adventure/adventure-tftyp-dit.json#/adventureData/0/data/1/entries/6": "a658036148d3c808e2e0d4009980dc8c4f0e29eaa91aa89e79ecb5a05a03063d",
+    "adventure/adventure-tftyp-dit.json#/adventureData/0/data/1/entries/9/entries/5/entries/1": "bee33eef7cd2337130cddc4cbdd7343a15d46bbdf7b387ea82ffc51269b3bdf6",
+    "adventure/adventure-tftyp-dit.json#/adventureData/0/data/1/entries/9/entries/5/entries/2": "3ceb1bad7b1bf0c302b11870fdff1e7f98a4879c648afc76d96bb0ec002223b9",
+    "adventure/adventure-tftyp-dit.json#/adventureData/0/data/1/entries/9/entries/6/entries/3": "cb5cae8829e6958b3041d4e16005d19840aea9152c90acfb663856f3ec57dd87",
+    "bestiary/bestiary-tftyp.json#/monster/74": "03884602d903193342e3b344cd64286ea068da2e909d620db32d3a5a52281856",
+    "bestiary/bestiary-vgm.json#/monster/86": "d9fbf6766daa32c7014abadb8d8d6a8ae3898a5044d687454b9742f17e6fb623",
+    "book/book-xdmg.json#/bookData/0/data/1/entries/7/entries/3": "97f1f90543c433c7006e2efc8d7e335d18be4b4330a3cf98bfcdf614f6c92669",
+    "book/book-xdmg.json#/bookData/0/data/1/entries/9/entries/10": "959f40d4a38811e11abacb012618b6934063c102a29b3034e0e61a301a778330",
+    "book/book-xphb.json#/bookData/0/data/1/entries/16/entries/2/entries/3/entries/2": "e012cd5ac51554498b2d79f43d28096c2baec18a6ada7fefd14adb8dad45349a",
+    "conditionsdiseases.json#/status/0": "849e509695afbfdfbcead845c7494b70b794350d6812ada1fdba1e32a8b8f3bc",
+    "spells/spells-xphb.json#/spell/220": "19c86b31f5a77b3bc93232c82e4f4df9377ce76b4247654be2f4618c0fc5c81d",
+    "spells/spells-xphb.json#/spell/99": "15b4889caf4d9360e662431bfd36698fec60222841fa7048c153fe62e309eb8a",
+    "variantrules.json#/variantrule/129": "2d63f956eb55426b49b616889e19fffddb6f59fcc481749f2120436f5e073212"
+  },
+  "parent": "f00f4069da3364f5860fd491916e59ccbef2e049b89cdc86b2dfe86182a7c5b0",
+  "rankEligible": false,
+  "schema": "parley-2E-v1",
+  "scoresWritten": false,
+  "tables": [
+    [
+      "records.csv.gz",
+      3585,
+      "5490f47c2101de6f2c9397a0a785af797427f39f6a28403965421f773e09e432"
+    ],
+    [
+      "outcomes.csv",
+      210,
+      "6a18f57da2dd9dc9aa9a9817eb1effd19474292af40c7d2529c4833b5358c256"
+    ],
+    [
+      "paired.csv",
+      140,
+      "38408a8a47e849cbb42d786993bdbb756c28c49e566f50348170f294939d8158"
+    ],
+    [
+      "offers.csv",
+      1911,
+      "e8b70e9984e8ca90903b378c982e7ede04cedfc0d7193424835f84a401fe73f7"
+    ],
+    [
+      "books.csv",
+      513,
+      "46a5d494fee8c68a724d981fa714ace2c56442a2fe44a3147417ae813e1d168b"
+    ],
+    [
+      "stops.csv",
+      354,
+      "bdb76307d672306fbdb52ff8ec7b271dcfef053b0a99839ff3cba51aa713e061"
+    ]
+  ]
+}

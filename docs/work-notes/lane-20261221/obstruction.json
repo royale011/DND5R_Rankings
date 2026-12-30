@@ -1,0 +1,26 @@
+{
+  "basis": {
+    "lane_compare.py": "bead2767a8503e3fbc6e49457f763d497ce4a6d7c98f05fe5e642751813bf933",
+    "lane_mounts.py": "6797fd3e1a0dfb93d8f99d228f8eb10168355d8841d07113c363a982b8f4398f",
+    "lane_obstacle.js.inc": "f699b73db3c246cf78039582bc44c6895345bd5ecfca84d8a245f1ed136efa11",
+    "lane_obstacle.py": "2864b6b4ef504c3fc99dafe35d9f3b6b6d44d2c4d982ad28fb3a08ae4404d204"
+  },
+  "files": [
+    [
+      "obstruction.csv",
+      12,
+      "72d97722e26cf2d078f8b5e0bf8037ab9dffce925524fcb1c072fc412665e250"
+    ]
+  ],
+  "geometry": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "hashes": {
+    "alternating-choice": "12aa2343b05bc9dbbf0a6e71ece96d80f33da4691c261601ab68cb13dd557728",
+    "alternating-preserve": "913845ae2c654b0b7153465adb27fe9e426b7189ef5dd43f8c68008c5562694f",
+    "square-choice": "ba639f8b56e1df595a754d4e2e540214387c3a689b5f7438ff3ea527dec0a008",
+    "square-preserve": "408e5156ea79dc7ad51d584f296935cd1a79e1fea3549e46f42be835283498eb"
+  },
+  "rankEligible": false
+}

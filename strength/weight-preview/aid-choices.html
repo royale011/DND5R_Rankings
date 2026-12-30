@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>开口求助和后续行动 · 冒险日 1A 与 2A</title>
+<style>
+:root{--green:#105d4d;--amber:#96401b;--pale:#edf6ee;--line:#cbdcd1;--muted:#48635e}
+*{box-sizing:border-box}
+body{margin:0;background:#faf9f2;color:#183835;font:16px/1.67 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(94%,1000px);margin:auto;padding:18px 0 40px}
+nav,footer{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;font-size:.92rem;color:var(--muted)}
+nav{border-bottom:1px solid var(--line);padding-bottom:12px}nav b{margin-right:auto}
+a{color:var(--green);text-underline-offset:4px}
+h1,h2{font-family:serif;line-height:1.36;margin:.46em 0;text-wrap:balance}
+h1{font-size:clamp(1.7rem,4.7vw,2.65rem)}
+h1 span{display:inline-block}h2{font-size:1.36rem;margin-top:0}
+p{margin:.55em 0}
+fieldset{display:flex;flex-wrap:wrap;padding:0;margin:16px 0;border:0;gap:10px 16px;min-width:0}
+label{min-width:0;display:block;font-size:.95rem;font-weight:650;color:var(--green);flex:1 1 160px}
+label:first-child{flex:2 1 230px}
+select{display:block;width:100%;max-width:100%;font:normal 1rem/1.4 system-ui;color:#183835;background:white;border:1px solid #85a399;border-radius:5px;padding:9px 6px;margin-top:4px}
+:focus-visible{outline:3px solid #a4430f;outline-offset:3px}
+[hidden]{display:none}
+#top{margin-top:6px;border-left:4px solid var(--green);padding-left:12px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.card{background:#e6f1e8;color:var(--green);border-top:3px solid currentColor;padding:12px 15px}
+.card:last-child{background:#faf0df;color:var(--amber)}
+.card b{display:block;font:600 1.94rem/1.34 system-ui;font-variant-numeric:tabular-nums}
+.card small{color:var(--muted)}
+section{background:white;border:1px solid var(--line);border-radius:9px;margin:17px 0;padding:17px 20px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:right;padding:7px 6px;border-bottom:1px solid #e0e9e2}
+th{font-size:.93rem;font-weight:570}th:first-child{text-align:left}
+.note{color:var(--muted);font-size:.92rem}
+.track{display:block;max-width:100%;height:6px;background:#e7eee8;margin-top:2px}
+.track i{display:block;height:100%;background:var(--green)}
+#extra{margin:8px 0 0}
+@media(max-width:700px){section{padding:14px 9px}body{font-size:15px}th,td{font-size:.86rem;padding:7px 3px}fieldset{gap:9px}label{min-width:0;flex-basis:40%}label:first-child{flex-basis:100%}.cards{gap:6px}.card{padding:9px}.card b{font-size:1.5rem}}
+@media(max-width:530px){.cards{grid-template-columns:1fr}.card{display:grid;grid-template-columns:1.3fr 1fr;align-items:center}.card b{text-align:right}.card small{grid-column:1/-1}nav b{flex:0 0 100%}#extra label{flex-basis:100%}select{font-size:.93rem}}
+
+#controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 16px}
+#controls label.wide{grid-column:1/-1}
+#controls select{min-height:42px}
+[hidden]{display:none!important}
+#banner{padding:3px 12px;border-left:4px solid var(--green);margin:10px 0}
+h3{font-size:1.05rem;color:var(--green)}
+#tables{display:grid;grid-template-columns:1fr 1fr;gap:14px 26px}
+#tables h3{margin:0 0 5px}
+#tables th:first-child{width:51%}
+#tables td{font-variant-numeric:tabular-nums}
+#tables tr.key{background:var(--pale)}
+#tables th{font-weight:500}
+#tables thead th{color:var(--green);font-weight:700}
+#hint{padding:10px 13px;margin:16px 0 0;border-left:3px solid var(--amber);background:#faf0df}
+#navbuttons{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;margin:16px 0}
+#navbuttons button{font:inherit;border:1px solid var(--line);border-radius:5px;padding:8px;color:var(--green);background:white;cursor:pointer}
+#navbuttons button[aria-pressed="true"]{background:var(--green);color:white}
+@media(max-width:810px){#tables{grid-template-columns:1fr}#navbuttons{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){#controls{grid-template-columns:1fr 1fr}#controls label:last-of-type{grid-column:1/-1}#tables th:first-child{width:47%}#navbuttons button{font-size:.95rem}h1{font-size:1.87rem}}
+</style>
+<main>
+<nav><b>冒险日　支援与决策</b><a href="triboar.html">沿途攻击和追击</a><a href="den-reentry.html">岔路口折返</a><a href="turns.html">急救时点</a></nav>
+<h1 id="question"></h1>
+<div id="navbuttons" aria-label="选择问题">
+<button type="button" data-panel="den">1A　第一次求助</button>
+<button type="button" data-panel="late">1A　少了牧师</button>
+<button type="button" data-panel="town">2A　范围法术</button>
+<button type="button" data-panel="road">2A　南撤之后</button>
+</div>
+<fieldset id="controls" aria-label="调整这一题的条件">
+<label class="wide">比较的条件<select id="plan"></select></label>
+<label>队伍等级<select id="level"><option value="1">一级 · 原章</option><option value="2" selected>二级 · 对照</option></select></label>
+<label>量距<select id="grid"><option value="square">固定五尺</option><option value="alternating">五尺、十尺交替</option></select></label>
+<label>批次<select id="part"><option value="all">两批合看</option><option value="A">第一批</option><option value="B">第二批</option></select></label>
+<label class="wide" hidden>来访时说了什么<select id="story"><option value="quiet">不主动报告上次失手</option><option value="volunteer">主动说明上次撤退</option></select></label>
+</fieldset>
+<div id="banner" aria-live="polite"></div>
+<div id="cards" class="cards"></div>
+<section><div id="tables"></div><p id="hint"></p></section>
+<p id="method" class="note"></p>
+<footer>试算结果，不改变榜单。<a href="../work-notes/care-request-20261223/delta.csv">首次求助</a><a href="../work-notes/care-request-20261223/later.csv">三人折返</a><a href="../work-notes/care-request-20261223/streets.csv">法术对照</a><a href="../work-notes/long-road-20261223/totals.csv">南撤记录</a></footer>
+</main>
+<script>
+(()=>{
+const rows=@@DATA@@;
+const el=k=>document.getElementById(k);
+const plans={
+ den:{hostile:'犹豫且态度敌对，劣势游说',carry:'愿意交药，由第二人携带',decline:'询问后被拒绝',here:'只肯当场治疗',keep:'允许带走，但一直留着',slow:'井底急救用十二秒',same:'不开口求助'},
+ late:{carry:'愿意交药，由第二人携带',hostile:'犹豫且态度敌对',indifferent:'犹豫且态度冷淡',decline:'拒绝支援',shown:'出示药水但不交付',here:'只肯当场治疗',front:'由最前面的人携带',tail:'由最后一人携带',share:'允许取用倒地同伴的药水',only:'只救已经够得到的人',early:'持有人半血时可自用',keep:'随身保留，不使用'},
+ town:{focus:'催眠图纹，集中攻击一个目标',team:'催眠图纹，避开已见失能者',pattern:'催眠图纹，维持原选敌方式',still:'催眠图纹，敌人不主动唤醒同伴',fire:'火球术，优先打击其他袭击者',same:'原先的魔法飞弹决策'},
+ road:{party:'牧师、法师、魔契师、游荡者',ref:'用普通替补换掉牧师'}};
+const f=x=>Number(x.toFixed(3)).toString();
+const delta=x=>(x>0?'+':'')+f(x);
+const card=(s,v,n)=>'<div class="card">'+s+'<b>'+v+'</b><small>'+n+'</small></div>';
+const keys=(...args)=>args.join('|');
+let panel='den';
+function group(title,head,cols,a,b,labels){
+ return '<div><h3>'+title+'</h3><table><thead><tr><th>'+head+'</th><th>'+cols[0]+'</th><th>'+cols[1]+'</th></tr></thead><tbody>'+Object.entries(labels).map(([id,s])=>'<tr'+(['used','kept','ready','hostage','afterDeath','safe','residentAlive'].includes(id)?' class="key"':'')+'><th scope="row">'+s+'</th><td>'+f(a[id])+'</td><td>'+f(b[id])+'</td></tr>').join('')+'</tbody></table></div>';
+}
+function draw(){
+ const choice=el('plan').value,grid=el('grid').value,part=el('part').value,level=el('level').value;
+ let title,notes,info,tip,cards='',tables='';
+ if(panel==='den'){
+  title='不知道有药，也能开口求助吗？';
+  const [a,b,u,v]=['full','ref','full','ref'].map((k,i)=>rows.den[keys(level,grid,part,k,i<2?choice:'same')]);
+  info='队伍知道自己缺少紧急治疗，只询问能提供什么支援。对方实际答复后才考虑物品。每队 '+a.n+' 次出发。';
+  cards=card('法师队均分变化',delta(a.average-u.average),f(u.average)+' → '+f(a.average))+card('替补队均分变化',delta(b.average-v.average),f(v.average)+' → '+f(b.average))+card('分差变化',delta(a.average-b.average-u.average+v.average),'与不开口相比');
+  const cols=['法师队','替补队'];
+  tables=group('从需要到使用','折合次数',cols,a,b,{eligible:'缺紧急治疗',ask:'实际开口',issued:'拿到随身药',used:'实际使用',fed:'战斗中救队友',ready:'赶上下次回合',acted:'有动作记录',interrupted:'施救中断'})+group('所有出发的结果','总计',cols,a,b,{cargo:'整车签收',hostage:'送回希尔达',openHostage:'救人未决',safe:'确认脱险人次',selfSafe:'其中本人',othersSafe:'其他三人',dead:'死亡人次',unknown:'安危未决人次'});
+  tip='相对不开口，法师队救回次数变化 '+delta(a.hostage-u.hostage)+'，替补队变化 '+delta(b.hostage-v.hostage)+'。确认脱险人次分别变化 '+delta(a.safe-u.safe)+' 和 '+delta(b.safe-v.safe)+'。';
+  notes='第一次接受交易后、完成短休再判断。两队只换法师一席。交车 75 分，希尔达活着到村 25 分。增援骰在同一出发内等分。数值只代表各自条件，不设主持人采用率。';
+ }else if(panel==='late'){
+  title='拿到药水之后，谁来救人？';
+  const a=rows.later[keys('quiet',choice)],b=rows.later[keys('volunteer',choice)],col=['未说明','已说明'],x=el('story').value==='quiet'?a:b;
+  info='四条真实路线，各重复八次。牧师已阵亡。两组都可以请求治疗支援，区别在于是否主动说起上次失手。';
+  cards=card('实际带走',x.issued,'共 '+x.n+' 次重放')+card('实际用药',x.used,'含当场治疗')+card('带回希尔达',x.hostage,'次');
+  tables=group('同一批出发','次数',col,a,b,{meeting:'见到叶米克',ask:'开口求助',issued:'真的交付',committed:'决定再去',fight:'接战首领洞',used:'用掉一瓶',unused:'留下的药'})+group('救援与结局','次数或人次',col,a,b,{fed:'战斗中救队友',ready:'赶上下个回合',hostage:'带回希尔达',safe:'脱险',newDead:'新增死亡',unknown:'安危未决'});
+  tip='同伴在井内、持药人来不及出手、双方相隔太远，都会影响能否施救。没交到手里的药不算队伍补给。';
+  notes='三人组的起点很少，且两条使用了同一开局的不同量距。正式权重不变。这里仅看第二次接触，不能和第一次求助的结果相加。';
+ }else if(panel==='town'){
+  title='让巨人停手，能保住遗物吗？';
+  const [a,b,u,v]=['party','ref','party','ref'].map((s,i)=>rows.town[keys(grid,part,s,i<2?choice:'same')]);
+  info='五级，两队都保留法师，替补换掉牧师。每队 '+a.n+' 场。只改变一个施法机会，随后按实际位置、行动和余量继续。';
+  cards=card('牧师队保物变化',delta(a.kept-u.kept),u.kept+' → '+a.kept+' 场')+card('替补队保物变化',delta(b.kept-v.kept),v.kept+' → '+b.kept+' 场')+card('保物分差变化',delta(a.kept-b.kept-u.kept+v.kept),'场，未折算总分');
+  const cols=['牧师队','替补队'];
+  tables=group('施法经过','合计',cols,a,b,{cast:'施放范围法术',hits:'覆盖目标数',damage:'实际火焰伤害',giantHeld:'巨人受控人次',giantSkips:'巨人失去回合',shakes:'敌人出手唤醒',broken:'受伤解除',lostConcentration:'因断专注解除'})+group('城镇局部结果','场次或人次',cols,a,b,{kept:'保住遗物',escaped:'遗物被带走',stillOpen:'遗物未决',arrived:'居民到南侧',residentAlive:'居民确认脱险',residentDeaths:'居民死亡',safe:'队员确认脱险',unknown:'队员未决'});
+  tip='打断挖掘可以拖延时间。原作还规定，任一巨人生命降到 81 或以下，巨人就决定撤退。队伍看不到这个数值。';
+  notes='每场八名居民。敌人只在看见同伴失去行动、自己能靠近时尝试唤醒，另列不唤醒的对照。法术选择和实际命中分开记录。';
+ }else{
+  title='抵达南侧后，居民安全吗？';
+  const [a,b]=['same','south'].map(k=>rows.road[keys(grid,part,choice,k)]),col=['停下闪避','继续撤退'];
+  info='保持原先的施法和敌人策略。居民到达后看见 120 尺内有威胁，才考虑沿长路继续南撤一段。每组 '+a.n+' 场。';
+  cards=card('首次到达变化',delta(b.arrived-a.arrived),'人次')+card('到达后死亡变化',delta(b.afterDeath-a.afterDeath),'人次')+card('确认脱险变化',delta(b.residentAlive-a.residentAlive),'人次');
+  tables=group('到达之后','居民人次',col,a,b,{arrived:'抵达南侧',alive:'到达时活着',afterDamage:'后来受伤',afterDeath:'后来死亡',moved:'开始再撤',escapedSouth:'再走完一段'})+group('整段观察','合计',col,a,b,{residentAlive:'居民确认脱险',residentDeaths:'居民死亡',kept:'保住遗物场次',safe:'队员确认脱险',dead:'队员死亡',unknown:'队员未决'});
+  tip='集合点没有真实屏障，抵达后敌人仍能追击。继续走也会改变敌人的目标与后续站位。';
+  notes='这是单独的压力对照，两组都按真实行动支付成本。额外 120 尺是本次测试设置。没有让居民过线后自动消失，也没有延长原观察期限。';
+ }
+ el('question').textContent=title;
+ el('banner').textContent=info;
+ el('cards').innerHTML=cards;
+ el('tables').innerHTML=tables;
+ el('hint').textContent=tip;
+ el('method').textContent=notes;
+}
+function show(k){
+ panel=k;
+ for(const b of el('navbuttons').children)b.setAttribute('aria-pressed',String(b.dataset.panel===panel));
+ el('level').parentElement.hidden=k!=='den';
+ el('story').parentElement.hidden=k!=='late';
+ for(const key of ['grid','part'])el(key).parentElement.hidden=k==='late';
+ el('plan').replaceChildren(...Object.entries(plans[k]).map(([v,s])=>new Option(s,v)));
+ draw();
+}
+el('grid').value=rows.primary;
+for(const b of el('navbuttons').children)b.addEventListener('click',()=>show(b.dataset.panel));
+el('controls').addEventListener('change',draw);
+show('den');
+})();
+</script>
+</html>

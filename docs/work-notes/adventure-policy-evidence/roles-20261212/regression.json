@@ -1,0 +1,829 @@
+{
+  "baseline": "687ffcf93bd9ef0996a80654933c8dfccffd95c8",
+  "bundles": 4,
+  "experiment": {
+    "strength/adventure/field_book.mjs": "e44d46f060a4d0e8a3541b6497dcbbaa03240c7243b39d382192a793f40832ad",
+    "strength/adventure/field_challenges.md": "253c4c5d2f8d493c1e03820623a99f23ad45bf28a84d1dc647d6dfe3142f028d",
+    "strength/adventure/field_challenges.py": "90cb5f0a6e3a8cdd81a501dff896c7c773498a5eb057f16b65c1db4e63ce2481",
+    "strength/adventure/field_costs.py": "b8b6251a6aa850e88ec41cc1f1ed27516917ca8fac90b51af504561c5aedd5c7",
+    "strength/adventure/field_experiments.py": "3e57dd999c46ef5cd9df7e927d8a76bfa7d55c541eef961c959ac90c61cfb873",
+    "strength/adventure/field_followup.py": "90b876d6f9ddc46abfe9f48256be85b589901e25c99f76ef0aeba7e6e3e406b1",
+    "strength/adventure/field_magic.py": "d149012da94992778bacbe9dcd665209557439863d7c5ed1d4d125f2089014c8",
+    "strength/adventure/field_origins.py": "8a7da6e60a889ad4a0ea3fc26c9eb7c16f545be6cfb2345e4dc1d86c8e9fff86",
+    "strength/adventure/field_pacts.py": "1685eb3e71a189f7f37050e7b9bf0d6c7b96b1e76b017e641c2ad0cb6657f806",
+    "strength/adventure/field_party.mjs": "55cf5a0d35e8b9e26c5b2bc6aac2ccd56c222e88ce41b537ec4501cbb8478abc",
+    "strength/adventure/field_profiles.py": "fdece5aeb4fa59cf609a008b23c4d2fd84b7e8bc0b7399e251776b0106936f5e",
+    "strength/adventure/field_reader.py": "7be7a4efd3068766a1f24d960e7b1c00147abf3c1509aa0e9f9491e7ceb75d26",
+    "strength/adventure/field_receipts.py": "ad5b54d37cd41e224f9c23792aca7a815d258965f80ae331c3bdce2ebe974ab3",
+    "strength/adventure/field_replay.py": "172be8641e0d4f1be045a7ccdf64fe14660ffe3e0f41984828f372fd56ad4e32",
+    "strength/adventure/field_report.py": "7c7c6498e72d07941eb40c36df6fb0080092d3203bd48ee5ffbdafc11eb50bb3",
+    "strength/adventure/field_sources.json": "2d4fad32867bee5f79d80ab8b0f6c2102972918ba39a2f66b639ad2077e65263"
+  },
+  "files": {
+    "tests/adventure-casting.test.mjs": {
+      "sha256": "b1bd6b7551b3a9d37a75fcb166575470b68d50f633b55bea03f06c79ed3075b1",
+      "tests": 4
+    },
+    "tests/adventure-gate-geometry.test.mjs": {
+      "sha256": "72f04c3ea316ff4c04b78a83d16ba83fe2d0c3d82cbc5ad78205825773cecc04",
+      "tests": 5
+    },
+    "tests/adventure-information.test.mjs": {
+      "sha256": "1ddf36b82ea39f4ae24f55ba2f101d78b31302e0bec9b3f3b96d43fe749373f6",
+      "tests": 18
+    },
+    "tests/adventure-metrics.test.mjs": {
+      "sha256": "5201450af7e528a503148e85eea82eda2e841823d653b73e043e21a0e347d2f3",
+      "tests": 2
+    },
+    "tests/adventure-objectives.test.mjs": {
+      "sha256": "e4c23a53cffe4df425496142eca5b9d386663f5546a089c5935950b936d063c1",
+      "tests": 54
+    },
+    "tests/adventure-obstacle-rules.test.mjs": {
+      "sha256": "39809a91c585a4c2cc35b656611a0a2ae554c774af22021694c7c5513653430c",
+      "tests": 6
+    },
+    "tests/adventure-policy.test.mjs": {
+      "sha256": "465090d18c6f07b323cd1e57397759917b3934cbef96e59c4a6218bd30da6ff5",
+      "tests": 10
+    },
+    "tests/adventure-preparation.test.mjs": {
+      "sha256": "1029c91d5a968ecf38e891930219e88111952ae19201d4d1c84ced659fd29dfd",
+      "tests": 13
+    },
+    "tests/adventure-rest.test.mjs": {
+      "sha256": "9c4a76f62b716b9b090e5f100db58d5dfb501948b0680587deb2fa414f836729",
+      "tests": 8
+    },
+    "tests/adventure-session.test.mjs": {
+      "sha256": "e9df21c64f6de790d451e514b6cba9999f1257a51b072d9fdfe45790c237cc2d",
+      "tests": 13
+    },
+    "tests/adventure-transport.test.mjs": {
+      "sha256": "09b8ccf6455943ca187f5dbf57cf7b10ebcccbb54b4b994830b81dc880add817",
+      "tests": 4
+    },
+    "tests/test_adventure_allies.py": {
+      "sha256": "e15f7744cef7b7c74a83da3ac4568afb3a06f09ff259042cd68bcf537edbb8b0",
+      "tests": 1
+    },
+    "tests/test_adventure_allies_fleet.py": {
+      "sha256": "9964ecfdf674ce3afa1821fe3d2e150995dc2c04c42b85050e752a83e21b1fbe",
+      "tests": 1
+    },
+    "tests/test_adventure_ambush.py": {
+      "sha256": "633175ba8bff7d30d1d7068fae738a50e913c8dd9ef6a9a5e1e894e43eb0c8e0",
+      "tests": 2
+    },
+    "tests/test_adventure_ambush_transport.py": {
+      "sha256": "17543ae4c37eb507ee182fb955244eb8379d3d6ebe74be0a4b8ae930a283c9cd",
+      "tests": 1
+    },
+    "tests/test_adventure_ammunition.py": {
+      "sha256": "b0941cd5bebd4292922e3a96ed29aeacad2272f26a3b9be7ea3273178d7f996b",
+      "tests": 1
+    },
+    "tests/test_adventure_avernus.py": {
+      "sha256": "5b83d1ddcd5c4b68409491cce229982ed1eb6e7ce89e87093afe92d4687167d7",
+      "tests": 2
+    },
+    "tests/test_adventure_bard_growth.py": {
+      "sha256": "b237f07869f7586e0ff91702ab1b13c564b5243c528cb68f11dac82c79187d66",
+      "tests": 5
+    },
+    "tests/test_adventure_bard_growth_native.py": {
+      "sha256": "63c32a0818fa9edd80da5654fac853e00fa80371b3271530819f013c3089905f",
+      "tests": 1
+    },
+    "tests/test_adventure_bard_selection.py": {
+      "sha256": "d433c3e4afa7c5e3963a412b1c74dc4a7634e2bda2a025cccab212af5b7f3912",
+      "tests": 7
+    },
+    "tests/test_adventure_bard_study.py": {
+      "sha256": "06a562f0801e931861dcedcf54da9be25d10871be1835a04b39f55a155f0d7a4",
+      "tests": 5
+    },
+    "tests/test_adventure_base_casters.py": {
+      "sha256": "ba92e90a2973da6d8b8d5c5a30d8940e52c5b2677d4f0467c7cd78b984bb6f20",
+      "tests": 1
+    },
+    "tests/test_adventure_base_martials.py": {
+      "sha256": "9bf41ab2ec3514e4b7989475a0aa61d932e39e1a1acc00b141d11a8067ef2740",
+      "tests": 1
+    },
+    "tests/test_adventure_battle_edition.py": {
+      "sha256": "a061dd1faa12f5b782dea8d0f2e34dd92fedf5b99fb10e22138af8f2da05c781",
+      "tests": 1
+    },
+    "tests/test_adventure_battle_operations.py": {
+      "sha256": "7d6ccd113c64b19a58523e9f4021ee553a9e76158a8dabcbe07dfa8f1801cddd",
+      "tests": 1
+    },
+    "tests/test_adventure_book_exceptions.py": {
+      "sha256": "a4ea23ce8e3a4a1985cdd46085a490d39e9b25ef1d7b2e77877ff44d1618fc52",
+      "tests": 5
+    },
+    "tests/test_adventure_book_history.py": {
+      "sha256": "1f88fda3ff529df3643a65b7e764724c43c0992c2d5dbdf10517ff98b029cfd9",
+      "tests": 4
+    },
+    "tests/test_adventure_breach.py": {
+      "sha256": "a0c23ec734eea3c2e2dfa4ccc1e75a47e8d750d525ca7ec4a3a8a6dcf5dfb6da",
+      "tests": 2
+    },
+    "tests/test_adventure_cantrip_choices.py": {
+      "sha256": "2ba670e8377cf789cf419d15da87ab9a36e923459e8de2e006e100f8b78a8e69",
+      "tests": 4
+    },
+    "tests/test_adventure_cantrip_rest.py": {
+      "sha256": "75a1143e2b723262117b55ec1f35091ac92fb907738f2b1e5cb6682f490cd01d",
+      "tests": 1
+    },
+    "tests/test_adventure_census_report.py": {
+      "sha256": "a43b1e37fb6e97e3e7efd248ef6da918fb99fb946ff10be62cb7a12bae589da4",
+      "tests": 2
+    },
+    "tests/test_adventure_combat_horizon.py": {
+      "sha256": "a062c2b419b4753ccc1615d0d69aa56a46ad44391b13285c5aa2267e6f04933d",
+      "tests": 1
+    },
+    "tests/test_adventure_combined.py": {
+      "sha256": "4a0fe939e8c3274d4505ffc85f58e7de67699dfe9e6e8429095685b55775f109",
+      "tests": 1
+    },
+    "tests/test_adventure_command.py": {
+      "sha256": "c973e630908aeb1f538936f718d689c297969f537cf1b53be82a42f815a987c4",
+      "tests": 1
+    },
+    "tests/test_adventure_condition_trial.py": {
+      "sha256": "fb10aabf5e1e696353c027ef6a3c0f079a0d3e022aeebbbc0411b812a93facc8",
+      "tests": 2
+    },
+    "tests/test_adventure_controlled.py": {
+      "sha256": "f909d5038c9a6861bb30392f627610d96bdc214b939ea87c11644fe7dc1a36d3",
+      "tests": 2
+    },
+    "tests/test_adventure_controlled_civil.py": {
+      "sha256": "d583610239540167a4c2db3b323bbb21db5e98130ebc369f089fa4ba8290bd6f",
+      "tests": 1
+    },
+    "tests/test_adventure_controlled_reassessment.py": {
+      "sha256": "db24b6eaff5635daa76efb1fd2f9053d891381d4be696dea8b31a2c8d10bd84e",
+      "tests": 2
+    },
+    "tests/test_adventure_coverage_records.py": {
+      "sha256": "634194aeb8c0c6bb0b451ac5b11ced1189d301fcc17b1c41cdf37da1488a061f",
+      "tests": 6
+    },
+    "tests/test_adventure_cunning.py": {
+      "sha256": "05bc79366ecdb16327f856a9aeb94579d748a87d68c187054c7afc47c5acf50e",
+      "tests": 2
+    },
+    "tests/test_adventure_custody_events.py": {
+      "sha256": "12d5a258cae00358e9a5c7f42c983e06be1445bb1967b4e5cc9d5c4f6a5a9619",
+      "tests": 2
+    },
+    "tests/test_adventure_damage_selection.py": {
+      "sha256": "e12c0d8f85286b736af7f02e23cf3c61348fc2b9184677964285d15f2f36d5d4",
+      "tests": 1
+    },
+    "tests/test_adventure_day_evidence.py": {
+      "sha256": "0bf603a81af0b729046f7f1ddebcfebfe501b9e4f162bc4b9e3378d90a501015",
+      "tests": 6
+    },
+    "tests/test_adventure_day_tables.py": {
+      "sha256": "9aeaae5d1f0f778fe1f186696502a043fe7e32211b989e27235e3e7920fc707a",
+      "tests": 3
+    },
+    "tests/test_adventure_diagnostic_records.py": {
+      "sha256": "04c661513006f3efd2c41d8f56f0dad0b4c72b31b3061396f83a579a59719a93",
+      "tests": 2
+    },
+    "tests/test_adventure_dismantle.py": {
+      "sha256": "38da09fba391817fb720c6efda350f512c72374a10ef49f3446b9a01877bf8c3",
+      "tests": 1
+    },
+    "tests/test_adventure_doomvault.py": {
+      "sha256": "6e88db097bcaf9b4e2035cb2d1555588d9fe7c61f22d86586650b90005444232",
+      "tests": 1
+    },
+    "tests/test_adventure_doomvault_approach.py": {
+      "sha256": "7b2bd84561837f271e5c42257160f5c656ca7904c9edf6590e1ffcec45701037",
+      "tests": 1
+    },
+    "tests/test_adventure_dread_lineage.py": {
+      "sha256": "d167175932fe87838036e2c1d0bf9cb97325f63e5fee8e19d7014812aa1dfac4",
+      "tests": 1
+    },
+    "tests/test_adventure_evacuation.py": {
+      "sha256": "2a3626dde0f2f69283aef5becf14d08c543d8c0cfded28dd7795ff83b7d171c1",
+      "tests": 1
+    },
+    "tests/test_adventure_evacuation_column.py": {
+      "sha256": "666af73c2881244e32407ebb6efeca93745095a7f4c68ae881d8a9a26dfc07aa",
+      "tests": 1
+    },
+    "tests/test_adventure_evacuation_t5.py": {
+      "sha256": "bb7c042a9031d3b05e489055af9eda79949772f09e23f5f1e3b274b4f8a1c5a9",
+      "tests": 1
+    },
+    "tests/test_adventure_feat_evidence.py": {
+      "sha256": "bdc511ed24c01924a8ecadb18228eab73768554f2eae711944b5c7199ac53059",
+      "tests": 9
+    },
+    "tests/test_adventure_field.py": {
+      "sha256": "8850f28b14f564a1ef913379013c7cfc59ed588e362a28d7adebabed76f6ef2d",
+      "tests": 1
+    },
+    "tests/test_adventure_field_challenges.py": {
+      "sha256": "4eca21d871b49606c781163c8f1736e0e0dd23ac3bdb3f09e280d4dfe3e7cbe3",
+      "tests": 27
+    },
+    "tests/test_adventure_field_checks.py": {
+      "sha256": "8f8db754f566b882093678e159a9a17f0a69d7ca2a7ce59a0f863e353384cad8",
+      "tests": 2
+    },
+    "tests/test_adventure_field_supply.py": {
+      "sha256": "58464e50ccae44a164529788b2052f04eb9a473c414a8ea2439bf0788ca8dde5",
+      "tests": 1
+    },
+    "tests/test_adventure_fieldcare.py": {
+      "sha256": "d4af422d054d3523a3feb51d65fb4be13b36b8dc2735adf45989e841644c8788",
+      "tests": 4
+    },
+    "tests/test_adventure_fieldorder.py": {
+      "sha256": "12bf0a0b49720662b76ad1376c2a0dd4e12dbb18a2fd4ca3aca1e97e12ee52aa",
+      "tests": 3
+    },
+    "tests/test_adventure_focus_trial.py": {
+      "sha256": "a096756cca9fe1f2ea5ba6378be21c358cad4053d79ff0079b611aa008287524",
+      "tests": 1
+    },
+    "tests/test_adventure_fungi.py": {
+      "sha256": "5dc0055c6d05982bbd4e3bf2dd048a81543fdf776d410ef3c2f9abf239937d68",
+      "tests": 1
+    },
+    "tests/test_adventure_fungi_gift.py": {
+      "sha256": "dd8e16edf4984c2e2c3940763316dbac2cba4d3b9b5337cf75de147264de4315",
+      "tests": 1
+    },
+    "tests/test_adventure_gap_adversary.py": {
+      "sha256": "48f10ca1d21bb7a920477d375d43751aa9d9e1a3b54498cb0f81b0fc2cc86ce4",
+      "tests": 2
+    },
+    "tests/test_adventure_gate_transport.py": {
+      "sha256": "e9be8bc83c98ced34a04f251553f385c77cb226ed9ae13b3dee83c01ea5522d9",
+      "tests": 2
+    },
+    "tests/test_adventure_giants.py": {
+      "sha256": "08e5cd79766e781720ae18c96a5ef6e79aa7062d350eca95ba10f8b2f627c6d4",
+      "tests": 2
+    },
+    "tests/test_adventure_giants_riders.py": {
+      "sha256": "7303801417efa46266d31794e8b09b63f10e231f02383c43d0e0eadc46aa24e5",
+      "tests": 1
+    },
+    "tests/test_adventure_grant_audit.py": {
+      "sha256": "765705b5d057eefe74625b4666bc4ad0cc2bd992442af23f988bd1474cc353c6",
+      "tests": 7
+    },
+    "tests/test_adventure_grant_terms.py": {
+      "sha256": "f651ab2dfa8084f7dd4d294b776cff6499823a32608b9b74b57e5c806a31cefd",
+      "tests": 3
+    },
+    "tests/test_adventure_history_trial.py": {
+      "sha256": "868c9252288bde3d84cbadf580c3336626c5d67f8ba04203c184843539895677",
+      "tests": 1
+    },
+    "tests/test_adventure_icecrown.py": {
+      "sha256": "9ef0326a6160fee026ad54288efd22a28b6ec79488a089884bebc2d4f8b1bb24",
+      "tests": 1
+    },
+    "tests/test_adventure_icecrown_boundaries.py": {
+      "sha256": "69c9edd4871a6a51208962961ddddcd858b1bd9286a857939e4cced3872a30ee",
+      "tests": 1
+    },
+    "tests/test_adventure_icecrown_finish.py": {
+      "sha256": "9d55627febd9becd4f92a66e7b8ea640f35826b149773e304b54f836eaa4abbc",
+      "tests": 1
+    },
+    "tests/test_adventure_inventory_evidence.py": {
+      "sha256": "5a79bb456c7823aa5ebef327c17ab24d27047a73d4702ec243faa5d09f6238ac",
+      "tests": 1
+    },
+    "tests/test_adventure_known_proof.py": {
+      "sha256": "6c094df9bc1c4192dde4f86f207c24b70f0d369dca005d4bcc09bf933e49bb6e",
+      "tests": 6
+    },
+    "tests/test_adventure_life.py": {
+      "sha256": "e175098f72a1144451fddbb03a9d7fab11f7e446c97ab2e7c2c576064b6cd6ff",
+      "tests": 2
+    },
+    "tests/test_adventure_life_consumers.py": {
+      "sha256": "ae113ca4726b68d8993e12ef984f16c7b0c3cb0742cb8ef12c47ceb518588663",
+      "tests": 2
+    },
+    "tests/test_adventure_live_pilot.py": {
+      "sha256": "e87627c294da2c9a1ffb91e16d4f954f99e371a0110261b851d4eb7e1f7504b2",
+      "tests": 9
+    },
+    "tests/test_adventure_loadout_rules.py": {
+      "sha256": "4a5ac297706562efe81dfaf0d53cad3d68011a27149cacd96b935916aca80db0",
+      "tests": 3
+    },
+    "tests/test_adventure_loot.py": {
+      "sha256": "bdd092b858c6767aca8537ba2024f355365387e5033060146e4fb8aa96db5b6e",
+      "tests": 3
+    },
+    "tests/test_adventure_machines.py": {
+      "sha256": "365a8a8b2863c528252853534baa2a758ddf42df16dde412bff65d710ce460f8",
+      "tests": 1
+    },
+    "tests/test_adventure_machines_charm.py": {
+      "sha256": "f97af161fa281fa3fa24c1983f576bc7ce2c9599b9ed7ed7ffaec3592c48bd09",
+      "tests": 1
+    },
+    "tests/test_adventure_managed_action_timing.py": {
+      "sha256": "ab8d71075b95089449fa5e3a4437921998eeebe2c29baf6a4e8f429842927728",
+      "tests": 1
+    },
+    "tests/test_adventure_mapped_access.py": {
+      "sha256": "e0926dd66e30d7b9d811df521474785c3a0691bdf89018397204158ecd476e4b",
+      "tests": 3
+    },
+    "tests/test_adventure_matched_party.py": {
+      "sha256": "cd60644491460f91633b141c4c639e52d41e8a7ab12c683e321a5d8130052cef",
+      "tests": 2
+    },
+    "tests/test_adventure_maverick.py": {
+      "sha256": "b9eba47635f9c50c8a8f8db41c24578db1ddf6971baf0bada40ad6148c027f47",
+      "tests": 4
+    },
+    "tests/test_adventure_maverick_rest.py": {
+      "sha256": "84d851b028a7e43efab235e4291195a6102f8dd115bede40e3767d0124e5fcd3",
+      "tests": 2
+    },
+    "tests/test_adventure_membership_review.py": {
+      "sha256": "5f5bbb1ad1a13c47fe777e980c5c744ffce67f3f3c6eab470a97d416b8b7a8c0",
+      "tests": 5
+    },
+    "tests/test_adventure_memory.py": {
+      "sha256": "04350aa3043d493eb9e79941faab213b72f694e38d384073264ddcd1b99c4fdb",
+      "tests": 1
+    },
+    "tests/test_adventure_memory_hearing.py": {
+      "sha256": "49d49376e1805272edc41201d6ead57c3605fb06a3888cd2ffe215fa9eeb7bcb",
+      "tests": 1
+    },
+    "tests/test_adventure_mountain.py": {
+      "sha256": "b20dc460177c9b5521cf244bdaed4f28191cb734a743b61fa23c5b4d14ca7677",
+      "tests": 2
+    },
+    "tests/test_adventure_mountain_return.py": {
+      "sha256": "5466650d4682369d55b17f0ef8377db8196f39b93c36d41518e7267781b29582",
+      "tests": 3
+    },
+    "tests/test_adventure_museum.py": {
+      "sha256": "95df2fe65dc57ecd2fbd55d58386855dd4e552342f08195fd0dac3cc32a1e071",
+      "tests": 1
+    },
+    "tests/test_adventure_museum_native.py": {
+      "sha256": "70caae54535348de21982effa139513cda4a6ae7e9f5d7c32518ae3450328646",
+      "tests": 1
+    },
+    "tests/test_adventure_museum_watch.py": {
+      "sha256": "ddfd51bc229578422204d0cb4a33b06ebb9fea2564441ec3803ec5e132708da4",
+      "tests": 1
+    },
+    "tests/test_adventure_named_selection.py": {
+      "sha256": "e66e4e919ecf71af21d24965fc51b19c1f284055eaeb4924b93a8bc08a72e044",
+      "tests": 5
+    },
+    "tests/test_adventure_native_edition.py": {
+      "sha256": "a8e8508741ddfae6c4a2c3fd5119d7b734776fd868c0279a8ac84258582b5ce1",
+      "tests": 1
+    },
+    "tests/test_adventure_oath_replay.py": {
+      "sha256": "84aa8852fec40a3ff6b8506c7c0733cdc2afc7109eeee1223dc2f0b326182e00",
+      "tests": 1
+    },
+    "tests/test_adventure_obstacles.py": {
+      "sha256": "b591f3755be5380eaab9d7bd21ce002cf5a6305a51ca18fda592f34794f69a1c",
+      "tests": 1
+    },
+    "tests/test_adventure_outlook.py": {
+      "sha256": "4fc344f3082b6d7f94eebf8484ec8240a6a25b910d5e29e7b7b2f88b2f501903",
+      "tests": 1
+    },
+    "tests/test_adventure_outlook_ridge.py": {
+      "sha256": "ef8dec843f465457b48f8b62849a5b38dec79987ebffcf75625f8e69dfa54000",
+      "tests": 1
+    },
+    "tests/test_adventure_pact_origins.py": {
+      "sha256": "605e587e7bc3ff81965ccf59e8211f21d87be9dc4271c7c970abb5a98156f2fc",
+      "tests": 4
+    },
+    "tests/test_adventure_pact_tome.py": {
+      "sha256": "068af5fd5b5d83b8a97dc7ffa519959c6a8ba0594306915a1bd31333273f3997",
+      "tests": 3
+    },
+    "tests/test_adventure_paired_outcomes.py": {
+      "sha256": "88516bdab7d3fa7f3e0be79396926844c04c51d443e6b1795aa9b55a587ee349",
+      "tests": 4
+    },
+    "tests/test_adventure_parley.py": {
+      "sha256": "218f56d00e8c29078195fca88643a8eb6a04455b79219c093d84abf78a2a9454",
+      "tests": 1
+    },
+    "tests/test_adventure_parley_check.py": {
+      "sha256": "cc6e1bc570228c28057e3448f3008993600cc16f7151963a8878a54bfc7458b2",
+      "tests": 1
+    },
+    "tests/test_adventure_party_battle.py": {
+      "sha256": "dca1a60eb14346f7677f427265aab6cd48f7d7e73cf0278055a59d0cb335039b",
+      "tests": 1
+    },
+    "tests/test_adventure_party_battle_levels.py": {
+      "sha256": "5f90d0067ed56ddee50c96902d4ae588111d49c917fedfad2563bc73f036b1b1",
+      "tests": 2
+    },
+    "tests/test_adventure_party_edition.py": {
+      "sha256": "911cdfff8d6b4af4032147fef3cae22ff21bbc5c402eabfa47d2347039ce5341",
+      "tests": 1
+    },
+    "tests/test_adventure_party_expansion.py": {
+      "sha256": "e89b2b433782e4386fd5057285e050916796af6ed1d29f0132ec7fa5a1493921",
+      "tests": 3
+    },
+    "tests/test_adventure_plague.py": {
+      "sha256": "25643bd765bcda0dd76c4ff1cf1f20433d7ee0cf87de85baf0c02e6339092dca",
+      "tests": 1
+    },
+    "tests/test_adventure_plague_cavern.py": {
+      "sha256": "239a13ac0a1dc4dc4e9df5e90dd4537e169131489a9c82795e296705a254711a",
+      "tests": 1
+    },
+    "tests/test_adventure_power_word_kill.py": {
+      "sha256": "27dcfdba310ced1b9b5b61a13b2776b9345de8817614a1cc1c3f0e69be91f9b5",
+      "tests": 1
+    },
+    "tests/test_adventure_preparation_study.py": {
+      "sha256": "2a9cf0c24224cdcc85ff77d289893d967874b3357c168c5e1d19e5bcb29e5668",
+      "tests": 11
+    },
+    "tests/test_adventure_public_membership.py": {
+      "sha256": "848dd3e9f5bc3e4fe06abe11df1e1f809e1abf02960315dabe62a28b2e6cccba",
+      "tests": 3
+    },
+    "tests/test_adventure_raid.py": {
+      "sha256": "94e39776f00cb1edb001ce5737732e950c016723782115805c33563124d3e05d",
+      "tests": 1
+    },
+    "tests/test_adventure_raid_retreat.py": {
+      "sha256": "36f66455107ddff789c1a612f80a8e625ce841f89cafbc282ea639bd2848b019",
+      "tests": 2
+    },
+    "tests/test_adventure_reaction_rules.py": {
+      "sha256": "509c0e7dee018954e3a7134b809f14fe0ab3d246e25f2c4305c98dda53214325",
+      "tests": 1
+    },
+    "tests/test_adventure_reassessment_records.py": {
+      "sha256": "aea06a1ee2d136a9c83483767062226edd7c258de6f59b44c87962fda2d4fb4b",
+      "tests": 5
+    },
+    "tests/test_adventure_relocation.py": {
+      "sha256": "ee49ad88ff2beceb858b9021e0ba6931deb4e8e32988c9237c487c1dc51741a7",
+      "tests": 1
+    },
+    "tests/test_adventure_reseal.py": {
+      "sha256": "66cbeb0c6554ebeeb94d8b0d6c383d709268f694e8f9c26fa29613e2cedf17b8",
+      "tests": 1
+    },
+    "tests/test_adventure_revision.py": {
+      "sha256": "9e8a6977b989bb795c4c61aa98826622f6a4d8eeca4794b6c80164653e3090cd",
+      "tests": 1
+    },
+    "tests/test_adventure_ritual.py": {
+      "sha256": "167bf901499fdbefeb51332e1069b9e82218c02c058223d75c502de8e73b9c89",
+      "tests": 1
+    },
+    "tests/test_adventure_ritual_escape.py": {
+      "sha256": "7d1e4e2e156f55cc12a6acf86343e0d416bf0ff3c34a11a890d73b067cecfb49",
+      "tests": 1
+    },
+    "tests/test_adventure_rmi.py": {
+      "sha256": "d5e747f6f053edb28a9ecb6f63b8b830cb611e2ea1f2802faf3467959c756a3d",
+      "tests": 2
+    },
+    "tests/test_adventure_rmi_wizard_combo.py": {
+      "sha256": "c5dfac709ab4880a8a2cdde82b8a1120473aee34caf444ef37e99edf21778b88",
+      "tests": 1
+    },
+    "tests/test_adventure_roster_review.py": {
+      "sha256": "1d20e93eeaf872ea77b849b5581b5f1d9f1f12fd942dbf2912f35ddb772273dc",
+      "tests": 4
+    },
+    "tests/test_adventure_route_trials.py": {
+      "sha256": "69494dbb3a5cc803a1b05953ec8e94ef7c168a81c525417e9d9d6bb49d796a4f",
+      "tests": 2
+    },
+    "tests/test_adventure_sheet_lineage.py": {
+      "sha256": "15a20bc4ed89e64563546df32f74b52b50f769c1079ac9b4abba2f81672c6814",
+      "tests": 5
+    },
+    "tests/test_adventure_skill_check_rules.py": {
+      "sha256": "833ca69fcef822c699bc00f35ef38000e4648ca9c410099670dcd65626ba4423",
+      "tests": 1
+    },
+    "tests/test_adventure_source_access.py": {
+      "sha256": "0ab9a41051322adb545ab56b958419f2c3fc1c67f7b948b4e2bc19df0e1ddf1f",
+      "tests": 7
+    },
+    "tests/test_adventure_source_extensions.py": {
+      "sha256": "a6ccef45d3d2a295d15058ea58b04aa49a6654b2b763a97b69b81bc958eed945",
+      "tests": 5
+    },
+    "tests/test_adventure_source_inheritance.py": {
+      "sha256": "81e2014e0bbc13f0be4206f005de704cd25f5268d7dd1f0b656f63fc0ef5ea5d",
+      "tests": 7
+    },
+    "tests/test_adventure_source_order.py": {
+      "sha256": "360fe86c204fb47e1a6050f9bd21a297b41670d14e9c454862071dc6586711a5",
+      "tests": 3
+    },
+    "tests/test_adventure_source_review.py": {
+      "sha256": "277bc02c14dc4c499f8f481a4a6b5daebbcce35400859c882c13cdd4cc534143",
+      "tests": 4
+    },
+    "tests/test_adventure_sources.py": {
+      "sha256": "0be26f180f5354a971b5fef78446fbccdefbe4a5a8073deeaac00c4c47fbc8d2",
+      "tests": 3
+    },
+    "tests/test_adventure_spell_day.py": {
+      "sha256": "409d4daae647deaa9d5a62d4a883181403985b6749380dae8a48272a8fe5c4e2",
+      "tests": 6
+    },
+    "tests/test_adventure_spell_day_ritual.py": {
+      "sha256": "52148e3837a3c026a8af6cf29d380c643071e1adf488e002f1dd382ae48c1823",
+      "tests": 6
+    },
+    "tests/test_adventure_steading.py": {
+      "sha256": "f5e76dfe9e8c175ab988d85d6e1e4a5bb95b320bb0d53a3786507e46af35198c",
+      "tests": 3
+    },
+    "tests/test_adventure_steading_guide.py": {
+      "sha256": "cea949e6bb7dffc663f1f2ee23da48df6e83e6a850fdec108390434ffdc9acf0",
+      "tests": 5
+    },
+    "tests/test_adventure_steading_pit.py": {
+      "sha256": "144bc091d42f3da3b703bdd507b6c398e7c89eb3b3a7cd187e9c59bc43c2ce5a",
+      "tests": 3
+    },
+    "tests/test_adventure_storm.py": {
+      "sha256": "375d81f0e3577f3268919eb4858466e69cbc4d4c5a9b49c5d70c3901cd9d2ff0",
+      "tests": 1
+    },
+    "tests/test_adventure_storm_cove.py": {
+      "sha256": "866bce0a5409c9f71cfa0c976c14fd07bd4aeaa71e09b8aa690c4b4e473cec0f",
+      "tests": 1
+    },
+    "tests/test_adventure_study_baseline.py": {
+      "sha256": "cfbb5b1da223cae8575924f18eb382bbad2fd68b32ba5ae7892610d2f6cacde1",
+      "tests": 2
+    },
+    "tests/test_adventure_subclass_grants.py": {
+      "sha256": "54b4aef131f2085eb8aa3030597c95a7022909441d8234c517878dc0ec50f985",
+      "tests": 1
+    },
+    "tests/test_adventure_subclass_party.py": {
+      "sha256": "37591491be0c9e6fc5d6a55605e0c4292406ba18f5f8fe5d2eb1bc50972b5ba8",
+      "tests": 1
+    },
+    "tests/test_adventure_supplemental_grants.py": {
+      "sha256": "25ea9836e90ead904e3d638ee3bcb346d39e6fcf1ebf1f078f7ba80c8fceec42",
+      "tests": 8
+    },
+    "tests/test_adventure_task_audit.py": {
+      "sha256": "ac71a73e9b711e53e4bbc77fe7abc5e72494cd9e35b0fc6072ca84b82a07ec80",
+      "tests": 5
+    },
+    "tests/test_adventure_turn_authority.py": {
+      "sha256": "ca4372d799caf0f9b53c26466f7ca6dbd3c5764ae18c1c40a1f19c07137cc40c",
+      "tests": 1
+    },
+    "tests/test_adventure_validation.py": {
+      "sha256": "d868a23a26499b45eb9f8a5a61b21c769df9014a9dc456576c1665f2af3a09b7",
+      "tests": 5
+    },
+    "tests/test_adventure_verbal_context.py": {
+      "sha256": "8d4b8994560f6cd5a0d57546aba470c5a6046f2984bc17e663b4ce7382fc2b29",
+      "tests": 1
+    },
+    "tests/test_adventure_warlock_initial.py": {
+      "sha256": "3ebf4b2a5b1e94120e2b501c641b5b03affb6dd4ffa51b508330c7c56ec3d418",
+      "tests": 8
+    },
+    "tests/test_adventure_witness_trial.py": {
+      "sha256": "7002b892d6678b67b3351faa9cc5ffe81d1c78d73b33684784b6c6f762169597",
+      "tests": 3
+    },
+    "tests/test_adventure_wizard_growth.py": {
+      "sha256": "ade8c4156c672272f00ce5513aaada2c2e217bb70f691c6eb101994faf82add8",
+      "tests": 8
+    },
+    "tests/test_adventure_wizard_growth_native.py": {
+      "sha256": "4420a36bd59c9f7b3cfc63a625f43af5376548830bebe6e9a7ed5e0b31c5831c",
+      "tests": 2
+    },
+    "tests/test_adventure_wizard_high_growth.py": {
+      "sha256": "4ba749dea540b1b70aa1ccb90c8b8574dcd0a0be03d23857e703bcdca06a7d5f",
+      "tests": 6
+    },
+    "tests/test_adventure_wizard_rebuild.py": {
+      "sha256": "44277df628557567eff76a1dd6e70e851c7f02904613ab10755892c4ea8662e8",
+      "tests": 5
+    },
+    "tests/test_adventure_wizard_scribing.py": {
+      "sha256": "de3468ebd14c73a633d8ccb6643cf0ab76b4bc8de7d46f3c060ab5182e847cc0",
+      "tests": 1
+    },
+    "tests/test_adventure_workshop.py": {
+      "sha256": "79cef3f437975f084b90cb68ce6895de6e41199480368cb6df72fdf130fe232b",
+      "tests": 1
+    },
+    "tests/test_adventure_workshop_exit.py": {
+      "sha256": "992b8b72d1fbab217cd5af6fb31ce1b32edd9264659be6a85fdd459968ae85ab",
+      "tests": 1
+    },
+    "tests/test_batch_review.py": {
+      "sha256": "21553b28c63bb00fce2a6186353bd4d800d9ff53d30c550c06d6422628e7fa54",
+      "tests": 5
+    },
+    "tests/test_civil_witnesses.py": {
+      "sha256": "c923ad9913f904a9aaae010b78cea456e38fc23760bf49e9fc130ce830f47ad8",
+      "tests": 3
+    },
+    "tests/test_controlled_coverage.py": {
+      "sha256": "ab094451e1080f0df60a0f7068c5c1264a8be89905a23bd19b467882664b8576",
+      "tests": 3
+    },
+    "tests/test_current_score_policy.py": {
+      "sha256": "f465a59a0d3f9b11190afbf3d0160bd34a612d46318467cac5444eb99b4284ce",
+      "tests": 8
+    },
+    "tests/test_day_choice.py": {
+      "sha256": "3c95fcaea05c29a909215eed30a5fcfc19fa05f3b3a22908bb8eb6526f3d71fa",
+      "tests": 8
+    },
+    "tests/test_design_rubric.py": {
+      "sha256": "f4a98c11ba4f05b26e554a487aad8e2eddd39b46b7b83c91432caa27fbefdfb0",
+      "tests": 29
+    },
+    "tests/test_dread_revision.py": {
+      "sha256": "e23445663aeb296d7b847b5681d7c27e5499097d349c3dd9278dc46802a1301d",
+      "tests": 2
+    },
+    "tests/test_function_routes.py": {
+      "sha256": "65e4177988412c16d5bab7b12885232fcacb0069d053c92a2defae30a5d7a446",
+      "tests": 5
+    },
+    "tests/test_independent_confirmation.py": {
+      "sha256": "471d62119a4f05780f5e0d674fa7b87a526f7ba7839006605ea9fd31701494db",
+      "tests": 7
+    },
+    "tests/test_item_calibration.py": {
+      "sha256": "cd62c52f1203d91abbd4fdc6f7a1ae4c4386bfdb3b555f96f72ed40d950c6a4e",
+      "tests": 50
+    },
+    "tests/test_leaderboard_generation.py": {
+      "sha256": "ac16eccb9a99c68986c708f44c1f44797d1dd4b0c6931aceb264e777dbd40275",
+      "tests": 4
+    },
+    "tests/test_linear_scoring.py": {
+      "sha256": "6eeb5bafb0744be05fc6cfabb8d7cfe2503d17ae872f0d7f547f5e2114b4696a",
+      "tests": 6
+    },
+    "tests/test_module_loot_review.py": {
+      "sha256": "14c7f8ab3a81bfb0ca40c51132a5dcf4288ccccdd74dec4fc7dacae944cac71c",
+      "tests": 19
+    },
+    "tests/test_physical_workers.py": {
+      "sha256": "41706ba224a1f794b7a59fada1ecbae7013b61fdcc5d80cdbca88c3c06c7881c",
+      "tests": 8
+    },
+    "tests/test_public_ci_sources.py": {
+      "sha256": "ed06e69847ca4bf220bfd79b1753824a46a1bc755111ba814d89c2bebbb84236",
+      "tests": 2
+    },
+    "tests/test_public_day_checks.py": {
+      "sha256": "d2a843bbd1bbe9ff7b109685d6e0c3be64d7ee7f3e09776b93eea79265ddcc8a",
+      "tests": 3
+    },
+    "tests/test_public_prose.py": {
+      "sha256": "0c320e693d4a77f7d8eb67039a461b4bda43c09dded197c3d344c8e6b3b3f36b",
+      "tests": 6
+    },
+    "tests/test_public_source_links.py": {
+      "sha256": "841f45bfb20780d3394bd0a3b8047ceab18180f731f9c64ae9b8fcd0205affe1",
+      "tests": 4
+    },
+    "tests/test_publication_diff.py": {
+      "sha256": "f443b7a1311a8b023ad1b13f02f40ff89a7d904132c48640b6701f3438ac581e",
+      "tests": 9
+    },
+    "tests/test_published_board_navigation.py": {
+      "sha256": "d338092eda51d1d22623839348f7c050c1ed5b4d389fea48654f83bbec7f13a2",
+      "tests": 4
+    },
+    "tests/test_ranking_scale.py": {
+      "sha256": "8871520c0bb5c8a1599756c2c8844fec439067ba9c5126f6bc3d77c9e8fb35bf",
+      "tests": 11
+    },
+    "tests/test_readable_prose.py": {
+      "sha256": "a286a4aa11d1619f8a01f4560108048994ca33590b7681175cfe72b86af1b598",
+      "tests": 4
+    },
+    "tests/test_reader_dimensions.py": {
+      "sha256": "9055e2f184128ca4c3392fcf4e210edb70a54a67fe0ee0e498d2a15bd1276bfa",
+      "tests": 3
+    },
+    "tests/test_reader_guides.py": {
+      "sha256": "0b3c68a5683b23868c722c9537c19688ca3c086d3162fde06a577aae33211f08",
+      "tests": 5
+    },
+    "tests/test_readme_scoring_guide.py": {
+      "sha256": "6cc0d3224221a90fb02dbc684ac626b9655ded05e9d6976b8a5d2aaef532b02a",
+      "tests": 4
+    },
+    "tests/test_reproduction.py": {
+      "sha256": "4a1b4a97c2e389a53c435bed895e8c4f1a36d4a1305b095ba35dc074b5d68833",
+      "tests": 9
+    },
+    "tests/test_review_checklist_versions.py": {
+      "sha256": "215ee020978870bd194e2c31d1d884d3b933f0e5b7201747401db46538b5ff81",
+      "tests": 14
+    },
+    "tests/test_review_skill_bundles.py": {
+      "sha256": "fa59d27c3ce5fa01c45132fea0edca2e1730cb524f4ab1d75a0e29c24c74806c",
+      "tests": 10
+    },
+    "tests/test_scene_revision.py": {
+      "sha256": "a07d6d639e50fce9428c9fe9750fbd992126dce69cc902eb9fc315b5fd04eac5",
+      "tests": 5
+    },
+    "tests/test_source_build.py": {
+      "sha256": "41282f8f937bbf9632ecbadcd24c510b67a173fec24b12b68e26574c21309afb",
+      "tests": 6
+    },
+    "tests/test_strength_publication.py": {
+      "sha256": "1870a06eb97a1216cf2ae9e6bdae8e0273d6085b196df56b0991e3de94a57e8b",
+      "tests": 2
+    },
+    "tests/test_strength_source_updates.py": {
+      "sha256": "d9f4fdef47ed78cb107788d0507f0a1db3249adfa093766827de07a13fc3ff17",
+      "tests": 2
+    },
+    "tests/test_strength_vectors.py": {
+      "sha256": "af59d8d81ffc92054396ac3d01acae29ee9a514ccd28984469df5a309321e662",
+      "tests": 12
+    },
+    "tests/test_superseded_reviews.py": {
+      "sha256": "817245dace7335464cd20b568c7c658d2b540e7049b971cf125088da66619114",
+      "tests": 3
+    },
+    "tests/test_weight_preview.py": {
+      "sha256": "2fba2993466dbc9d0b447b1f4590337534abf7341abdc916d8f9081a01c0672c",
+      "tests": 5
+    },
+    "tests/test_wizard_selection.py": {
+      "sha256": "e436d88145fe15eaa6da42d396d1319fa1ee1651fce16dd0d016af5799290f70",
+      "tests": 21
+    },
+    "tests/test_wizard_selection_v2.py": {
+      "sha256": "fe4e1465f9a4616d83a077cddd5af2bb27eb0a09ba161e8b6a0af6f26f8e47c5",
+      "tests": 17
+    }
+  },
+  "measurements": {
+    "L03.csv": "3a379535fdc6ef1c44082c98e9e029f9772afe66fe89ee5c8234e8eeb50fff44",
+    "L04.csv": "12225e3bff27d63962ab560ecd78e90698f9dab9a82d90c17df7672a42506aec",
+    "L05.csv": "6a0f66d0c13d460dbb0b1f3517b1e9e3cf40410a0a2d21dcfabedb7f05e2d6b6",
+    "L07.csv": "0e6dd3ac5ee2a178d33b653f2f6b904c0d84ab6be1291a9e801eab4f816eefc7",
+    "L09.csv": "e5ea6c0c965ce1823645dd0247af455ca0675a7f7877eccc008aec51039cad9f",
+    "L10.csv": "2fa9d33df86a6cef6887d897059ab2408949aedbdd336ec58f173e9985e2ee2c",
+    "L11.csv": "23848cc13422f280a8435caddbd4ddf97c06520e04b1916fff3e0452823c5dd5",
+    "L12.csv": "9ac0e19a8222b740905605d0a6750fe90ef20436a5fb72725b1db259d7391787",
+    "L17.csv": "dbefcd586d74a193b3e10429ff07d476c316768ef2cfa4b6afd1cd1efad97dc0",
+    "audit.json": "a769d09d9544a7b126c5a9f8bd9bcf5169469a90c32c1f5b40cb754896fb7806",
+    "books.json": "657d353ed94fdaa12e3255b7a0ae821b80827e29ea25f9c155dd6a6c39b607cc",
+    "costs.json": "b1c27439ad7b62bbf7958ba8db3e941aa314713564f87dcdad2bf681b4493da7",
+    "measures.json": "e35209a2c61d37acc76b96e6de7a980df217882368c49044b825b0920b4f00d5",
+    "roles.csv": "b215f945f27b7c1f2e776625443c2afb81dbd599fbdb09fba661d928a6f394b8",
+    "rolls.json": "aa749ca26a4937a50b30fe319105034a7926a8edf3363ce0da5fd6c6b10ee908"
+  },
+  "totals": {
+    "python": 720,
+    "standaloneNode": 137
+  }
+}

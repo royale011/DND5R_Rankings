@@ -1,0 +1,15 @@
+﻿route,plan,n,changes,hand,points,probing,after,beforeIssue,rankEligible
+default,alarm,8,0,0,720,0,0,0,False
+default,dash,8,0,8,800,2,0,0,False
+default,decline,8,8,8,800,3,8,0,False
+default,risk,8,8,8,800,2,8,0,False
+default,search,8,4,4,760,2,2,4,False
+default,undisturbed,8,0,8,800,2,0,0,False
+default,workers,8,8,8,800,2,8,0,False
+split,alarm,8,0,0,720,0,0,0,False
+split,dash,8,0,8,800,5,0,0,False
+split,decline,8,8,8,800,4,8,0,False
+split,risk,8,8,8,800,6,8,0,False
+split,search,8,4,4,760,1,2,4,False
+split,undisturbed,8,0,8,800,2,0,0,False
+split,workers,8,8,8,800,8,8,0,False

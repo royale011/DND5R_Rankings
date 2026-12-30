@@ -1,0 +1,31 @@
+﻿mode,retry,rule,feature,split,stop,at,full,route,gates,request,lost,deaths,who,fallen,active,actions,first,firstLoss,fire,risk,ally,allyDead,after,counter,breaks,wardDown,fifth,pact,pressure,rescued,initial,oldFace,representative,support
+square,6,spare,plain,first,done,22002,1,1,2,0,0,0,,0,0,0,Scorching Ray,14,0,0,0,0,2,1,0,0,1,1,5,0,30,11,14,0
+square,6,risk,plain,first,done,25338,1,1,2,0,0,0,,1,0,0,Fireball,62,1,1,1,0,1,1,0,1,1,1,5,0,30,11,14,0
+alternating,6,spare,plain,first,done,22002,1,1,2,0,0,0,,0,0,0,Scorching Ray,14,0,0,0,0,2,1,0,0,1,1,5,0,30,11,14,0
+alternating,6,risk,plain,first,done,25338,1,1,2,0,0,0,,1,0,0,Fireball,62,1,1,1,0,1,1,0,1,1,1,5,0,30,11,14,0
+square,8,spare,plain,first,done,21972,1,1,2,0,0,0,,2,0,0,Scorching Ray,27,0,0,0,0,3,2,1,0,1,1,7,0,24,3,14,0
+square,8,risk,plain,first,requested,14472,0,0,0,1,0,1,cleric,1,0,0,Fireball,55,2,2,1,0,3,2,1,1,1,1,0,0,24,3,14,0
+alternating,8,spare,plain,first,done,21972,1,1,2,0,0,0,,2,0,0,Scorching Ray,27,0,0,0,0,3,2,1,0,1,1,7,0,24,3,14,0
+alternating,8,risk,plain,first,requested,14472,0,0,0,1,0,1,cleric,1,0,0,Fireball,55,2,2,1,0,3,2,1,1,1,1,0,0,24,3,14,0
+square,14,spare,plain,first,done,22002,1,1,2,0,0,0,,0,0,0,Scorching Ray,9,0,0,0,0,3,1,0,0,1,1,5,0,30,1,14,0
+square,14,risk,plain,first,done,25344,1,1,2,0,0,0,,1,0,0,Fireball,56,1,1,1,0,2,1,0,1,1,1,5,0,30,1,14,0
+alternating,14,spare,plain,first,done,22002,1,1,2,0,0,0,,0,0,0,Scorching Ray,9,0,0,0,0,3,1,0,0,1,1,5,0,30,1,14,0
+alternating,14,risk,plain,first,done,25344,1,1,2,0,0,0,,1,0,0,Fireball,56,1,1,1,0,2,1,0,1,1,1,5,0,30,1,14,0
+square,34,spare,plain,more,done,22002,1,1,2,0,0,0,,0,0,0,Scorching Ray,15,0,0,0,0,4,2,1,0,1,1,5,0,28,1,14,0
+square,34,risk,plain,more,done,25344,1,1,2,0,0,0,,1,0,0,Fireball,72,2,1,1,1,1,2,1,1,1,1,5,0,28,1,14,0
+alternating,34,spare,plain,more,done,22002,1,1,2,0,0,0,,0,0,0,Scorching Ray,15,0,0,0,0,4,2,1,0,1,1,5,0,28,1,14,0
+alternating,34,risk,plain,more,done,25344,1,1,2,0,0,0,,1,0,0,Fireball,72,2,1,1,1,1,2,1,1,1,1,5,0,28,1,14,0
+square,59,spare,plain,more,done,22002,1,1,2,0,0,0,,0,0,0,Scorching Ray,9,0,0,0,0,2,1,0,0,1,1,5,0,25,4,14,0
+square,59,risk,plain,more,no time to study,25392,0,0,0,0,0,0,,2,0,0,Fireball,52,2,1,1,1,1,2,1,1,1,1,0,0,25,4,14,0
+alternating,59,spare,plain,more,done,22002,1,1,2,0,0,0,,0,0,0,Scorching Ray,9,0,0,0,0,2,1,0,0,1,1,5,0,25,4,14,0
+alternating,59,risk,plain,more,no time to study,25392,0,0,0,0,0,0,,2,0,0,Fireball,52,2,1,1,1,1,2,1,1,1,1,0,0,25,4,14,0
+square,6,risk,plain,first,done,25338,1,1,2,0,0,0,,1,0,0,Fireball,62,1,1,1,0,1,1,0,1,1,1,5,0,30,11,14,1
+alternating,6,risk,plain,first,done,25338,1,1,2,0,0,0,,1,0,0,Fireball,62,1,1,1,0,1,1,0,1,1,1,5,0,30,11,14,1
+square,8,risk,plain,first,requested,14472,0,0,0,1,0,1,cleric,1,0,0,Fireball,55,2,2,1,0,3,2,1,1,1,1,0,0,24,3,14,1
+alternating,8,risk,plain,first,requested,14472,0,0,0,1,0,1,cleric,1,0,0,Fireball,55,2,2,1,0,3,2,1,1,1,1,0,0,24,3,14,1
+square,14,risk,plain,first,done,25344,1,1,2,0,0,0,,1,0,0,Fireball,56,1,1,1,0,2,1,0,1,1,1,5,0,30,1,14,1
+alternating,14,risk,plain,first,done,25344,1,1,2,0,0,0,,1,0,0,Fireball,56,1,1,1,0,2,1,0,1,1,1,5,0,30,1,14,1
+square,34,risk,plain,more,done,25344,1,1,2,0,0,0,,1,0,0,Fireball,72,2,1,1,1,1,2,1,1,1,1,5,0,28,1,14,1
+alternating,34,risk,plain,more,done,25344,1,1,2,0,0,0,,1,0,0,Fireball,72,2,1,1,1,1,2,1,1,1,1,5,0,28,1,14,1
+square,59,risk,plain,more,done,25344,1,1,2,0,0,0,,3,0,0,Fireball,52,2,1,1,1,1,2,1,1,1,1,6,0,25,4,14,1
+alternating,59,risk,plain,more,done,25344,1,1,2,0,0,0,,3,0,0,Fireball,52,2,1,1,1,1,2,1,1,1,1,6,0,25,4,14,1

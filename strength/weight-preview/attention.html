@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>维克那看见了什么？ · 冒险日 4E</title>
+<style>
+:root{--bg:#f4f1e8;--ink:#163739;--green:#086754;--soft:#e6eee6;--line:#ccd6cc;--quiet:#496665;--red:#914122}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:960px;margin:auto;padding:22px clamp(14px,4vw,34px) 54px}a{color:var(--green);text-underline-offset:4px}
+nav,footer{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:.92rem}header{margin:25px 0 15px}
+small,.quiet,caption{color:var(--quiet);font-size:.92rem}
+h1,h2,p{margin:.5em 0}h1{font-size:clamp(1.85rem,5vw,2.5rem);line-height:1.2;margin:.25em 0}h2{font-size:1.29rem}
+.tag{color:var(--red);letter-spacing:.08em;font-size:.9rem;font-weight:700}
+section{background:#fffefa;border:1px solid var(--line);border-radius:12px;margin:16px 0;padding:14px 20px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}
+label{font-weight:650}select{display:block;color:var(--ink);width:100%;min-width:0;background:white;padding:8px;border:1px solid #84988c;border-radius:6px;min-height:44px;font:inherit;margin:3px 0}
+select:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+#note{padding:10px 13px;background:var(--soft);border-radius:6px;margin-top:12px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:1em 0}.kpis div{border-top:2px solid var(--green);padding-top:6px}.kpis div:last-child{border-color:var(--red)}.kpis strong{display:block;font-size:clamp(1.3rem,3.7vw,1.85rem);line-height:1.44}
+table{width:100%;border-collapse:collapse;font-size:.95rem}td,th{border-bottom:1px solid var(--line);padding:.4em .48em;text-align:right}th:first-child{text-align:left}
+tbody th{font-weight:500}thead{color:var(--quiet)}caption{text-align:left;margin-bottom:.6em}tr.active{background:var(--soft)}
+td:last-child{font-weight:700}button{padding:5px 0;background:none;color:var(--green);text-decoration:underline;text-underline-offset:3px;text-align:left;font:inherit;border:0;cursor:pointer}
+details{margin:.8em 0}summary{cursor:pointer;color:var(--green);font-weight:630}footer{padding-top:8px}
+@media(max-width:620px){.fields{grid-template-columns:minmax(0,1fr)}section{padding:11px 12px}.kpis{gap:8px}th,td{padding:.42em .2em;font-size:.89rem}.kpis small{font-size:.82rem}}
+</style>
+</head>
+<body><main>
+<nav><a href="bell.html">钟琴掉了，谁来接手？</a><a href="chime.html">← 放逐钟琴</a><a href="../work-notes/2026-12-20-attention.md">判据与局限</a><a href="#table">比较选敌方式</a></nav>
+<header><span class="tag">4E　/　20 级决战　/　条件对照</span>
+<h1>维克那看见了什么？</h1>
+<p>知道一件神器的名字，能让他知道该先攻击谁吗？让同一批队伍再走一次，观察他改变目标后，原队和替补队各自能完成多少次。</p>
+</header>
+<section>
+<div class="fields">
+<label>替换哪位队员<select id="seat"><option value="Bard">诗人</option><option value="Wizard">法师</option><option value="Paladin">圣武士</option><option value="Rogue">游荡者</option></select></label>
+<label>队伍的计划<select id="plan"><option value="sight">预见术后尝试击昏</option><option value="change">先耗抗性，再按命中次数收手</option><option value="parallel">边进攻边消耗抗性</option><option value="warn">伤重就转攻</option><option value="knock">直接尝试击昏</option></select></label>
+<label>敌方攻势<select id="enemy"><option value="rotten-fate">腐烂命运与匕首</option><option value="dagger">只用匕首</option></select></label>
+<label>开场批次<select id="part"><option value="all">两批合看</option><option value="a">第一批</option><option value="b">第二批</option></select></label>
+</div>
+<label>维克那依据什么选敌<select id="mode"></select></label>
+<p id="note"></p>
+<p class="quiet" id="jobs"></p>
+</section>
+<section id="readings" aria-live="polite">
+<h2>先看两队都进场的开局</h2>
+<p id="entries"></p>
+<div class="kpis"><div><small>原队完成</small><strong id="left"></strong></div><div><small>替补队完成</small><strong id="right"></strong></div><div><small>净增场次</small><strong id="net"></strong></div></div>
+<p id="paired"></p>
+<table><thead><tr><th scope="col">同一批决战</th><th scope="col">原队</th><th scope="col">替补队</th></tr></thead><tbody id="risk"></tbody></table>
+<p id="branch"></p>
+<details><summary>从印记城出发时，两队还一样吗？</summary><p id="all"></p><p id="strict"></p></details>
+</section>
+<section id="table">
+<h2>换一种选敌方式</h2>
+<table><caption>各列按同一批共同开场计算。点击第一列可查看相应结果。只列实际重放过的条件。</caption>
+<thead><tr><th scope="col">选敌方式</th><th scope="col">原队</th><th scope="col">替补队</th><th scope="col">净增</th></tr></thead>
+<tbody id="compare"></tbody></table>
+<p class="quiet">只有名字时不会凭空获知效果。预警组假定有可靠的额外情报，能够将物品与持有人对应。仍须看清持有人，不能隔墙定位。以上条件不按出现率混合。</p>
+</section>
+<p>这支队伍只有部分行动已接入。不能把停表时活着视为已经脱险，也不能把这里的净增当成职业总分。数据来自原批次的同一组种子。</p>
+<footer><a href="../work-notes/attention-20261220/paired.csv">两队逐项汇总</a><a href="../work-notes/attention-20261220/effects.csv">检查反向变化</a><a href="../work-notes/attention-20261220/scope.csv">各题检查清单</a></footer>
+</main>
+<script>
+const {pairs,teams}=@@DATA@@;
+const by=id=>document.getElementById(id), val=id=>by(id).value;
+const put=(id,s)=>{by(id).textContent=s};
+const entries={
+ observe:['按所见威胁','看见法杖造成异常伤害后，优先应对仍持杖的人。只见施法时，先考虑已经造成的威胁和能否接近。'],
+ order:['旧版名单顺序','沿用旧版的最近目标和同距顺序。后续攻击仍追随首个目标，另计掉落和接手。'],
+ draw:['同距独立取骰','沿用旧版的单一目标，只将同距时的名单顺序改成独立取骰。'],
+ near:['每击重新选人','每次攻击前重新看谁还站着、能否接近，距离相同再取骰。'],
+ names:['认出物品名称','认出两件物品的名称，仍须观察它们在本场的具体效果。'],
+ rod:['事先知道法杖威胁','已有可靠情报，知道这根杖格外危险，看清后即可优先攻击持杖人。'],
+ chime:['事先知道钟琴用途','已知钟琴能干扰仪式，优先攻击看得清的持钟人。这组没有让敌人夺取落地的钟琴。'],
+ both:['两件物品均有预警','两件物品的威胁均已知，优先保护仪式，再应对持杖人。这是特定的决策对照。']
+};
+const roles={Wizard:'由诗人支付拆解需要的高环位。',Bard:'游荡者接手交涉，法师承担催眠图纹和计划中的预见术。',Paladin:'替补可以持杖，但没有圣武士的光环、额外攻击和附加光耀伤害。',Rogue:'替补可以持钟。持有人倒下后，队友仍须实际取回物品并出手。'};
+const signed=v=>(v>0?'+':'')+v;
+const item=(tag,s)=>{const e=document.createElement(tag);e.textContent=s;return e};
+function show(){
+ const head=[val('plan'),val('enemy'),val('part')].join('/')+'/';
+ const arm=val('seat'),path=head+arm+'/';
+ const modes=Object.keys(entries).filter(k=>pairs[path+k]);
+ const before=val('mode');by('mode').replaceChildren(...modes.map(k=>new Option(entries[k][0],k)));
+ by('mode').value=modes.includes(before)?before:'observe';
+ const mode=val('mode'),r=pairs[path+mode];
+ put('note',entries[mode][1]);put('jobs','换人后，'+roles[arm]+' 两队都看不到敌人的精确生命值。');
+ put('entries','每队出发 '+r.start+' 次，原队 '+r.left+' 次进场，替补队 '+r.right+' 次进场。下方仅比较两队都能进场的 '+r.both+' 次。');
+ put('left',r.wonFull+' / '+r.both);put('right',r.wonRef+' / '+r.both);put('net',signed(r.wonNet));
+ put('paired',r.wonAdded+r.wonLost?'只有原队完成 '+r.wonAdded+' 场，只有替补队完成 '+r.wonLost+' 场。':'两队逐场确认的完成结果相同。');
+ const risk=by('risk');risk.replaceChildren();
+ for(const [name,k] of [['只等原持有人敲钟','before'],['改由同伴敲钟完成','hands'],['有人死亡的场次','death'],['死亡人次','dead'],['到观察上限的场次','timeout']]){
+  const tr=item('tr','');tr.append(item('th',name),item('td',r[k+'Full']),item('td',r[k+'Ref']));risk.append(tr)
+ }
+ put('branch','接手后，原队确认完成的场次变化为 '+signed(r.wonFull-r.beforeFull)+'，替补队为 '+signed(r.wonRef-r.beforeRef)+'。接手的人有时只是代替原本还能起身的队友。');
+ put('all','从全部出发记录算，原队确认完成 '+r.allOriginal+' 场，替补队 '+r.allOther+' 场。仅原队抵达 '+r.originalOnly+' 场，仅替补队抵达 '+r.otherOnly+' 场。没抵达的路线还有未测的选择。');
+ const a=teams[head+'full/observe'],b=teams[path+'observe'];
+ put('strict','严格抗性另在按所见威胁的条件下重放。各自进入决战的场次中，原队确认完成 '+a.strictWon+' / '+a.strict+'，替补队 '+b.strictWon+' / '+b.strict+'。');
+ const table=by('compare');table.replaceChildren();
+ for(const m of modes){
+  const t=pairs[path+m],tr=item('tr',''),th=item('th',''),button=item('button',entries[m][0]);
+  button.onclick=()=>{by('mode').value=m;show();by('mode').focus()};button.setAttribute('aria-pressed',String(mode===m));th.append(button);
+  if(m===mode)tr.className='active';
+  tr.append(th,item('td',t.wonFull),item('td',t.wonRef),item('td',signed(t.wonNet)));table.append(tr)
+ }
+}
+for(const sel of document.querySelectorAll('select'))sel.addEventListener('change',show);
+show();
+</script></body></html>

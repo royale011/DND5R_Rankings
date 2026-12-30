@@ -1,0 +1,57 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5R · 这一批交给谁算</title><style>
+:root{--ink:#1b3037;--green:#077854;--blue:#2364ad;--dim:#576e74;--line:#d9e2e0;accent-color:var(--green)}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f4f6f3;font:16px/1.68 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:960px;margin:auto;padding:38px 24px 56px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+strong,.meta{color:var(--green);font-weight:700}.meta{font-size:.83rem;letter-spacing:.12em}h1,h2,p{margin:0}h1{font-size:clamp(1.7rem,4vw,2.3rem);letter-spacing:-.035em}h2{font-size:1.22rem}
+article{margin:21px 0 0;border:1px solid var(--line);border-radius:14px;background:white;padding:24px}
+select,button,input[type=number]{max-width:100%;padding:8px 10px;border-radius:6px;border:1px solid #afc3bf;background:white;color:inherit;font:inherit}button{cursor:pointer}button:hover{background:#e8f6ef}
+p,small{color:var(--dim)}small{display:block;font-size:.84rem}.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:24px 0}.sub{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0}
+input[type=range]{width:100%;margin:14px 0 0}
+.row{display:grid;grid-template-columns:94px 1fr 86px;align-items:center;gap:10px;margin:12px 0;font-size:.96rem}
+.track{display:flex;height:22px;background:#edf1f1;border-radius:4px;overflow:hidden}.fill{background:var(--blue)}.start{background:repeating-linear-gradient(-45deg,#91d2b6 0px,#91d2b6 5px,#bde6d5 5px,#bde6d5 9px)}.green{background:var(--green)}
+b.val{text-align:right}aside{padding:13px 14px;background:#edf6f2;margin:20px 0 10px;border-radius:7px}label{display:block}hr{border:none;border-top:1px solid var(--line);margin:18px 0}a{color:var(--blue)}
+@media(max-width:640px){main{padding:18px 12px 34px}article{padding:16px}.grid{grid-template-columns:1fr;gap:14px;margin:12px 0}.row{grid-template-columns:76px 1fr 76px;font-size:.83rem;gap:7px}select{font-size:.92rem}}
+</style><main>
+<header><div><div class="meta">5R　/　2026.12.29　·　性能试算</div><h1>这一批交给谁算？</h1></div><label>主机　<select id="host"><option value="0">A · 16 核与核显</option><option value="1">B · 8 核与 RTX 5080</option></select></label></header>
+<article><h2>设备启动多久能回本</h2><p>每批 73 个请求，每个请求保留 8,192 次投骰。动作已核实，逐次换入各自的种子。</p>
+<div class="grid">
+<div><label for="count">排队批数　<strong id="display"></strong></label><input type="range" id="count" min="1" max="8192" step="1" value="1024"><div class="sub"><button data-n="1">1</button><button data-n="256">256</button><button data-n="1024">1,024</button><button data-n="4096">4,096</button></div></div>
+<div><label for="cold">一次性 GPU 启动成本，毫秒</label><div class="sub"><input id="cold" type="number" min="0" max="60000" step="any" style="width:128px"><button id="warm">已就绪</button><button id="reset">本次实测</button></div><small>含设备枚举、初始化与首次试跑。</small></div></div>
+<div id="totals"></div><aside id="benefit" aria-live="polite"></aside>
+<small id="scope"></small><small>浅绿斜线为启动成本。两边共用的编译和模板准备、设备健康检查、跨主机传输不计入。1,024 批为分段实测，其余按同批平均耗时推算。</small></article>
+<article><h2>两边一起算，什么时候反而更慢</h2>
+<label class="sub">混合任务　<select id="job"><option value="mix1">只合并小包</option><option value="mix4">小包合并，大包四合一</option><option value="prepare1">只合并小包，现场装包和复核</option><option value="prepare4">大包也合并，现场装包和复核</option></select></label>
+<p>24 个大包和 72 个小包。前四轮挑选方案，以下显示后四轮核验的中位数。时间越短越好。</p>
+<div id="verify"></div><aside id="ruling" aria-live="polite"></aside><small>大包包含 73 项，小包含 3 项。每 8 个小包合并一次。保留一核负责设备提交。若前后两段没有都稳定快过单设备方案 10%，就沿用原方案。此门槛用于本次性能试验。</small></article>
+<small style="margin-top:18px">两项实验的工作量不同，不叠加计时。相同输入的重放只测吞吐，不增加评分样本。正式成绩和权重不变。</small>
+</main>
+<script>
+const data=[{"t":{"startGpuMS":1525.18128,"templatesMS":5.86479,"warmCpuMS":1977.40305,"warmGpuMS":570.72663,"withGpuStartMS":2095.90791},"test":{"mix1":{"candidate":"predict-reserve","checkMS":6.40086,"host":"linux16","pick":"predict-reserve","rankEligible":"False","reason":"confirmed","single":"gpu-all","singleCheckMS":8.74997,"singleTrainingMS":8.74174,"test":"mix1","trainingMS":6.34074},"mix4":{"candidate":"predict-reserve","checkMS":4.66793,"host":"linux16","pick":"predict-reserve","rankEligible":"False","reason":"confirmed","single":"gpu-all","singleCheckMS":6.99509,"singleTrainingMS":6.87086,"test":"mix4","trainingMS":4.82216},"prepare1":{"candidate":"predict-reserve","checkMS":15.10085,"host":"linux16","pick":"predict-reserve","rankEligible":"False","reason":"confirmed","single":"gpu-all","singleCheckMS":18.31707,"singleTrainingMS":17.97578,"test":"prepare1","trainingMS":15.11418},"prepare4":{"candidate":"specialize-reserve","checkMS":13.93609,"host":"linux16","pick":"gpu-all","rankEligible":"False","reason":"inconclusive","single":"gpu-all","singleCheckMS":15.45321,"singleTrainingMS":15.54606,"test":"prepare4","trainingMS":14.0283}}},{"t":{"startGpuMS":1554.7861,"templatesMS":11.3144,"warmCpuMS":2672.1096,"warmGpuMS":776.5003,"withGpuStartMS":2331.2864},"test":{"mix1":{"candidate":"predict-reserve","checkMS":7.25585,"host":"windows8","pick":"predict-reserve","rankEligible":"False","reason":"confirmed","single":"gpu-all","singleCheckMS":8.7585,"singleTrainingMS":8.60095,"test":"mix1","trainingMS":7.11875},"mix4":{"candidate":"predict-reserve","checkMS":9.56055,"host":"windows8","pick":"gpu-all","rankEligible":"False","reason":"holdout","single":"gpu-all","singleCheckMS":8.6823,"singleTrainingMS":7.8527,"test":"mix4","trainingMS":6.8847},"prepare1":{"candidate":"predict-reserve","checkMS":22.281,"host":"windows8","pick":"gpu-all","rankEligible":"False","reason":"inconclusive","single":"gpu-all","singleCheckMS":25.5519,"singleTrainingMS":24.26955,"test":"prepare1","trainingMS":22.97185},"prepare4":{"candidate":"predict-reserve","checkMS":24.7469,"host":"windows8","pick":"gpu-all","rankEligible":"False","reason":"inconclusive","single":"gpu-all","singleCheckMS":28.4332,"singleTrainingMS":24.5838,"test":"prepare4","trainingMS":22.7935}}}];
+const el=id=>document.getElementById(id), fmt=(n,d=2)=>n.toLocaleString('zh-CN',{minimumFractionDigits:d,maximumFractionDigits:d});
+function bars(id,arr,unit){
+ const out=el(id);out.replaceChildren();const max=Math.max(...arr.map(v=>v[1]));
+ arr.forEach(([name,val,cost=0],i)=>{
+ const row=document.createElement('div');row.className='row';
+ const text=document.createElement('span');text.textContent=name;row.append(text);
+ const track=document.createElement('div');track.className='track';
+ for(const [type,n]of [['start',cost],[i?'green':'fill',Math.max(0,val-cost)]]){
+ const bar=document.createElement('i');bar.className=type;bar.style.width=100*n/max+'%';track.append(bar)}
+ row.append(track);const b=document.createElement('b');b.textContent=fmt(val,unit==='秒'?3:2)+' '+unit;b.className='val';row.append(b);out.append(row)})
+}
+function render(){
+ const v=data[+el('host').value], t=v.t, n=+el('count').value, s=Math.min(60000,Math.max(0,+el('cold').value||0));
+ const a=t.warmCpuMS*n/1024,b=t.warmGpuMS*n/1024+s;
+ el('display').textContent=fmt(n,0)+' 批 · '+fmt(73*n,0)+' 项';
+ bars('totals',[['CPU',a/1000],['GPU',b/1000,s/1000]],'秒');
+ const q=Math.floor(1024*s/(t.warmCpuMS-t.warmGpuMS))+1;
+ el('benefit').textContent=(b===a?'两者相同':(b<a?'GPU':'CPU')+' 预计少用 '+fmt(Math.abs(a-b))+' 毫秒')+'。按当前设置，GPU 从第 '+fmt(q,0)+' 批起总时间较短。';
+ el('scope').textContent='这一轮实测 1,024 批。CPU '+fmt(t.warmCpuMS/1000,3)+' 秒，热 GPU '+fmt(t.warmGpuMS/1000,3)+' 秒，实测启动 '+fmt(t.startGpuMS)+' 毫秒。';
+ const x=v.test[el('job').value];bars('verify',[['纯 GPU',x.singleCheckMS],['联合候选',x.checkMS]],'毫秒');
+ el('ruling').textContent=(x.pick===x.candidate?'联合方案通过复核。':'保留纯 GPU。')+' 候选按'+(x.candidate.includes('specialize')?'各类任务分别交给实测较快的一边':'剩余任务量和实测速度决定下一批分工')+'。前四轮，联合用 '+fmt(x.trainingMS)+' 毫秒，纯 GPU 用 '+fmt(x.singleTrainingMS)+' 毫秒。';
+}
+function reset(){el('cold').value=data[+el('host').value].t.startGpuMS;render()}
+el('host').onchange=reset;el('job').onchange=render;el('reset').onclick=reset;el('warm').onclick=()=>{el('cold').value=0;render()};
+for(const key of ['cold','count'])el(key).oninput=render;
+for(const b of document.querySelectorAll('button[data-n]'))b.onclick=()=>{el('count').value=b.dataset.n;render()};reset();
+</script></html>

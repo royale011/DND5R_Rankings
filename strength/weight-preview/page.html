@@ -112,6 +112,88 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 .class-card li{margin:5px 0}.class-card a{overflow-wrap:anywhere}
 #overview-scope{display:block;margin:12px 0 4px}
 @media(max-width:620px){#classlist{grid-template-columns:1fr}.capability-note{max-width:none}}
+.cove-more{display:none}@media(max-width:820px){.cove-more{display:block}}
+#cove summary{font-size:1.05rem}
+.cove-scope{font-size:.82rem;display:inline-block;margin-left:12px;font-weight:400;color:var(--muted)}
+.cove-controls{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:15px 0 5px}
+.cove-controls label{font-size:.84rem;font-weight:600;color:var(--muted)}
+.cove-controls select{display:block;width:100%;min-width:0;font-size:.93rem;margin-top:4px;padding:.6em}
+.cove-picks{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0 10px}
+.cove-picks button{font-size:.91rem}
+.cove-report{background:var(--tint);padding:15px 18px;border-radius:8px;margin-bottom:14px}
+#cove .cove-report p{margin:5px 0 0;font-size:.93rem}
+#cove-stats,#cove-outcomes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}
+#cove-stats span,#cove-outcomes span{font-size:.84rem}
+#cove-stats b,#cove-outcomes b{display:block;color:var(--accent);font-size:1.42rem}
+#cove-compare tbody th{font-weight:500;background:none}
+#cove-compare tbody tr[data-active]{background:var(--tint)}
+#cove-compare tbody tr[data-active] th{box-shadow:inset 3px 0 var(--accent);color:var(--accent);font-weight:700}
+#cove-compare th.name{min-width:7em}
+@media(max-width:850px){.cove-controls{grid-template-columns:repeat(2,minmax(0,1fr))}#cove-compare tbody th.name{background:var(--paper)}#cove-compare tbody tr[data-active] th.name{background:var(--tint)}}
+@media(max-width:540px){.cove-scope{display:block;margin:4px 0 0 20px}.cove-report{padding:12px}#cove-stats,#cove-outcomes{gap:6px}#cove-stats b,#cove-outcomes b{font-size:1.21rem}.cove-picks{display:grid;grid-template-columns:repeat(2,1fr)}.cove-controls select{font-size:.87rem;padding:.5em .25em}}
+#cove .cove-batch,#retry-work .cove-batch{font-size:1rem;margin:18px 0 8px}
+#cove-archive[hidden],#cove-revision[hidden]{display:none}
+#cove-revision{padding:.8em 1em;border-left:3px solid var(--accent);background:var(--tint)}
+@media(max-width:540px){#cove-outcomes{grid-template-columns:1fr}#cove-outcomes b{display:inline;font-size:1.1rem;margin-left:.7em}}
+#cove-archive{margin-top:16px;border-top:1px solid var(--rule);padding-top:14px}
+#cove-archive summary{font-size:.94rem}
+.cove-modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cove-modes article{border:1px solid var(--rule);border-radius:8px;padding:13px 16px}
+.cove-modes strong{font-size:1.24rem;color:var(--accent);display:block;margin:6px 0}
+.cove-modes p{font-size:.9rem;margin:4px 0}
+@media(max-width:670px){.cove-modes{grid-template-columns:1fr}}
+#spell-info .cove-controls{grid-template-columns:repeat(2,minmax(0,1fr));max-width:38em}
+#sign-teams{margin:12px 0}
+#sign-diff{margin-bottom:10px}
+@media(max-width:540px){#spell-info .cove-controls{grid-template-columns:1fr}}
+.career-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.career-stats div{background:var(--tint);padding:13px 16px;border-radius:9px;font-size:14px}
+.career-stats strong{display:block;color:var(--accent);font-size:25px}
+#career label{min-width:0;max-width:100%}
+#career select{max-width:100%}
+#career table{width:100%;min-width:0;table-layout:fixed}
+#career th,#career td{text-align:right;padding:8px;white-space:normal;width:auto}
+#career th:first-child{text-align:left}
+#career [hidden]{display:none}
+@media(max-width:670px){.career-stats{grid-template-columns:1fr;gap:5px}.career-stats div{display:flex;justify-content:space-between;align-items:center;padding:8px 12px}.career-stats strong{font-size:20px}#career th,#career td{padding:6px 4px;font-size:13px}}
+@media(min-width:1080px){#recovery .choice-controls{grid-template-columns:1.06fr 1.15fr 1.07fr 1.06fr .76fr}}
+@media(min-width:760px) and (max-width:1079px){#recovery .choice-controls{grid-template-columns:repeat(3,minmax(0,1fr))}}
+#rally .choice-controls{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+#egress table{min-width:0;table-layout:fixed}
+#egress th,#egress td{white-space:normal;padding:.52em .28em;font-size:clamp(.76rem,1.75vw,.94rem)}
+#egress th:first-child{text-align:left;width:31%}
+#egress tbody th{background:none;font-weight:500}
+#egress .choice-controls{grid-template-columns:repeat(auto-fit,minmax(min(100%,177px),1fr))}
+@media (max-width:600px){#egress .choice-controls{grid-template-columns:1fr}}
+#rally-net{margin:.8em 0}
+@media(min-width:1010px){#rally .choice-controls:first-of-type{grid-template-columns:1.55fr 1.12fr 1fr .8fr}}
+.recovery-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.recovery-pair article{padding:14px;background:var(--bg);border-radius:10px;min-width:0}
+.recovery-pair h3,.recovery-pair p{margin:.15rem 0 .45rem}
+.recovery-pair p,.recovery-pair small{color:var(--muted)}
+.recovery-pair article>div{display:flex;align-items:baseline;gap:3px 12px;flex-wrap:wrap;justify-content:space-between;border-top:1px solid var(--rule);padding:9px 0 2px;margin-top:8px}
+.recovery-pair strong{font-size:1.1rem;color:var(--accent)}
+.recovery-pair small{flex-basis:100%}
+#choices [hidden]{display:none}
+.choice-controls{display:grid;gap:.85rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,206px),1fr))}
+.choice-controls label{font-size:.87rem;color:var(--muted);min-width:0}
+.choice-controls select{display:block;margin-top:4px;width:100%;font-size:.96rem}
+.choice-plot{padding:.25rem 0 .6rem}
+.choice-line{display:grid;align-items:center;grid-template-columns:4rem 5.6rem minmax(70px,1fr) 10rem;gap:1rem;margin-top:1rem}
+.choice-line strong{text-align:right;font-size:1.23rem;color:var(--accent)}
+.choice-extent{text-align:right;font-size:.92rem}
+.choice-track{height:3px;background:var(--rule);position:relative;margin:0 .4em}
+.choice-track span,.choice-track b{position:absolute;background:var(--accent);top:50%}
+.choice-track span{height:6px;min-width:1px;transform:translateY(-50%);border-radius:4px;opacity:.57}
+.choice-track b{width:13px;height:13px;box-shadow:0 0 0 2px var(--paper);transform:translate(-50%,-50%);border-radius:50%}
+.choice-scale{display:flex;justify-content:space-between;grid-column:3;grid-row:1;color:var(--muted);font-size:.84rem}
+.choice-caption{margin-top:.3rem;font-size:.87rem;color:var(--muted)}
+.choice-message{padding:12px 16px;background:var(--tint);border-left:3px solid var(--accent);margin:.6rem 0 1rem}
+.choice-list table{min-width:0;width:100%;table-layout:fixed}
+.choice-list :is(th,td){white-space:normal;width:auto;text-align:right;padding:6px 8px}
+.choice-list th:first-child{text-align:left;width:34%}
+.choice-list th:nth-child(2),.choice-list td:nth-child(2){width:29%;text-align:left}
+@media(max-width:620px){.choice-line{grid-template-columns:2.6rem 4.7rem 1fr;gap:.7rem .55rem}.choice-line strong{font-size:1rem}.choice-extent{grid-column:3;font-size:.83rem}.choice-caption .choice-extent{display:none}.choice-list :is(th,td){font-size:13px;padding:5px 2px}.choice-controls{gap:.5rem}}
 </style>
 <main>
 <header><div><div class="eyebrow">DND 5R　／　离线调权</div><h1>换一种团风，谁能多做些事？</h1></div>
@@ -139,6 +221,297 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <table aria-label="当前配比对净增差异和角色先后的影响"><thead><tr><th>表现类别</th><th>占总分</th><th>对分差的贡献</th><th>去掉这一类后<br>交换先后 / 变为同分</th></tr></thead>
 <tbody id="impactrows"></tbody></table>
 <p class="fine">权重是你给这一类表现的比重。“对分差的贡献”说明它拉开了多少角色之间的差距，负数表示抵消了一部分差距。最后一列比较所有角色配对：去掉这一类后，有多少对交换先后，或从分数不同变成同分。这些数值只解释已有测试，不说明哪一类天然更重要。</p>
+</details>
+</section>
+<section class="panel" id="choices">
+<details id="choice-box">
+<summary>配法会改变先后吗？诗人与法师<span class="cove-scope">独立试算</span></summary>
+<p>让诗人、法师和普通替补轮流站在同一位置。图上显示队伍相对替补多完成了多少，单位为百分点。每种打法先分到固定份额，再分给其中的选择。</p>
+<div class="choice-controls">
+<label>看哪项结果<select id="choice-target">
+<option value="delivered">13 级 · 巨像带件返回</option>
+<option value="returned">13 级 · 巨像全员带件返回</option>
+<option value="arrived">13 级 · 巨像直接传到门旁</option>
+<option value="station">13 级 · 税站结盟并交付</option>
+<option value="tier">旧题库 · 按阶段看整日</option>
+<option value="level">旧题库 · 按等级看整日</option>
+</select></label>
+<label id="choice-level-field">等级或阶段<select id="choice-level"></select></label>
+<label id="choice-condition-field"><span id="choice-condition-label">战后决定</span><select id="choice-condition"></select></label>
+<label id="choice-policy-field">七环位<select id="choice-policy">
+<option value="normal">不刻意留给传送术</option>
+<option value="own">待评角色为传送预留</option>
+<option value="all">所有准备传送的人预留</option>
+<option value="release">遇险时可提前动用</option>
+</select></label>
+<label id="choice-grid-field">量距<select id="choice-grid"><option value="square">斜格五尺</option><option value="alternating">交替五／十尺</option></select></label>
+</div>
+<p class="fine" id="choice-scope"></p>
+<div class="choice-plot" id="choice-plot" aria-live="polite"></div>
+<p class="choice-message" id="choice-conclusion"></p>
+<details class="choice-list"><summary>查看每条成长路线的份额和实测净增</summary>
+<p class="fine">诗人分两种打法，法师分三种。每种打法内，十三级常备与不常备传送术各占一半。同一选择下有多条路线时，共用这一半。十三级选法用来辨认成长路线，低等级不会提前得到这些法术。</p>
+<table aria-label="每条路线对本职的份额和净增"><thead><tr><th>本职与打法</th><th>十三级选法</th><th>份额</th><th>净增</th></tr></thead><tbody id="choice-rows"></tbody></table>
+</details>
+<p class="fine">范围显示同一条件下整条路线的最低和最高值。它不表示抽样误差。试算尚未覆盖所有法术、入口和救援办法，不计入正式榜单，也不受上方调权影响。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-19-choices.md">查看任务条件、复验与局限</a></p>
+</details>
+</section>
+<section class="panel" id="recovery">
+<details id="recovery-box">
+<summary>巨像取件 · 谁去，谁先撤？<span class="cove-scope">13 级独立试算</span></summary>
+<p>队伍知道取走碎片会引发自毁。有人可以先退到洞外，等取件人沿竖井回来。分路后，洞外的人不能隔空治疗，也不能跟着里面的人一起传送。</p>
+<div class="choice-controls">
+<label>取件安排<select id="recovery-choice">
+<option value="solo">尽量只派一人</option>
+<option value="duo">两人，优先带救援者</option>
+<option value="trio">派三人</option>
+<option value="injuries">重伤先撤，留足两人</option>
+<option value="portal">能传送就全员去</option>
+<option value="walk">全员走竖井</option>
+</select></label>
+<label>取件前的准备<select id="recovery-plan">
+<option value="restDivine">可短休，未另备钻石</option>
+<option value="restStone">可短休，备钻石</option>
+<option value="stone">不短休，备钻石</option>
+</select></label>
+<label>比较哪项结果<select id="recovery-metric">
+<option value="delivered">幸存者带齐碎片交付</option>
+<option value="returned">四人带齐碎片返回</option>
+<option value="outside">队伍脱险比例</option>
+<option value="selfSafe">本人脱险</option>
+<option value="otherSafe">其余三人脱险比例</option>
+</select></label>
+<label>开场（每条路线）<select id="recovery-sample"><option value="rounds">原六批 · 1,716 场</option><option value="mirror">另四批 · 1,144 场</option></select></label>
+<label>量距<select id="recovery-mode"><option value="square">斜格五尺</option><option value="alternating">交替五／十尺</option></select></label>
+</div>
+<p class="fine">两种安排都算上没能走到取件室的开场。队伍重分任务后，普通替补的同伴也能调整做法。百分比按所选项目计算，净增为本队减去同批替补队，单位为百分点。</p>
+<div class="recovery-pair" id="recovery-compare" aria-live="polite"></div>
+<h3>同一批取件人承担了多少风险？</h3>
+<p id="recovery-risk" class="choice-message" aria-live="polite"></p>
+<p class="fine">这里只核对实际分路的记录，合看十一条配法与普通替补。不同路线会重复同一开场。死亡、脱险和安危未决分开记录，脱险不保证交付。没有可用绳路、人员或负重余量时维持集结。重伤指生命值不超过一半。选“能传送就全员去”时，缺少传送术的队伍优先派两人。</p>
+<p class="fine">本试算沿用上方的配法份额，加入现场复活、取件重试和分路，不改正式成绩。比较的是下层入口的一条路线。短休要求确实休满一小时。备钻石时每队有一颗价值 300 金币的钻石。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-19-recovery.md">查看原作依据和逐场复核</a></p>
+</details>
+</section>
+<section class="panel" id="rally">
+<details id="rally-box">
+<summary>队友在楼下，什么时候上来？<span class="cove-scope">13 级 · 接应试算</span></summary>
+<p>本组保留早期的井口视线判定，另见<a href="#egress" id="show-egress">复核楼板遮挡后的撤离对照</a>。队伍听说取件会引发自毁，还不知道墙后藏着守卫。取件人在上层，接应者在低 15 尺的平台。震动传到楼下时，接应者看不到上面的伤势。</p>
+<div class="choice-controls">
+<label>约定的做法<select id="rally-policy">
+<option value="distress">听见交锋或明确求援就上楼</option>
+<option value="quietCall">只认明确求援或失约</option>
+<option value="watch">先看井口，等一轮</option>
+<option value="call">还在上层就喊，交锋也上楼</option>
+<option value="sequential">一震动就上楼</option>
+<option value="wait">等一轮，只看是否已过平台</option>
+<option value="pair">取件人和接应者一起进去</option>
+<option value="solo">接应者跟着其他人先撤出</option>
+</select></label>
+<label>准备和休整<select id="rally-plan">
+<option value="restDivine">可以短休，未另备钻石</option>
+<option value="restStone">可以短休，备钻石</option>
+<option value="stone">不短休，备钻石</option>
+</select></label>
+<label>每条路线的开场<select id="rally-sample"><option value="rounds">原六批 · 1,716 场</option><option value="mirror">另四批 · 1,144 场</option></select></label>
+<label>量距<select id="rally-mode"><option value="square">斜格五尺</option><option value="alternating">交替五／十尺</option></select></label>
+</div>
+<p class="choice-message" id="rally-notice"></p>
+<div aria-live="polite">
+<div id="rally-pair" class="recovery-pair"></div>
+<p class="fine" id="rally-scope"></p>
+<h3>把没走到取件室的队伍也算回来</h3>
+<div class="choice-controls">
+<label>相对普通替补的净增（百分点）<select id="rally-metric"><option value="delivered">幸存者带齐碎片交付</option><option value="returned">四人带件返回</option><option value="outside">全队脱险比例</option><option value="selfSafe">本人脱险</option><option value="otherSafe">其余三人脱险比例</option></select></label>
+</div>
+<div id="rally-net" class="recovery-pair"></div>
+</div>
+<p class="fine">净增按全部开场和原有配法份额计算，范围来自各条完整路线。没有合适接应者时按可用人手分工，不能分路时仍然集结。备钻石时每队有一颗价值 300 金币的钻石。这里不改正式权重。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-19-rally.md">查看规则、情报与逐场检验</a></p>
+</details>
+</section>
+<section class="panel" id="egress">
+<details id="egress-box">
+<summary>救醒以后，谁能撤出来？<span class="cove-scope">13 级 · 同场撤离</span></summary>
+<p>这里只看接应者到场就救醒取件人的场次。先固定同一次救治，再换接应者的下一步。试着切换谁先行动，观察风险落在谁身上。</p>
+<div class="choice-controls">
+<label>救醒后的先后<select id="egress-next"><option value="all">全部顺序</option><option value="patient">取件人先行动</option><option value="guards">守卫先行动</option></select></label>
+<label>上楼的信号<select id="egress-cue"><option value="quietCall">明确求援或失约</option><option value="distress">听见交锋也上楼</option></select></label>
+<label>准备和休整<select id="egress-plan"><option value="restDivine">可短休，未另备钻石</option><option value="restStone">可短休，备钻石</option><option value="stone">不短休，备钻石</option></select></label>
+<label>开场<select id="egress-sample"><option value="six">原六批</option><option value="four">另四批</option></select></label>
+<label>量距<select id="egress-grid"><option value="square">斜格五尺</option><option value="alternating">交替五／十尺</option></select></label>
+</div>
+<p class="fine" id="egress-n"></p>
+<table aria-label="相同救治后双方各自脱险和最终交付的次数"><thead><tr><th scope="col">接应者怎么做</th><th scope="col">接应者<br>脱险</th><th scope="col">取件人<br>脱险</th><th scope="col">两人都<br>脱险</th><th scope="col">交付<br>成功</th></tr></thead><tbody id="egress-results"></tbody></table>
+<p class="choice-message" id="egress-delta" aria-live="polite"></p>
+<p class="fine">“立即下井”允许在移动足够时冒着借机攻击撤离。“让绳”要求改抓井壁的运动检定成功。“看行动顺序”只在已公开或现场已确认取件人能先于守卫行动时选择立即下井，其余情况优先避免借机攻击。</p>
+<p class="fine">备钻石时每队一颗，价值 300 金币。采用楼板遮挡视线、剩九轮行动的对照。数字是模拟记录，同一开场会用于不同配法，不能直接换算成职业得分。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-19-egress.md">查看退路、资源和完整开场</a></p>
+</details>
+</section>
+<section class="panel" id="career">
+<details id="career-box">
+<summary>构筑试算 · 多带一壶箭，或换一道法术，差距会有多大？<span class="cove-scope">独立对照</span></summary>
+<p>固定成长路线，换入同一支队伍。下面的选择独立于正式榜单和页面上方的权重。正值表示先写出的路线领先。切换队伍或批次可检查差距是否稳定。</p>
+<div class="row">
+<label>等级 <select id="career-tier"><option value="1">T1 · 1–4 级</option><option value="2">T2 · 5–10 级</option><option selected value="3">T3 · 11–16 级</option><option value="4">T4 · 17–20 级</option></select></label>
+<label>队伍与开场 <select id="career-party"><option selected value="both/0">两队两批等权</option><option value="mixed/0">混合队</option><option value="bard/0">固定诗人队</option><option value="both/1">第一批</option><option value="both/2">第二批</option></select></label>
+<button id="career-reset" type="button">重置本试算</button>
+</div>
+<h3>远程武器专家和纯职战斗大师</h3>
+<p class="fine">按冒险日 50% 和现场岗位 22% 计算，单位为加权百分点。未加入伤害和独立场景。默认两边采用同样的法术组合和备箭条件。</p>
+<div class="cove-controls">
+<label>买箭和回收<select id="career-gear"><option value="20">战士起装 20 支</option><option selected value="40">40 支 · 加购 2 GP</option><option value="60">60 支 · 加购 4 GP</option><option value="recover">20 支 · 有一分钟回收</option></select></label>
+<label>魔法学徒的选择<select id="career-magic"><option selected value="original">神导术和治愈真言</option><option value="control">神导术和纠缠术</option><option value="change2">获得第二击时换治愈真言</option><option value="change3">获得第三击时换治愈真言</option><option value="custom">四套配法 · 调整占比</option></select></label>
+<label>兼职后再用法术位<select id="career-plan"><option selected value="0">按原策略决定</option><option value="4">只用起源免费次数</option><option value="5">用另一批选择用法</option></select></label>
+</div>
+<p class="fine">按向导背景的金币方案购置物品，战士起装含 20 支箭。每多买 20 支和一个箭袋花 2 GP。若选向导的装备包，直接多得 20 支，但另有装备和余款差异。</p>
+<p class="fine" hidden id="career-gear-note">此物资对照只跑了原稿法术和原策略。回收要求打完、无人追击并有一分钟可用。</p>
+<div id="career-mixbox" hidden><label for="career-portion">治愈真言占比 <output id="career-label"></output>，其余选纠缠术</label>
+<input id="career-portion" type="range" min="0" max="100" value="50" step="1">
+<p class="fine">固定星光飞舞，另一个戏法在神导术与荆棘之鞭之间等分。调整的是整条路线的比例，不会让同一个人遇到题目再换法术。</p>
+<label><input type="checkbox" id="career-fixed"> 兼职固定用原稿，只给纯职取平均</label></div>
+<div class="career-stats" aria-live="polite">
+<div>兼职相对普通替补<strong id="career-mine"></strong></div>
+<div>兼职相对纯职长弓<strong id="career-bow"></strong></div>
+<div>兼职相对三种纯职平均<strong id="career-three"></strong></div>
+</div>
+<p class="fine" id="career-point"></p>
+<table aria-label="同一职业内的打法差别"><thead><tr><th>纯职打法</th><th>纯职相对替补</th><th>兼职减纯职</th></tr></thead><tbody id="career-styles"></tbody></table>
+<h3>法师的两套法术书</h3>
+<p class="fine">先按升级顺序追踪每本书和专长，再改变两种路线的比例。下方为冒险日和现场岗位的加权百分点。原配比来自项目假设。</p>
+<div class="row">
+<label>法师子职 <select id="career-school"><option value="Diviner" selected>预言师</option><option value="Abjurer">防护师</option><option value="Evoker">塑能师</option><option value="Illusionist">幻术师</option><option value="Bladesinger">剑咏者</option><option value="Conjurer">咒法师 · 启封奥秘</option><option value="Enchanter">惑控师 · 启封奥秘</option><option value="Necromancer">死灵师 · 启封奥秘</option><option value="Transmuter">变化师 · 启封奥秘</option></select></label>
+<label for="career-share">侦察路线占 <output id="career-share-label">25%</output>，其余为混合路线</label>
+</div>
+<input id="career-share" type="range" min="0" max="100" step="1" value="25">
+<div class="career-stats" aria-live="polite">
+<div>按当前比例，相对替补<strong id="career-weighted"></strong></div>
+<div>相对原配比的变化<strong id="career-weight-change"></strong></div>
+<div>若把每张当级配卡等权<strong id="career-naive"></strong></div>
+</div>
+<p class="fine" id="career-book-note"></p>
+<h3>诗人的魔法奥秘和短休</h3>
+<p class="fine">这里单看五个冒险日，单位为任务净增的百分点。10 级时一条路线补治疗祷言和护盾术，另一条选力场墙和法术反制。两条路线继续按自己的升级记录选择。</p>
+<label>原先有机会休息的时段 <select id="career-duration"><option value="0" selected>原题短休</option><option value="1">仅十分钟 · 不施祷言</option><option value="2">仅十分钟 · 可施祷言</option></select></label>
+<div class="career-stats" aria-live="polite">
+<div>优先恢复，相对优先控场<strong id="career-bard"></strong></div>
+<div>另选 AU 专长，相对优先控场<strong id="career-au"></strong></div>
+<div>十分钟内，允许祷言多完成多少<strong id="career-effect"></strong></div>
+</div>
+<p class="fine" id="career-cost-note"></p><p class="fine">AU 指另行开放《Arcana Unleashed》。专长分支已在 8 级付出选择代价。第三项只比较同一条恢复路线有无祷言，不受上方休整选项影响。</p>
+<p class="fine">每个条件两批各 256 次。角色走完固定路线后再汇总，试算占比不代表社区选取率。旧题仍有未接入的法术、物品和后续行动，零差距只反映这组任务。</p>
+</details>
+</section>
+<section class="panel" id="cove-panel">
+<details id="cove">
+<summary>海湾试验 · 谁能接回队友，谁能带回宝石？<span class="cove-scope">10 级 · 2D</span></summary>
+<p>每组使用同一批 64 个开场，包含没有到达龙巢的队伍。先看可否继续尝试，再看先前的分段对照。这里的选项不改动正式榜单。</p>
+<div class="cove-controls">
+<label>同行队伍<select id="cove-team"><option value="fixed">固定诗人队</option><option value="mixed">混合队</option></select></label>
+<label>评测席<select id="cove-role"><option value="druid">德鲁伊</option><option value="moon">月亮结社</option></select></label>
+<label>准备方案<select id="cove-plan"><option value="direct">直接侦察</option><option value="aura">使用行动无踪</option></select></label>
+<label>开场<select id="cove-sample"><option value="check">新开场复核</option><option value="prior">原有开场</option></select></label>
+<label>斜格<select id="cove-grid"><option value="square">每格 5 尺</option><option value="alternating">5、10 尺交替</option></select></label>
+</div>
+<p id="cove-mission" class="fine"></p>
+<section aria-labelledby="cove-patience-title">
+<h3 class="cove-batch" id="cove-patience-title">出发前没藏好，再试一次有用吗？</h3>
+<p class="fine">两次都没藏好时，短耐心组停止这次潜入。常规组只在知道自己失败、机会还在且来得及时再试，第一次藏好就走。每次都花动作。两组返程按同一会合时限处理。</p>
+<div id="cove-patience" class="cove-modes" aria-live="polite"></div>
+<p id="cove-standin" class="fine"></p>
+<p class="fine">次数只代表已确认装回两颗宝石。未完成的其他救援路线仍待核对。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-17-retry.md">查看逐场核验和另六道题</a></p>
+</section>
+<h3 class="cove-batch">先前的单项对照 · B12 遇袭后，能把方位带回来吗？</h3>
+<div class="cove-report" role="status" aria-live="polite" aria-atomic="true">
+<strong>常规合作 · 受伤后按已知情况决定是否再次变形、求援或撤回</strong>
+<div id="cove-outcomes"></div>
+<p id="cove-calls"></p><p id="cove-aid"></p><p id="cove-result"></p><p id="cove-quiet"></p>
+</div>
+<p class="fine">64 个开场全部计入，包含没到 B12 的场次。洞内倒地单列，发出信号或队友出发都不算已经获救。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-17-rendezvous.md">查看接应与交付记录</a></p>
+<section id="cove-courier" hidden>
+<h3 class="cove-batch">混合队 · 如果这趟直接去取宝石</h3>
+<p class="fine">第一颗留在岸上。德鲁伊用猫头鹰的爪子带走一颗松放的蓝宝石。替补队分别派向导或护卫步行，两边按同样的辨认条件比较。下面是另一条路线，不能同时拿到上方的侦察收益。</p>
+<div class="cove-modes" id="cove-scene" aria-live="polite"></div>
+<p class="fine">未装回包括中途停止、遇警和失去行动能力。这里没有让队友接着尝试其他路线，不能据此断定队伍一定失败。</p>
+</section>
+<section aria-labelledby="cove-observation">
+<h3 class="cove-batch" id="cove-observation"></h3>
+<p class="fine" id="cove-condition"></p>
+<div class="cove-modes" id="cove-plans" aria-live="polite"></div>
+<p class="fine">每种做法都从同一批 64 个开场开始，没能抵达的也算在内。不能把同一个开场里不同路线的好结果相加。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-17-recognition.md">查看取物与撤离记录</a></p>
+</section>
+<section id="cove-spot" hidden aria-labelledby="cove-position-title">
+<h3 class="cove-batch" id="cove-position-title">先前的单项对照 · 看得见宝堆，认得出宝石吗？</h3>
+<p id="cove-look" class="fine"></p>
+<p class="fine" id="cove-cutoff"></p>
+<div id="cove-positions" class="cove-modes" aria-live="polite"></div>
+<p class="fine">返程躲藏只重试自己知道的失败。先给飞回去留足时间，再用约定会合前的空余时间尝试。第一次藏好就走。警报对照另让发现猫头鹰的哨兵在自己回合查看爪中物，能看清才报警。倒地只表示记录结束时生命值为零。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-17-placement.md">查看视线、接应和送件记录</a></p>
+</section>
+<section id="cove-timing" hidden aria-labelledby="cove-pace-title">
+<h3 class="cove-batch" id="cove-pace-title">先前的单项对照 · 什么时候飞进龙巢？</h3>
+<p class="fine" id="cove-crossing"></p>
+<div id="cove-pace" class="cove-modes" aria-live="polite"></div>
+<p class="fine">两种做法都用爪子取物，按实际伤势决定是否再次变形。提前比对要求宝石正好露在能看见的一角。只停步和在入口外回避的结果相同，这一轮追兵都没能发动攻击。</p>
+<p class="fine">多等一轮会改变后面的骰子。第二组把多出的一轮单独掷骰，尽量让原有轮次用回相同的骰子。两组都经过真实的六秒。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-17-threshold.md">查看先攻和回避对照</a></p>
+</section>
+<p id="cove-revision" hidden>以下旧记录曾漏算交替量距的剩余移动，所以这里只显示修正后的试验。</p>
+<details id="cove-archive">
+<summary>查看早期的六种接应对照（旧地图）</summary>
+<p class="fine">以下保留早期的单项对照。旧地图未计入厨房墙的遮挡，侦察者在洞内不呼救也不再变形。下列选项只改变旧对照，不能与上面的结果组合。</p>
+<div class="cove-picks" role="group" aria-label="选择一种团风与基准比较" id="cove-picks"></div>
+<div class="cove-report" role="status" aria-live="polite" aria-atomic="true">
+<strong id="cove-selection"></strong><p id="cove-meaning"></p>
+<div id="cove-stats"></div><p id="cove-effect"></p><p id="cove-change"></p>
+</div>
+<p class="cove-more fine">左右滑动表格查看出动次数、伤亡和消耗。</p>
+<div class="roll" tabindex="0" role="region" aria-label="横向查看全部团风结果">
+<table id="cove-compare"><thead><tr><th class="name" scope="col">团风</th><th id="cove-goal" scope="col">装回</th><th scope="col">替补队</th><th scope="col">净增</th><th scope="col">出动</th><th scope="col">未回岸</th><th scope="col">确认死亡</th><th scope="col">接应法术位</th></tr></thead><tbody></tbody></table>
+</div>
+<p class="fine">前三列数字按任务完成次数计算，净增为评测队减去替补队。后四列只看评测队的岗哨接应。未回岸合计侦察者和接应者的人次，包括仍留在洞内的死者。接应法术位不含重新给向导施法和后续送件。</p>
+<p class="fine" id="cove-limit"></p>
+<p class="fine"><a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-16-tabletop.md">开场记录与裁定依据</a> · 两批开场分别展示，切换团风不会更改正式评分。</p>
+</details>
+</details>
+</section>
+<section class="panel" id="retry-work">
+<details id="workshop">
+<summary>魔像工坊 · 继续施法还是撤离？<span class="cove-scope">17 级 · 4D</span></summary>
+<p>五轮内，停掉一根法柱和打通全队退路各占 42.5 分，限制本体行动占 15 分。选一种事先约定的做法，两队各用自己的行动和法术位。生还另列，不改榜单。</p>
+<div class="row">
+<label>重试办法 <select id="work-limit">
+<option value="move-wounded">生命值过半才再试</option>
+<option value="move-short">每人最多两次</option>
+<option value="move-third">每人最多三次</option>
+<option value="move-usual">允许试到第四轮</option>
+<option value="usual">允许试到第四轮，停柱后稍晚走</option>
+</select></label>
+<label>牧师或替补的位置 <select id="work-room">
+<option value="all">两种站位合看</option><option value="near">13 室 · 与法柱同室</option><option value="apart">11c 室 · 与本体同室</option>
+</select></label>
+</div>
+<p id="work-plan" class="fine"></p>
+<div id="work-teams" class="cove-modes" aria-live="polite"></div>
+<p id="work-diff" class="cove-report"></p>
+<p class="fine">96 个开场分别运行两种救助顺序。两处房间不能直接共享战况。额外证明的退路只在同一时刻确实能带齐四人、保留其他任务成果时计一次，不能用来改写实际伤亡或消耗。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/strength/adventure/retry.md">试验条件和复算步骤</a></p>
+</details>
+</section>
+<section class="panel" id="spell-info">
+<details id="disclosure">
+<summary>魔像工坊 · 报出攻击总值，护盾术能省多少？<span class="cove-scope">信息共享 · 17 级 · 4D</span></summary>
+<p class="fine">法师听到“命中”就要决定是否用护盾术。有的桌还会告知攻击总值和是否重击，让玩家看出这一次能不能挡住。两种桌都看不到后续伤害，也不提前向敌人透露法术名和目标。</p>
+<div class="cove-controls">
+<label>替换第二名队员<select id="sign-seat">
+<option value="Cleric">牧师</option><option value="Paladin">圣武士</option><option value="Wizard">法师</option><option value="Fighter">战士</option><option value="Barbarian">野蛮人</option>
+</select></label>
+<label>敌人如何用反应<select id="sign-style">
+<option value="guard">挥剑后先留着反应</option><option value="first">有机会就反制</option><option value="triage">猜对方要救人就放过</option>
+</select></label>
+</div>
+<p id="sign-tactic" class="fine"></p>
+<div aria-live="polite" aria-atomic="true">
+<div id="sign-teams" class="cove-modes"></div>
+<p id="sign-diff" class="cove-report"></p>
+</div>
+<p class="fine">同一批 128 个开场。法师和魔契师在法柱旁，游荡者在另一间房。第二个位置和两名施法者一起行动，对照队在这个位置放普通替补。选法师时队里有两名法师，分别付费。</p>
+<p class="fine">每个开场都算进分母。任务满分 100，停柱和撤回各占 42.5，压制本体占 15。生还分别看第二名队员和其余三人的平均值。这里的选择只影响这组对照，正式分和下方榜单不变。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/strength/adventure/spell-notice.md">规则与复算步骤</a></p>
 </details>
 </section>
 <section class="panel" id="classpanel">
@@ -177,4 +550,18 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <script id="model" type="application/octet-stream">@@DATA@@</script>
 <script>@@ENGINE@@</script>
 <script>@@UI@@</script>
+<script type="application/json" id="cove-data">@@COVEJSON@@</script>
+<script>@@COVEUI@@</script>
+<script type="application/json" id="sign-data">@@SIGNDATA@@</script>
+<script>@@SIGNUI@@</script>
+<script type="application/json" id="career-data">@@CAREERS@@</script>
+<script type="application/json" id="recovery-data">@@RECOVERYDATA@@</script>
+<script>@@RECOVERYUI@@</script>
+<script type="application/json" id="rally-data">@@RALLYDATA@@</script>
+<script>@@RALLYUI@@</script>
+<script type="application/json" id="egress-data">@@EGRESSDATA@@</script>
+<script>@@EGRESSUI@@</script>
+<script>@@CAREERUI@@</script>
+<script type="application/json" id="choice-data">@@CHOICEDATA@@</script>
+<script>@@CHOICEUI@@</script>
 </html>

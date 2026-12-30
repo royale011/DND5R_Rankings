@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>谁去赶车，谁去救人？ · 冒险日 1A</title>
+<style>
+:root{--ink:#162e2c;--green:#086357;--rust:#97471c;--line:#cbd9d2;--muted:#4b625c;--pale:#e6f0e8;--paper:#faf9f3}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.6 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(91%,960px);margin:0 auto;padding:18px 0 50px}
+nav,header,.legend,.heading{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+nav,small,.legend,.hint,footer{color:var(--muted);font-size:.89rem}
+nav{border-bottom:1px solid var(--line);padding-bottom:13px}a{color:var(--green);text-underline-offset:4px}
+header{margin-top:22px}h1,h2{font-family:serif;line-height:1.35;margin:.2em 0;text-wrap:balance}
+h1{font-size:clamp(1.72rem,4.5vw,2.75rem)}h2{font-size:1.34rem}
+p{margin:.5em 0 1em;max-width:55em}
+fieldset{margin:20px 0 0;padding:0;border:0;min-width:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+label{font-size:.9rem;font-weight:600;color:var(--green);min-width:0}
+select,button{background:#fff;border:1px solid #98afa6;border-radius:6px;color:var(--ink);font:inherit;font-size:.98rem;font-weight:500;padding:9px 7px}
+select{display:block;margin-top:4px;width:100%;min-width:0}
+.wide{grid-column:1/-1}
+button,summary{cursor:pointer}summary{color:var(--green);font-weight:650}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+section{margin:25px 0}
+.band{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.band>div{border:1px solid var(--line);border-radius:8px;background:#fff;padding:14px}
+.band span,.band small{display:block;font-size:.91rem}
+strong{font-size:clamp(1.38rem,3.8vw,2rem);display:block;line-height:1.46}
+.band div:last-child{background:var(--green);color:white}
+.band div:last-child small{color:#e4ece5}
+.border{margin:14px 0 18px;background:var(--pale);border-left:3px solid var(--green);padding:10px 14px}
+table{width:100%;border-collapse:collapse;margin:12px 0}td,th{padding:7px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}tbody th{font-weight:500}thead{font-size:.89em;color:var(--muted)}
+.bar{display:grid;grid-template-columns:6em minmax(0,1fr) 4.8em;align-items:center;gap:11px;margin:9px 0}
+.mark{background:#dfE7df;height:13px;border-radius:2px;overflow:hidden}
+.mark i{display:block;border-radius:2px;height:100%;background:var(--green)}
+.bar+ .bar i{background:var(--rust)}.bar output{text-align:right;white-space:nowrap}article{margin:15px 0}
+footer{padding-top:12px;border-top:1px solid var(--line)}
+@media(max-width:700px){fieldset{grid-template-columns:repeat(2,minmax(0,1fr))}table,.bar{font-size:.88rem}.band{gap:6px}.band>div{padding:8px}.band small,.band span{font-size:.8rem}td,th{padding:7px 3px}}
+@media(max-width:435px){header{gap:1px}.bar{grid-template-columns:4.6em minmax(0,1fr) 5.6em;gap:7px}main{width:93%}small,.hint,nav,.legend,footer{font-size:.82rem}table{font-size:.78rem}td,th{padding:7px 1px}strong{font-size:1.13rem}.band>div{padding:7px}.band small,.band span{font-size:.74rem}select{font-size:.9rem}h2{font-size:1.2rem}}
+</style>
+<main>
+<nav><b>冒险日 1A　多人分工</b><a href="approach.html">三人先到后怎么办</a><a href="priorities.html">委托顺序对照 →</a></nav>
+<header><h1>谁去赶车，谁去救人？</h1><small>条件试测 · 未进入榜单</small></header>
+<p>伏击之后，四人队要把一车货交给巴森，还要把希尔达活着送回村。法师和普通替补只换一个席位，各自与牧师、魔契师、游荡者组队。分队时只有三人进洞。</p>
+<fieldset aria-label="试算条件">
+<label>开局<select id="source"><option value="repeat">新开局</option><option value="archive">原开局</option></select></label>
+<label>等级<select id="level"><option value="1">一级 · 原章</option><option value="2">二级 · 对照</option></select></label>
+<label>斜格距离<select id="grid"><option value="square">固定五尺</option><option value="alternating">五尺十尺交替</option></select></label>
+<label>批次<select id="part"><option value="all">两批合看</option><option value="first">第一批</option><option value="second">第二批</option></select></label>
+<label class="wide">怎么安排行动<select id="plan">
+<optgroup label="队伍根据情况决定">
+<option value="regular">人手和时间允许就考虑分队</option>
+<option value="noSplit">四人始终同行，各自决定顺序</option>
+<option value="window">四人得过夜，当下有人愿意带路才考虑分队</option>
+<option value="injury">只在伤势迫使全队过夜时考虑分队</option>
+<option value="capacity">有向导且至少还剩两次治疗用槽</option>
+<option value="cautious">谨慎分队</option><option value="bold">愿意多承担一些危险</option>
+<option value="avoidKnown">听说有约十五名地精就保持四人</option>
+<option value="noReport">安排人手时遮去关押地点</option>
+<option value="sameDriver">分队时只考虑魔契师赶车</option>
+</optgroup><optgroup label="指定一种走法，单独查看能力">
+<option value="deliver">整队先交货</option><option value="pursue">整队当天追踪</option>
+<option value="wizard">指定法师或普通替补赶车</option><option value="cleric">指定牧师赶车</option>
+<option value="warlock">指定魔契师赶车</option><option value="rogue">指定游荡者赶车</option>
+</optgroup></select></label>
+</fieldset>
+<p class="hint" id="why"></p>
+<section>
+<div class="band" aria-live="polite">
+<div><span>法师队</span><strong id="full"></strong><small>已确认任务分</small></div>
+<div><span>替补队</span><strong id="ref"></strong><small>已确认任务分</small></div>
+<div><span>差额</span><strong id="diff"></strong><small>百分点</small></div>
+</div>
+<p id="note" class="border"></p>
+<p class="hint" id="bounds"></p>
+</section>
+<section>
+<div class="heading"><h2>任务与脱险</h2><small id="count"></small></div>
+<p class="hint">每行依次比较法师队与替补队。脱险按实际抵达村庄且存活的人数计算。</p>
+<div id="bars"></div>
+<table aria-label="两队实际次数与四人同行对照"><thead><tr><th>场次或人次</th><th>法师队</th><th>替补队</th><th>始终同行<br>法师／替补</th></tr></thead><tbody id="results"></tbody></table>
+<p id="shift"></p>
+</section>
+<section>
+<h2>车交给了谁</h2>
+<table aria-label="驾驶者及同行决定"><thead><tr><th>分工</th><th>法师队</th><th>替补队</th></tr></thead><tbody id="orders"></tbody></table>
+<p class="hint" id="both"></p>
+<details><summary>为什么要分开看两支队伍？</summary>
+<p>一名角色去赶车，能保住货物和自己，却可能让同伴少一次治疗、一次还击或一个交涉者。两支队伍都可以自行安排驾驶者。观察谁有能力打破僵局时，也可以指定同一个席位赶车，再看其余三人的结果。</p>
+</details>
+</section>
+<footer>确认交货占 75%，活着送回希尔达占 25%。伤亡和早救单列。沿用前五区已清理、车队途中没有第二次伏击的条件。这里赶车人到镇后留在当地。<a href="approach.html">另看约定会合后的救援</a>。分队选择不代表玩家偏好比例。<a href="junction.html">了解路口掌握的情报</a></footer>
+</main>
+<script>
+const data=@@REPLAY@@;
+const $=id=>document.getElementById(id),pct=x=>x.toFixed(2)+'%',sg=x=>(x>0?'+':'')+x.toFixed(2);
+const set=(id,s)=>{$(id).textContent=s}, menu=['source','grid','level','part','plan'];
+$('grid').value=data.primary;
+const notes={
+ regular:'第一次试算。知道地点、发现拖痕或有人带路，才考虑分头行动。检查赶车人伤势和关门时间，三人要能救急并有余力。',
+ noSplit:'同一批开局。两队仍会根据自己的状态决定先送货、当天追人，或在路口过夜。',
+ cautious:'需要能带路的人。司机至少还有一半生命值，三人各至少剩四分之三，并保留治疗与医疗包。',
+ bold:'三人都有至少两点生命，允许其中一人浴血。其余约束照常。',
+ noReport:'只在分工时遮去关押地点，保留拖痕、同行承诺和此前开支。',
+ avoidKnown:'口供说明巢穴约有十五名地精。此对照里听到这项消息就不拆队。',
+ sameDriver:'分队条件相同，只有当魔契师符合驾驶条件时才派他离队。',
+ capacity:'多检查两项条件。有人愿意带路，能救急的队员至少还剩两个法术位。',
+ window:'在路口短休后，四人本来要过夜，又有地精愿意立即带路，才检查能否分队。',
+ injury:'短休后有人还在浴血状态，四个人本来要留在路口过夜。能安全赶车、三人有能力继续，才允许分队。',
+ deliver:'先交货，在镇中长休，随后四人回访。',pursue:'四人一起短休后追踪，实际撤回才能取车。'
+};
+function display(){
+ const k=menu.slice(0,4).map(i=>$(i).value).join('/'), plan=$('plan').value;
+ const t=data.cells[k][plan], b=data.cells[k].noSplit;
+ const val=(o,s,f)=>o[s][data.fields.indexOf(f)], pair=(f,o=t)=>['t','r'].map(s=>val(o,s,f)), fmt=v=>v.join(' / ');
+ set('why',notes[plan]||'指定驾驶者的能力对照。照常保留官道战败、到店过晚和洞中未决，不以结局反选司机。');
+ set('full',pct(t.full));set('ref',pct(t.ref));set('diff',sg(t.net));
+ set('note','交货贡献 '+sg(t.cargo)+'，人质贡献 '+sg(t.escort)+' 个百分点。始终同行、各自决定顺序时，两队相差 '+sg(b.net)+' 个百分点。');
+ set('bounds','把未决全部推向两端，差额范围为 '+sg(t.low)+' 至 '+sg(t.high)+' 个百分点。它只反映还缺多少结果。');
+ set('count','每队 '+t.n+' 个开场');
+ $('bars').innerHTML=[['cargo','交货'],['escort','人质送回']].map(([f,l])=>'<article><b>'+l+'</b>'+pair(f).map((v,i)=>'<div class="bar"><span>'+(i?'替补队':'法师队')+'</span><div class="mark"><i style="width:'+100*v/t.n+'%"></i></div><output>'+v+' / '+t.n+'</output></div>').join('')+'</article>').join('');
+ const choices=[['split','分队'],['parley','回应停战'],['h8','接战首领洞'],['rescued8','八小时内救出'],['cargoUnknown','货物未决'],['open','人质未决'],['seatSafe','本人脱险'],['otherSafe','队友脱险'],['dead','死亡'],['unknown','安危未决']];
+ const rows=(arr,base)=>arr.map(([f,l])=>'<tr><th scope="row">'+l+'</th>'+pair(f).map(v=>'<td>'+v+'</td>').join('')+(base?'<td>'+fmt(pair(f,b))+'</td>':'')+'</tr>').join('');
+ $('results').innerHTML=rows(choices,true);
+ $('orders').innerHTML=rows([['chose_wizard','法师或普通替补'],['chose_cleric','牧师'],['chose_warlock','魔契师'],['chose_rogue','游荡者'],['chose_deliver','四人先送货'],['chose_pursue','四人当天追踪'],['chose_regroup','四人再过夜'],['chose_lost','官道战败']],false);
+ set('shift','法师与普通替补本人的脱险率相差 '+sg(t.own)+' 个百分点，另外三名队友的人均脱险率相差 '+sg(t.others)+' 个百分点。');
+ set('both','两队都分头行动的 '+t.bothSplit+' 个开局中，有 '+t.different+' 个开局交给了不同席位的队员。');
+}
+menu.forEach(k=>$(k).addEventListener('change',display));display();
+</script>
+</html>

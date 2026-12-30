@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同一个入口，会来几拨守卫？ · 冒险日 2E 与 1C</title>
+<style>
+:root{color-scheme:light dark;--ink:#143d38;--sub:#4c605f;--line:#ccd8d3;--bg:#f9f8f2;--high:#98431e;--sheet:#fff;--wash:#e7f1eb}
+@media(prefers-color-scheme:dark){:root{--ink:#dcf3e8;--sub:#bcd2ca;--line:#476862;--bg:#13211f;--high:#ffbd86;--sheet:#192f2c;--wash:#21423b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:980px;margin:auto;padding:20px 5% 52px}
+nav,footer{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:.94rem}nav b{margin-right:auto}
+h1,h2{font-family:serif;line-height:1.36;margin:26px 0 10px}h1{text-wrap:balance;font-size:clamp(1.78rem,5vw,2.5rem)}h2{font-size:1.33rem}
+a{color:inherit;text-underline-offset:4px}p{margin:10px 0}
+section,footer{border-top:1px solid var(--line);margin-top:22px}
+footer{padding-top:16px}small,.note{color:var(--sub);font-size:.93rem}
+.ctrl,.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;margin:18px 0}
+label{font-weight:650}label,article{min-width:0}select{display:block;margin-top:4px;padding:6px;width:100%;min-height:44px;border:1px solid var(--line);border-radius:7px;color:var(--ink);background:var(--sheet);font:inherit;font-weight:400}
+:focus-visible{outline:3px solid var(--high);outline-offset:3px}
+article{padding:14px 16px;border-radius:8px;background:var(--wash)}
+article+article{background:var(--sheet);color:var(--high);border:1px solid var(--line)}
+strong{display:block;font-size:1.85rem;line-height:1.42}article span{display:block;font-weight:650}
+table{width:100%;border-collapse:collapse;text-align:right}th,td{padding:7px 4px;border-bottom:1px solid var(--line)}
+tr>:first-child{text-align:left}td:last-child{color:var(--high)}
+.notice{padding:10px 14px;border-left:3px solid var(--high);background:var(--wash)}
+@media(max-width:630px){.ctrl{grid-template-columns:1fr}body{font-size:15px}article{padding:10px}.pair{gap:8px}th,td{padding:6px 3px}}
+@media(max-width:366px){.pair{grid-template-columns:1fr}table{font-size:.9rem}main{padding:16px 4% 38px}}
+</style>
+<main>
+<nav><b>冒险日研究　2E / 1C</b><a href="legion.html">返程与接手</a><a href="court.html">查书与补员</a><a href="index.html">权重预览</a></nav>
+<h1>同一个入口，会来几拨守卫？</h1>
+<p>先看 2E 的实跑。法师、牧师、魔契师和游荡者从 31 区回到 33 区，要干扰两处黑门，再让后队真正通过。切换守军的去向和队伍的行动，看看完成同一件事要多付出什么。</p>
+<p class="note">这里对照指定的接触条件。完整表中的其他遭遇仍有未决，结果不用于职业排名。</p>
+<div class="ctrl">
+<label>35 区补员的去向<select id="post"><option value="entrance">派两人到 33 区</option><option value="post">留在兵营</option></select></label>
+<label>比较哪些开局<select id="scope"><option value="books">查书后返程 · 21 次</option><option value="books-A">查书后返程 · 第一批 7 次</option><option value="books-B">查书后返程 · 第二批 14 次</option><option value="before-relief">补员前就已返程 · 50 次</option><option value="opening">原始开局 · 128 次</option></select></label>
+<label>过门时如何行动<select id="stage"><option value="aid">用剩余动作、选落点、清场急救</option><option value="aim">用剩余动作、选落点</option><option value="turn">只补上当回合应对</option><option value="old">旧版，等法师跟上才应战</option></select></label>
+<label>另加的遭遇<select id="extra"><option value="file">2d4 名兽人或豺狼人</option><option value="single">一名尸妖（Wight）</option></select></label>
+</div>
+<div aria-live="polite">
+<div class="pair"><article><span>只算原有守军</span><strong id="left"></strong><small>完整交付</small></article><article><span>另外一队赶到</span><strong id="right"></strong><small>完整交付</small></article></div>
+<p class="notice" id="summary"></p>
+<table><thead><tr><th scope="col">同一批开局</th><th scope="col">原有守军</th><th scope="col">另有遭遇</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="note" id="cut"></p>
+<section>
+<h2>同一时点满足了几条掷表条件？</h2>
+<p>假设小队正回到清过大部分守军的分区。下面枚举原表的 16 种有序骰面。0 级不变是本批实况，其他档位用来检验重叠条件。</p>
+<div class="ctrl">
+<label>原书警戒等级<select id="level"><option value="0-0">0 级不变</option><option value="0-1">同时从 0 升至 1</option><option value="5-6">同时从 5 升至 6</option><option value="6-6">已在 6 级</option></select></label>
+<label>当前入口<select id="blocked"><option value="1">已有守军接战</option><option value="0">没有守军接战</option></select></label>
+</div>
+<table><thead><tr><th scope="col">裁定</th><th scope="col">掷表次数</th><th scope="col">至少一次<br>非空</th><th scope="col">平均非空<br>次数</th></tr></thead><tbody id="odds"></tbody></table>
+<p class="note">非空结果可能只是附近有动静。表格不推断 DM 决定掷骰的概率，也不把表上的每项都算成战斗。</p>
+</section>
+<section>
+<h2>1C　能赶在守卫拦住自己之前调包吗？</h2>
+<p class="note">这里保留先前的单次估算。<a href="signal.html">继续看守卫亲眼所见、实际追赶和暗道后的接应</a></p>
+<p>从南侧暗门公开走近展台。调包者敏捷 +3、巧手 +5。两名守卫共用一次先攻。下表只看第一次拿到真卵且没触发锁门的机会。</p>
+<div class="ctrl">
+<label>谁来拦人<select id="grip"><option value="1|1">一人拦截，另一人留守</option><option value="2|1">两人都来拦截</option><option value="1|0">一人只尝试一次</option><option value="2|0">两人各尝试一次</option><option value="0|0">只喊话，不动手</option></select></label>
+<p class="note">前两项允许守卫腾手擒抱，若没能拦住，离开其触及时还可用反应再试。范围两端分别让守卫或玩家在先攻平手时先动。</p>
+</div>
+<table><thead><tr><th scope="col">实际调包者</th><th scope="col">豁免</th><th scope="col">调包未触发锁门</th></tr></thead><tbody id="hands"></tbody></table>
+<p>按所选绕桌路线，往返需要 50 尺。角色速度 30 尺，能靠近调包，仍得设法离开。南侧暗道只通往另一条馆内走廊。这里没有把调包算作交付。</p>
+</section>
+<footer><a href="../work-notes/patrol-20261224/pairs.csv">2E 同场对照</a><a href="../work-notes/patrol-20261224/rolls.csv">逐次掷表</a><a href="../work-notes/patrol-20261224/wing.csv">1C 接触时点</a><a href="../work-notes/patrol-20261224/grip.csv">首次拦截</a></footer>
+</main>
+<script>
+const data=@@PATROL@@;
+const $=id=>document.getElementById(id),value=id=>$(id).value;
+function table(id,rows){
+ const grid=$(id);grid.replaceChildren();
+ for(const row of rows){const tr=grid.insertRow();for(const [i,t] of row.entries()){
+ const td=i?tr.insertCell():tr.appendChild(document.createElement('th'));if(!i)td.scope='row';td.textContent=t;
+ }}
+}
+function update(){
+ const get=id=>data.vault[[value('post'),value('scope'),value('stage'),id].join('|')];
+ const a=get('off'),b=get(value('extra'));
+ $('left').textContent=a.complete+' / '+a.n;$('right').textContent=b.complete+' / '+b.n;
+ const change=(k)=>b[k]===a[k]?'相同':b[k]>a[k]?'多 '+(b[k]-a[k]):'少 '+(a[k]-b[k]);
+ $('summary').textContent='额外遭遇下，'+(b.lost+b.gained===0?'完整交付的开局完全相同。':'有 '+b.lost+' 次原本的完整交付未再确认，新增 '+b.gained+' 次。')+'和原有守军组相比，法术位用量'+change('usages')+(a.usages===b.usages?'':' 个')+'。';
+ $('cut').textContent='有 '+a.returns+' 次实际返程。法术位和伤亡从首次过门起累计至本段停点。'+(a.n>a.returns?'另有 '+(a.n-a.returns)+' 次未进入这个环节，仍留在开局总数中。':'')+'死亡与仍倒地分开计，不代表全队最终安危。';
+ table('rows',[['干扰 31 区黑门','g31'],['干扰 33 区黑门','g33'],['后队实际通过','passage'],['使用法术位总数','usages'],['其中用于治疗真言','words'],['倒地人次','fallen'],['已确认死亡人数','died'],['仍倒地未死亡','incapable']].map(([name,k])=>[name,a[k],b[k]]));
+ table('odds',data.chance[value('level')+'|'+value('blocked')].map((r,i)=>[['有守军就省略','同一次只掷一次','每个原因都掷'][i],...r]));
+ table('hands',[['Fighter','战士','+3'],['Ranger','游侠','+5'],['Rogue','游荡者','+5']].map(([key,name,mod])=>{
+ const [lo,hi]=data.grip[key+'|'+value('grip')];return [name,mod,lo===hi?lo+'%':lo.toFixed(2)+'% – '+hi.toFixed(2)+'%'];
+ }));
+}
+document.querySelectorAll('select').forEach(el=>el.addEventListener('change',update));update();
+</script>
+</html>

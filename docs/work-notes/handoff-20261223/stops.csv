@@ -1,0 +1,238 @@
+﻿program,mode,stop,n
+2E,guide,Kelson,2
+2E,guide,Phaia did not bargain,17
+2E,guide,barracks,1
+2E,guide,black gate approach,1
+2E,guide,contact,6
+2E,guide,courtyard,13
+2E,guide,courtyard approach,8
+2E,guide,laboratory entry,6
+2E,guide,returned,48
+2E,guide,white gate crossing,24
+2E,guide,white gate permission,2
+2E,key,Kelson,2
+2E,key,Phaia did not bargain,17
+2E,key,barracks,1
+2E,key,black gate approach,1
+2E,key,contact,6
+2E,key,courtyard,13
+2E,key,courtyard approach,8
+2E,key,holder unavailable,3
+2E,key,laboratory entry,6
+2E,key,returned,45
+2E,key,white gate crossing,24
+2E,key,white gate permission,2
+2E,relieve,Kelson,2
+2E,relieve,Phaia did not bargain,17
+2E,relieve,barracks,1
+2E,relieve,black gate approach,1
+2E,relieve,contact,6
+2E,relieve,courtyard,13
+2E,relieve,courtyard approach,8
+2E,relieve,laboratory entry,6
+2E,relieve,returned,48
+2E,relieve,white gate crossing,24
+2E,relieve,white gate permission,2
+2E,solo,Kelson,2
+2E,solo,Phaia did not bargain,17
+2E,solo,barracks,1
+2E,solo,black gate approach,1
+2E,solo,contact,6
+2E,solo,courtyard,13
+2E,solo,courtyard approach,8
+2E,solo,holder unavailable,2
+2E,solo,laboratory entry,6
+2E,solo,returned,46
+2E,solo,white gate crossing,24
+2E,solo,white gate permission,2
+2E,voice,Kelson,2
+2E,voice,Phaia did not bargain,17
+2E,voice,barracks,1
+2E,voice,black gate approach,1
+2E,voice,contact,6
+2E,voice,courtyard,13
+2E,voice,courtyard approach,8
+2E,voice,holder unavailable,3
+2E,voice,laboratory entry,6
+2E,voice,returned,45
+2E,voice,white gate crossing,24
+2E,voice,white gate permission,2
+aid-chase,chase,Phaia did not bargain,12
+aid-chase,chase,black gate approach,3
+aid-chase,chase,contact,7
+aid-chase,chase,courtyard,5
+aid-chase,chase,courtyard approach,2
+aid-chase,chase,laboratory companions,29
+aid-chase,chase,laboratory entry,10
+aid-chase,chase,returned,59
+aid-chase,chase,white gate crossing,1
+aid-hold,hold,Kelson,1
+aid-hold,hold,Phaia did not bargain,4
+aid-hold,hold,barracks,1
+aid-hold,hold,black gate approach,2
+aid-hold,hold,contact,1
+aid-hold,hold,courtyard,2
+aid-hold,hold,courtyard approach,1
+aid-hold,hold,laboratory companions,15
+aid-hold,hold,laboratory entry,9
+aid-hold,hold,returned,91
+aid-hold,hold,white gate crossing,1
+aid-post,post,Kelson,1
+aid-post,post,black gate approach,10
+aid-post,post,laboratory companions,1
+aid-post,post,returned,115
+aid-post,post,white gate crossing,1
+aid-unassisted,unassisted,Phaia did not bargain,6
+aid-unassisted,unassisted,black gate approach,1
+aid-unassisted,unassisted,contact,15
+aid-unassisted,unassisted,courtyard,16
+aid-unassisted,unassisted,courtyard approach,2
+aid-unassisted,unassisted,laboratory companions,34
+aid-unassisted,unassisted,laboratory entry,9
+aid-unassisted,unassisted,returned,41
+aid-unassisted,unassisted,white gate crossing,2
+aid-unassisted,unassisted,white gate permission,2
+door,far,Phaia did not bargain,32
+door,far,barracks,1
+door,far,black gate approach,2
+door,far,contact,5
+door,far,courtyard,10
+door,far,courtyard approach,5
+door,far,laboratory entry,1
+door,far,returned,70
+door,far,white gate permission,2
+door,near,Kelson,2
+door,near,Phaia did not bargain,17
+door,near,barracks,1
+door,near,black gate approach,1
+door,near,contact,6
+door,near,courtyard,13
+door,near,courtyard approach,8
+door,near,laboratory entry,6
+door,near,returned,48
+door,near,white gate crossing,24
+door,near,white gate permission,2
+equipped-chase,chase,Phaia did not bargain,9
+equipped-chase,chase,contact,23
+equipped-chase,chase,courtyard,49
+equipped-chase,chase,courtyard approach,7
+equipped-chase,chase,laboratory entry,6
+equipped-chase,chase,returned,33
+equipped-chase,chase,white gate permission,1
+equipped-hold,hold,Phaia did not bargain,13
+equipped-hold,hold,barracks,3
+equipped-hold,hold,black gate approach,2
+equipped-hold,hold,contact,20
+equipped-hold,hold,courtyard,11
+equipped-hold,hold,courtyard approach,2
+equipped-hold,hold,laboratory entry,2
+equipped-hold,hold,returned,74
+equipped-hold,hold,white gate permission,1
+equipped-post,post,Phaia did not bargain,2
+equipped-post,post,black gate approach,2
+equipped-post,post,contact,3
+equipped-post,post,courtyard,5
+equipped-post,post,courtyard approach,3
+equipped-post,post,laboratory entry,3
+equipped-post,post,returned,109
+equipped-post,post,white gate permission,1
+guards,chase,Phaia did not bargain,4
+guards,chase,black gate approach,2
+guards,chase,contact,28
+guards,chase,courtyard,10
+guards,chase,courtyard approach,3
+guards,chase,laboratory companions,20
+guards,chase,laboratory entry,18
+guards,chase,returned,41
+guards,chase,white gate permission,2
+guards,defend-chase,Phaia did not bargain,34
+guards,defend-chase,black gate approach,2
+guards,defend-chase,contact,6
+guards,defend-chase,courtyard,21
+guards,defend-chase,courtyard approach,3
+guards,defend-chase,laboratory companions,20
+guards,defend-chase,laboratory entry,6
+guards,defend-chase,returned,34
+guards,defend-chase,white gate permission,2
+guards,defend-hold,Phaia did not bargain,13
+guards,defend-hold,barracks,1
+guards,defend-hold,black gate approach,5
+guards,defend-hold,contact,3
+guards,defend-hold,courtyard,3
+guards,defend-hold,courtyard approach,4
+guards,defend-hold,laboratory companions,11
+guards,defend-hold,laboratory entry,8
+guards,defend-hold,returned,78
+guards,defend-hold,white gate permission,2
+guards,defend-hold-post,Phaia did not bargain,14
+guards,defend-hold-post,barracks,1
+guards,defend-hold-post,black gate approach,5
+guards,defend-hold-post,courtyard,1
+guards,defend-hold-post,laboratory companions,5
+guards,defend-hold-post,laboratory entry,2
+guards,defend-hold-post,returned,98
+guards,defend-hold-post,white gate permission,2
+guards,defend-post,Phaia did not bargain,13
+guards,defend-post,black gate approach,8
+guards,defend-post,laboratory companions,4
+guards,defend-post,laboratory entry,2
+guards,defend-post,returned,99
+guards,defend-post,white gate permission,2
+guards,hold,Phaia did not bargain,3
+guards,hold,barracks,1
+guards,hold,black gate approach,3
+guards,hold,contact,7
+guards,hold,courtyard,1
+guards,hold,courtyard approach,4
+guards,hold,laboratory companions,11
+guards,hold,laboratory entry,14
+guards,hold,returned,82
+guards,hold,white gate permission,2
+guards,hold-post,Phaia did not bargain,7
+guards,hold-post,barracks,1
+guards,hold-post,black gate approach,4
+guards,hold-post,courtyard,1
+guards,hold-post,laboratory companions,6
+guards,hold-post,laboratory entry,6
+guards,hold-post,returned,101
+guards,hold-post,white gate permission,2
+guards,post,Phaia did not bargain,7
+guards,post,black gate approach,7
+guards,post,laboratory companions,7
+guards,post,laboratory entry,5
+guards,post,returned,100
+guards,post,white gate permission,2
+guards,unassisted,Phaia did not bargain,2
+guards,unassisted,black gate approach,1
+guards,unassisted,contact,24
+guards,unassisted,courtyard,34
+guards,unassisted,courtyard approach,9
+guards,unassisted,laboratory companions,31
+guards,unassisted,laboratory entry,10
+guards,unassisted,returned,11
+guards,unassisted,white gate crossing,3
+guards,unassisted,white gate permission,3
+pursuit,far,barracks,1
+pursuit,far,courtyard,119
+pursuit,far,courtyard approach,6
+pursuit,far,white gate permission,2
+pursuit,near,barracks,1
+pursuit,near,courtyard,72
+pursuit,near,courtyard approach,29
+pursuit,near,white gate crossing,24
+pursuit,near,white gate permission,2
+rescue,guide,courtyard,1
+rescue,guide,returned,1
+rescue,key,courtyard,1
+rescue,key,returned,3
+rescue,relieve,courtyard,1
+rescue,relieve,returned,1
+rescue,solo,courtyard,1
+rescue,solo,returned,3
+rescue,voice,courtyard,1
+rescue,voice,returned,3
+reserve,guide,returned,1
+reserve,key,returned,6
+reserve,relieve,returned,1
+reserve,solo,returned,4
+reserve,voice,returned,6

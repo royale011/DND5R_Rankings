@@ -1,0 +1,101 @@
+﻿cls,choice,spell,uses
+Bard,control_shared_support,Counterspell/slot,12584
+Bard,control_shared_support,Dimension Door/slot,11032
+Bard,control_shared_support,Disintegrate/wish,3966
+Bard,control_shared_support,Dissonant Whispers/slot,114547
+Bard,control_shared_support,Dissonant Whispers/wish,1
+Bard,control_shared_support,Fireball/wish,1879
+Bard,control_shared_support,Heal/wish,6115
+Bard,control_shared_support,Healing Word/slot,68307
+Bard,control_shared_support,Hold Monster/wish,2950
+Bard,control_shared_support,Holy Nova/wish,390
+Bard,control_shared_support,Hypnotic Pattern/slot,81770
+Bard,control_shared_support,Mass Heal/slot,3061
+Bard,control_shared_support,Plane Shift/wish,12236
+Bard,control_shared_support,Power Word Heal/slot,2305
+Bard,control_shared_support,Power Word Kill/slot,275
+Bard,control_shared_support,Sending/wish,1950
+Bard,control_shared_support,Shatter/wish,837
+Bard,control_shared_support,Shield/slot,26452
+Bard,control_shared_support,Synaptic Static/slot,244193
+Bard,control_shared_support,Wall of Force/slot,59914
+Bard,low_coverage,Counterspell/slot,12745
+Bard,low_coverage,Dimension Door/slot,11218
+Bard,low_coverage,Disintegrate/wish,3966
+Bard,low_coverage,Dissonant Whispers/slot,92044
+Bard,low_coverage,Dissonant Whispers/wish,1
+Bard,low_coverage,Fireball/wish,2079
+Bard,low_coverage,Heal/slot,16280
+Bard,low_coverage,Healing Word/slot,62567
+Bard,low_coverage,Hold Monster/wish,2950
+Bard,low_coverage,Holy Nova/wish,537
+Bard,low_coverage,Hypnotic Pattern/slot,93290
+Bard,low_coverage,Plane Shift/wish,12236
+Bard,low_coverage,Power Word Heal/slot,2305
+Bard,low_coverage,Power Word Kill/slot,275
+Bard,low_coverage,Sending/wish,1950
+Bard,low_coverage,Shatter/wish,837
+Bard,low_coverage,Shield/slot,28919
+Bard,low_coverage,Synaptic Static/slot,249303
+Bard,low_coverage,Wall of Force/slot,50959
+Cleric,Enhance Ability,Astral Flood/intervention,48828
+Cleric,Enhance Ability,Clairvoyance/intervention,16128
+Cleric,Enhance Ability,Command/slot,405483
+Cleric,Enhance Ability,Healing Word/slot,65121
+Cleric,Enhance Ability,Holy Nova/intervention,19706
+Cleric,Enhance Ability,Mass Heal/slot,11492
+Cleric,Enhance Ability,Sending/intervention,238
+Cleric,Enhance Ability,Spirit Guardians/slot,7655
+Cleric,Silence,Astral Flood/intervention,48828
+Cleric,Silence,Clairvoyance/intervention,16128
+Cleric,Silence,Command/slot,405483
+Cleric,Silence,Healing Word/slot,65121
+Cleric,Silence,Holy Nova/intervention,19706
+Cleric,Silence,Mass Heal/slot,11492
+Cleric,Silence,Sending/intervention,238
+Cleric,Silence,Spirit Guardians/slot,7655
+Cleric,omit Command,Astral Flood/intervention,29555
+Cleric,omit Command,Clairvoyance/intervention,16128
+Cleric,omit Command,Command/intervention,52905
+Cleric,omit Command,Healing Word/slot,103798
+Cleric,omit Command,Holy Nova/intervention,14671
+Cleric,omit Command,Mass Heal/slot,11492
+Cleric,omit Command,Sending/intervention,238
+Cleric,omit Command,Spirit Guardians/slot,8965
+Cleric,omit Spirit Guardians,Astral Flood/intervention,48531
+Cleric,omit Spirit Guardians,Clairvoyance/intervention,16128
+Cleric,omit Spirit Guardians,Command/slot,407200
+Cleric,omit Spirit Guardians,Healing Word/slot,65097
+Cleric,omit Spirit Guardians,Holy Nova/intervention,19255
+Cleric,omit Spirit Guardians,Mass Heal/slot,11492
+Cleric,omit Spirit Guardians,Sending/intervention,238
+Cleric,omit Spirit Guardians,Spirit Guardians/intervention,762
+Druid,Cure Wounds,Entangle/slot,78723
+Druid,Cure Wounds,Foresight/slot,15360
+Druid,Cure Wounds,Heal/slot,21055
+Druid,Cure Wounds,Healing Word/slot,54552
+Druid,Cure Wounds,Plant Growth/slot,32542
+Druid,Cure Wounds,Wall of Stone/slot,74687
+Druid,Pass without Trace,Entangle/slot,78723
+Druid,Pass without Trace,Foresight/slot,15360
+Druid,Pass without Trace,Heal/slot,21055
+Druid,Pass without Trace,Healing Word/slot,54711
+Druid,Pass without Trace,Pass without Trace/slot,4096
+Druid,Pass without Trace,Plant Growth/slot,32542
+Druid,Pass without Trace,Wall of Stone/slot,74687
+Druid,omit Healing Word,Entangle/slot,78728
+Druid,omit Healing Word,Foresight/slot,15360
+Druid,omit Healing Word,Heal/slot,21055
+Druid,omit Healing Word,Pass without Trace/slot,4096
+Druid,omit Healing Word,Plant Growth/slot,32542
+Druid,omit Healing Word,Wall of Stone/slot,74687
+Ranger,Aid,Cure Wounds/slot,27718
+Ranger,Aid,Entangle/slot,200730
+Ranger,Aid,Plant Growth/slot,69253
+Ranger,Pass without Trace,Cure Wounds/slot,27718
+Ranger,Pass without Trace,Entangle/slot,200730
+Ranger,Pass without Trace,Pass without Trace/slot,4391
+Ranger,Pass without Trace,Plant Growth/slot,69253
+Ranger,omit Cure Wounds,Entangle/slot,200730
+Ranger,omit Cure Wounds,Pass without Trace/slot,4391
+Ranger,omit Cure Wounds,Plant Growth/slot,69253

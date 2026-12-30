@@ -1,0 +1,17 @@
+﻿site,current,path,line,finding
+1A,已观察平手,strength/adventure/ambush_turns.mjs,232,最近距离相同就取队列首人。保留人质威胁和撤回条件。
+1B,同场与替补,strength/adventure/fungi_turns.mjs,220,首个最近目标还决定吐息方向。要重放范围内所有人，不能只修改单体伤害。
+1C,已观察平手,strength/adventure/museum_watch.mjs,46,同一展厅里先追可见列表中首个尚未被追的人。先分清守卫的已知线索。
+1D,已观察平手,strength/adventure/raid_retreat.mjs,176,有掩护时保留掩护顺序。其余可行动者及继续攻击的替代目标仍受位置顺序影响。
+1E,已观察平手,strength/adventure/mountain_turns.mjs,397,同距后按队员下标选人。保留跑腿者和切绳者的特殊位置要求。
+2A,已观察平手,strength/adventure/giants_turns.mjs,373,保留原文弓手、平民与可触及性要求。最后仍用名字排序。
+2B,已观察平手,strength/adventure/machines_charm.mjs,45,按名单攻击第一个够得着的正生命目标。
+2D,下一批,strength/adventure/contest_rounds.mjs,133,黑龙可认出暴露的施法者。相同条件按标识排序，吐息覆盖相同时也要另查。
+2E,已观察平手,strength/adventure/doomvault_approach.mjs,301,近处守卫按轮次和编号在最近者中轮换。追赶时另有按首人选路，两者要分别核对。
+3A,未遇平手,strength/adventure/steading_turns.mjs,343,警报前后均可能使用按距离再按名字排出的首人。
+3B,未遇平手,strength/adventure/plague_cavern.mjs,203,洞内同距者先取列表首人。另一房间的群体范围须另查。
+4A,下一批,strength/adventure/aftermath_crown.mjs,88,同距时存在队序影响。保留保护目标和已被选中的对象，另查多人法术。
+4D,下一批,strength/adventure/workshop_exit_policy.mjs,78,原工坊主战场同法术有多个目标时取首个。增援的对照不覆盖此处。
+4E.19,已观察平手,strength/adventure/reseal_encounter.mjs,50,卡斯从最近者中选首人。需保留卡斯本人掌握的情报，不能搬用下一章的情报。
+T3 民团,下一批,strength/adventure/fort_orders.py,66,税站按所见威胁、掩护、距离和位置排序。最后的坐标大小不能用来表示战术价值。
+T3 巨像,下一批,strength/adventure/choice_battle.py,431,同用已知威胁规则。末尾仍有坐标和队员编号，保留真实夹击和战术条件。

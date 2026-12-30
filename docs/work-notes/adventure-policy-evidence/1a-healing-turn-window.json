@@ -1,0 +1,72 @@
+{
+  "scope": "Source-level mechanism evidence, not success-rate or formal score evidence",
+  "beforeEdition": "da6a84767f7544f8fa7bf4947715ef286833ad208c1d5e9140f53745933c97df",
+  "afterEdition": "e4ad1b270203ba1c659186de0b6f4fd7382ae34e43cadc6b684b5c98097362f5",
+  "before": {
+    "before": {
+      "at": 24,
+      "slotTurn": true,
+      "bonus": false,
+      "slots": 1,
+      "nextOwnTurn": 27,
+      "currentTurn": null,
+      "patients": [
+        "cleric",
+        "warlock"
+      ],
+      "healCandidates": []
+    },
+    "after": {
+      "at": 30,
+      "slotTurn": true,
+      "bonus": false,
+      "slots": 1,
+      "nextOwnTurn": 30,
+      "currentTurn": null,
+      "patients": [
+        "cleric",
+        "warlock"
+      ],
+      "healCandidates": []
+    }
+  },
+  "after": {
+    "start": 24,
+    "ownTurn": 27,
+    "complete": 33,
+    "spell": [
+      {
+        "faces": [
+          3,
+          6
+        ],
+        "modifier": 3,
+        "points": 12,
+        "range": "touch",
+        "rank": 1,
+        "reach": 5,
+        "sides": 8,
+        "sourceRef": "5etools-src/data/spells/spells-xphb.json#/spell/86",
+        "spell": "Cure Wounds"
+      }
+    ],
+    "slotBefore": 1,
+    "slotAfter": 0,
+    "hpBefore": 4,
+    "hpAfter": 10,
+    "ownTurns": [
+      {
+        "at": 27,
+        "before": true,
+        "after": false
+      }
+    ]
+  },
+  "source": {
+    "Cure Wounds": {
+      "ref": "5etools-src/data/spells/spells-xphb.json#/spell/86",
+      "sha256": "d4a7307827bbabaa9a876010c59b0e07647a60c170dce2fadf7ba94ea15752ba"
+    }
+  },
+  "test": "tests/adventure_ambush_healing.mjs"
+}

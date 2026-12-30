@@ -1,0 +1,2 @@
+const track=history.filter(e=>['meet-start','reach-camp','reach-front','meet-check','ask-survivor','describe-fall','inspect companion','take-over','door-noise','guard-awakened','Search wall','Search floor','Study barrel image','read acquired map','Mage Hand','control Mage Hand','Invisibility','Hide','end-search','returned-empty','source-random-encounter-check'].includes(e.action));
+const travel=history.filter(e=>e.action==='movement'&&e.at>=9600&&['wizard','warlock','rogue'].includes(e.id)).map(e=>[e.at,e.id,e.from,e.to,e.feet,e.cost,e.budget,e.gate??'']);

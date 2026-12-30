@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>醒来以后，谁救了谁？ · 死于赛尔</title>
+<style>
+:root{color-scheme:light dark;--ink:#183e36;--soft:#50645f;--paper:#f4f4eb;--face:#fffef8;--line:#c7d5ca;--brand:#146653;--wash:#e5eee5;--rust:#9b411c;--hot:#f4cead;--ground:#f8f8ef;--chip:#fffef8}
+@media(prefers-color-scheme:dark){:root{--ink:#e2f2e3;--soft:#b4cec3;--paper:#0f211f;--face:#172d27;--line:#435d53;--brand:#9ed9be;--wash:#203d34;--rust:#ffb38d;--hot:#664332;--ground:#152b25;--chip:#163229}}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.72 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1080px;margin:auto;padding:24px 4% 54px}
+header{margin:31px 0 20px}header p{max-width:50em}
+nav,footer{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;font-size:.93rem}nav b{margin-right:auto}a{color:inherit;text-underline-offset:4px}
+h1,h2{font-family:serif;text-wrap:balance;line-height:1.35;margin:6px 0 13px}h1{font-size:clamp(2rem,5vw,2.84rem)}h2{font-size:clamp(1.42rem,3vw,1.8rem)}h3{margin:0;font-size:1.12rem}
+p{margin:6px 0 12px}.muted,small,footer{color:var(--soft);font-size:.92rem}small{display:block}
+section{margin:20px 0 24px;border-radius:12px;background:var(--face);border:1px solid var(--line);padding:22px 26px}
+.tag{color:var(--rust);font-size:.88rem;font-weight:650;letter-spacing:.1em}
+button,select{border:1px solid var(--line);background:var(--face);color:var(--ink);min-height:43px;font:inherit;cursor:pointer;border-radius:6px;text-align:left;padding:7px 11px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+button[aria-pressed=true]{background:var(--brand);color:var(--face)}
+.picks{display:flex;gap:8px 14px;flex-wrap:wrap;align-items:center}
+label{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--soft)}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:16px 0}
+.tabs button{text-align:center}
+table{width:100%;border-collapse:collapse;font-size:.94rem;margin:11px 0 13px;line-height:1.55}
+td,th{padding:9px 5px;text-align:right;border-bottom:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left}
+thead{color:var(--soft)}tbody tr:first-child{background:var(--wash)}
+.track{flex:1;display:flex;border-radius:4px;height:21px;overflow:hidden;background:var(--wash)}.track span{background:var(--brand)}.track i{background:var(--hot)}
+.line{display:flex;align-items:center;gap:14px;margin:14px 0}.line b{width:7.2em}.line strong{min-width:5em;text-align:right;font-size:1.22rem}
+.result{font-weight:650;color:var(--brand);padding:10px 0 0}.caption{font-size:.88rem;color:var(--soft)}
+.clock{display:grid;grid-template-columns:1fr 1fr 1fr;margin:18px 0;background:var(--wash);border-radius:9px;padding:14px;gap:14px}
+.clock div{line-height:1.5}.clock b{font-size:1.18rem;display:block;color:var(--brand)}
+@media(max-width:700px){main{padding:14px 3%}section{padding:16px 12px}td,th{font-size:.85rem;padding:7px 3px}.tabs button{padding:5px 3px;font-size:.89rem}.line{gap:7px}.line b{width:6.5em;font-size:.9rem}.line strong{font-size:1.02rem;min-width:4.2em}.clock{gap:8px;font-size:.89rem;padding:12px}.clock b{font-size:1.05rem}}
+</style>
+<main>
+<nav><b>冒险日研究　2E</b><a href="cloud.html">毒云与反制</a><a href="friendly.html">火球落点</a><a href="index.html">权重预览</a></nav>
+<header><span class="tag">死于赛尔　·　原队与战役后续</span>
+<h1>醒来以后，谁救了谁？</h1>
+<p>牧师在庭院倒下。实验室已经停战，距离 30 尺。法师可以把他带进去，请魔契师接手照看。四小时后的警戒照常发生。</p>
+<small>同一支九级小队，同一开局。下列观察都未计入正式榜单。完整交付要求两座黑门失效、两名后援实际通过。</small></header>
+<div class="picks"><label>斜向移动<select id="ruler"><option value="square">每格 5 尺</option><option value="alternating">交替 5／10 尺</option></select></label>
+<label>巡逻战斗<select id="part"><option value="all">合计 64 次</option><option value="first">先跑的 16 次</option><option value="more">另跑的 48 次</option></select></label></div>
+<section>
+<h2>同一场巡逻，伤员安置在哪里？</h2>
+<div id="main"></div><p class="result" id="delta"></p>
+<small>深色条为确认完整交付。留白包括未决。这里先看原先仍能行动的队员能走多远，三次需要牧师单独折返的现场另列。预兆假定还剩一枚点数 8 的骰子。</small>
+</section>
+<section>
+<h2>谁先到达床边？</h2>
+<p>庭院里的三名队员都已倒下。选一组交锋，看尸妖在战场安静后多久开始检查实验室，会怎样改变救援窗口。</p>
+<div class="tabs" id="which"><button>第 26 次</button><button>第 41 次</button><button>第 52 次</button></div>
+<label>检查前额外等待<select id="delay"><option value="0">立即动身</option><option value="3">再等三轮</option><option value="4">再等四轮</option></select></label>
+<div class="clock" id="clock"></div><p class="result" aria-live="polite" id="lead"></p>
+<small>以牧师自然苏醒为 0 秒。尸妖先走到门前，开门后再走进实验室。这一组观察在发现伤员时停止，未指定俘虏、攻击或处决。</small>
+</section>
+<section>
+<h2>如果守军留在庭院</h2>
+<p>魔契师事先在实验室留下指路信息。牧师醒来、自疗、回到庭院，才知道有哪些敌人。每处各追加 8 组配对骰子。</p>
+<label>驱散效果结束后<select id="back"><option value="back">按最短路径折返</option><option value="away">继续远离</option></select></label>
+<table><thead><tr><th>牧师的做法</th><th>所选现场<br>完整交付</th><th>三处合计<br>完整交付</th><th>三处合计<br>后援通行</th></tr></thead><tbody id="turn"></tbody></table>
+<small>治疗与圣火术两组均可用。驱散组还允许引导神力和灼净亡灵。分别保留队友获救、敌人暂离和真正交付。</small>
+</section>
+<section>
+<h2>醒来的牧师帮上了什么忙？</h2>
+<p>另取提前安置、确实起雾且仍有人能回实验室的 11 次。只改变表中一项做法。</p>
+<table><thead><tr><th>回程做法</th><th>完整<br>交付</th><th>后援<br>通行</th><th>牧师<br>耗位</th><th>备用出口<br>关闭</th></tr></thead><tbody id="resources"></tbody></table>
+<small>耗位为苏醒后的法术位总个数，未按环级折算。短休与查书并行，会让题卡警戒提高一级。其他队员仍可接替交付。</small>
+</section>
+<section>
+<h2>新角色的功劳归给谁？</h2>
+<p>另取上轮 3 处持钥人阵亡的现场。原队先带回钥印，再从同一时刻重放。新法师能及时到场仅为战役延续的条件。</p>
+<div class="picks"><label>交锋<select id="event"><option>28</option><option>39</option><option>63</option></select></label><label>死亡豁免<select id="fresh"><option value="0">保留原骰</option><option value="1">另掷</option></select></label></div>
+<table><thead><tr><th>接手方案</th><th>原队<br>成果</th><th>战役<br>成果</th><th>新人<br>增量</th><th>游荡者<br>剩余生命</th></tr></thead><tbody id="new"></tbody></table>
+<small>每座门 45%，通路 10%。百分比只表示该次已确认的任务成果。原队和战役两列不可相加，救回旧角色与新建角色另行区分。</small>
+</section>
+<footer><a href="../work-notes/2026-12-25-refuge.md">规则与现场复盘</a><a href="../work-notes/refuge-20261225/paired.csv">逐次对照</a><a href="../work-notes/refuge-20261225/campaign.csv">新角色分账</a></footer>
+</main>
+<script>
+const db=@@REFUGE@@,el=x=>document.getElementById(x),value=x=>el(x).value;
+let selected=0;
+function tr(cells){return '<tr>'+cells.map((x,i)=>i?'<td>'+x+'</td>':'<th scope="row">'+x+'</th>').join('')+'</tr>'}
+function draw(){
+ const get=(k,...ids)=>db[k][[value('ruler'),...ids].join('/')],i=[26,41,52][selected];
+ const base=['court','lab','portent'].map(a=>get('primary',a,value('part')));
+ el('main').innerHTML=base.map((r,j)=>'<div class="line"><b>'+['原地守候','移入实验室','另有预兆'][j]+'</b><div class="track"><span style="width:'+100*r.full/r.n+'%"></span></div><strong>'+r.full+' / '+r.n+'</strong></div>').join('');
+ el('delta').textContent='移入实验室后，多确认 '+(base[1].full-base[0].full)+' 次完整交付，少记录 '+(base[0].death-base[1].death)+' 人次死亡。';
+ for(const [n,b]of Array.from(el('which').children).entries())b.setAttribute('aria-pressed',n===selected);
+ const v=get('windows',i,value('delay')),fmt=s=>(s>0?'+':'')+s+' 秒';
+ el('clock').innerHTML=[['离开原岗',v.start-14508],['抵达床边',v.relative],['自然苏醒',0]].map(([text,n])=>'<div>'+text+'<b>'+fmt(n)+'</b></div>').join('');
+ el('lead').textContent=v.relative<0?'尸妖早到 '+(-v.relative)+' 秒，牧师尚未苏醒。':v.relative===0?'同秒发生。本次先结算苏醒，牧师还未行动。':'牧师先醒，已能读完留言，尚未完成治疗。';
+ el('turn').innerHTML=['spell','turn'].map((arm,j)=>{
+  const z=get('responses',arm,value('back'),'extra');let count=0;
+  for(let n=1;n<=8;n++)count+=get('trials',i,arm,value('back'),n).full;
+  return tr([['治疗与圣火术','也可驱散亡灵'][j],count+' / 8',z.full+' / 24',z.passage+' / 24'])
+ }).join('');
+ el('resources').innerHTML=['base','bed-rest','no-guardians','no-gate-aid','no-healing'].map((s,j)=>{
+   const x=get('resources',s);return tr([['常规行动','查书时短休','不用灵体卫士','不帮忙解除黑门','不用治疗法术'][j],x.full,x.passage,x.clericSlots,x.closed])
+ }).join('');
+ el('new').innerHTML=['original','assisted','delegate'].map((s,j)=>{
+   const x=get('campaign',value('event'),s,value('fresh'));return tr([['原队独立行动','新法师解除魔法','新法师接手'][j],x.original+'%',x.extended+'%',x.additional+'%',x.newHP])
+ }).join('');
+}
+for(const [j,b]of Array.from(el('which').children).entries())b.onclick=()=>{selected=j;draw()};
+for(const id of ['ruler','part','delay','back','event','fresh'])el(id).onchange=draw;
+draw();
+</script>
+</html>

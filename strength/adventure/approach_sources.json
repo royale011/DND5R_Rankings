@@ -1,0 +1,82 @@
+{
+  "Breastplate": {
+    "ref": "5etools-src/data/items-base.json#/baseitem/24",
+    "sha256": "ea022bbf290f58b7fa2e7318af40fd1edb5cd56b18a7378e6e0479577596c9ee"
+  },
+  "Chain Shirt": {
+    "ref": "5etools-src/data/items-base.json#/baseitem/36",
+    "sha256": "c5a34860d5c0d54e0b5a5656e49645d52aace50b36feafdb4a119182dac0e594"
+  },
+  "Leather Armor": {
+    "ref": "5etools-src/data/items-base.json#/baseitem/106",
+    "sha256": "1a72047d2c9becd5358cb0422edc5f887f6a0bcf0a67248b1fa03ba4c7c67ebd"
+  },
+  "Scale Mail": {
+    "ref": "5etools-src/data/items-base.json#/baseitem/167",
+    "sha256": "25f42cfb71d694456a49f9793cc5b22253df1b84d2dc91d09ecd339d814dd9e8"
+  },
+  "archer": {
+    "ref": "5etools-src/data/bestiary/bestiary-pabtso.json#/monster/13",
+    "sha256": "5079a09d8a1b1807626f99cca848aef4e50e7e2a1f9f08bd496e95e6f671ffaf"
+  },
+  "boss": {
+    "ref": "5etools-src/data/bestiary/bestiary-mm.json#/monster/197",
+    "sha256": "8b7abcbb9cf65968bc83d5a7d3ceff6f8decd5b3da5e7557d8b454dd92ae6c35"
+  },
+  "bridge": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/6",
+    "sha256": "9d452161dd84d6f9a2477562852b77c33217160cc54aec5d17eb98a39dab0991"
+  },
+  "chief": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/9",
+    "sha256": "5224b94b805e9014b6eb2f8ed17002950e7012b4a694a491b4e456db67d957db"
+  },
+  "cover": {
+    "ref": "5etools-src/data/variantrules.json#/variantrule/32",
+    "sha256": "69fb343f3cbe8b9a11ad350f819a44d7b0691576789dbc3792bf498f59e0c89b"
+  },
+  "entrance": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/2",
+    "sha256": "820c454f6e883c747187cdede08f6b360edb6d2ec19b20af8b136aa06f4e2fb1"
+  },
+  "features": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/3",
+    "sha256": "52c4550f67db32410f54f676f486cffc0426e34b810a6c701f3b46b818733941"
+  },
+  "goblin": {
+    "ref": "5etools-src/data/bestiary/bestiary-mm.json#/monster/196",
+    "sha256": "e45b3a67913119f3def784166eaac8059eec00f18b52a1c1d1c36217c34ec003"
+  },
+  "guards": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/3",
+    "sha256": "7ca48542ac4d560b59a3d11e132f924cf3b2f34c77f568a766fb4322fd77feca"
+  },
+  "hostage": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/7",
+    "sha256": "1d59acb41cafff6ee7aa9b2deeac9d41c6a343f5643fd3c8127c324d92820604"
+  },
+  "kennel": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/4",
+    "sha256": "59a4405c3505e518122a40c90ba18a8c025f453d494c38ef009f60cf77acb2d3"
+  },
+  "map": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/1/images/0",
+    "sha256": "eed2c7e857fbfc738849f50d52eefaed698030e069b7437fc62eb16295f86ad4"
+  },
+  "passage": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/5",
+    "sha256": "4e37743f527977459a9b252d0678c8f23f90e1d93d187c22b931cabd3509d187"
+  },
+  "pools": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/8",
+    "sha256": "88b499a81f989825dbb3020a8668293e259ea634574922a87aaf9617e87039db"
+  },
+  "sentry": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/3",
+    "sha256": "7ca48542ac4d560b59a3d11e132f924cf3b2f34c77f568a766fb4322fd77feca"
+  },
+  "shield": {
+    "ref": "5etools-src/data/spells/spells-xphb.json#/spell/304",
+    "sha256": "181c80566240abc9bf959575073673925771b692927c47f2617164df0c97f86f"
+  }
+}

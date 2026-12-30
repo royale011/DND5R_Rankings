@@ -1,0 +1,811 @@
+{
+  "rankingEligible": false,
+  "results": [
+    {
+      "cases": [
+        {
+          "allObserved": 19,
+          "conditions": {
+            "returnFixture": "expedition",
+            "variant": "card"
+          },
+          "fractions": null,
+          "gaps": 1,
+          "observedCounts": {
+            "entry": 27,
+            "returned": 19
+          },
+          "partition": "crossed",
+          "trialDigest": "2079cddc77d2b497c182d5cb9ee6624f8c743106c2d31d22e317d8225bb0c7a0",
+          "trials": 32,
+          "versusFirst": {
+            "changes": {
+              "entry": {
+                "gained": 0,
+                "lost": 0
+              },
+              "returned": {
+                "gained": 0,
+                "lost": 0
+              }
+            },
+            "paired": 31,
+            "unknown": 1
+          },
+          "unresolved": [
+            {
+              "seed": 786561,
+              "reasons": [
+                "A living NPC occupies the damaged bridge: fall/clinging/rescue lifetime is unbound; this run is not certifiable"
+              ],
+              "witnesses": {
+                "returnedAt": null,
+                "where": [
+                  [
+                    "wizard",
+                    "ramp",
+                    11
+                  ],
+                  [
+                    "cleric",
+                    "ramp",
+                    24
+                  ],
+                  [
+                    "warlock",
+                    "fort",
+                    20
+                  ],
+                  [
+                    "rogue",
+                    "fort",
+                    0
+                  ]
+                ],
+                "heals": 0
+              }
+            }
+          ]
+        },
+        {
+          "allObserved": 19,
+          "conditions": {
+            "returnFixture": "light",
+            "variant": "card"
+          },
+          "fractions": null,
+          "gaps": 1,
+          "observedCounts": {
+            "entry": 28,
+            "returned": 19
+          },
+          "partition": "crossed",
+          "trialDigest": "746b26c9c417df335b198ed7249c01c6d6aa0c2ec894d009454d886d25bfa75b",
+          "trials": 32,
+          "versusFirst": {
+            "changes": {
+              "entry": {
+                "gained": 1,
+                "lost": 0
+              },
+              "returned": {
+                "gained": 0,
+                "lost": 0
+              }
+            },
+            "paired": 31,
+            "unknown": 1
+          },
+          "unresolved": [
+            {
+              "seed": 786561,
+              "reasons": [
+                "A living NPC occupies the damaged bridge: fall/clinging/rescue lifetime is unbound; this run is not certifiable"
+              ],
+              "witnesses": {
+                "returnedAt": null,
+                "where": [
+                  [
+                    "wizard",
+                    "ramp",
+                    11
+                  ],
+                  [
+                    "cleric",
+                    "ramp",
+                    24
+                  ],
+                  [
+                    "warlock",
+                    "fort",
+                    20
+                  ],
+                  [
+                    "rogue",
+                    "fort",
+                    0
+                  ]
+                ],
+                "heals": 0
+              }
+            }
+          ]
+        },
+        {
+          "allObserved": 18,
+          "conditions": {
+            "returnFixture": "heavy",
+            "variant": "card"
+          },
+          "fractions": null,
+          "gaps": 1,
+          "observedCounts": {
+            "entry": 27,
+            "returned": 18
+          },
+          "partition": "crossed",
+          "trialDigest": "96699fad1d309064380fc3cb2e1d547bc5a6b91337560a881ba715a4014c29c3",
+          "trials": 32,
+          "versusFirst": {
+            "changes": {
+              "entry": {
+                "gained": 1,
+                "lost": 1
+              },
+              "returned": {
+                "gained": 0,
+                "lost": 1
+              }
+            },
+            "paired": 31,
+            "unknown": 1
+          },
+          "unresolved": [
+            {
+              "seed": 786561,
+              "reasons": [
+                "A living NPC occupies the damaged bridge: fall/clinging/rescue lifetime is unbound; this run is not certifiable"
+              ],
+              "witnesses": {
+                "returnedAt": null,
+                "where": [
+                  [
+                    "wizard",
+                    "ramp",
+                    11
+                  ],
+                  [
+                    "cleric",
+                    "ramp",
+                    24
+                  ],
+                  [
+                    "warlock",
+                    "fort",
+                    20
+                  ],
+                  [
+                    "rogue",
+                    "fort",
+                    0
+                  ]
+                ],
+                "heals": 0
+              }
+            }
+          ]
+        },
+        {
+          "allObserved": 15,
+          "conditions": {
+            "returnFixture": "expedition",
+            "variant": "early"
+          },
+          "fractions": null,
+          "gaps": 1,
+          "observedCounts": {
+            "entry": 24,
+            "returned": 15
+          },
+          "partition": "crossed",
+          "trialDigest": "14b23d9950f07072dda7e6b392194a397627a0df5bab6e5000093ce283bf874b",
+          "trials": 32,
+          "versusFirst": {
+            "changes": {
+              "entry": {
+                "gained": 1,
+                "lost": 4
+              },
+              "returned": {
+                "gained": 0,
+                "lost": 4
+              }
+            },
+            "paired": 31,
+            "unknown": 1
+          },
+          "unresolved": [
+            {
+              "seed": 786561,
+              "reasons": [
+                "A living NPC occupies the damaged bridge: fall/clinging/rescue lifetime is unbound; this run is not certifiable"
+              ],
+              "witnesses": {
+                "returnedAt": null,
+                "where": [
+                  [
+                    "wizard",
+                    "ramp",
+                    11
+                  ],
+                  [
+                    "cleric",
+                    "ramp",
+                    24
+                  ],
+                  [
+                    "warlock",
+                    "fort",
+                    20
+                  ],
+                  [
+                    "rogue",
+                    "fort",
+                    0
+                  ]
+                ],
+                "heals": 0
+              }
+            }
+          ]
+        },
+        {
+          "allObserved": 15,
+          "conditions": {
+            "returnFixture": "light",
+            "variant": "early"
+          },
+          "fractions": null,
+          "gaps": 1,
+          "observedCounts": {
+            "entry": 25,
+            "returned": 15
+          },
+          "partition": "crossed",
+          "trialDigest": "02606cb8a26b334f6f61edf3f6e4ca6ec297f10a6b9af4cf1a0bfaf347c3a50b",
+          "trials": 32,
+          "versusFirst": {
+            "changes": {
+              "entry": {
+                "gained": 2,
+                "lost": 4
+              },
+              "returned": {
+                "gained": 0,
+                "lost": 4
+              }
+            },
+            "paired": 31,
+            "unknown": 1
+          },
+          "unresolved": [
+            {
+              "seed": 786561,
+              "reasons": [
+                "A living NPC occupies the damaged bridge: fall/clinging/rescue lifetime is unbound; this run is not certifiable"
+              ],
+              "witnesses": {
+                "returnedAt": null,
+                "where": [
+                  [
+                    "wizard",
+                    "ramp",
+                    11
+                  ],
+                  [
+                    "cleric",
+                    "ramp",
+                    24
+                  ],
+                  [
+                    "warlock",
+                    "fort",
+                    20
+                  ],
+                  [
+                    "rogue",
+                    "fort",
+                    0
+                  ]
+                ],
+                "heals": 0
+              }
+            }
+          ]
+        },
+        {
+          "allObserved": 15,
+          "conditions": {
+            "returnFixture": "heavy",
+            "variant": "early"
+          },
+          "fractions": null,
+          "gaps": 1,
+          "observedCounts": {
+            "entry": 25,
+            "returned": 15
+          },
+          "partition": "crossed",
+          "trialDigest": "0df7f73f8030f543501d9bfb56ac54ad76acf815cd27dedea4626299d34990ba",
+          "trials": 32,
+          "versusFirst": {
+            "changes": {
+              "entry": {
+                "gained": 1,
+                "lost": 3
+              },
+              "returned": {
+                "gained": 0,
+                "lost": 4
+              }
+            },
+            "paired": 31,
+            "unknown": 1
+          },
+          "unresolved": [
+            {
+              "seed": 786561,
+              "reasons": [
+                "A living NPC occupies the damaged bridge: fall/clinging/rescue lifetime is unbound; this run is not certifiable"
+              ],
+              "witnesses": {
+                "returnedAt": null,
+                "where": [
+                  [
+                    "wizard",
+                    "ramp",
+                    11
+                  ],
+                  [
+                    "cleric",
+                    "ramp",
+                    24
+                  ],
+                  [
+                    "warlock",
+                    "fort",
+                    20
+                  ],
+                  [
+                    "rogue",
+                    "fort",
+                    0
+                  ]
+                ],
+                "heals": 0
+              }
+            }
+          ]
+        },
+        {
+          "allObserved": 26,
+          "conditions": {
+            "returnFixture": "expedition",
+            "variant": "book"
+          },
+          "fractions": null,
+          "gaps": 1,
+          "observedCounts": {
+            "entry": 28,
+            "returned": 26
+          },
+          "partition": "crossed",
+          "trialDigest": "e0709a6e56d2df371715eab6b36c1e2597b7ff0e07c7193cdb8fcbf597706297",
+          "trials": 32,
+          "versusFirst": {
+            "changes": {
+              "entry": {
+                "gained": 1,
+                "lost": 0
+              },
+              "returned": {
+                "gained": 7,
+                "lost": 0
+              }
+            },
+            "paired": 31,
+            "unknown": 1
+          },
+          "unresolved": [
+            {
+              "seed": 786561,
+              "reasons": [
+                "A living NPC occupies the damaged bridge: fall/clinging/rescue lifetime is unbound; this run is not certifiable"
+              ],
+              "witnesses": {
+                "returnedAt": null,
+                "where": [
+                  [
+                    "wizard",
+                    "ramp",
+                    11
+                  ],
+                  [
+                    "cleric",
+                    "ramp",
+                    24
+                  ],
+                  [
+                    "warlock",
+                    "fort",
+                    20
+                  ],
+                  [
+                    "rogue",
+                    "fort",
+                    0
+                  ]
+                ],
+                "heals": 0
+              }
+            }
+          ]
+        },
+        {
+          "allObserved": 26,
+          "conditions": {
+            "returnFixture": "light",
+            "variant": "book"
+          },
+          "fractions": null,
+          "gaps": 1,
+          "observedCounts": {
+            "entry": 29,
+            "returned": 26
+          },
+          "partition": "crossed",
+          "trialDigest": "36b3b61a230dc7158dcad23dc84cdce80756e162e642d096ffd9867db7a1ef19",
+          "trials": 32,
+          "versusFirst": {
+            "changes": {
+              "entry": {
+                "gained": 2,
+                "lost": 0
+              },
+              "returned": {
+                "gained": 7,
+                "lost": 0
+              }
+            },
+            "paired": 31,
+            "unknown": 1
+          },
+          "unresolved": [
+            {
+              "seed": 786561,
+              "reasons": [
+                "A living NPC occupies the damaged bridge: fall/clinging/rescue lifetime is unbound; this run is not certifiable"
+              ],
+              "witnesses": {
+                "returnedAt": null,
+                "where": [
+                  [
+                    "wizard",
+                    "ramp",
+                    11
+                  ],
+                  [
+                    "cleric",
+                    "ramp",
+                    24
+                  ],
+                  [
+                    "warlock",
+                    "fort",
+                    20
+                  ],
+                  [
+                    "rogue",
+                    "fort",
+                    0
+                  ]
+                ],
+                "heals": 0
+              }
+            }
+          ]
+        },
+        {
+          "allObserved": 25,
+          "conditions": {
+            "returnFixture": "heavy",
+            "variant": "book"
+          },
+          "fractions": null,
+          "gaps": 1,
+          "observedCounts": {
+            "entry": 29,
+            "returned": 25
+          },
+          "partition": "crossed",
+          "trialDigest": "502a000c2a5d6d7888736b2559064167b88909cfaaa8af128d74cfbc192de2f4",
+          "trials": 32,
+          "versusFirst": {
+            "changes": {
+              "entry": {
+                "gained": 2,
+                "lost": 0
+              },
+              "returned": {
+                "gained": 7,
+                "lost": 1
+              }
+            },
+            "paired": 31,
+            "unknown": 1
+          },
+          "unresolved": [
+            {
+              "seed": 786561,
+              "reasons": [
+                "A living NPC occupies the damaged bridge: fall/clinging/rescue lifetime is unbound; this run is not certifiable"
+              ],
+              "witnesses": {
+                "returnedAt": null,
+                "where": [
+                  [
+                    "wizard",
+                    "ramp",
+                    11
+                  ],
+                  [
+                    "cleric",
+                    "ramp",
+                    24
+                  ],
+                  [
+                    "warlock",
+                    "fort",
+                    20
+                  ],
+                  [
+                    "rogue",
+                    "fort",
+                    0
+                  ]
+                ],
+                "heals": 0
+              }
+            }
+          ]
+        }
+      ],
+      "edition": "994a399732eee064496aa55cd07ccb46abe0fc90a816bcb1a37903d78895022a",
+      "firstSeed": 786539,
+      "planSha256": "2a6a3352e55bb820a8747d6d310dd63785b9f56f42bc861111195776ac89e00b",
+      "purpose": "local condition comparisons",
+      "rankingEligible": false,
+      "runner": {
+        "route_trials.mjs": "b1133d72934c79f8acfcad8bc51f2175decab1560ccd0d6273e70e54d6750e98",
+        "route_trials.py": "9d7d55521882560c4ee819d96764e359353945fc703103617b71a3b7c1566c7e"
+      },
+      "study": "1E",
+      "trialsPerWorld": 32
+    },
+    {
+      "cases": [
+        {
+          "allObserved": 1,
+          "conditions": {
+            "access": "hand",
+            "arrowCount": 13,
+            "variant": "default"
+          },
+          "fractions": {
+            "first": 1.0,
+            "mapDelivered": 1.0,
+            "second": 1.0
+          },
+          "gaps": 0,
+          "observedCounts": {
+            "first": 1,
+            "mapDelivered": 1,
+            "second": 1
+          },
+          "partition": "crossed",
+          "trialDigest": "caf0f86887e02e7c6133143c4782a6307508c8afa67ed1d14f3e1dda9ea06c0c",
+          "trials": 1,
+          "versusFirst": {
+            "changes": {
+              "first": {
+                "gained": 0,
+                "lost": 0
+              },
+              "mapDelivered": {
+                "gained": 0,
+                "lost": 0
+              },
+              "second": {
+                "gained": 0,
+                "lost": 0
+              }
+            },
+            "paired": 1,
+            "unknown": 0
+          },
+          "interceptions": [
+            {
+              "passed": [
+                0,
+                0
+              ],
+              "receipt": 10586,
+              "stop": "local-chain-complete"
+            }
+          ]
+        },
+        {
+          "allObserved": 0,
+          "conditions": {
+            "access": "foot",
+            "arrowCount": 13,
+            "variant": "default"
+          },
+          "fractions": null,
+          "gaps": 1,
+          "observedCounts": {},
+          "partition": "crossed",
+          "trialDigest": "482584fae84e747da6204df1125575e5b2f80d041066285be52d0cd918479ffb",
+          "trials": 1,
+          "versusFirst": {
+            "changes": {},
+            "paired": 0,
+            "unknown": 1
+          },
+          "unresolved": [
+            {
+              "seed": 786539,
+              "reasons": [
+                "D33: fall resolved without optional Feather Fall; escape from the closed 30-foot pit and further rescue are not bound.",
+                "no terminal locator observation"
+              ],
+              "witnesses": {
+                "passed": [
+                  0,
+                  0
+                ],
+                "receipt": null,
+                "stop": "implementation-gap"
+              }
+            }
+          ],
+          "interceptions": [
+            {
+              "passed": [
+                0,
+                0
+              ],
+              "receipt": null,
+              "stop": "implementation-gap"
+            }
+          ]
+        },
+        {
+          "allObserved": 0,
+          "conditions": {
+            "access": "hand",
+            "arrowCount": 13,
+            "variant": "split"
+          },
+          "fractions": {
+            "first": 1.0,
+            "mapDelivered": 1.0,
+            "second": 0.0
+          },
+          "gaps": 0,
+          "observedCounts": {
+            "first": 1,
+            "mapDelivered": 1,
+            "second": 0
+          },
+          "partition": "crossed",
+          "trialDigest": "73b86fc5691089582c576d7dfa7deec856bdee3842b2dabff140eddfb0b16872",
+          "trials": 1,
+          "versusFirst": {
+            "changes": {
+              "first": {
+                "gained": 0,
+                "lost": 0
+              },
+              "mapDelivered": {
+                "gained": 0,
+                "lost": 0
+              },
+              "second": {
+                "gained": 0,
+                "lost": 1
+              }
+            },
+            "paired": 1,
+            "unknown": 0
+          },
+          "interceptions": [
+            {
+              "passed": [
+                0,
+                4
+              ],
+              "receipt": 11060,
+              "stop": "locator-received-after-missed-intercept"
+            }
+          ]
+        },
+        {
+          "allObserved": 0,
+          "conditions": {
+            "access": "foot",
+            "arrowCount": 13,
+            "variant": "split"
+          },
+          "fractions": null,
+          "gaps": 1,
+          "observedCounts": {},
+          "partition": "crossed",
+          "trialDigest": "6bb7889ea42b72d9908202f220aaf4d3e694a109896fac4f44542b8737cfb01d",
+          "trials": 1,
+          "versusFirst": {
+            "changes": {},
+            "paired": 0,
+            "unknown": 1
+          },
+          "unresolved": [
+            {
+              "seed": 786539,
+              "reasons": [
+                "D33: fall resolved without optional Feather Fall; escape from the closed 30-foot pit and further rescue are not bound.",
+                "no terminal locator observation"
+              ],
+              "witnesses": {
+                "passed": [
+                  0,
+                  4
+                ],
+                "receipt": null,
+                "stop": "implementation-gap"
+              }
+            }
+          ],
+          "interceptions": [
+            {
+              "passed": [
+                0,
+                4
+              ],
+              "receipt": null,
+              "stop": "implementation-gap"
+            }
+          ]
+        }
+      ],
+      "edition": "d490198ab5ab353b4310e0c3fa5e239f4c7555f288603fb29f61a72df845e348",
+      "firstSeed": 786539,
+      "planSha256": "962b1904181a7dfb0368405efec45808c3a2de147469245481aa972e96e28e7a",
+      "purpose": "local condition comparisons",
+      "rankingEligible": false,
+      "runner": {
+        "route_trials.mjs": "b1133d72934c79f8acfcad8bc51f2175decab1560ccd0d6273e70e54d6750e98",
+        "route_trials.py": "9d7d55521882560c4ee819d96764e359353945fc703103617b71a3b7c1566c7e"
+      },
+      "study": "3A",
+      "trialsPerWorld": 1
+    }
+  ],
+  "stopped": {
+    "study": "4B",
+    "edition": "c233dd34b3939cd5586c2217fcf23276c7f7abe489f5054aeb83f6d30a8b0e61",
+    "reason": "abandon or resume prior long rest",
+    "completedBeforeError": 64,
+    "planSha256": "f063bf12930fd6ea24a2603a3f64d87074388dd0bc259ec31a511494525732fe",
+    "reportedRates": null
+  }
+}

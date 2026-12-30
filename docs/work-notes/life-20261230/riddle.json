@@ -1,0 +1,1933 @@
+{
+  "cases": 17600,
+  "eligible": false,
+  "methods": {
+    "intervention": 10164,
+    "none": 3120,
+    "wish": 4316
+  },
+  "proof": "62158f66ace4a086034a5edaa928a145392d1d150a656e95a4a47be183f14c68",
+  "tables": [
+    [
+      "Cleric",
+      0,
+      0,
+      "memory",
+      0,
+      {
+        "arrived": "572",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      0,
+      "memory",
+      1,
+      {
+        "arrived": "286",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      1,
+      "memory",
+      0,
+      {
+        "arrived": "572",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      1,
+      "memory",
+      1,
+      {
+        "arrived": "286",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      0,
+      "informed-patron",
+      0,
+      {
+        "arrived": "572",
+        "asked": "440",
+        "companionDI": "53",
+        "ninth": "0",
+        "own": "387",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      0,
+      "informed-patron",
+      1,
+      {
+        "arrived": "286",
+        "asked": "220",
+        "companionDI": "29",
+        "ninth": "0",
+        "own": "191",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      1,
+      "informed-patron",
+      0,
+      {
+        "arrived": "572",
+        "asked": "440",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "440",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      1,
+      "informed-patron",
+      1,
+      {
+        "arrived": "286",
+        "asked": "220",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "220",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      0,
+      "unclear-patron",
+      0,
+      {
+        "arrived": "572",
+        "asked": "572",
+        "companionDI": "64",
+        "ninth": "0",
+        "own": "508",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      0,
+      "unclear-patron",
+      1,
+      {
+        "arrived": "286",
+        "asked": "286",
+        "companionDI": "35",
+        "ninth": "0",
+        "own": "251",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      1,
+      "unclear-patron",
+      0,
+      {
+        "arrived": "572",
+        "asked": "572",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "572",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      1,
+      "unclear-patron",
+      1,
+      {
+        "arrived": "286",
+        "asked": "286",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "286",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      0,
+      "obscure-reply",
+      0,
+      {
+        "arrived": "0",
+        "asked": "572",
+        "companionDI": "64",
+        "ninth": "0",
+        "own": "508",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      0,
+      "obscure-reply",
+      1,
+      {
+        "arrived": "0",
+        "asked": "286",
+        "companionDI": "35",
+        "ninth": "0",
+        "own": "251",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      1,
+      "obscure-reply",
+      0,
+      {
+        "arrived": "0",
+        "asked": "572",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "572",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      1,
+      "obscure-reply",
+      1,
+      {
+        "arrived": "0",
+        "asked": "286",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "286",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      0,
+      "memory",
+      0,
+      {
+        "arrived": "572",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      0,
+      "memory",
+      1,
+      {
+        "arrived": "286",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      1,
+      "memory",
+      0,
+      {
+        "arrived": "572",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      1,
+      "memory",
+      1,
+      {
+        "arrived": "286",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      0,
+      "informed-patron",
+      0,
+      {
+        "arrived": "460",
+        "asked": "328",
+        "companionDI": "110",
+        "ninth": "218",
+        "own": "0",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      0,
+      "informed-patron",
+      1,
+      {
+        "arrived": "230",
+        "asked": "164",
+        "companionDI": "55",
+        "ninth": "109",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      1,
+      "informed-patron",
+      0,
+      {
+        "arrived": "404",
+        "asked": "272",
+        "companionDI": "0",
+        "ninth": "272",
+        "own": "0",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      1,
+      "informed-patron",
+      1,
+      {
+        "arrived": "202",
+        "asked": "136",
+        "companionDI": "0",
+        "ninth": "136",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      0,
+      "unclear-patron",
+      0,
+      {
+        "arrived": "404",
+        "asked": "404",
+        "companionDI": "132",
+        "ninth": "272",
+        "own": "0",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      0,
+      "unclear-patron",
+      1,
+      {
+        "arrived": "202",
+        "asked": "202",
+        "companionDI": "66",
+        "ninth": "136",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      1,
+      "unclear-patron",
+      0,
+      {
+        "arrived": "332",
+        "asked": "332",
+        "companionDI": "0",
+        "ninth": "332",
+        "own": "0",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      1,
+      "unclear-patron",
+      1,
+      {
+        "arrived": "166",
+        "asked": "166",
+        "companionDI": "0",
+        "ninth": "166",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      0,
+      "obscure-reply",
+      0,
+      {
+        "arrived": "0",
+        "asked": "404",
+        "companionDI": "132",
+        "ninth": "272",
+        "own": "0",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      0,
+      "obscure-reply",
+      1,
+      {
+        "arrived": "0",
+        "asked": "202",
+        "companionDI": "66",
+        "ninth": "136",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      1,
+      "obscure-reply",
+      0,
+      {
+        "arrived": "0",
+        "asked": "332",
+        "companionDI": "0",
+        "ninth": "332",
+        "own": "0",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      1,
+      "obscure-reply",
+      1,
+      {
+        "arrived": "0",
+        "asked": "166",
+        "companionDI": "0",
+        "ninth": "166",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      0,
+      "memory",
+      0,
+      {
+        "arrived": "572",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      0,
+      "memory",
+      1,
+      {
+        "arrived": "286",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      1,
+      "memory",
+      0,
+      {
+        "arrived": "572",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      1,
+      "memory",
+      1,
+      {
+        "arrived": "286",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      0,
+      "informed-patron",
+      0,
+      {
+        "arrived": "572",
+        "asked": "440",
+        "companionDI": "53",
+        "ninth": "0",
+        "own": "387",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      0,
+      "informed-patron",
+      1,
+      {
+        "arrived": "286",
+        "asked": "220",
+        "companionDI": "29",
+        "ninth": "0",
+        "own": "191",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      1,
+      "informed-patron",
+      0,
+      {
+        "arrived": "572",
+        "asked": "440",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "440",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      1,
+      "informed-patron",
+      1,
+      {
+        "arrived": "286",
+        "asked": "220",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "220",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      0,
+      "unclear-patron",
+      0,
+      {
+        "arrived": "572",
+        "asked": "572",
+        "companionDI": "64",
+        "ninth": "0",
+        "own": "508",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      0,
+      "unclear-patron",
+      1,
+      {
+        "arrived": "286",
+        "asked": "286",
+        "companionDI": "35",
+        "ninth": "0",
+        "own": "251",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      1,
+      "unclear-patron",
+      0,
+      {
+        "arrived": "572",
+        "asked": "572",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "572",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      1,
+      "unclear-patron",
+      1,
+      {
+        "arrived": "286",
+        "asked": "286",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "286",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      0,
+      "obscure-reply",
+      0,
+      {
+        "arrived": "0",
+        "asked": "572",
+        "companionDI": "64",
+        "ninth": "0",
+        "own": "508",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      0,
+      "obscure-reply",
+      1,
+      {
+        "arrived": "0",
+        "asked": "286",
+        "companionDI": "35",
+        "ninth": "0",
+        "own": "251",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      1,
+      "obscure-reply",
+      0,
+      {
+        "arrived": "0",
+        "asked": "572",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "572",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      1,
+      "obscure-reply",
+      1,
+      {
+        "arrived": "0",
+        "asked": "286",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "286",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      0,
+      "memory",
+      0,
+      {
+        "arrived": "572",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      0,
+      "memory",
+      1,
+      {
+        "arrived": "286",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      1,
+      "memory",
+      0,
+      {
+        "arrived": "572",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      1,
+      "memory",
+      1,
+      {
+        "arrived": "286",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      0,
+      "informed-patron",
+      0,
+      {
+        "arrived": "460",
+        "asked": "328",
+        "companionDI": "110",
+        "ninth": "218",
+        "own": "0",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      0,
+      "informed-patron",
+      1,
+      {
+        "arrived": "230",
+        "asked": "164",
+        "companionDI": "55",
+        "ninth": "109",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      1,
+      "informed-patron",
+      0,
+      {
+        "arrived": "404",
+        "asked": "272",
+        "companionDI": "0",
+        "ninth": "272",
+        "own": "0",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      1,
+      "informed-patron",
+      1,
+      {
+        "arrived": "202",
+        "asked": "136",
+        "companionDI": "0",
+        "ninth": "136",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      0,
+      "unclear-patron",
+      0,
+      {
+        "arrived": "404",
+        "asked": "404",
+        "companionDI": "132",
+        "ninth": "272",
+        "own": "0",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      0,
+      "unclear-patron",
+      1,
+      {
+        "arrived": "202",
+        "asked": "202",
+        "companionDI": "66",
+        "ninth": "136",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      1,
+      "unclear-patron",
+      0,
+      {
+        "arrived": "332",
+        "asked": "332",
+        "companionDI": "0",
+        "ninth": "332",
+        "own": "0",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      1,
+      "unclear-patron",
+      1,
+      {
+        "arrived": "166",
+        "asked": "166",
+        "companionDI": "0",
+        "ninth": "166",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      0,
+      "obscure-reply",
+      0,
+      {
+        "arrived": "0",
+        "asked": "404",
+        "companionDI": "132",
+        "ninth": "272",
+        "own": "0",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      0,
+      "obscure-reply",
+      1,
+      {
+        "arrived": "0",
+        "asked": "202",
+        "companionDI": "66",
+        "ninth": "136",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      1,
+      "obscure-reply",
+      0,
+      {
+        "arrived": "0",
+        "asked": "332",
+        "companionDI": "0",
+        "ninth": "332",
+        "own": "0",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      1,
+      "obscure-reply",
+      1,
+      {
+        "arrived": "0",
+        "asked": "166",
+        "companionDI": "0",
+        "ninth": "166",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      0,
+      "memory",
+      0,
+      {
+        "arrived": "572",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "572"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      0,
+      "memory",
+      1,
+      {
+        "arrived": "286",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "286"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      1,
+      "memory",
+      0,
+      {
+        "arrived": "572",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "572"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      1,
+      "memory",
+      1,
+      {
+        "arrived": "286",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "286"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      0,
+      "informed-patron",
+      0,
+      {
+        "arrived": "460",
+        "asked": "328",
+        "companionDI": "110",
+        "ninth": "218",
+        "own": "0",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      0,
+      "informed-patron",
+      1,
+      {
+        "arrived": "230",
+        "asked": "164",
+        "companionDI": "55",
+        "ninth": "109",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      1,
+      "informed-patron",
+      0,
+      {
+        "arrived": "404",
+        "asked": "272",
+        "companionDI": "0",
+        "ninth": "272",
+        "own": "0",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      1,
+      "informed-patron",
+      1,
+      {
+        "arrived": "202",
+        "asked": "136",
+        "companionDI": "0",
+        "ninth": "136",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      0,
+      "unclear-patron",
+      0,
+      {
+        "arrived": "404",
+        "asked": "404",
+        "companionDI": "132",
+        "ninth": "272",
+        "own": "0",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      0,
+      "unclear-patron",
+      1,
+      {
+        "arrived": "202",
+        "asked": "202",
+        "companionDI": "66",
+        "ninth": "136",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      1,
+      "unclear-patron",
+      0,
+      {
+        "arrived": "332",
+        "asked": "332",
+        "companionDI": "0",
+        "ninth": "332",
+        "own": "0",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      1,
+      "unclear-patron",
+      1,
+      {
+        "arrived": "166",
+        "asked": "166",
+        "companionDI": "0",
+        "ninth": "166",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      0,
+      "obscure-reply",
+      0,
+      {
+        "arrived": "0",
+        "asked": "404",
+        "companionDI": "132",
+        "ninth": "272",
+        "own": "0",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      0,
+      "obscure-reply",
+      1,
+      {
+        "arrived": "0",
+        "asked": "202",
+        "companionDI": "66",
+        "ninth": "136",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      1,
+      "obscure-reply",
+      0,
+      {
+        "arrived": "0",
+        "asked": "332",
+        "companionDI": "0",
+        "ninth": "332",
+        "own": "0",
+        "patron": "132",
+        "starts": "572"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      1,
+      "obscure-reply",
+      1,
+      {
+        "arrived": "0",
+        "asked": "166",
+        "companionDI": "0",
+        "ninth": "166",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      0,
+      "memory",
+      2,
+      {
+        "arrived": "286",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      1,
+      "memory",
+      2,
+      {
+        "arrived": "286",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      0,
+      "informed-patron",
+      2,
+      {
+        "arrived": "286",
+        "asked": "220",
+        "companionDI": "24",
+        "ninth": "0",
+        "own": "196",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      1,
+      "informed-patron",
+      2,
+      {
+        "arrived": "286",
+        "asked": "220",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "220",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      0,
+      "unclear-patron",
+      2,
+      {
+        "arrived": "286",
+        "asked": "286",
+        "companionDI": "29",
+        "ninth": "0",
+        "own": "257",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      1,
+      "unclear-patron",
+      2,
+      {
+        "arrived": "286",
+        "asked": "286",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "286",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      0,
+      "obscure-reply",
+      2,
+      {
+        "arrived": "0",
+        "asked": "286",
+        "companionDI": "29",
+        "ninth": "0",
+        "own": "257",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      0,
+      1,
+      "obscure-reply",
+      2,
+      {
+        "arrived": "0",
+        "asked": "286",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "286",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      0,
+      "memory",
+      2,
+      {
+        "arrived": "286",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      1,
+      "memory",
+      2,
+      {
+        "arrived": "286",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      0,
+      "informed-patron",
+      2,
+      {
+        "arrived": "230",
+        "asked": "164",
+        "companionDI": "55",
+        "ninth": "109",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      1,
+      "informed-patron",
+      2,
+      {
+        "arrived": "202",
+        "asked": "136",
+        "companionDI": "0",
+        "ninth": "136",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      0,
+      "unclear-patron",
+      2,
+      {
+        "arrived": "202",
+        "asked": "202",
+        "companionDI": "66",
+        "ninth": "136",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      1,
+      "unclear-patron",
+      2,
+      {
+        "arrived": "166",
+        "asked": "166",
+        "companionDI": "0",
+        "ninth": "166",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      0,
+      "obscure-reply",
+      2,
+      {
+        "arrived": "0",
+        "asked": "202",
+        "companionDI": "66",
+        "ninth": "136",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric",
+      1,
+      1,
+      "obscure-reply",
+      2,
+      {
+        "arrived": "0",
+        "asked": "166",
+        "companionDI": "0",
+        "ninth": "166",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      0,
+      "memory",
+      2,
+      {
+        "arrived": "286",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      1,
+      "memory",
+      2,
+      {
+        "arrived": "286",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      0,
+      "informed-patron",
+      2,
+      {
+        "arrived": "286",
+        "asked": "220",
+        "companionDI": "24",
+        "ninth": "0",
+        "own": "196",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      1,
+      "informed-patron",
+      2,
+      {
+        "arrived": "286",
+        "asked": "220",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "220",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      0,
+      "unclear-patron",
+      2,
+      {
+        "arrived": "286",
+        "asked": "286",
+        "companionDI": "29",
+        "ninth": "0",
+        "own": "257",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      1,
+      "unclear-patron",
+      2,
+      {
+        "arrived": "286",
+        "asked": "286",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "286",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      0,
+      "obscure-reply",
+      2,
+      {
+        "arrived": "0",
+        "asked": "286",
+        "companionDI": "29",
+        "ninth": "0",
+        "own": "257",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      0,
+      1,
+      "obscure-reply",
+      2,
+      {
+        "arrived": "0",
+        "asked": "286",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "286",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      0,
+      "memory",
+      2,
+      {
+        "arrived": "286",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      1,
+      "memory",
+      2,
+      {
+        "arrived": "286",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      0,
+      "informed-patron",
+      2,
+      {
+        "arrived": "230",
+        "asked": "164",
+        "companionDI": "55",
+        "ninth": "109",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      1,
+      "informed-patron",
+      2,
+      {
+        "arrived": "202",
+        "asked": "136",
+        "companionDI": "0",
+        "ninth": "136",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      0,
+      "unclear-patron",
+      2,
+      {
+        "arrived": "202",
+        "asked": "202",
+        "companionDI": "66",
+        "ninth": "136",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      1,
+      "unclear-patron",
+      2,
+      {
+        "arrived": "166",
+        "asked": "166",
+        "companionDI": "0",
+        "ninth": "166",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      0,
+      "obscure-reply",
+      2,
+      {
+        "arrived": "0",
+        "asked": "202",
+        "companionDI": "66",
+        "ninth": "136",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Cleric/Life Domain/XPHB",
+      1,
+      1,
+      "obscure-reply",
+      2,
+      {
+        "arrived": "0",
+        "asked": "166",
+        "companionDI": "0",
+        "ninth": "166",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      0,
+      "memory",
+      2,
+      {
+        "arrived": "286",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "286"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      1,
+      "memory",
+      2,
+      {
+        "arrived": "286",
+        "asked": "0",
+        "companionDI": "0",
+        "ninth": "0",
+        "own": "0",
+        "patron": "0",
+        "starts": "286"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      0,
+      "informed-patron",
+      2,
+      {
+        "arrived": "230",
+        "asked": "164",
+        "companionDI": "55",
+        "ninth": "109",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      1,
+      "informed-patron",
+      2,
+      {
+        "arrived": "202",
+        "asked": "136",
+        "companionDI": "0",
+        "ninth": "136",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      0,
+      "unclear-patron",
+      2,
+      {
+        "arrived": "202",
+        "asked": "202",
+        "companionDI": "66",
+        "ninth": "136",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      1,
+      "unclear-patron",
+      2,
+      {
+        "arrived": "166",
+        "asked": "166",
+        "companionDI": "0",
+        "ninth": "166",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      0,
+      "obscure-reply",
+      2,
+      {
+        "arrived": "0",
+        "asked": "202",
+        "companionDI": "66",
+        "ninth": "136",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ],
+    [
+      "Ref",
+      null,
+      1,
+      "obscure-reply",
+      2,
+      {
+        "arrived": "0",
+        "asked": "166",
+        "companionDI": "0",
+        "ninth": "166",
+        "own": "0",
+        "patron": "66",
+        "starts": "286"
+      }
+    ]
+  ],
+  "target": "d8e326089cf9f52f9b1ab354ec2658269a4610a49ad03404ccfc1b570bbec272"
+}

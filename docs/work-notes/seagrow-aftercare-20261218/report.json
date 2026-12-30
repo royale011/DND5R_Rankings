@@ -1,0 +1,21 @@
+{
+  "cases": 3200,
+  "data": "dd59ab813de8a2fb5f8b361503728fd163a633ced2fae7f11409ffbcd08a430d",
+  "driver": "62c612d0cebf4bf1738f6e41555dc81c48e4e6cdbb83de41ce993b7fc7ce4094",
+  "executions": {
+    "baseline": 3200,
+    "fuel": 1420,
+    "fuelFresh": 298,
+    "wait": 1420,
+    "waitFresh": 1221
+  },
+  "maxRounds": 85,
+  "rankEligible": false,
+  "repeatedSeeds": 32,
+  "reports": {
+    "cases.csv": "0cb6a2617538ecb7fa402633f9d84ead66f71622c8b0dc63f8441862455c9b64",
+    "changes.csv": "95bf6a0f58d045d5fae0dca29f1d49c9521e304ed0ae86610534fd3c708a57da",
+    "counts.csv": "44ba13d070411957a8e88f27ae01595f0f4da42bac5a16cb688e5ad5b697d109",
+    "margins.csv": "912f01b89cb42ff6dc0f48a5494a6f83f3f2a9ee89f1949dabf91821aaaf5813"
+  }
+}

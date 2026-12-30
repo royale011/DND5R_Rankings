@@ -1,0 +1,417 @@
+﻿mode,subject,metric,batch,n,base,sub,onlyBase,onlySub,both,neither,delta,changePP,pairedSE,higher,lower,equal
+square,Rogue/Assassin/XPHB,trail,811081,286,55,67,2,14,53,217,12,4.19580,1.37883,10,1,1
+square,Rogue/Assassin/XPHB,trail,all,3432,686,750,49,113,637,2633,64,1.86480,0.36955,10,1,1
+square,Rogue/Assassin/XPHB,continued,811081,286,51,64,1,14,50,221,13,4.54545,1.32958,11,1,0
+square,Rogue/Assassin/XPHB,continued,all,3432,645,704,52,111,593,2676,59,1.71911,0.37090,11,1,0
+square,Rogue/Assassin/XPHB,four,811081,286,32,41,2,11,30,243,9,3.14685,1.24906,9,1,2
+square,Rogue/Assassin/XPHB,four,all,3432,414,456,42,84,372,2934,42,1.22378,0.32645,9,1,2
+square,Rogue/Assassin/XPHB,court,811081,286,9,15,2,8,7,269,6,2.09790,1.10064,10,1,1
+square,Rogue/Assassin/XPHB,court,all,3432,115,144,24,53,91,3264,29,0.84499,0.25531,10,1,1
+square,Rogue/Assassin/XPHB,roof,811081,286,7,10,2,5,5,274,3,1.04895,0.92462,8,1,3
+square,Rogue/Assassin/XPHB,roof,all,3432,89,107,24,42,65,3301,18,0.52448,0.23658,8,1,3
+square,Rogue/Assassin/XPHB,joined,811081,286,0,0,0,0,0,286,0,0.00000,0.00000,2,0,10
+square,Rogue/Assassin/XPHB,joined,all,3432,8,10,0,2,8,3422,2,0.05828,0.04120,2,0,10
+square,Rogue/Assassin/XPHB,fighterDead,811081,286,100,95,13,8,87,178,-5,-1.74825,1.60176,3,8,1
+square,Rogue/Assassin/XPHB,fighterDead,all,3432,1234,1219,154,139,1080,2059,-15,-0.43706,0.49877,3,8,1
+square,Rogue/Assassin/XPHB,heroDied,811081,286,83,77,9,3,74,200,-6,-2.09790,1.20697,3,8,1
+square,Rogue/Assassin/XPHB,heroDied,all,3432,1003,982,111,90,892,2339,-21,-0.61189,0.41302,3,8,1
+square,Barbarian/Path of the Berserker/XPHB,trail,811081,286,112,127,1,16,111,158,15,5.24476,1.41036,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,trail,all,3432,1283,1475,30,222,1253,1927,192,5.59441,0.45264,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,continued,811081,286,105,121,1,17,104,164,16,5.59441,1.44862,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,continued,all,3432,1229,1411,35,217,1194,1986,182,5.30303,0.45367,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,four,811081,286,75,93,0,18,75,193,18,6.29371,1.43852,11,0,1
+square,Barbarian/Path of the Berserker/XPHB,four,all,3432,871,1016,33,178,838,2383,145,4.22494,0.41712,11,0,1
+square,Barbarian/Path of the Berserker/XPHB,court,811081,286,28,40,1,13,27,245,12,4.19580,1.28678,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,court,all,3432,274,429,35,190,239,2968,155,4.51632,0.43027,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,roof,811081,286,21,31,2,12,19,253,10,3.49650,1.29410,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,roof,all,3432,214,336,34,156,180,3062,122,3.55478,0.39708,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,joined,811081,286,4,2,4,2,0,280,-2,-0.69930,0.85697,7,2,3
+square,Barbarian/Path of the Berserker/XPHB,joined,all,3432,19,32,11,24,8,3389,13,0.37879,0.17228,7,2,3
+square,Barbarian/Path of the Berserker/XPHB,fighterDead,811081,286,99,109,11,21,88,166,10,3.49650,1.97053,9,3,0
+square,Barbarian/Path of the Berserker/XPHB,fighterDead,all,3432,1265,1289,180,204,1085,1963,24,0.69930,0.57094,9,3,0
+square,Barbarian/Path of the Berserker/XPHB,heroDied,811081,286,65,63,6,4,59,217,-2,-0.69930,1.10685,1,10,1
+square,Barbarian/Path of the Berserker/XPHB,heroDied,all,3432,857,793,105,41,752,2534,-64,-1.86480,0.35068,1,10,1
+alternating,Rogue/Assassin/XPHB,trail,811081,286,55,62,2,9,53,222,7,2.44755,1.15261,12,0,0
+alternating,Rogue/Assassin/XPHB,trail,all,3432,749,833,41,125,708,2558,84,2.44755,0.37313,12,0,0
+alternating,Rogue/Assassin/XPHB,continued,811081,286,52,59,2,9,50,225,7,2.44755,1.15261,12,0,0
+alternating,Rogue/Assassin/XPHB,continued,all,3432,709,791,42,124,667,2599,82,2.38928,0.37324,12,0,0
+alternating,Rogue/Assassin/XPHB,four,811081,286,40,46,3,9,37,237,6,2.09790,1.20697,11,0,1
+alternating,Rogue/Assassin/XPHB,four,all,3432,475,529,37,91,438,2866,54,1.57343,0.32861,11,0,1
+alternating,Rogue/Assassin/XPHB,court,811081,286,9,8,2,1,7,276,-1,-0.34965,0.60632,10,2,0
+alternating,Rogue/Assassin/XPHB,court,all,3432,123,153,21,51,102,3258,30,0.87413,0.24683,10,2,0
+alternating,Rogue/Assassin/XPHB,roof,811081,286,6,6,1,1,5,279,0,0.00000,0.49535,9,2,1
+alternating,Rogue/Assassin/XPHB,roof,all,3432,101,125,23,47,78,3284,24,0.69930,0.24353,9,2,1
+alternating,Rogue/Assassin/XPHB,joined,811081,286,0,0,0,0,0,286,0,0.00000,0.00000,1,1,10
+alternating,Rogue/Assassin/XPHB,joined,all,3432,4,5,1,2,3,3426,1,0.02914,0.05047,1,1,10
+alternating,Rogue/Assassin/XPHB,fighterDead,811081,286,99,102,12,15,87,172,3,1.04895,1.81896,9,3,0
+alternating,Rogue/Assassin/XPHB,fighterDead,all,3432,1211,1236,131,156,1080,2065,25,0.72844,0.49354,9,3,0
+alternating,Rogue/Assassin/XPHB,heroDied,811081,286,79,80,12,13,67,194,1,0.34965,1.75119,6,3,3
+alternating,Rogue/Assassin/XPHB,heroDied,all,3432,964,959,105,100,859,2368,-5,-0.14569,0.41724,6,3,3
+alternating,Barbarian/Path of the Berserker/XPHB,trail,811081,286,117,141,3,27,114,142,24,8.39161,1.85296,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,trail,all,3432,1395,1594,32,231,1363,1806,199,5.79837,0.46212,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,continued,811081,286,110,133,4,27,106,149,23,8.04196,1.89111,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,continued,all,3432,1333,1528,41,236,1292,1863,195,5.68182,0.47522,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,four,811081,286,79,97,3,21,76,186,18,6.29371,1.67494,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,four,all,3432,924,1096,44,216,880,2292,172,5.01166,0.46204,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,court,811081,286,20,31,1,12,19,254,11,3.84615,1.24217,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,court,all,3432,270,428,22,180,248,2982,158,4.60373,0.40666,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,roof,811081,286,13,23,3,13,10,260,10,3.49650,1.38566,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,roof,all,3432,222,378,24,180,198,3030,156,4.54545,0.40893,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,joined,811081,286,1,1,1,1,0,284,0,0.00000,0.49535,8,2,2
+alternating,Barbarian/Path of the Berserker/XPHB,joined,all,3432,10,26,6,22,4,3400,16,0.46620,0.15400,8,2,2
+alternating,Barbarian/Path of the Berserker/XPHB,fighterDead,811081,286,105,109,15,19,90,162,4,1.39860,2.04069,5,7,0
+alternating,Barbarian/Path of the Berserker/XPHB,fighterDead,all,3432,1251,1245,201,195,1050,1986,-6,-0.17483,0.57991,5,7,0
+alternating,Barbarian/Path of the Berserker/XPHB,heroDied,811081,286,68,64,10,6,58,212,-4,-1.39860,1.39860,0,12,0
+alternating,Barbarian/Path of the Berserker/XPHB,heroDied,all,3432,812,732,130,50,682,2570,-80,-2.33100,0.38895,0,12,0
+square,Rogue/Assassin/XPHB,trail,811099,286,67,71,5,9,62,210,4,1.39860,1.30794,10,1,1
+square,Rogue/Assassin/XPHB,continued,811099,286,58,65,5,12,53,216,7,2.44755,1.43688,11,1,0
+square,Rogue/Assassin/XPHB,four,811099,286,42,43,7,8,35,236,1,0.34965,1.35641,9,1,2
+square,Rogue/Assassin/XPHB,court,811099,286,10,13,2,5,8,271,3,1.04895,0.92462,10,1,1
+square,Rogue/Assassin/XPHB,roof,811099,286,9,11,2,4,7,273,2,0.69930,0.85697,8,1,3
+square,Rogue/Assassin/XPHB,joined,811099,286,0,0,0,0,0,286,0,0.00000,0.00000,2,0,10
+square,Rogue/Assassin/XPHB,fighterDead,811099,286,107,106,13,12,94,167,-1,-0.34965,1.75119,3,8,1
+square,Rogue/Assassin/XPHB,heroDied,811099,286,82,80,10,8,72,196,-2,-0.69930,1.48546,3,8,1
+square,Barbarian/Path of the Berserker/XPHB,trail,811099,286,118,130,6,18,112,150,12,4.19580,1.69784,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,continued,811099,286,116,122,7,13,109,157,6,2.09790,1.56149,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,four,811099,286,84,84,9,9,75,193,0,0.00000,1.48604,11,0,1
+square,Barbarian/Path of the Berserker/XPHB,court,811099,286,26,39,3,16,23,244,13,4.54545,1.50283,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,roof,811099,286,19,31,2,14,17,253,12,4.19580,1.37883,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,joined,811099,286,1,2,0,1,1,284,1,0.34965,0.34965,7,2,3
+square,Barbarian/Path of the Berserker/XPHB,fighterDead,811099,286,102,109,17,24,85,160,7,2.44755,2.23809,9,3,0
+square,Barbarian/Path of the Berserker/XPHB,heroDied,811099,286,64,65,8,9,56,213,1,0.34965,1.44402,1,10,1
+alternating,Rogue/Assassin/XPHB,trail,811099,286,67,75,4,12,63,207,8,2.79720,1.39122,12,0,0
+alternating,Rogue/Assassin/XPHB,continued,811099,286,62,69,5,12,57,212,7,2.44755,1.43688,12,0,0
+alternating,Rogue/Assassin/XPHB,four,811099,286,49,50,6,7,43,230,1,0.34965,1.26272,11,0,1
+alternating,Rogue/Assassin/XPHB,court,811099,286,11,13,3,5,8,270,2,0.69930,0.98983,10,2,0
+alternating,Rogue/Assassin/XPHB,roof,811099,286,10,11,3,4,7,272,1,0.34965,0.92648,9,2,1
+alternating,Rogue/Assassin/XPHB,joined,811099,286,0,0,0,0,0,286,0,0.00000,0.00000,1,1,10
+alternating,Rogue/Assassin/XPHB,fighterDead,811099,286,95,103,7,15,88,176,8,2.79720,1.63450,9,3,0
+alternating,Rogue/Assassin/XPHB,heroDied,811099,286,79,83,3,7,76,200,4,1.39860,1.10453,6,3,3
+alternating,Barbarian/Path of the Berserker/XPHB,trail,811099,286,129,140,4,15,125,142,11,3.84615,1.50967,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,continued,811099,286,125,135,6,16,119,145,10,3.49650,1.62977,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,four,811099,286,88,100,3,15,85,183,12,4.19580,1.46511,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,court,811099,286,25,43,3,21,22,240,18,6.29371,1.67494,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,roof,811099,286,21,39,2,20,19,245,18,6.29371,1.60002,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,joined,811099,286,0,3,0,3,0,283,3,1.04895,0.60348,8,2,2
+alternating,Barbarian/Path of the Berserker/XPHB,fighterDead,811099,286,105,107,14,16,91,165,2,0.69930,1.91802,5,7,0
+alternating,Barbarian/Path of the Berserker/XPHB,heroDied,811099,286,64,57,10,3,54,219,-7,-2.44755,1.25454,0,12,0
+square,Rogue/Assassin/XPHB,trail,811123,286,53,60,3,10,50,223,7,2.44755,1.25454,10,1,1
+square,Rogue/Assassin/XPHB,continued,811123,286,50,57,3,10,47,226,7,2.44755,1.25454,11,1,0
+square,Rogue/Assassin/XPHB,four,811123,286,32,36,1,5,31,249,4,1.39860,0.85396,9,1,2
+square,Rogue/Assassin/XPHB,court,811123,286,9,10,2,3,7,274,1,0.34965,0.78294,10,1,1
+square,Rogue/Assassin/XPHB,roof,811123,286,6,8,1,3,5,277,2,0.69930,0.69930,8,1,3
+square,Rogue/Assassin/XPHB,joined,811123,286,0,0,0,0,0,286,0,0.00000,0.00000,2,0,10
+square,Rogue/Assassin/XPHB,fighterDead,811123,286,107,113,10,16,97,163,6,2.09790,1.78167,3,8,1
+square,Rogue/Assassin/XPHB,heroDied,811123,286,90,90,10,10,80,186,0,0.00000,1.56642,3,8,1
+square,Barbarian/Path of the Berserker/XPHB,trail,811123,286,98,113,1,16,97,172,15,5.24476,1.41036,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,continued,811123,286,95,110,1,16,94,175,15,5.24476,1.41036,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,four,811123,286,63,79,1,17,62,206,16,5.59441,1.44862,11,0,1
+square,Barbarian/Path of the Berserker/XPHB,court,811123,286,19,31,2,14,17,253,12,4.19580,1.37883,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,roof,811123,286,16,25,4,13,12,257,9,3.14685,1.43209,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,joined,811123,286,3,3,2,2,1,281,0,0.00000,0.70053,7,2,3
+square,Barbarian/Path of the Berserker/XPHB,fighterDead,811123,286,122,127,13,18,109,146,5,1.74825,1.94743,9,3,0
+square,Barbarian/Path of the Berserker/XPHB,heroDied,811123,286,86,81,7,2,79,198,-5,-1.74825,1.04567,1,10,1
+alternating,Rogue/Assassin/XPHB,trail,811123,286,63,74,6,17,57,206,11,3.84615,1.66428,12,0,0
+alternating,Rogue/Assassin/XPHB,continued,811123,286,61,72,6,17,55,208,11,3.84615,1.66428,12,0,0
+alternating,Rogue/Assassin/XPHB,four,811123,286,39,41,5,7,34,240,2,0.69930,1.21264,11,0,1
+alternating,Rogue/Assassin/XPHB,court,811123,286,13,17,1,5,12,268,4,1.39860,0.85396,10,2,0
+alternating,Rogue/Assassin/XPHB,roof,811123,286,12,15,2,5,10,269,3,1.04895,0.92462,9,2,1
+alternating,Rogue/Assassin/XPHB,joined,811123,286,0,0,0,0,0,286,0,0.00000,0.00000,1,1,10
+alternating,Rogue/Assassin/XPHB,fighterDead,811123,286,102,99,19,16,83,168,-3,-1.04895,2.07125,9,3,0
+alternating,Rogue/Assassin/XPHB,heroDied,811123,286,83,78,12,7,71,196,-5,-1.74825,1.52325,6,3,3
+alternating,Barbarian/Path of the Berserker/XPHB,trail,811123,286,99,121,0,22,99,165,22,7.69231,1.57843,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,continued,811123,286,95,118,0,23,95,168,23,8.04196,1.61084,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,four,811123,286,73,89,1,17,72,196,16,5.59441,1.44862,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,court,811123,286,27,42,1,16,26,243,15,5.24476,1.41036,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,roof,811123,286,21,35,1,15,20,250,14,4.89510,1.37072,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,joined,811123,286,3,5,2,4,1,279,2,0.69930,0.85697,8,2,2
+alternating,Barbarian/Path of the Berserker/XPHB,fighterDead,811123,286,113,106,17,10,96,163,-7,-2.44755,1.81424,5,7,0
+alternating,Barbarian/Path of the Berserker/XPHB,heroDied,811123,286,74,64,12,2,62,210,-10,-3.49650,1.29410,0,12,0
+square,Rogue/Assassin/XPHB,trail,811133,286,56,67,5,16,51,214,11,3.84615,1.58886,10,1,1
+square,Rogue/Assassin/XPHB,continued,811133,286,55,61,7,13,48,218,6,2.09790,1.56149,11,1,0
+square,Rogue/Assassin/XPHB,four,811133,286,32,37,3,8,29,246,5,1.74825,1.15707,9,1,2
+square,Rogue/Assassin/XPHB,court,811133,286,10,11,4,5,6,271,1,0.34965,1.05059,10,1,1
+square,Rogue/Assassin/XPHB,roof,811133,286,8,9,3,4,5,274,1,0.34965,0.92648,8,1,3
+square,Rogue/Assassin/XPHB,joined,811133,286,0,0,0,0,0,286,0,0.00000,0.00000,2,0,10
+square,Rogue/Assassin/XPHB,fighterDead,811133,286,100,98,12,10,88,176,-2,-0.69930,1.64236,3,8,1
+square,Rogue/Assassin/XPHB,heroDied,811133,286,81,76,9,4,72,201,-5,-1.74825,1.25864,3,8,1
+square,Barbarian/Path of the Berserker/XPHB,trail,811133,286,108,119,3,14,105,164,11,3.84615,1.42609,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,continued,811133,286,104,115,3,14,101,168,11,3.84615,1.42609,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,four,811133,286,80,89,3,12,77,194,9,3.14685,1.34370,11,0,1
+square,Barbarian/Path of the Berserker/XPHB,court,811133,286,22,30,3,11,19,253,8,2.79720,1.30005,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,roof,811133,286,19,27,3,11,16,256,8,2.79720,1.30005,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,joined,811133,286,1,5,0,4,1,281,4,1.39860,0.69561,7,2,3
+square,Barbarian/Path of the Berserker/XPHB,fighterDead,811133,286,111,103,17,9,94,166,-8,-2.79720,1.77830,9,3,0
+square,Barbarian/Path of the Berserker/XPHB,heroDied,811133,286,73,67,10,4,63,209,-6,-2.09790,1.30466,1,10,1
+alternating,Rogue/Assassin/XPHB,trail,811133,286,62,68,3,9,59,215,6,2.09790,1.20697,12,0,0
+alternating,Rogue/Assassin/XPHB,continued,811133,286,60,67,3,10,57,216,7,2.44755,1.25454,12,0,0
+alternating,Rogue/Assassin/XPHB,four,811133,286,36,39,3,6,33,244,3,1.04895,1.04895,11,0,1
+alternating,Rogue/Assassin/XPHB,court,811133,286,6,8,1,3,5,277,2,0.69930,0.69930,10,2,0
+alternating,Rogue/Assassin/XPHB,roof,811133,286,5,7,1,3,4,278,2,0.69930,0.69930,9,2,1
+alternating,Rogue/Assassin/XPHB,joined,811133,286,1,0,1,0,0,285,-1,-0.34965,0.34965,1,1,10
+alternating,Rogue/Assassin/XPHB,fighterDead,811133,286,107,106,7,6,100,173,-1,-0.34965,1.26272,9,3,0
+alternating,Rogue/Assassin/XPHB,heroDied,811133,286,83,83,5,5,78,198,0,0.00000,1.10763,6,3,3
+alternating,Barbarian/Path of the Berserker/XPHB,trail,811133,286,115,131,2,18,113,153,16,5.59441,1.53097,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,continued,811133,286,110,126,2,18,108,158,16,5.59441,1.53097,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,four,811133,286,77,92,1,16,76,193,15,5.24476,1.41036,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,court,811133,286,18,39,2,23,16,245,21,7.34266,1.69645,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,roof,811133,286,18,35,2,19,16,249,17,5.94406,1.56601,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,joined,811133,286,0,3,0,3,0,283,3,1.04895,0.60348,8,2,2
+alternating,Barbarian/Path of the Berserker/XPHB,fighterDead,811133,286,91,89,17,15,74,180,-2,-0.69930,1.98096,5,7,0
+alternating,Barbarian/Path of the Berserker/XPHB,heroDied,811133,286,59,52,10,3,49,224,-7,-2.44755,1.25454,0,12,0
+square,Rogue/Assassin/XPHB,trail,811147,286,54,58,4,8,50,224,4,1.39860,1.21052,10,1,1
+square,Rogue/Assassin/XPHB,continued,811147,286,51,53,4,6,47,229,2,0.69930,1.10685,11,1,0
+square,Rogue/Assassin/XPHB,four,811147,286,35,37,2,4,33,247,2,0.69930,0.85697,9,1,2
+square,Rogue/Assassin/XPHB,court,811147,286,10,11,2,3,8,273,1,0.34965,0.78294,10,1,1
+square,Rogue/Assassin/XPHB,roof,811147,286,9,9,2,2,7,275,0,0.00000,0.70053,8,1,3
+square,Rogue/Assassin/XPHB,joined,811147,286,3,3,0,0,3,283,0,0.00000,0.00000,2,0,10
+square,Rogue/Assassin/XPHB,fighterDead,811147,286,112,107,14,9,98,165,-5,-1.74825,1.67661,3,8,1
+square,Rogue/Assassin/XPHB,heroDied,811147,286,94,89,10,5,84,187,-5,-1.74825,1.35261,3,8,1
+square,Barbarian/Path of the Berserker/XPHB,trail,811147,286,112,124,1,13,111,161,12,4.19580,1.28678,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,continued,811147,286,108,121,1,14,107,164,13,4.54545,1.32958,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,four,811147,286,77,87,3,13,74,196,10,3.49650,1.38566,11,0,1
+square,Barbarian/Path of the Berserker/XPHB,court,811147,286,27,35,6,14,21,245,8,2.79720,1.55764,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,roof,811147,286,21,29,5,13,16,252,8,2.79720,1.47677,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,joined,811147,286,3,3,1,1,2,282,0,0.00000,0.49535,7,2,3
+square,Barbarian/Path of the Berserker/XPHB,fighterDead,811147,286,111,118,13,20,98,155,7,2.44755,2.00688,9,3,0
+square,Barbarian/Path of the Berserker/XPHB,heroDied,811147,286,74,69,8,3,66,209,-5,-1.74825,1.15707,1,10,1
+alternating,Rogue/Assassin/XPHB,trail,811147,286,68,73,4,9,64,209,5,1.74825,1.25864,12,0,0
+alternating,Rogue/Assassin/XPHB,continued,811147,286,64,71,2,9,62,213,7,2.44755,1.15261,12,0,0
+alternating,Rogue/Assassin/XPHB,four,811147,286,42,47,3,8,39,236,5,1.74825,1.15707,11,0,1
+alternating,Rogue/Assassin/XPHB,court,811147,286,13,19,0,6,13,267,6,2.09790,0.84892,10,2,0
+alternating,Rogue/Assassin/XPHB,roof,811147,286,10,16,0,6,10,270,6,2.09790,0.84892,9,2,1
+alternating,Rogue/Assassin/XPHB,joined,811147,286,2,2,0,0,2,284,0,0.00000,0.00000,1,1,10
+alternating,Rogue/Assassin/XPHB,fighterDead,811147,286,94,104,4,14,90,178,10,3.49650,1.47154,9,3,0
+alternating,Rogue/Assassin/XPHB,heroDied,811147,286,76,78,7,9,69,201,2,0.69930,1.40044,6,3,3
+alternating,Barbarian/Path of the Berserker/XPHB,trail,811147,286,109,127,1,19,108,158,18,6.29371,1.52141,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,continued,811147,286,102,121,3,22,99,162,19,6.64336,1.70653,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,four,811147,286,70,83,3,16,67,200,13,4.54545,1.50283,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,court,811147,286,17,25,2,10,15,259,8,2.79720,1.20198,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,roof,811147,286,14,24,2,12,12,260,10,3.49650,1.29410,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,joined,811147,286,1,4,0,3,1,282,3,1.04895,0.60348,8,2,2
+alternating,Barbarian/Path of the Berserker/XPHB,fighterDead,811147,286,94,102,11,19,83,173,8,2.79720,1.91130,5,7,0
+alternating,Barbarian/Path of the Berserker/XPHB,heroDied,811147,286,67,59,10,2,57,217,-8,-2.79720,1.20198,0,12,0
+square,Rogue/Assassin/XPHB,trail,811159,286,67,67,6,6,61,213,0,0.00000,1.21335,10,1,1
+square,Rogue/Assassin/XPHB,continued,811159,286,63,65,5,7,58,216,2,0.69930,1.21264,11,1,0
+square,Rogue/Assassin/XPHB,four,811159,286,41,43,3,5,38,240,2,0.69930,0.98983,9,1,2
+square,Rogue/Assassin/XPHB,court,811159,286,13,17,2,6,11,267,4,1.39860,0.98722,10,1,1
+square,Rogue/Assassin/XPHB,roof,811159,286,12,14,3,5,9,269,2,0.69930,0.98983,8,1,3
+square,Rogue/Assassin/XPHB,joined,811159,286,1,1,0,0,1,285,0,0.00000,0.00000,2,0,10
+square,Rogue/Assassin/XPHB,fighterDead,811159,286,102,96,16,10,86,174,-6,-2.09790,1.78167,3,8,1
+square,Rogue/Assassin/XPHB,heroDied,811159,286,77,76,8,7,69,202,-1,-0.34965,1.35641,3,8,1
+square,Barbarian/Path of the Berserker/XPHB,trail,811159,286,97,117,4,24,93,165,20,6.99301,1.80654,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,continued,811159,286,92,111,3,22,89,172,19,6.64336,1.70653,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,four,811159,286,62,73,2,13,60,211,11,3.84615,1.33730,11,0,1
+square,Barbarian/Path of the Berserker/XPHB,court,811159,286,22,29,3,10,19,254,7,2.44755,1.25454,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,roof,811159,286,15,25,1,11,14,260,10,3.49650,1.19554,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,joined,811159,286,0,2,0,2,0,284,2,0.69930,0.49361,7,2,3
+square,Barbarian/Path of the Berserker/XPHB,fighterDead,811159,286,106,111,15,20,91,160,5,1.74825,2.06960,9,3,0
+square,Barbarian/Path of the Berserker/XPHB,heroDied,811159,286,81,81,6,6,75,199,0,0.00000,1.21335,1,10,1
+alternating,Rogue/Assassin/XPHB,trail,811159,286,69,73,4,8,65,209,4,1.39860,1.21052,12,0,0
+alternating,Rogue/Assassin/XPHB,continued,811159,286,63,71,2,10,61,213,8,2.79720,1.20198,12,0,0
+alternating,Rogue/Assassin/XPHB,four,811159,286,46,53,1,8,45,232,7,2.44755,1.04074,11,0,1
+alternating,Rogue/Assassin/XPHB,court,811159,286,10,16,1,7,9,269,6,2.09790,0.98287,10,2,0
+alternating,Rogue/Assassin/XPHB,roof,811159,286,9,14,1,6,8,271,5,1.74825,0.92091,9,2,1
+alternating,Rogue/Assassin/XPHB,joined,811159,286,0,2,0,2,0,284,2,0.69930,0.49361,1,1,10
+alternating,Rogue/Assassin/XPHB,fighterDead,811159,286,107,108,12,13,95,166,1,0.34965,1.75119,9,3,0
+alternating,Rogue/Assassin/XPHB,heroDied,811159,286,86,86,8,8,78,192,0,0.00000,1.40105,6,3,3
+alternating,Barbarian/Path of the Berserker/XPHB,trail,811159,286,113,129,3,19,110,154,16,5.59441,1.60911,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,continued,811159,286,105,122,4,21,101,160,17,5.94406,1.71556,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,four,811159,286,67,78,3,14,64,205,11,3.84615,1.42609,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,court,811159,286,26,30,3,7,23,253,4,1.39860,1.10453,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,roof,811159,286,21,27,3,9,18,256,6,2.09790,1.20697,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,joined,811159,286,0,1,0,1,0,285,1,0.34965,0.34965,8,2,2
+alternating,Barbarian/Path of the Berserker/XPHB,fighterDead,811159,286,111,108,18,15,93,160,-3,-1.04895,2.01115,5,7,0
+alternating,Barbarian/Path of the Berserker/XPHB,heroDied,811159,286,75,70,12,7,63,204,-5,-1.74825,1.52325,0,12,0
+square,Rogue/Assassin/XPHB,trail,811163,286,55,61,2,8,53,223,6,2.09790,1.10064,10,1,1
+square,Rogue/Assassin/XPHB,continued,811163,286,52,56,3,7,49,227,4,1.39860,1.10453,11,1,0
+square,Rogue/Assassin/XPHB,four,811163,286,32,38,2,8,30,246,6,2.09790,1.10064,9,1,2
+square,Rogue/Assassin/XPHB,court,811163,286,9,12,1,4,8,273,3,1.04895,0.78074,10,1,1
+square,Rogue/Assassin/XPHB,roof,811163,286,5,8,0,3,5,278,3,1.04895,0.60348,8,1,3
+square,Rogue/Assassin/XPHB,joined,811163,286,2,3,0,1,2,283,1,0.34965,0.34965,2,0,10
+square,Rogue/Assassin/XPHB,fighterDead,811163,286,98,104,7,13,91,175,6,2.09790,1.56149,3,8,1
+square,Rogue/Assassin/XPHB,heroDied,811163,286,82,86,6,10,76,194,4,1.39860,1.39860,3,8,1
+square,Barbarian/Path of the Berserker/XPHB,trail,811163,286,111,134,2,25,109,150,23,8.04196,1.75657,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,continued,811163,286,105,126,4,25,101,156,21,7.34266,1.83539,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,four,811163,286,76,88,2,14,74,196,12,4.19580,1.37883,11,0,1
+square,Barbarian/Path of the Berserker/XPHB,court,811163,286,19,39,3,23,16,244,20,6.99301,1.73730,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,roof,811163,286,15,30,3,18,12,253,15,5.24476,1.57476,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,joined,811163,286,2,0,2,0,0,284,-2,-0.69930,0.49361,7,2,3
+square,Barbarian/Path of the Berserker/XPHB,fighterDead,811163,286,108,110,18,20,90,158,2,0.69930,2.15877,9,3,0
+square,Barbarian/Path of the Berserker/XPHB,heroDied,811163,286,73,63,13,3,60,210,-10,-3.49650,1.38566,1,10,1
+alternating,Rogue/Assassin/XPHB,trail,811163,286,72,80,4,12,68,202,8,2.79720,1.39122,12,0,0
+alternating,Rogue/Assassin/XPHB,continued,811163,286,68,77,5,14,63,204,9,3.14685,1.51534,12,0,0
+alternating,Rogue/Assassin/XPHB,four,811163,286,47,52,5,10,42,229,5,1.74825,1.35261,11,0,1
+alternating,Rogue/Assassin/XPHB,court,811163,286,11,13,1,3,10,272,2,0.69930,0.69930,10,2,0
+alternating,Rogue/Assassin/XPHB,roof,811163,286,9,10,1,2,8,275,1,0.34965,0.60632,9,2,1
+alternating,Rogue/Assassin/XPHB,joined,811163,286,0,0,0,0,0,286,0,0.00000,0.00000,1,1,10
+alternating,Rogue/Assassin/XPHB,fighterDead,811163,286,104,113,3,12,101,170,9,3.14685,1.34370,9,3,0
+alternating,Rogue/Assassin/XPHB,heroDied,811163,286,77,79,9,11,68,198,2,0.69930,1.56588,6,3,3
+alternating,Barbarian/Path of the Berserker/XPHB,trail,811163,286,129,144,3,18,126,139,15,5.24476,1.57476,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,continued,811163,286,125,143,2,20,123,141,18,6.29371,1.60002,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,four,811163,286,84,106,2,24,82,178,22,7.69231,1.72690,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,court,811163,286,26,43,0,17,26,243,17,5.94406,1.40059,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,roof,811163,286,23,39,0,16,23,247,16,5.59441,1.36130,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,joined,811163,286,0,2,0,2,0,284,2,0.69930,0.49361,8,2,2
+alternating,Barbarian/Path of the Berserker/XPHB,fighterDead,811163,286,110,111,21,22,89,154,1,0.34965,2.29674,5,7,0
+alternating,Barbarian/Path of the Berserker/XPHB,heroDied,811163,286,56,51,10,5,46,225,-5,-1.74825,1.35261,0,12,0
+square,Rogue/Assassin/XPHB,trail,811181,286,51,56,4,9,47,226,5,1.74825,1.25864,10,1,1
+square,Rogue/Assassin/XPHB,continued,811181,286,49,54,3,8,46,229,5,1.74825,1.15707,11,1,0
+square,Rogue/Assassin/XPHB,four,811181,286,32,32,6,6,26,248,0,0.00000,1.21335,9,1,2
+square,Rogue/Assassin/XPHB,court,811181,286,9,15,0,6,9,271,6,2.09790,0.84892,10,1,1
+square,Rogue/Assassin/XPHB,roof,811181,286,7,11,2,6,5,273,4,1.39860,0.98722,8,1,3
+square,Rogue/Assassin/XPHB,joined,811181,286,0,0,0,0,0,286,0,0.00000,0.00000,2,0,10
+square,Rogue/Assassin/XPHB,fighterDead,811181,286,100,105,13,18,87,168,5,1.74825,1.94743,3,8,1
+square,Rogue/Assassin/XPHB,heroDied,811181,286,85,88,9,12,76,189,3,1.04895,1.60390,3,8,1
+square,Barbarian/Path of the Berserker/XPHB,trail,811181,286,96,109,4,17,92,173,13,4.54545,1.58236,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,continued,811181,286,92,108,4,20,88,174,16,5.59441,1.68363,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,four,811181,286,66,78,4,16,62,204,12,4.19580,1.54658,11,0,1
+square,Barbarian/Path of the Berserker/XPHB,court,811181,286,26,37,4,15,22,245,11,3.84615,1.50967,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,roof,811181,286,21,28,5,12,16,253,7,2.44755,1.43688,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,joined,811181,286,0,2,0,2,0,284,2,0.69930,0.49361,7,2,3
+square,Barbarian/Path of the Berserker/XPHB,fighterDead,811181,286,106,101,18,13,88,167,-5,-1.74825,1.94743,9,3,0
+square,Barbarian/Path of the Berserker/XPHB,heroDied,811181,286,76,66,12,2,64,208,-10,-3.49650,1.29410,1,10,1
+alternating,Rogue/Assassin/XPHB,trail,811181,286,60,65,4,9,56,217,5,1.74825,1.25864,12,0,0
+alternating,Rogue/Assassin/XPHB,continued,811181,286,57,61,5,9,52,220,4,1.39860,1.30794,12,0,0
+alternating,Rogue/Assassin/XPHB,four,811181,286,39,42,5,8,34,239,3,1.04895,1.26136,11,0,1
+alternating,Rogue/Assassin/XPHB,court,811181,286,10,11,3,4,7,272,1,0.34965,0.92648,10,2,0
+alternating,Rogue/Assassin/XPHB,roof,811181,286,9,8,5,4,4,273,-1,-0.34965,1.05059,9,2,1
+alternating,Rogue/Assassin/XPHB,joined,811181,286,0,0,0,0,0,286,0,0.00000,0.00000,1,1,10
+alternating,Rogue/Assassin/XPHB,fighterDead,811181,286,103,104,10,11,93,172,1,0.34965,1.60497,9,3,0
+alternating,Rogue/Assassin/XPHB,heroDied,811181,286,85,84,7,6,78,195,-1,-0.34965,1.26272,6,3,3
+alternating,Barbarian/Path of the Berserker/XPHB,trail,811181,286,113,126,1,14,112,159,13,4.54545,1.32958,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,continued,811181,286,106,121,1,16,105,164,15,5.24476,1.41036,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,four,811181,286,71,93,3,25,68,190,22,7.69231,1.79654,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,court,811181,286,24,34,3,13,21,249,10,3.49650,1.38566,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,roof,811181,286,22,34,3,15,19,249,12,4.19580,1.46511,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,joined,811181,286,1,0,1,0,0,285,-1,-0.34965,0.34965,8,2,2
+alternating,Barbarian/Path of the Berserker/XPHB,fighterDead,811181,286,105,102,17,14,88,167,-3,-1.04895,1.94919,5,7,0
+alternating,Barbarian/Path of the Berserker/XPHB,heroDied,811181,286,71,60,12,1,59,214,-11,-3.84615,1.24217,0,12,0
+square,Rogue/Assassin/XPHB,trail,811193,286,63,64,5,6,58,217,1,0.34965,1.16151,10,1,1
+square,Rogue/Assassin/XPHB,continued,811193,286,60,61,5,6,55,220,1,0.34965,1.16151,11,1,0
+square,Rogue/Assassin/XPHB,four,811193,286,41,41,5,5,36,240,0,0.00000,1.10763,9,1,2
+square,Rogue/Assassin/XPHB,court,811193,286,8,7,5,4,3,274,-1,-0.34965,1.05059,10,1,1
+square,Rogue/Assassin/XPHB,roof,811193,286,6,5,4,3,2,277,-1,-0.34965,0.92648,8,1,3
+square,Rogue/Assassin/XPHB,joined,811193,286,1,1,0,0,1,285,0,0.00000,0.00000,2,0,10
+square,Rogue/Assassin/XPHB,fighterDead,811193,286,105,105,12,12,93,169,0,0.00000,1.71593,3,8,1
+square,Rogue/Assassin/XPHB,heroDied,811193,286,83,80,10,7,73,196,-3,-1.04895,1.44284,3,8,1
+square,Barbarian/Path of the Berserker/XPHB,trail,811193,286,113,140,2,29,111,144,27,9.44056,1.86829,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,continued,811193,286,107,131,4,28,103,151,24,8.39161,1.91802,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,four,811193,286,77,96,1,20,76,189,19,6.64336,1.55612,11,0,1
+square,Barbarian/Path of the Berserker/XPHB,court,811193,286,18,42,1,25,17,243,24,8.39161,1.71543,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,roof,811193,286,14,28,2,16,12,256,14,4.89510,1.45748,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,joined,811193,286,2,2,1,1,1,283,0,0.00000,0.49535,7,2,3
+square,Barbarian/Path of the Berserker/XPHB,fighterDead,811193,286,117,106,22,11,95,158,-11,-3.84615,1.99917,9,3,0
+square,Barbarian/Path of the Berserker/XPHB,heroDied,811193,286,74,65,10,1,64,211,-9,-3.14685,1.14664,1,10,1
+alternating,Rogue/Assassin/XPHB,trail,811193,286,62,69,2,9,60,215,7,2.44755,1.15261,12,0,0
+alternating,Rogue/Assassin/XPHB,continued,811193,286,59,63,2,6,57,221,4,1.39860,0.98722,12,0,0
+alternating,Rogue/Assassin/XPHB,four,811193,286,37,43,0,6,37,243,6,2.09790,0.84892,11,0,1
+alternating,Rogue/Assassin/XPHB,court,811193,286,10,13,2,5,8,271,3,1.04895,0.92462,10,2,0
+alternating,Rogue/Assassin/XPHB,roof,811193,286,7,11,1,5,6,274,4,1.39860,0.85396,9,2,1
+alternating,Rogue/Assassin/XPHB,joined,811193,286,0,0,0,0,0,286,0,0.00000,0.00000,1,1,10
+alternating,Rogue/Assassin/XPHB,fighterDead,811193,286,113,116,13,16,100,157,3,1.04895,1.88520,9,3,0
+alternating,Rogue/Assassin/XPHB,heroDied,811193,286,89,90,8,9,81,188,1,0.34965,1.44402,6,3,3
+alternating,Barbarian/Path of the Berserker/XPHB,trail,811193,286,125,143,3,21,122,140,18,6.29371,1.67494,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,continued,811193,286,121,139,3,21,118,144,18,6.29371,1.67494,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,four,811193,286,87,100,8,21,79,178,13,4.54545,1.86691,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,court,811193,286,22,38,2,18,20,246,16,5.59441,1.53097,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,roof,811193,286,19,35,2,18,17,249,16,5.59441,1.53097,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,joined,811193,286,2,2,0,0,2,284,0,0.00000,0.00000,8,2,2
+alternating,Barbarian/Path of the Berserker/XPHB,fighterDead,811193,286,113,106,19,12,94,161,-7,-2.44755,1.94479,5,7,0
+alternating,Barbarian/Path of the Berserker/XPHB,heroDied,811193,286,73,68,9,4,64,209,-5,-1.74825,1.25864,0,12,0
+square,Rogue/Assassin/XPHB,trail,811207,286,47,55,4,12,43,227,8,2.79720,1.39122,10,1,1
+square,Rogue/Assassin/XPHB,continued,811207,286,43,50,5,12,38,231,7,2.44755,1.43688,11,1,0
+square,Rogue/Assassin/XPHB,four,811207,286,27,34,3,10,24,249,7,2.44755,1.25454,9,1,2
+square,Rogue/Assassin/XPHB,court,811207,286,4,6,2,4,2,278,2,0.69930,0.85697,10,1,1
+square,Rogue/Assassin/XPHB,roof,811207,286,2,2,2,2,0,282,0,0.00000,0.70053,8,1,3
+square,Rogue/Assassin/XPHB,joined,811207,286,0,0,0,0,0,286,0,0.00000,0.00000,2,0,10
+square,Rogue/Assassin/XPHB,fighterDead,811207,286,99,91,18,10,81,177,-8,-2.79720,1.84600,3,8,1
+square,Rogue/Assassin/XPHB,heroDied,811207,286,81,75,14,8,67,197,-6,-2.09790,1.63817,3,8,1
+square,Barbarian/Path of the Berserker/XPHB,trail,811207,286,101,120,2,21,99,164,19,6.64336,1.63306,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,continued,811207,286,96,114,3,21,93,169,18,6.29371,1.67494,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,four,811207,286,64,76,3,15,61,207,12,4.19580,1.46511,11,0,1
+square,Barbarian/Path of the Berserker/XPHB,court,811207,286,17,33,2,18,15,251,16,5.59441,1.53097,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,roof,811207,286,12,25,1,14,11,260,13,4.54545,1.32958,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,joined,811207,286,0,2,0,2,0,284,2,0.69930,0.49361,7,2,3
+square,Barbarian/Path of the Berserker/XPHB,fighterDead,811207,286,102,105,12,15,90,169,3,1.04895,1.81896,9,3,0
+square,Barbarian/Path of the Berserker/XPHB,heroDied,811207,286,72,62,12,2,60,212,-10,-3.49650,1.29410,1,10,1
+alternating,Rogue/Assassin/XPHB,trail,811207,286,53,66,2,15,51,218,13,4.54545,1.41885,12,0,0
+alternating,Rogue/Assassin/XPHB,continued,811207,286,53,63,2,12,51,221,10,3.49650,1.29410,12,0,0
+alternating,Rogue/Assassin/XPHB,four,811207,286,31,41,2,12,29,243,10,3.49650,1.29410,11,0,1
+alternating,Rogue/Assassin/XPHB,court,811207,286,10,15,2,7,8,269,5,1.74825,1.04567,10,2,0
+alternating,Rogue/Assassin/XPHB,roof,811207,286,6,9,3,6,3,274,3,1.04895,1.04895,9,2,1
+alternating,Rogue/Assassin/XPHB,joined,811207,286,0,0,0,0,0,286,0,0.00000,0.00000,1,1,10
+alternating,Rogue/Assassin/XPHB,fighterDead,811207,286,92,93,15,16,77,178,1,0.34965,1.95007,9,3,0
+alternating,Rogue/Assassin/XPHB,heroDied,811207,286,72,72,11,11,61,203,0,0.00000,1.64288,6,3,3
+alternating,Barbarian/Path of the Berserker/XPHB,trail,811207,286,113,134,3,24,110,149,21,7.34266,1.76729,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,continued,811207,286,109,126,3,20,106,157,17,5.94406,1.64249,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,four,811207,286,72,80,5,13,67,201,8,2.79720,1.47677,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,court,811207,286,18,36,1,19,17,249,18,6.29371,1.52141,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,roof,811207,286,11,30,2,21,9,254,19,6.64336,1.63306,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,joined,811207,286,1,2,1,2,0,283,1,0.34965,0.60632,8,2,2
+alternating,Barbarian/Path of the Berserker/XPHB,fighterDead,811207,286,107,103,19,15,88,164,-4,-1.39860,2.04069,5,7,0
+alternating,Barbarian/Path of the Berserker/XPHB,heroDied,811207,286,76,64,14,2,62,208,-12,-4.19580,1.37883,0,12,0
+square,Rogue/Assassin/XPHB,trail,811211,286,67,66,5,4,62,215,-1,-0.34965,1.05059,10,1,1
+square,Rogue/Assassin/XPHB,continued,811211,286,65,63,7,5,58,216,-2,-0.69930,1.21264,11,1,0
+square,Rogue/Assassin/XPHB,four,811211,286,38,35,7,4,31,244,-3,-1.04895,1.16003,9,1,2
+square,Rogue/Assassin/XPHB,court,811211,286,14,14,1,1,13,271,0,0.00000,0.49535,10,1,1
+square,Rogue/Assassin/XPHB,roof,811211,286,10,10,2,2,8,274,0,0.00000,0.70053,8,1,3
+square,Rogue/Assassin/XPHB,joined,811211,286,0,0,0,0,0,286,0,0.00000,0.00000,2,0,10
+square,Rogue/Assassin/XPHB,fighterDead,811211,286,97,94,11,8,86,181,-3,-1.04895,1.52550,3,8,1
+square,Rogue/Assassin/XPHB,heroDied,811211,286,77,78,5,6,72,203,1,0.34965,1.16151,3,8,1
+square,Barbarian/Path of the Berserker/XPHB,trail,811211,286,107,119,2,14,105,165,12,4.19580,1.37883,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,continued,811211,286,102,110,2,10,100,174,8,2.79720,1.20198,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,four,811211,286,71,80,5,14,66,201,9,3.14685,1.51534,11,0,1
+square,Barbarian/Path of the Berserker/XPHB,court,811211,286,28,36,6,14,22,244,8,2.79720,1.55764,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,roof,811211,286,23,30,5,12,18,251,7,2.44755,1.43688,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,joined,811211,286,0,4,0,4,0,282,4,1.39860,0.69561,7,2,3
+square,Barbarian/Path of the Berserker/XPHB,fighterDead,811211,286,86,90,7,11,79,189,4,1.39860,1.48373,9,3,0
+square,Barbarian/Path of the Berserker/XPHB,heroDied,811211,286,55,54,3,2,52,229,-1,-0.34965,0.78294,1,10,1
+alternating,Rogue/Assassin/XPHB,trail,811211,286,56,60,2,6,54,224,4,1.39860,0.98722,12,0,0
+alternating,Rogue/Assassin/XPHB,continued,811211,286,51,53,5,7,46,228,2,0.69930,1.21264,12,0,0
+alternating,Rogue/Assassin/XPHB,four,811211,286,32,32,3,3,29,251,0,0.00000,0.85797,11,0,1
+alternating,Rogue/Assassin/XPHB,court,811211,286,8,6,2,0,6,278,-2,-0.69930,0.49361,10,2,0
+alternating,Rogue/Assassin/XPHB,roof,811211,286,7,6,2,1,5,278,-1,-0.34965,0.60632,9,2,1
+alternating,Rogue/Assassin/XPHB,joined,811211,286,0,0,0,0,0,286,0,0.00000,0.00000,1,1,10
+alternating,Rogue/Assassin/XPHB,fighterDead,811211,286,91,99,7,15,84,180,8,2.79720,1.63450,9,3,0
+alternating,Rogue/Assassin/XPHB,heroDied,811211,286,76,81,5,10,71,200,5,1.74825,1.35261,6,3,3
+alternating,Barbarian/Path of the Berserker/XPHB,trail,811211,286,106,116,3,13,103,167,10,3.49650,1.38566,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,continued,811211,286,104,109,6,11,98,171,5,1.74825,1.44045,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,four,811211,286,65,75,4,14,61,207,10,3.49650,1.47154,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,court,811211,286,23,33,1,11,22,252,10,3.49650,1.19554,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,roof,811211,286,17,27,1,11,16,258,10,3.49650,1.19554,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,joined,811211,286,1,0,1,0,0,285,-1,-0.34965,0.34965,8,2,2
+alternating,Barbarian/Path of the Berserker/XPHB,fighterDead,811211,286,103,98,19,14,84,169,-5,-1.74825,2.00944,5,7,0
+alternating,Barbarian/Path of the Berserker/XPHB,heroDied,811211,286,69,65,9,5,60,212,-4,-1.39860,1.30794,0,12,0
+square,Rogue/Assassin/XPHB,trail,811229,286,51,58,4,11,47,224,7,2.44755,1.34879,10,1,1
+square,Rogue/Assassin/XPHB,continued,811229,286,48,55,4,11,44,227,7,2.44755,1.34879,11,1,0
+square,Rogue/Assassin/XPHB,four,811229,286,30,39,1,10,29,246,9,3.14685,1.14664,9,1,2
+square,Rogue/Assassin/XPHB,court,811229,286,10,13,1,4,9,272,3,1.04895,0.78074,10,1,1
+square,Rogue/Assassin/XPHB,roof,811229,286,8,10,1,3,7,275,2,0.69930,0.69930,8,1,3
+square,Rogue/Assassin/XPHB,joined,811229,286,1,2,0,1,1,284,1,0.34965,0.34965,2,0,10
+square,Rogue/Assassin/XPHB,fighterDead,811229,286,107,105,15,13,92,166,-2,-0.69930,1.85296,3,8,1
+square,Rogue/Assassin/XPHB,heroDied,811229,286,88,87,11,10,77,188,-1,-0.34965,1.60497,3,8,1
+square,Barbarian/Path of the Berserker/XPHB,trail,811229,286,110,123,2,15,108,161,13,4.54545,1.41885,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,continued,811229,286,107,122,2,17,105,162,15,5.24476,1.49482,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,four,811229,286,76,93,0,17,76,193,17,5.94406,1.40059,11,0,1
+square,Barbarian/Path of the Berserker/XPHB,court,811229,286,22,38,1,17,21,247,16,5.59441,1.44862,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,roof,811229,286,18,27,1,10,17,258,9,3.14685,1.14664,12,0,0
+square,Barbarian/Path of the Berserker/XPHB,joined,811229,286,3,5,1,3,2,280,2,0.69930,0.69930,7,2,3
+square,Barbarian/Path of the Berserker/XPHB,fighterDead,811229,286,95,100,17,22,78,169,5,1.74825,2.18494,9,3,0
+square,Barbarian/Path of the Berserker/XPHB,heroDied,811229,286,64,57,10,3,54,219,-7,-2.44755,1.25454,1,10,1
+alternating,Rogue/Assassin/XPHB,trail,811229,286,62,68,4,10,58,214,6,2.09790,1.30466,12,0,0
+alternating,Rogue/Assassin/XPHB,continued,811229,286,59,65,3,9,56,218,6,2.09790,1.20697,12,0,0
+alternating,Rogue/Assassin/XPHB,four,811229,286,37,43,1,7,36,242,6,2.09790,0.98287,11,0,1
+alternating,Rogue/Assassin/XPHB,court,811229,286,12,14,3,5,9,269,2,0.69930,0.98983,10,2,0
+alternating,Rogue/Assassin/XPHB,roof,811229,286,11,12,3,4,8,271,1,0.34965,0.92648,9,2,1
+alternating,Rogue/Assassin/XPHB,joined,811229,286,1,1,0,0,1,285,0,0.00000,0.00000,1,1,10
+alternating,Rogue/Assassin/XPHB,fighterDead,811229,286,104,89,22,7,82,175,-15,-5.24476,1.86046,9,3,0
+alternating,Rogue/Assassin/XPHB,heroDied,811229,286,79,65,18,4,61,203,-14,-4.89510,1.61709,6,3,3
+alternating,Barbarian/Path of the Berserker/XPHB,trail,811229,286,127,142,6,21,121,138,15,5.24476,1.79331,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,continued,811229,286,121,135,7,21,114,144,14,4.89510,1.83060,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,four,811229,286,91,103,8,20,83,175,12,4.19580,1.83668,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,court,811229,286,24,34,3,13,21,249,10,3.49650,1.38566,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,roof,811229,286,22,30,3,11,19,253,8,2.79720,1.30005,12,0,0
+alternating,Barbarian/Path of the Berserker/XPHB,joined,811229,286,0,3,0,3,0,283,3,1.04895,0.60348,8,2,2
+alternating,Barbarian/Path of the Berserker/XPHB,fighterDead,811229,286,94,104,14,24,80,168,10,3.49650,2.14921,5,7,0
+alternating,Barbarian/Path of the Berserker/XPHB,heroDied,811229,286,60,58,12,10,48,216,-2,-0.69930,1.64236,0,12,0

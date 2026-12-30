@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>谁能摆脱追兵？ · 4D 工坊</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#173c37;--paper:#f4f4eb;--mint:#d7e8d9;--teal:#116656;--rust:#93401d;--line:#cad8ce}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,"Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1030px,100%);margin:auto;padding:32px 24px 50px}
+header,section,details{background:#fffef9;border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin:15px 0}
+header{background:var(--ink);color:#f6f7ea;display:flex;align-items:center;justify-content:space-between;gap:18px}
+header p{max-width:34em;margin:0;color:#dbe9e0}
+svg{flex:none;width:min(250px,30%);height:auto}
+h1,h2{line-height:1.35;margin:5px 0 12px}
+h1{font-size:clamp(1.7rem,4vw,2.5rem)}
+h2{font-size:1.16rem}
+p{margin:.7em 0}
+a{color:var(--teal)}
+small,label{font-size:.88rem;font-weight:600}
+.grid,.read{display:grid;gap:14px;grid-template-columns:1fr 1.55fr 1fr}
+select{display:block;margin-top:4px;max-width:100%;width:100%;min-width:0;color:var(--ink);border:1px solid #9db6ab;border-radius:7px;padding:9px 5px;background:white;font:inherit;font-size:1rem}
+label{min-width:0}
+select,summary{cursor:pointer}
+:focus-visible{outline:3px solid #c9622d;outline-offset:2px}
+.read{grid-template-columns:repeat(3,1fr)}
+.read div{background:#edf4ed;padding:14px;border-radius:10px}
+.read div:last-child{background:#f9e9d9;color:#753a17}
+b{font-size:clamp(1.1rem,2.2vw,1.55rem);display:block}
+.sub{color:#48665e;font-size:.92rem}
+#note{border-left:3px solid var(--rust);padding-left:13px}
+table{width:100%;table-layout:fixed;border-collapse:collapse;text-align:right}
+th:first-child{text-align:left;width:46%}
+td,th{padding:8px;border-bottom:1px solid var(--line)}
+td{font-weight:640}
+tbody th{font-weight:450}
+.fill{display:inline-block;width:50%;height:8px;text-align:left;border-radius:3px;overflow:hidden;margin-right:9px;background:#e4ede6}
+i{display:block;height:100%;background:var(--teal)}
+td:last-child i{background:#a35c29}
+summary{font-weight:650}
+@media(max-width:710px){
+main{padding:10px}header,section,details{padding:16px;margin:10px 0}
+.grid,.read{grid-template-columns:1fr;gap:9px}.read div{display:flex;align-items:center;justify-content:space-between;padding:9px 11px}svg,.fill{display:none}
+th,td{padding:7px 3px;font-size:14px}label{font-size:14px}
+}
+</style>
+<main>
+<p><a href="shelter.html">查看新版退路计分和武器、增援对照</a>。本页保留原有走法，新增的以太化备选证据见新版。</p>
+<small>冒险日　／　17 级　／　4D 工坊　　局部重放</small>
+<header>
+<div><h1>谁能摆脱追兵？</h1>
+<p>游荡者去北面找本体，另三人从南面进入工坊。只换其中一人，看两路能否安全离开，以及为此付出了什么。</p></div>
+<svg viewBox="0 0 262 148" role="img" aria-label="分路示意。北路从本体经守卫室退到工作间，南路从法柱经转角撤走，也可向工作间传送。">
+<g stroke="#9bcab9" stroke-width="1.4" fill="none"><path d="M9 12h88v46H9zM165 12h88v46h-88zM165 91h88v45h-88zM9 91h88v45H9z"/><path d="M157 35H103l6-5m-6 5 6 5M157 113H103l6 5m-6-5 6-5"/><path stroke="#f5c989" stroke-dasharray="4 4" d="M53 86V63M160 92 102 57"/></g>
+<g fill="#fffef9" font-size="13" text-anchor="middle"><text x="53" y="40">11a 工作间</text><text x="209" y="40">11c 本体</text><text x="209" y="118">13 法柱</text><text x="53" y="118">转角外</text></g></svg>
+</header>
+<section>
+<div class="grid">
+<label>第二名队员<select id="hero"><option value="Cleric">牧师</option><option value="Paladin">圣武士</option><option value="Wizard">法师</option><option value="Fighter">战士</option><option value="Barbarian">野蛮人</option></select></label>
+<label>南路怎么走<select id="route"></select></label>
+<label>斜格量距<select id="grid"><option value="square">每格 5 尺</option><option value="alternating">交替 5 尺、10 尺</option></select></label>
+<label>开场<select id="panel"><option value="all">合看两批</option><option value="1">第一批</option><option value="2">第二批</option></select></label>
+<label>退路分按什么看<select id="metric"><option value="actual">严格截止对照</option><option value="verified">加上同一时点验证过的备选</option><option value="next" selected>计入无人能干预的最后一步</option><option value="rally">要求限时内全员会合</option></select></label>
+<label>何时开门<select id="time"></select></label>
+</div>
+<p class="sub" id="note"></p>
+<small>只列实际跑过的组合。增援、改先攻和部分接应方式只测过牧师与替补。</small>
+</section>
+<div aria-live="polite">
+<section><h2 id="heading"></h2>
+<div class="read"><div><span id="seat"></span><b id="own"></b></div><div>普通替补队<b id="other"></b></div><div>换人净增<b id="net"></b></div></div>
+<p class="sub" id="method"></p></section>
+<section><h2>这条路上实际发生了什么？</h2>
+<table><thead><tr><th>每行看同一批开场</th><th id="team"></th><th>替补队</th></tr></thead><tbody id="counts"></tbody></table>
+<p class="sub" id="observe"></p></section>
+</div>
+<details><summary>怎样读这些数字</summary>
+<p>停柱 42.5 分，清出两条安全退路 42.5 分，阻止金属法师恢复行动 15 分。五轮从先动手攻击本体或法柱、或先触发工坊交战算起。第 30 秒已经到了下一轮。另列开门后才起算的结果。</p>
+<p>施法铁魔像在这里守住法柱。变成普通铁魔像后，它能循着亲眼见过的方向追到转角。追来时，走到转角和摆脱追击分开记录。本体苏醒后仍能威胁北路的，保留未定范围。</p>
+<p>固定法师从 11a 拿走金属碎片才可用传送术精确返回。普通路线在转角外用任意门接应。改派时约定优先接第二名队员，伤员优先。换入第二名法师时也沿用这份约定。改派乘客和改变移动方式都不得预先知道对方会命中或施法是否成功。实际伤亡包括后续观察期。追击没结束时，活到观察截止仍不代表最终生还。</p>
+<p>区间显示未判事项的上下界。各个视角复用相同开场，无法据此推算实际团风比例。所有结果都限于这组队友、入口和敌方选择，未写入职业榜。</p>
+</details>
+<p class="sub"><a href="workshop.html">查看追击接入前的旧记录</a></p>
+</main>
+<script>
+const study=__STUDY__;
+const el=id=>document.getElementById(id),selected=id=>el(id).value;
+const routes={
+  'linked/west':'在工坊用碎片传送','pair/step':'优先带乘客，够近就撤离','pair/west':'优先接第二名队员','walk/west':'按原有顺序接人','rally/west':'带碎片，走到转角再传送',
+  'pair/reserve':'另留一格魔契位接人','walk/hold':'普通魔像留守','walk/wide':'宽门，不减速','walk/east':'东门，原有接人顺序','pair/east':'东门，乘客优先','linked/east':'东门，碎片传送','walk/veil':'以太化部署南路',
+  'pair/last':'敌方后动，乘客优先','linked/last':'敌方后动，碎片传送','pair/normal':'闻声查探，普通声响','pair/clash':'闻声查探，响亮碰撞','pair/hush':'响亮碰撞，能用沉默就用'
+};
+const clocks={two:'门外等两轮',one:'门外等一轮',now:'立即开门',after:'等两轮，开门才起算'};
+const notes={actual:'退路按截止时的安全情况计分。',verified:'只有分岔前相同、同时保住其余成果的撤离才能作证。',next:'已采用的退路判定。五轮内已经越线，下一轮第一时间成功施法离开，期间追兵没有行动机会。',rally:'额外压力。五轮内须到同一地点且安全。'};
+const pick=(node,entries,test)=>{const prior=node.value;node.replaceChildren();for(const [k,v] of Object.entries(entries))if(test(k))node.add(new Option(v,k));if([...node.options].some(x=>x.value===prior))node.value=prior;};
+function span(a,b,signed=false){const n=f=>(signed&&f>0?'+':'')+f.toFixed(2);return n(a)+(a===b?'':' 至 '+n(b))}
+function render(){
+ const head=selected('grid')+'/'+selected('hero')+'/', end='/'+selected('panel');
+ pick(el('route'),routes,r=>!!study.data[head+'two/'+r+end]);
+ const route=selected('route');
+ pick(el('time'),clocks,k=>!!study.data[head+k+'/'+route+end]);
+ const row=study.data[head+selected('time')+'/'+route+end];
+ const {a,b}=row,metric=selected('metric'),v=row[metric],name=el('hero').selectedOptions[0].text+'队';
+ el('seat').textContent=name;el('team').textContent=name;
+ el('heading').textContent=a.n+' 个开场的任务均分';
+ el('own').textContent=span(v[0],v[1]);el('other').textContent=span(v[2],v[3]);el('net').textContent=span(v[4],v[5],true);
+ el('method').textContent=notes[metric]+' 区间表示还有结果未判。';
+ const noisy=a.alarm+b.alarm>0;
+ el('note').textContent=(selected('time')==='after'?'开门才起算。这一组保留前两轮攻击，再给五轮。':'首次攻击目标与触发工坊交战，按先发生的一项计五轮。')+(noisy?' 这是听见后会来查探的压力对照。':'');
+ const body=el('counts');body.replaceChildren();
+ for(const [key,label] of Object.entries({alarm:'在外围遇到增援',standing:'首轮火球后全员站立',resolved:'进入两室行动',disabled:'及时停柱',denied:'阻止法师恢复行动',crossed:'两路及时到达',eligible:'当场确认安全',unknown:'退路仍未判清',firstFree:'下一轮先于追兵离开',verifiedByReplay:'另有能撤出的行动',stress:'限时会合且安全',contact:'普通魔像追上挥剑',north:'本体起身追击',selfDead:'第二名队员阵亡',peerDead:'其余队员阵亡人次',openEnd:'到观察上限仍未结束',paidDoors:'任意门施放次数',paidTeleport:'传送术施放次数',counteredTeleport:'传送术被反制次数'})){
+  if(!noisy&&['alarm','standing','resolved'].includes(key))continue;
+  const tr=body.insertRow(),th=document.createElement('th');th.textContent=label;th.scope='row';tr.append(th);
+  for(const z of [a,b]){
+   const td=tr.insertCell(),n=z[key];
+   if(!z.resolved&&!['alarm','standing','resolved'].includes(key)){td.textContent='待判';continue}
+   if(!['peerDead','paidDoors','paidTeleport','counteredTeleport'].includes(key)){
+    const bar=document.createElement('span'),fill=document.createElement('i');bar.className='fill';fill.style.width=(100*n/a.n)+'%';bar.append(fill);td.append(bar);
+   }
+   td.append(String(n));
+  }
+ }
+ el('observe').textContent=(noisy?'遭遇增援的记录只算到第一轮火球，后面的行动次数只涵盖实际进到工坊的队伍。':'')+'队员生存单列。切换计分口径不会改动走过的路线或花过的法术位。';
+}
+for(const s of document.querySelectorAll('select'))s.addEventListener('change',render);
+el('grid').value=study.primary;
+if(study.primary!=='square')el('grid').options[0].disabled=true;
+render();
+</script>
+</html>

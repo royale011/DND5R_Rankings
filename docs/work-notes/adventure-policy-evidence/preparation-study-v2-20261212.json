@@ -1,0 +1,744 @@
+{
+  "edition": "preparation-study-v2",
+  "rankingEligible": false,
+  "populationWeights": null,
+  "formalScore": null,
+  "program": {
+    "py": "9b9f4fb753d2ffd3fd0df48aa7e8ceba0e5503724165c40d948ce2be9a02d0dc",
+    "mjs": "1b31314ca91aafda34397d3f478b22b6eb2cc4a24d9a418c5c98121b7b4cdbda",
+    "services": "47cc5cc891ff8bf12f8153e9e2e154ba346f6b73b3a07f12a04d1e8a9e9fc8b0"
+  },
+  "firstShiftRequestsMet": {
+    "relay": {
+      "control_for_martials": {
+        "baseline": 0,
+        "targeted": 1
+      },
+      "damage_with_other_control": {
+        "baseline": 1,
+        "targeted": 2
+      },
+      "defence_and_utility": {
+        "baseline": 0,
+        "targeted": 1
+      },
+      "low_coverage": {
+        "baseline": 2,
+        "targeted": 2
+      },
+      "control_shared_support": {
+        "baseline": 2,
+        "targeted": 2
+      },
+      "adept_at8_coverage": {
+        "baseline": 2,
+        "targeted": 2
+      },
+      "Cleric": {
+        "baseline": 1,
+        "targeted": 1
+      },
+      "Druid": {
+        "baseline": 1,
+        "targeted": 2
+      },
+      "Sorcerer": {
+        "baseline": 1,
+        "targeted": 1
+      },
+      "Paladin": {
+        "baseline": 1,
+        "targeted": 1
+      },
+      "Ranger": {
+        "baseline": 1,
+        "targeted": 2
+      },
+      "Artificer": {
+        "baseline": 1,
+        "targeted": 3
+      }
+    },
+    "clinic": {
+      "control_for_martials": {
+        "baseline": 0,
+        "targeted": 0
+      },
+      "damage_with_other_control": {
+        "baseline": 0,
+        "targeted": 0
+      },
+      "defence_and_utility": {
+        "baseline": 0,
+        "targeted": 0
+      },
+      "low_coverage": {
+        "baseline": 1,
+        "targeted": 1
+      },
+      "control_shared_support": {
+        "baseline": 1,
+        "targeted": 1
+      },
+      "adept_at8_coverage": {
+        "baseline": 1,
+        "targeted": 1
+      },
+      "Cleric": {
+        "baseline": 1,
+        "targeted": 2
+      },
+      "Druid": {
+        "baseline": 1,
+        "targeted": 3
+      },
+      "Sorcerer": {
+        "baseline": 0,
+        "targeted": 0
+      },
+      "Paladin": {
+        "baseline": 1,
+        "targeted": 2
+      },
+      "Ranger": {
+        "baseline": 1,
+        "targeted": 2
+      },
+      "Artificer": {
+        "baseline": 1,
+        "targeted": 2
+      }
+    },
+    "active-conceal": {
+      "control_for_martials": {
+        "baseline": 0,
+        "targeted": 0
+      },
+      "damage_with_other_control": {
+        "baseline": 0,
+        "targeted": 1
+      },
+      "defence_and_utility": {
+        "baseline": 0,
+        "targeted": 0
+      },
+      "low_coverage": {
+        "baseline": 0,
+        "targeted": 0
+      },
+      "control_shared_support": {
+        "baseline": 0,
+        "targeted": 0
+      },
+      "adept_at8_coverage": {
+        "baseline": 0,
+        "targeted": 0
+      },
+      "Cleric": {
+        "baseline": 0,
+        "targeted": 0
+      },
+      "Druid": {
+        "baseline": 0,
+        "targeted": 0
+      },
+      "Sorcerer": {
+        "baseline": 0,
+        "targeted": 0
+      },
+      "Paladin": {
+        "baseline": 0,
+        "targeted": 0
+      },
+      "Ranger": {
+        "baseline": 0,
+        "targeted": 0
+      },
+      "Artificer": {
+        "baseline": 0,
+        "targeted": 0
+      }
+    },
+    "respite": {
+      "control_for_martials": {
+        "baseline": 0,
+        "targeted": 0
+      },
+      "damage_with_other_control": {
+        "baseline": 0,
+        "targeted": 0
+      },
+      "defence_and_utility": {
+        "baseline": 0,
+        "targeted": 0
+      },
+      "low_coverage": {
+        "baseline": 1,
+        "targeted": 1
+      },
+      "control_shared_support": {
+        "baseline": 0,
+        "targeted": 0
+      },
+      "adept_at8_coverage": {
+        "baseline": 1,
+        "targeted": 1
+      },
+      "Cleric": {
+        "baseline": 0,
+        "targeted": 1
+      },
+      "Druid": {
+        "baseline": 0,
+        "targeted": 0
+      },
+      "Sorcerer": {
+        "baseline": 0,
+        "targeted": 0
+      },
+      "Paladin": {
+        "baseline": 0,
+        "targeted": 1
+      },
+      "Ranger": {
+        "baseline": 0,
+        "targeted": 0
+      },
+      "Artificer": {
+        "baseline": 0,
+        "targeted": 0
+      }
+    }
+  },
+  "reader": "Rogue:5:0:0:0:0",
+  "cases": [
+    "relay-targeted",
+    "relay-baseline",
+    "relay-vague",
+    "relay-missed",
+    "relay-blind",
+    "relay-short",
+    "relay-interrupted",
+    "relay-failed-check",
+    "clinic-targeted",
+    "clinic-baseline",
+    "clinic-vague",
+    "clinic-missed",
+    "clinic-blind",
+    "clinic-short",
+    "clinic-interrupted",
+    "clinic-failed-check",
+    "containment-targeted",
+    "respite-targeted",
+    "active-conceal-baseline",
+    "active-conceal-targeted",
+    "active-conceal-short",
+    "active-conceal-no-book",
+    "active-conceal-disrupted",
+    "respite-baseline",
+    "respite-group",
+    "respite-mixed",
+    "respite-reset",
+    "respite-short",
+    "respite-disrupted",
+    "respite-missed-action",
+    "respite-out-of-range",
+    "respite-upcast",
+    "respite-late",
+    "spot-targeted"
+  ],
+  "subjects": {
+    "control_for_martials": {
+      "pick": "Wizard:10:0:0:0:0",
+      "input": "928a857c84d05b80c3914cc1e8c2bae2526f490688bfae7e6e6f3ad86e917a58",
+      "trace": "353f9cf71a4cc0220c57e25773ec5b4c392d52c01406b5ac14b8162a7fc40d26",
+      "first": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "damage_with_other_control": {
+      "pick": "Wizard:10:0:0:0:0",
+      "input": "bc0e13251ca29e0e251bedee3a128f7ace8e489217b66ed42affd68528535e4d",
+      "trace": "c819bca7ca4862c19bcde361ee34b18a616e387d99fc5466bb50ee472811219f",
+      "first": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "defence_and_utility": {
+      "pick": "Wizard:10:0:0:0:0",
+      "input": "73c7f9645a18290a25ddab7c917b677c6b833938204317092e68d41623b19a62",
+      "trace": "89b93a6454b0358ccf3ac0279bcafeb500abeae4f47c4a973a25c09a3b5a71aa",
+      "first": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        null
+      ]
+    },
+    "low_coverage": {
+      "pick": "Bard:10:0:0:0:0",
+      "input": "3fb1650ea08f222bb0f1cc4dda7e00b3a85a5995785e2380c062b3ec3c06387f",
+      "trace": "64fcd441efcbfdd1be7846211a72ba644e36a705548360eb141ab2eafcddb3cc",
+      "first": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "control_shared_support": {
+      "pick": "Bard:10:0:0:0:0",
+      "input": "cf6129bbdf2d5264f8e14ee10a13491db5120106a02c6fe567234c516f053e53",
+      "trace": "b576528945401033daf6488cbd6fb894b5c4a541301beab7481b696fbc4c8788",
+      "first": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "adept_at8_coverage": {
+      "pick": "Bard:10:0:0:2:0",
+      "input": "5dfc9a2d03c09720bdc0fd74a1be5908f9858e48441f34ad0d1612b1229f2bd3",
+      "trace": "f86fc1ffb4b82252bf285bceb82cb634ce9e82fcd217491c87f3cb02d38f3d8d",
+      "first": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "Cleric": {
+      "pick": "Cleric:10:0:0:0:0",
+      "input": "38a79c0c3afecb49c5785a9a45ff2c36be7360fc631e5190fbae54c4edb67857",
+      "trace": "8c4724aa9f7addec67720244918416d04825abef71d722ac74b0c37067e3c494",
+      "first": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "Druid": {
+      "pick": "Druid:10:0:0:0:0",
+      "input": "cfefb4fd2ed80136d95122ec83ca9a5d087ba31b992642e0ad9a17c2205da731",
+      "trace": "9aa1dd2190ab9435235f84229b533e99243e680f935acd7680e1a9686e87d89d",
+      "first": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "Sorcerer": {
+      "pick": "Sorcerer:10:0:0:0:0",
+      "input": "1aa37169768c5af994007ab7143340ec0e7266c5b9848c1090cdc7f4198b0aa5",
+      "trace": "8ebb01d7ad29882045e34a750c0c1ea5341e40907c761ab8041b987d30455a18",
+      "first": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "Paladin": {
+      "pick": "Paladin:10:0:0:0:0",
+      "input": "1685cf1245efb9f040420d3005bc3c05ce7034aeb4db40e319c0e0ed25d86f09",
+      "trace": "1d92f78324d28d3a7f2aab37681e628b7eae0c54acbcd135979c3d1ae1f35a80",
+      "first": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "Ranger": {
+      "pick": "Ranger:10:0:0:0:0",
+      "input": "78d710772f7d0fce897adafa8fab6b97a6814294d92f14516dbfb86461a90867",
+      "trace": "767d41cc2c1a9515c37fc5d25cba240a0c0d19a7160b67eebfb0f1720974c68e",
+      "first": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "Artificer": {
+      "pick": "Artificer:10:0:0:0:0",
+      "input": "559b5768b9e5d1c931266762b4e02b17551a64d48ee71e444230e832e1b1e4e5",
+      "trace": "1e022de946f68e41bdf0956905879ea28089372e6c5b784ba65d0eb7686d5520",
+      "first": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

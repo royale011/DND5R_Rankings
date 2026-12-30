@@ -1,0 +1,2886 @@
+{
+  "terminal": {
+    "cases": 42328,
+    "geometry": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "previous": "b1efe3284b8175250f13f07dedb6be4d510bbb1c7ce745c0ad08e6e78935a869",
+    "rankEligible": false,
+    "results": "faea1101b83267acc34c3212e25f0651ace47cc19a0a7c5cfe2376bc877c563f",
+    "tables": [
+      {
+        "batch": "1",
+        "counts": {
+          "confirmedDead": "5371/20",
+          "delivered": "9273/40",
+          "discipleHp": "0",
+          "hp": "18250473/200",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "0",
+          "slot": "138897/100",
+          "standing": "6997/8",
+          "temp": "0",
+          "veto/slot": "72357/100"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "cooling",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "delivered": "9273/40"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "old3",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "delivered": "39529/200"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "old4",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "confirmedDead": "133681/500",
+          "delivered": "232221/1000",
+          "discipleHp": "0",
+          "grand": "1/10",
+          "hp": "91246689/1000",
+          "intervention": "4059/50",
+          "mass": "286",
+          "saved": "2258/25",
+          "slot": "653449/500",
+          "standing": "875813/1000",
+          "temp": "0",
+          "veto/grand": "1/10",
+          "veto/intervention": "396/5",
+          "veto/slot": "321937/500"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "oldMix",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "confirmedDead": "26657/100",
+          "delivered": "46497/200",
+          "discipleHp": "0",
+          "hp": "18248581/200",
+          "intervention": "1353/10",
+          "mass": "286",
+          "saved": "1507/10",
+          "slot": "25047/20",
+          "standing": "175321/200",
+          "temp": "0",
+          "veto/intervention": "132",
+          "veto/slot": "59091/100"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "ordinary",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "confirmedDead": "26657/100",
+          "delivered": "46497/200",
+          "discipleHp": "0",
+          "grand": "1",
+          "hp": "18248581/200",
+          "intervention": "1353/10",
+          "mass": "286",
+          "onlyHere": "33/50",
+          "saved": "1497/10",
+          "slot": "25027/20",
+          "standing": "175321/200",
+          "temp": "0",
+          "veto/grand": "1",
+          "veto/intervention": "132",
+          "veto/slot": "58991/100"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "ready",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "4349/50",
+          "confirmedDead": "8403/50",
+          "delivered": "12933/50",
+          "discipleHp": "285",
+          "hp": "2146952/25",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "0",
+          "selfHp": "1788/25",
+          "slot": "66687/50",
+          "standing": "48463/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "15529/25"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "cooling",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "4349/50",
+          "confirmedDead": "8403/50",
+          "delivered": "12933/50",
+          "discipleHp": "285",
+          "grand": "1/10",
+          "hp": "2146952/25",
+          "mass": "286",
+          "saved": "343/2",
+          "selfHp": "1788/25",
+          "slot": "33341/25",
+          "standing": "48463/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1/10",
+          "veto/slot": "31053/50"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "oldMix",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "4349/50",
+          "confirmedDead": "8403/50",
+          "delivered": "12933/50",
+          "discipleHp": "285",
+          "hp": "2146952/25",
+          "mass": "286",
+          "saved": "286",
+          "selfHp": "1788/25",
+          "slot": "66687/50",
+          "standing": "48463/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "15529/25"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "ordinary",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "4349/50",
+          "confirmedDead": "8403/50",
+          "delivered": "12933/50",
+          "discipleHp": "285",
+          "grand": "1",
+          "hp": "2146952/25",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "285",
+          "selfHp": "1788/25",
+          "slot": "66637/50",
+          "standing": "48463/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1",
+          "veto/slot": "15504/25"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "ready",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "confirmedDead": "349",
+          "delivered": "239",
+          "mass": "286",
+          "saved": "0",
+          "standing": "770",
+          "temp": "0"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "control",
+        "role": "Ref"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "delivered": "239"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "old3",
+        "role": "Ref"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "delivered": "193"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "old4",
+        "role": "Ref"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "confirmedDead": "55071/200",
+          "delivered": "11479/50",
+          "discipleHp": "0",
+          "hp": "3059079/40",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "0",
+          "slot": "136141/100",
+          "standing": "173597/200",
+          "temp": "0",
+          "veto/slot": "71907/100"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "cooling",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "delivered": "11479/50"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "old3",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "delivered": "18023/100"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "old4",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "confirmedDead": "274563/1000",
+          "delivered": "229679/1000",
+          "discipleHp": "0",
+          "hp": "606435/8",
+          "intervention": "9399/125",
+          "mass": "286",
+          "saved": "12051/125",
+          "slot": "1282993/1000",
+          "standing": "868777/1000",
+          "temp": "0",
+          "veto/intervention": "17757/250",
+          "veto/slot": "129321/200"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "oldMix",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "confirmedDead": "54807/200",
+          "delivered": "45949/200",
+          "discipleHp": "0",
+          "hp": "3014239/40",
+          "intervention": "3133/25",
+          "mass": "286",
+          "saved": "4017/25",
+          "slot": "246143/200",
+          "standing": "173861/200",
+          "temp": "0",
+          "veto/intervention": "5919/50",
+          "veto/slot": "119659/200"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "ordinary",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "confirmedDead": "54807/200",
+          "delivered": "45949/200",
+          "discipleHp": "0",
+          "hp": "3014239/40",
+          "intervention": "3133/25",
+          "mass": "286",
+          "onlyHere": "33/200",
+          "saved": "4017/25",
+          "slot": "246143/200",
+          "standing": "173861/200",
+          "temp": "0",
+          "veto/intervention": "5919/50",
+          "veto/slot": "119659/200"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "ready",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "1817/25",
+          "confirmedDead": "4326/25",
+          "delivered": "254",
+          "discipleHp": "10593/50",
+          "hp": "1771137/25",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "0",
+          "selfHp": "25",
+          "slot": "32834/25",
+          "standing": "24132/25",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "6231/10"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "cooling",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "1817/25",
+          "confirmedDead": "4326/25",
+          "delivered": "254",
+          "discipleHp": "10593/50",
+          "hp": "1771137/25",
+          "mass": "286",
+          "saved": "858/5",
+          "selfHp": "25",
+          "slot": "32834/25",
+          "standing": "24132/25",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "6231/10"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "oldMix",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "1817/25",
+          "confirmedDead": "4326/25",
+          "delivered": "254",
+          "discipleHp": "10593/50",
+          "hp": "1771137/25",
+          "mass": "286",
+          "saved": "286",
+          "selfHp": "25",
+          "slot": "32834/25",
+          "standing": "24132/25",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "6231/10"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "ordinary",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "1817/25",
+          "confirmedDead": "4326/25",
+          "delivered": "254",
+          "discipleHp": "10593/50",
+          "hp": "1771137/25",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "286",
+          "selfHp": "25",
+          "slot": "32834/25",
+          "standing": "24132/25",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "6231/10"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "ready",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "confirmedDead": "356",
+          "delivered": "241",
+          "mass": "286",
+          "saved": "0",
+          "standing": "772",
+          "temp": "0"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "control",
+        "role": "Ref"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "delivered": "241"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "old3",
+        "role": "Ref"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "delivered": "190"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "old4",
+        "role": "Ref"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "confirmedDead": "108781/200",
+          "delivered": "92281/200",
+          "discipleHp": "0",
+          "hp": "8386467/50",
+          "mass": "572",
+          "onlyHere": "0",
+          "saved": "0",
+          "slot": "137519/50",
+          "standing": "174261/100",
+          "temp": "0",
+          "veto/slot": "36066/25"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "cooling",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "delivered": "92281/200"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "old3",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "delivered": "3023/8"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "old4",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "confirmedDead": "21677/40",
+          "delivered": "4619/10",
+          "discipleHp": "0",
+          "grand": "1/10",
+          "hp": "20881383/125",
+          "intervention": "39093/250",
+          "mass": "572",
+          "saved": "23341/125",
+          "slot": "2589891/1000",
+          "standing": "174459/100",
+          "temp": "0",
+          "veto/grand": "1/10",
+          "veto/intervention": "37557/250",
+          "veto/slot": "1290479/1000"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "oldMix",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "confirmedDead": "108121/200",
+          "delivered": "46223/100",
+          "discipleHp": "0",
+          "hp": "4164972/25",
+          "intervention": "13031/50",
+          "mass": "572",
+          "saved": "15569/50",
+          "slot": "496613/200",
+          "standing": "174591/100",
+          "temp": "0",
+          "veto/intervention": "12519/50",
+          "veto/slot": "237841/200"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "ordinary",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "confirmedDead": "108121/200",
+          "delivered": "46223/100",
+          "discipleHp": "0",
+          "grand": "1",
+          "hp": "4164972/25",
+          "intervention": "13031/50",
+          "mass": "572",
+          "onlyHere": "33/40",
+          "saved": "15519/50",
+          "slot": "496413/200",
+          "standing": "174591/100",
+          "temp": "0",
+          "veto/grand": "1",
+          "veto/intervention": "12519/50",
+          "veto/slot": "237641/200"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "ready",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "7983/50",
+          "confirmedDead": "3411/10",
+          "delivered": "25633/50",
+          "discipleHp": "24843/50",
+          "hp": "3918089/25",
+          "mass": "572",
+          "onlyHere": "0",
+          "saved": "0",
+          "selfHp": "2413/25",
+          "slot": "26471/10",
+          "standing": "96727/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "62213/50"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "cooling",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "7983/50",
+          "confirmedDead": "3411/10",
+          "delivered": "25633/50",
+          "discipleHp": "24843/50",
+          "grand": "1/10",
+          "hp": "3918089/25",
+          "mass": "572",
+          "saved": "3431/10",
+          "selfHp": "2413/25",
+          "slot": "2647",
+          "standing": "96727/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1/10",
+          "veto/slot": "31104/25"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "oldMix",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "7983/50",
+          "confirmedDead": "3411/10",
+          "delivered": "25633/50",
+          "discipleHp": "24843/50",
+          "hp": "3918089/25",
+          "mass": "572",
+          "saved": "572",
+          "selfHp": "2413/25",
+          "slot": "26471/10",
+          "standing": "96727/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "62213/50"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "ordinary",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "7983/50",
+          "confirmedDead": "3411/10",
+          "delivered": "25633/50",
+          "discipleHp": "24843/50",
+          "grand": "1",
+          "hp": "3918089/25",
+          "mass": "572",
+          "onlyHere": "0",
+          "saved": "571",
+          "selfHp": "2413/25",
+          "slot": "26461/10",
+          "standing": "96727/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1",
+          "veto/slot": "62163/50"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "ready",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "confirmedDead": "705",
+          "delivered": "480",
+          "mass": "572",
+          "saved": "0",
+          "standing": "1542",
+          "temp": "0"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "control",
+        "role": "Ref"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "delivered": "480"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "old3",
+        "role": "Ref"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "delivered": "383"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "old4",
+        "role": "Ref"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "confirmedDead": "5371/20",
+          "delivered": "9273/40",
+          "discipleHp": "0",
+          "hp": "18250473/200",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "0",
+          "slot": "138897/100",
+          "standing": "6997/8",
+          "temp": "0",
+          "veto/slot": "72357/100"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "cooling",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "delivered": "9273/40"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "old3",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "delivered": "39529/200"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "old4",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "confirmedDead": "133681/500",
+          "delivered": "232221/1000",
+          "discipleHp": "0",
+          "grand": "1/10",
+          "hp": "91246689/1000",
+          "intervention": "4059/50",
+          "mass": "286",
+          "saved": "2258/25",
+          "slot": "653449/500",
+          "standing": "875813/1000",
+          "temp": "0",
+          "veto/grand": "1/10",
+          "veto/intervention": "396/5",
+          "veto/slot": "321937/500"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "oldMix",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "confirmedDead": "26657/100",
+          "delivered": "46497/200",
+          "discipleHp": "0",
+          "hp": "18248581/200",
+          "intervention": "1353/10",
+          "mass": "286",
+          "saved": "1507/10",
+          "slot": "25047/20",
+          "standing": "175321/200",
+          "temp": "0",
+          "veto/intervention": "132",
+          "veto/slot": "59091/100"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "ordinary",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "confirmedDead": "26657/100",
+          "delivered": "46497/200",
+          "discipleHp": "0",
+          "grand": "1",
+          "hp": "18248581/200",
+          "intervention": "1353/10",
+          "mass": "286",
+          "onlyHere": "33/50",
+          "saved": "1497/10",
+          "slot": "25027/20",
+          "standing": "175321/200",
+          "temp": "0",
+          "veto/grand": "1",
+          "veto/intervention": "132",
+          "veto/slot": "58991/100"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "ready",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "4349/50",
+          "confirmedDead": "8403/50",
+          "delivered": "12933/50",
+          "discipleHp": "285",
+          "hp": "2146952/25",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "0",
+          "selfHp": "1788/25",
+          "slot": "66687/50",
+          "standing": "48463/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "15529/25"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "cooling",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "4349/50",
+          "confirmedDead": "8403/50",
+          "delivered": "12933/50",
+          "discipleHp": "285",
+          "grand": "1/10",
+          "hp": "2146952/25",
+          "mass": "286",
+          "saved": "343/2",
+          "selfHp": "1788/25",
+          "slot": "33341/25",
+          "standing": "48463/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1/10",
+          "veto/slot": "31053/50"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "oldMix",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "4349/50",
+          "confirmedDead": "8403/50",
+          "delivered": "12933/50",
+          "discipleHp": "285",
+          "hp": "2146952/25",
+          "mass": "286",
+          "saved": "286",
+          "selfHp": "1788/25",
+          "slot": "66687/50",
+          "standing": "48463/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "15529/25"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "ordinary",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "4349/50",
+          "confirmedDead": "8403/50",
+          "delivered": "12933/50",
+          "discipleHp": "285",
+          "grand": "1",
+          "hp": "2146952/25",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "285",
+          "selfHp": "1788/25",
+          "slot": "66637/50",
+          "standing": "48463/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1",
+          "veto/slot": "15504/25"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "ready",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "confirmedDead": "349",
+          "delivered": "239",
+          "mass": "286",
+          "saved": "0",
+          "standing": "770",
+          "temp": "0"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "control",
+        "role": "Ref"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "delivered": "239"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "old3",
+        "role": "Ref"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "delivered": "193"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "old4",
+        "role": "Ref"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "confirmedDead": "55071/200",
+          "delivered": "11479/50",
+          "discipleHp": "0",
+          "hp": "3059079/40",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "0",
+          "slot": "136141/100",
+          "standing": "173597/200",
+          "temp": "0",
+          "veto/slot": "71907/100"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "cooling",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "delivered": "11479/50"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "old3",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "delivered": "18023/100"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "old4",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "confirmedDead": "274563/1000",
+          "delivered": "229679/1000",
+          "discipleHp": "0",
+          "hp": "606435/8",
+          "intervention": "9399/125",
+          "mass": "286",
+          "saved": "12051/125",
+          "slot": "1282993/1000",
+          "standing": "868777/1000",
+          "temp": "0",
+          "veto/intervention": "17757/250",
+          "veto/slot": "129321/200"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "oldMix",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "confirmedDead": "54807/200",
+          "delivered": "45949/200",
+          "discipleHp": "0",
+          "hp": "3014239/40",
+          "intervention": "3133/25",
+          "mass": "286",
+          "saved": "4017/25",
+          "slot": "246143/200",
+          "standing": "173861/200",
+          "temp": "0",
+          "veto/intervention": "5919/50",
+          "veto/slot": "119659/200"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "ordinary",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "confirmedDead": "54807/200",
+          "delivered": "45949/200",
+          "discipleHp": "0",
+          "hp": "3014239/40",
+          "intervention": "3133/25",
+          "mass": "286",
+          "onlyHere": "33/200",
+          "saved": "4017/25",
+          "slot": "246143/200",
+          "standing": "173861/200",
+          "temp": "0",
+          "veto/intervention": "5919/50",
+          "veto/slot": "119659/200"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "ready",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "1817/25",
+          "confirmedDead": "4326/25",
+          "delivered": "254",
+          "discipleHp": "10593/50",
+          "hp": "1771137/25",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "0",
+          "selfHp": "25",
+          "slot": "32834/25",
+          "standing": "24132/25",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "6231/10"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "cooling",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "1817/25",
+          "confirmedDead": "4326/25",
+          "delivered": "254",
+          "discipleHp": "10593/50",
+          "hp": "1771137/25",
+          "mass": "286",
+          "saved": "858/5",
+          "selfHp": "25",
+          "slot": "32834/25",
+          "standing": "24132/25",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "6231/10"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "oldMix",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "1817/25",
+          "confirmedDead": "4326/25",
+          "delivered": "254",
+          "discipleHp": "10593/50",
+          "hp": "1771137/25",
+          "mass": "286",
+          "saved": "286",
+          "selfHp": "25",
+          "slot": "32834/25",
+          "standing": "24132/25",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "6231/10"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "ordinary",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "1817/25",
+          "confirmedDead": "4326/25",
+          "delivered": "254",
+          "discipleHp": "10593/50",
+          "hp": "1771137/25",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "286",
+          "selfHp": "25",
+          "slot": "32834/25",
+          "standing": "24132/25",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "6231/10"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "ready",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "confirmedDead": "356",
+          "delivered": "241",
+          "mass": "286",
+          "saved": "0",
+          "standing": "772",
+          "temp": "0"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "control",
+        "role": "Ref"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "delivered": "241"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "old3",
+        "role": "Ref"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "delivered": "190"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "old4",
+        "role": "Ref"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "confirmedDead": "108781/200",
+          "delivered": "92281/200",
+          "discipleHp": "0",
+          "hp": "8386467/50",
+          "mass": "572",
+          "onlyHere": "0",
+          "saved": "0",
+          "slot": "137519/50",
+          "standing": "174261/100",
+          "temp": "0",
+          "veto/slot": "36066/25"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "cooling",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "delivered": "92281/200"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "old3",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "delivered": "3023/8"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "old4",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "confirmedDead": "21677/40",
+          "delivered": "4619/10",
+          "discipleHp": "0",
+          "grand": "1/10",
+          "hp": "20881383/125",
+          "intervention": "39093/250",
+          "mass": "572",
+          "saved": "23341/125",
+          "slot": "2589891/1000",
+          "standing": "174459/100",
+          "temp": "0",
+          "veto/grand": "1/10",
+          "veto/intervention": "37557/250",
+          "veto/slot": "1290479/1000"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "oldMix",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "confirmedDead": "108121/200",
+          "delivered": "46223/100",
+          "discipleHp": "0",
+          "hp": "4164972/25",
+          "intervention": "13031/50",
+          "mass": "572",
+          "saved": "15569/50",
+          "slot": "496613/200",
+          "standing": "174591/100",
+          "temp": "0",
+          "veto/intervention": "12519/50",
+          "veto/slot": "237841/200"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "ordinary",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "confirmedDead": "108121/200",
+          "delivered": "46223/100",
+          "discipleHp": "0",
+          "grand": "1",
+          "hp": "4164972/25",
+          "intervention": "13031/50",
+          "mass": "572",
+          "onlyHere": "33/40",
+          "saved": "15519/50",
+          "slot": "496413/200",
+          "standing": "174591/100",
+          "temp": "0",
+          "veto/grand": "1",
+          "veto/intervention": "12519/50",
+          "veto/slot": "237641/200"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "ready",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "7983/50",
+          "confirmedDead": "3411/10",
+          "delivered": "25633/50",
+          "discipleHp": "24843/50",
+          "hp": "3918089/25",
+          "mass": "572",
+          "onlyHere": "0",
+          "saved": "0",
+          "selfHp": "2413/25",
+          "slot": "26471/10",
+          "standing": "96727/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "62213/50"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "cooling",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "7983/50",
+          "confirmedDead": "3411/10",
+          "delivered": "25633/50",
+          "discipleHp": "24843/50",
+          "grand": "1/10",
+          "hp": "3918089/25",
+          "mass": "572",
+          "saved": "3431/10",
+          "selfHp": "2413/25",
+          "slot": "2647",
+          "standing": "96727/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1/10",
+          "veto/slot": "31104/25"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "oldMix",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "7983/50",
+          "confirmedDead": "3411/10",
+          "delivered": "25633/50",
+          "discipleHp": "24843/50",
+          "hp": "3918089/25",
+          "mass": "572",
+          "saved": "572",
+          "selfHp": "2413/25",
+          "slot": "26471/10",
+          "standing": "96727/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "62213/50"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "ordinary",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "7983/50",
+          "confirmedDead": "3411/10",
+          "delivered": "25633/50",
+          "discipleHp": "24843/50",
+          "grand": "1",
+          "hp": "3918089/25",
+          "mass": "572",
+          "onlyHere": "0",
+          "saved": "571",
+          "selfHp": "2413/25",
+          "slot": "26461/10",
+          "standing": "96727/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1",
+          "veto/slot": "62163/50"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "ready",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "confirmedDead": "705",
+          "delivered": "480",
+          "mass": "572",
+          "saved": "0",
+          "standing": "1542",
+          "temp": "0"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "control",
+        "role": "Ref"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "delivered": "480"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "old3",
+        "role": "Ref"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "delivered": "383"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "old4",
+        "role": "Ref"
+      }
+    ]
+  },
+  "guarded": {
+    "cases": 42328,
+    "geometry": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "previous": "b1efe3284b8175250f13f07dedb6be4d510bbb1c7ce745c0ad08e6e78935a869",
+    "rankEligible": false,
+    "results": "2609bd25938d437862d84756dfbade0cb68735510bbb03fdd71c23eb842a0762",
+    "tables": [
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "30103/100",
+          "confirmedDead": "35863/200",
+          "delivered": "6329/25",
+          "discipleHp": "0",
+          "hp": "7317909/200",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "0",
+          "slot": "206137/200",
+          "standing": "96027/100",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "95421/200"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "cooling",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "delivered": "9273/40"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "old3",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "delivered": "39529/200"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "old4",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "150317/500",
+          "confirmedDead": "178127/1000",
+          "delivered": "63389/250",
+          "discipleHp": "0",
+          "grand": "1/10",
+          "hp": "36786621/1000",
+          "intervention": "396/5",
+          "mass": "286",
+          "saved": "923/10",
+          "slot": "950989/1000",
+          "standing": "480729/500",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1/10",
+          "veto/intervention": "3861/50",
+          "veto/slot": "399389/1000"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "oldMix",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "30037/100",
+          "confirmedDead": "35467/200",
+          "delivered": "12691/50",
+          "discipleHp": "0",
+          "hp": "7383601/200",
+          "intervention": "132",
+          "mass": "286",
+          "saved": "154",
+          "slot": "35921/40",
+          "standing": "3849/4",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/intervention": "1287/10",
+          "veto/slot": "69549/200"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "ordinary",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "30037/100",
+          "confirmedDead": "35467/200",
+          "delivered": "12691/50",
+          "discipleHp": "0",
+          "grand": "1",
+          "hp": "7383601/200",
+          "intervention": "132",
+          "mass": "286",
+          "onlyHere": "33/50",
+          "saved": "153",
+          "slot": "35881/40",
+          "standing": "3849/4",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1",
+          "veto/intervention": "1287/10",
+          "veto/slot": "69349/200"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "ready",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "16913/50",
+          "confirmedDead": "272/5",
+          "delivered": "7058/25",
+          "discipleHp": "1789/50",
+          "hp": "841962/25",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "0",
+          "selfHp": "0",
+          "slot": "867",
+          "standing": "53727/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "7111/25"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "cooling",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "16913/50",
+          "confirmedDead": "272/5",
+          "delivered": "7058/25",
+          "discipleHp": "1789/50",
+          "grand": "1/10",
+          "hp": "841962/25",
+          "mass": "286",
+          "saved": "343/2",
+          "selfHp": "0",
+          "slot": "8669/10",
+          "standing": "53727/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1/10",
+          "veto/slot": "14217/50"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "oldMix",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "16913/50",
+          "confirmedDead": "272/5",
+          "delivered": "7058/25",
+          "discipleHp": "1789/50",
+          "hp": "841962/25",
+          "mass": "286",
+          "saved": "286",
+          "selfHp": "0",
+          "slot": "867",
+          "standing": "53727/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "7111/25"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "ordinary",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "16913/50",
+          "confirmedDead": "272/5",
+          "delivered": "7058/25",
+          "discipleHp": "1789/50",
+          "grand": "1",
+          "hp": "841962/25",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "285",
+          "selfHp": "0",
+          "slot": "866",
+          "standing": "53727/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1",
+          "veto/slot": "7086/25"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "ready",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "confirmedDead": "349",
+          "delivered": "239",
+          "mass": "286",
+          "saved": "0",
+          "standing": "770",
+          "temp": "0"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "control",
+        "role": "Ref"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "delivered": "239"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "old3",
+        "role": "Ref"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "delivered": "193"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "old4",
+        "role": "Ref"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "56071/200",
+          "confirmedDead": "7537/40",
+          "delivered": "5021/20",
+          "discipleHp": "0",
+          "hp": "200196/5",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "0",
+          "slot": "52237/50",
+          "standing": "38223/40",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "96701/200"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "cooling",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "delivered": "11479/50"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "old3",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "delivered": "18023/100"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "old4",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "276977/1000",
+          "confirmedDead": "187831/1000",
+          "delivered": "5021/20",
+          "discipleHp": "0",
+          "hp": "4979811/125",
+          "intervention": "18699/250",
+          "mass": "286",
+          "saved": "24201/250",
+          "slot": "242351/250",
+          "standing": "238869/250",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/intervention": "8829/125",
+          "veto/slot": "3305/8"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "oldMix",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "10989/40",
+          "confirmedDead": "37487/200",
+          "delivered": "5021/20",
+          "discipleHp": "0",
+          "hp": "992617/25",
+          "intervention": "6233/50",
+          "mass": "286",
+          "saved": "8067/50",
+          "slot": "45959/50",
+          "standing": "95541/100",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/intervention": "2943/25",
+          "veto/slot": "73241/200"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "ordinary",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "10989/40",
+          "confirmedDead": "37487/200",
+          "delivered": "5021/20",
+          "discipleHp": "0",
+          "hp": "992617/25",
+          "intervention": "6233/50",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "8067/50",
+          "slot": "45959/50",
+          "standing": "95541/100",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/intervention": "2943/25",
+          "veto/slot": "73241/200"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "ready",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "16849/50",
+          "confirmedDead": "3387/50",
+          "delivered": "283",
+          "discipleHp": "378/5",
+          "hp": "828979/25",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "0",
+          "selfHp": "0",
+          "slot": "21783/25",
+          "standing": "26513/25",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "14437/50"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "cooling",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "16849/50",
+          "confirmedDead": "3387/50",
+          "delivered": "283",
+          "discipleHp": "378/5",
+          "hp": "828979/25",
+          "mass": "286",
+          "saved": "858/5",
+          "selfHp": "0",
+          "slot": "21783/25",
+          "standing": "26513/25",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "14437/50"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "oldMix",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "16849/50",
+          "confirmedDead": "3387/50",
+          "delivered": "283",
+          "discipleHp": "378/5",
+          "hp": "828979/25",
+          "mass": "286",
+          "saved": "286",
+          "selfHp": "0",
+          "slot": "21783/25",
+          "standing": "26513/25",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "14437/50"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "ordinary",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "16849/50",
+          "confirmedDead": "3387/50",
+          "delivered": "283",
+          "discipleHp": "378/5",
+          "hp": "828979/25",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "286",
+          "selfHp": "0",
+          "slot": "21783/25",
+          "standing": "26513/25",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "14437/50"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "ready",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "confirmedDead": "356",
+          "delivered": "241",
+          "mass": "286",
+          "saved": "0",
+          "standing": "772",
+          "temp": "0"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "control",
+        "role": "Ref"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "delivered": "241"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "old3",
+        "role": "Ref"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "delivered": "190"
+        },
+        "grid": "alternating",
+        "n": 286,
+        "opening": "old4",
+        "role": "Ref"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "116277/200",
+          "confirmedDead": "18387/50",
+          "delivered": "50421/100",
+          "discipleHp": "0",
+          "hp": "15325749/200",
+          "mass": "572",
+          "onlyHere": "0",
+          "saved": "0",
+          "slot": "83017/40",
+          "standing": "383169/200",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "96061/100"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "cooling",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "delivered": "92281/200"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "old3",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "delivered": "3023/8"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "old4",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "577611/1000",
+          "confirmedDead": "182979/500",
+          "delivered": "252303/500",
+          "discipleHp": "0",
+          "grand": "1/10",
+          "hp": "76625109/1000",
+          "intervention": "38499/250",
+          "mass": "572",
+          "saved": "23638/125",
+          "slot": "1920393/1000",
+          "standing": "958467/500",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1/10",
+          "veto/intervention": "36963/250",
+          "veto/slot": "406257/500"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "oldMix",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "115019/200",
+          "confirmedDead": "36477/100",
+          "delivered": "50487/100",
+          "discipleHp": "0",
+          "hp": "15324537/200",
+          "intervention": "12833/50",
+          "mass": "572",
+          "saved": "15767/50",
+          "slot": "363441/200",
+          "standing": "95883/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/intervention": "12321/50",
+          "veto/slot": "14279/20"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "ordinary",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "115019/200",
+          "confirmedDead": "36477/100",
+          "delivered": "50487/100",
+          "discipleHp": "0",
+          "grand": "1",
+          "hp": "15324537/200",
+          "intervention": "12833/50",
+          "mass": "572",
+          "onlyHere": "33/50",
+          "saved": "15717/50",
+          "slot": "363241/200",
+          "standing": "95883/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1",
+          "veto/intervention": "12321/50",
+          "veto/slot": "14259/20"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "ready",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "16881/25",
+          "confirmedDead": "6107/50",
+          "delivered": "14133/25",
+          "discipleHp": "5569/50",
+          "hp": "1670941/25",
+          "mass": "572",
+          "onlyHere": "0",
+          "saved": "0",
+          "selfHp": "0",
+          "slot": "43458/25",
+          "standing": "106753/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "28659/50"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "cooling",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "16881/25",
+          "confirmedDead": "6107/50",
+          "delivered": "14133/25",
+          "discipleHp": "5569/50",
+          "grand": "1/10",
+          "hp": "1670941/25",
+          "mass": "572",
+          "saved": "3431/10",
+          "selfHp": "0",
+          "slot": "86911/50",
+          "standing": "106753/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1/10",
+          "veto/slot": "14327/25"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "oldMix",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "16881/25",
+          "confirmedDead": "6107/50",
+          "delivered": "14133/25",
+          "discipleHp": "5569/50",
+          "hp": "1670941/25",
+          "mass": "572",
+          "saved": "572",
+          "selfHp": "0",
+          "slot": "43458/25",
+          "standing": "106753/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "28659/50"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "ordinary",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "16881/25",
+          "confirmedDead": "6107/50",
+          "delivered": "14133/25",
+          "discipleHp": "5569/50",
+          "grand": "1",
+          "hp": "1670941/25",
+          "mass": "572",
+          "onlyHere": "0",
+          "saved": "571",
+          "selfHp": "0",
+          "slot": "43433/25",
+          "standing": "106753/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1",
+          "veto/slot": "28609/50"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "ready",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "confirmedDead": "705",
+          "delivered": "480",
+          "mass": "572",
+          "saved": "0",
+          "standing": "1542",
+          "temp": "0"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "control",
+        "role": "Ref"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "delivered": "480"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "old3",
+        "role": "Ref"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "delivered": "383"
+        },
+        "grid": "alternating",
+        "n": 572,
+        "opening": "old4",
+        "role": "Ref"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "30103/100",
+          "confirmedDead": "35863/200",
+          "delivered": "6329/25",
+          "discipleHp": "0",
+          "hp": "7317909/200",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "0",
+          "slot": "206137/200",
+          "standing": "96027/100",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "95421/200"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "cooling",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "delivered": "9273/40"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "old3",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "delivered": "39529/200"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "old4",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "150317/500",
+          "confirmedDead": "178127/1000",
+          "delivered": "63389/250",
+          "discipleHp": "0",
+          "grand": "1/10",
+          "hp": "36786621/1000",
+          "intervention": "396/5",
+          "mass": "286",
+          "saved": "923/10",
+          "slot": "950989/1000",
+          "standing": "480729/500",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1/10",
+          "veto/intervention": "3861/50",
+          "veto/slot": "399389/1000"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "oldMix",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "30037/100",
+          "confirmedDead": "35467/200",
+          "delivered": "12691/50",
+          "discipleHp": "0",
+          "hp": "7383601/200",
+          "intervention": "132",
+          "mass": "286",
+          "saved": "154",
+          "slot": "35921/40",
+          "standing": "3849/4",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/intervention": "1287/10",
+          "veto/slot": "69549/200"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "ordinary",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "30037/100",
+          "confirmedDead": "35467/200",
+          "delivered": "12691/50",
+          "discipleHp": "0",
+          "grand": "1",
+          "hp": "7383601/200",
+          "intervention": "132",
+          "mass": "286",
+          "onlyHere": "33/50",
+          "saved": "153",
+          "slot": "35881/40",
+          "standing": "3849/4",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1",
+          "veto/intervention": "1287/10",
+          "veto/slot": "69349/200"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "ready",
+        "role": "Cleric"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "16913/50",
+          "confirmedDead": "272/5",
+          "delivered": "7058/25",
+          "discipleHp": "1789/50",
+          "hp": "841962/25",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "0",
+          "selfHp": "0",
+          "slot": "867",
+          "standing": "53727/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "7111/25"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "cooling",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "16913/50",
+          "confirmedDead": "272/5",
+          "delivered": "7058/25",
+          "discipleHp": "1789/50",
+          "grand": "1/10",
+          "hp": "841962/25",
+          "mass": "286",
+          "saved": "343/2",
+          "selfHp": "0",
+          "slot": "8669/10",
+          "standing": "53727/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1/10",
+          "veto/slot": "14217/50"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "oldMix",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "16913/50",
+          "confirmedDead": "272/5",
+          "delivered": "7058/25",
+          "discipleHp": "1789/50",
+          "hp": "841962/25",
+          "mass": "286",
+          "saved": "286",
+          "selfHp": "0",
+          "slot": "867",
+          "standing": "53727/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "7111/25"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "ordinary",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "channel": "16913/50",
+          "confirmedDead": "272/5",
+          "delivered": "7058/25",
+          "discipleHp": "1789/50",
+          "grand": "1",
+          "hp": "841962/25",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "285",
+          "selfHp": "0",
+          "slot": "866",
+          "standing": "53727/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1",
+          "veto/slot": "7086/25"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "ready",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "confirmedDead": "349",
+          "delivered": "239",
+          "mass": "286",
+          "saved": "0",
+          "standing": "770",
+          "temp": "0"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "control",
+        "role": "Ref"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "delivered": "239"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "old3",
+        "role": "Ref"
+      },
+      {
+        "batch": "1",
+        "counts": {
+          "delivered": "193"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "old4",
+        "role": "Ref"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "56071/200",
+          "confirmedDead": "7537/40",
+          "delivered": "5021/20",
+          "discipleHp": "0",
+          "hp": "200196/5",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "0",
+          "slot": "52237/50",
+          "standing": "38223/40",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "96701/200"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "cooling",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "delivered": "11479/50"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "old3",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "delivered": "18023/100"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "old4",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "276977/1000",
+          "confirmedDead": "187831/1000",
+          "delivered": "5021/20",
+          "discipleHp": "0",
+          "hp": "4979811/125",
+          "intervention": "18699/250",
+          "mass": "286",
+          "saved": "24201/250",
+          "slot": "242351/250",
+          "standing": "238869/250",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/intervention": "8829/125",
+          "veto/slot": "3305/8"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "oldMix",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "10989/40",
+          "confirmedDead": "37487/200",
+          "delivered": "5021/20",
+          "discipleHp": "0",
+          "hp": "992617/25",
+          "intervention": "6233/50",
+          "mass": "286",
+          "saved": "8067/50",
+          "slot": "45959/50",
+          "standing": "95541/100",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/intervention": "2943/25",
+          "veto/slot": "73241/200"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "ordinary",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "10989/40",
+          "confirmedDead": "37487/200",
+          "delivered": "5021/20",
+          "discipleHp": "0",
+          "hp": "992617/25",
+          "intervention": "6233/50",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "8067/50",
+          "slot": "45959/50",
+          "standing": "95541/100",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/intervention": "2943/25",
+          "veto/slot": "73241/200"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "ready",
+        "role": "Cleric"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "16849/50",
+          "confirmedDead": "3387/50",
+          "delivered": "283",
+          "discipleHp": "378/5",
+          "hp": "828979/25",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "0",
+          "selfHp": "0",
+          "slot": "21783/25",
+          "standing": "26513/25",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "14437/50"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "cooling",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "16849/50",
+          "confirmedDead": "3387/50",
+          "delivered": "283",
+          "discipleHp": "378/5",
+          "hp": "828979/25",
+          "mass": "286",
+          "saved": "858/5",
+          "selfHp": "0",
+          "slot": "21783/25",
+          "standing": "26513/25",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "14437/50"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "oldMix",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "16849/50",
+          "confirmedDead": "3387/50",
+          "delivered": "283",
+          "discipleHp": "378/5",
+          "hp": "828979/25",
+          "mass": "286",
+          "saved": "286",
+          "selfHp": "0",
+          "slot": "21783/25",
+          "standing": "26513/25",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "14437/50"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "ordinary",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "channel": "16849/50",
+          "confirmedDead": "3387/50",
+          "delivered": "283",
+          "discipleHp": "378/5",
+          "hp": "828979/25",
+          "mass": "286",
+          "onlyHere": "0",
+          "saved": "286",
+          "selfHp": "0",
+          "slot": "21783/25",
+          "standing": "26513/25",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "14437/50"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "ready",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "confirmedDead": "356",
+          "delivered": "241",
+          "mass": "286",
+          "saved": "0",
+          "standing": "772",
+          "temp": "0"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "control",
+        "role": "Ref"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "delivered": "241"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "old3",
+        "role": "Ref"
+      },
+      {
+        "batch": "2",
+        "counts": {
+          "delivered": "190"
+        },
+        "grid": "square",
+        "n": 286,
+        "opening": "old4",
+        "role": "Ref"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "116277/200",
+          "confirmedDead": "18387/50",
+          "delivered": "50421/100",
+          "discipleHp": "0",
+          "hp": "15325749/200",
+          "mass": "572",
+          "onlyHere": "0",
+          "saved": "0",
+          "slot": "83017/40",
+          "standing": "383169/200",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "96061/100"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "cooling",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "delivered": "92281/200"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "old3",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "delivered": "3023/8"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "old4",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "577611/1000",
+          "confirmedDead": "182979/500",
+          "delivered": "252303/500",
+          "discipleHp": "0",
+          "grand": "1/10",
+          "hp": "76625109/1000",
+          "intervention": "38499/250",
+          "mass": "572",
+          "saved": "23638/125",
+          "slot": "1920393/1000",
+          "standing": "958467/500",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1/10",
+          "veto/intervention": "36963/250",
+          "veto/slot": "406257/500"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "oldMix",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "115019/200",
+          "confirmedDead": "36477/100",
+          "delivered": "50487/100",
+          "discipleHp": "0",
+          "hp": "15324537/200",
+          "intervention": "12833/50",
+          "mass": "572",
+          "saved": "15767/50",
+          "slot": "363441/200",
+          "standing": "95883/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/intervention": "12321/50",
+          "veto/slot": "14279/20"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "ordinary",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "115019/200",
+          "confirmedDead": "36477/100",
+          "delivered": "50487/100",
+          "discipleHp": "0",
+          "grand": "1",
+          "hp": "15324537/200",
+          "intervention": "12833/50",
+          "mass": "572",
+          "onlyHere": "33/50",
+          "saved": "15717/50",
+          "slot": "363241/200",
+          "standing": "95883/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1",
+          "veto/intervention": "12321/50",
+          "veto/slot": "14259/20"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "ready",
+        "role": "Cleric"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "16881/25",
+          "confirmedDead": "6107/50",
+          "delivered": "14133/25",
+          "discipleHp": "5569/50",
+          "hp": "1670941/25",
+          "mass": "572",
+          "onlyHere": "0",
+          "saved": "0",
+          "selfHp": "0",
+          "slot": "43458/25",
+          "standing": "106753/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "28659/50"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "cooling",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "16881/25",
+          "confirmedDead": "6107/50",
+          "delivered": "14133/25",
+          "discipleHp": "5569/50",
+          "grand": "1/10",
+          "hp": "1670941/25",
+          "mass": "572",
+          "saved": "3431/10",
+          "selfHp": "0",
+          "slot": "86911/50",
+          "standing": "106753/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1/10",
+          "veto/slot": "14327/25"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "oldMix",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "16881/25",
+          "confirmedDead": "6107/50",
+          "delivered": "14133/25",
+          "discipleHp": "5569/50",
+          "hp": "1670941/25",
+          "mass": "572",
+          "saved": "572",
+          "selfHp": "0",
+          "slot": "43458/25",
+          "standing": "106753/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/slot": "28659/50"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "ordinary",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "channel": "16881/25",
+          "confirmedDead": "6107/50",
+          "delivered": "14133/25",
+          "discipleHp": "5569/50",
+          "grand": "1",
+          "hp": "1670941/25",
+          "mass": "572",
+          "onlyHere": "0",
+          "saved": "571",
+          "selfHp": "0",
+          "slot": "43433/25",
+          "standing": "106753/50",
+          "temp": "0",
+          "veto/channel": "0",
+          "veto/grand": "1",
+          "veto/slot": "28609/50"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "ready",
+        "role": "Cleric/Life Domain/XPHB"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "confirmedDead": "705",
+          "delivered": "480",
+          "mass": "572",
+          "saved": "0",
+          "standing": "1542",
+          "temp": "0"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "control",
+        "role": "Ref"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "delivered": "480"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "old3",
+        "role": "Ref"
+      },
+      {
+        "batch": "all",
+        "counts": {
+          "delivered": "383"
+        },
+        "grid": "square",
+        "n": 572,
+        "opening": "old4",
+        "role": "Ref"
+      }
+    ]
+  }
+}

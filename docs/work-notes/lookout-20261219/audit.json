@@ -1,0 +1,346 @@
+{
+  "approach": "ab59315cd69d8c3ecd888ede68ce702ac431527ab81b38d06aa90825febc1d76",
+  "baseline": [
+    [
+      "Cleric",
+      "Fighter",
+      "Wizard"
+    ],
+    [
+      "Bard",
+      "Monk",
+      "Paladin"
+    ]
+  ],
+  "files": [
+    [
+      "approach-counts.csv.gz",
+      448,
+      "572f11df5dc08c6349bcf3165b82816199ea07ade811c07befb94be8f3d048f5"
+    ],
+    [
+      "bias.csv.gz",
+      1008,
+      "0db7a0ab49d3a55595588c93b3c703f1be45016cc0ece7694c88d3ed5a95f997"
+    ],
+    [
+      "calibration.csv",
+      72,
+      "bd40d38f9abcebe3002b878bd40a3b0eb54731b9fb3ed979591badb5437698cd"
+    ],
+    [
+      "cover.csv",
+      96,
+      "f262beb20a7fd24fc68775309a25523172a623d20b9e12a148d798d947f93c43"
+    ],
+    [
+      "cover-counts.csv.gz",
+      1344,
+      "b6aaa6adb30d474ca5e1d73f5ee924278889a6dd38d62af13d7aec3b4b85b32f"
+    ],
+    [
+      "day.csv",
+      96,
+      "27e214d5b879a144d3867cd50f3fa28efe47b35f7647e5ccd88973c415b6b8d1"
+    ],
+    [
+      "day-counts.csv.gz",
+      1344,
+      "fd24513285a0fd33cf49d53a29229cacf30d25b16a08c84e040927980cb97d1f"
+    ],
+    [
+      "directions.csv.gz",
+      2877,
+      "8e72bfaee119d54192513f903522126090862ed85b52be7ea0467beaeb00f8a5"
+    ],
+    [
+      "distance.csv.gz",
+      398,
+      "09d35174cb99c3daa0d6011a64b81645b8020f288176ebdf8096dcb6503baf68"
+    ],
+    [
+      "fixed-counts.csv.gz",
+      224,
+      "f32e0f2a03a36aeff68f17d9663311b62897089fe3fdf94997d33534591cf68a"
+    ],
+    [
+      "history.csv",
+      63,
+      "e718bf519feb9002c5b4980d5c11fe916cecd4042905d26ee18d6e6f1fe0037d"
+    ],
+    [
+      "members.csv.gz",
+      644,
+      "dd5ef7adc406757f48495e4a012c9429d05a608857f89ab86f7857037502f83b"
+    ],
+    [
+      "opposite.csv.gz",
+      1413,
+      "8f3cdda51375c7534ab5e58ee9050c0767819544a1e58eedcc9432dc1d4d5173"
+    ],
+    [
+      "orders.csv",
+      144,
+      "5162b8551752bd420b8b1020e1151fe0be4af8714f7842def37f2767f7e802c4"
+    ],
+    [
+      "pursuit.csv",
+      96,
+      "ea2227316920ccf1995d9db01cfe19badd066a3e52832e848384b1081d854add"
+    ],
+    [
+      "pursuit-counts.csv.gz",
+      1344,
+      "f4b9f3394f84ebb6993335c0ae0825533013faf66cb28659f44bcfdb7fdab53e"
+    ],
+    [
+      "repeated.csv",
+      130,
+      "44d8737fd7fe36ace4c45fe07a739a051a2e1b5111996d03a7a251398b0fc981"
+    ],
+    [
+      "screen.csv.gz",
+      7436,
+      "20c203d3fcfdc17315b20d15ac85226ff22e6c4869eb599fd7359bce3d9dee3e"
+    ],
+    [
+      "stages.csv",
+      46,
+      "c9ddf9e2e356aabf2b54f6abdaa77448bc030d48e4bd8820d39c0c8b1130df64"
+    ],
+    [
+      "stress-counts.csv.gz",
+      616,
+      "782ba3bca5efb9906bb1ad875e1294aca3a7145d70a8d26a9a6f7e5b6d88001e"
+    ],
+    [
+      "support.csv",
+      96,
+      "0fb24db7fa33589a82f16501518b73f5ae562c4a80698b96d63071a45102d5be"
+    ],
+    [
+      "support-counts.csv.gz",
+      1344,
+      "9d41ea0bec9168bc9ff8130f37ada9c4911f919b165d29e496cb6ebe44fe657f"
+    ],
+    [
+      "swap-counts.csv.gz",
+      896,
+      "08cbdcc1ad5f197ca77a38f573200ed89741f017bc46130b1c313105d74cf022"
+    ],
+    [
+      "swaps.csv",
+      1008,
+      "a2286f25675b2702776cc9712d1bc9a96a08f0d1219d00cd1573eb67bdd65307"
+    ],
+    [
+      "switches.csv",
+      72,
+      "ff5972724f94e10050ce1abcc146911055a7f26821ca5bbd66875593542306c7"
+    ],
+    [
+      "trios.csv",
+      572,
+      "375d26a4b06c0883601fafa6ffda4ebae457c0873aa7fa6dd6e1131233a7a6a9"
+    ]
+  ],
+  "profiles": [
+    "Artificer",
+    "Barbarian",
+    "Bard",
+    "Cleric",
+    "Druid",
+    "Fighter",
+    "Monk",
+    "Paladin",
+    "Ranger",
+    "Rogue",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+  ],
+  "program": {
+    "watch_carry.py": "19be561aeca87ddbc4209a9a419f14dc4621b953ee749f5f118114725af72e71",
+    "watch_cover.py": "a8a8a38edff02d7de5bee361d874e2b0a2d4a546c709e44592ea7b2e86132ae6",
+    "watch_day.py": "f3240655cb544e066dfd7e8ffb0a7c07f06c20e61f5ad25660ad080777d7d710",
+    "watch_join.py": "e63bbf2e6a089f2eb4e36bee22675e255fb34d4adfb2d57da7e2d303fa2db32c",
+    "watch_panels.py": "51da34b7a1050f701a9cc23e1118902ae27e020fb8cf4070259477566491b6b8",
+    "watch_pursuit.py": "75f79a85e4199aa38651b0027313b4e04604c2ef19c3e18c013a2777b854eb71",
+    "watch_recovery.py": "bbe5418f408ce64899579c4d281793629d9df9250d94173494544e3066a08f39",
+    "watch_report.py": "e201542c45c463f8d19202f4eab684fb7e7ff0c463ef0c09cae1d34ae3a745b6",
+    "watch_signal.mjs": "5f4ad250d28b0728c09f6259a3b74bff2d3f7734ba712624a7961f78c18a380a",
+    "watch_signal.py": "a9c469bf709fff703c003dc41133933943d4e18bb6de4cdce8227bcf528c887c",
+    "watch_support.py": "b4501d43240798ecbeea3be8a84f17a0e74b725e8ab1361091b97c7db5386cf6",
+    "watch_swap.py": "658448264255ea1f8273dd8bd80743e07dc1790354fe586639be75c1466d270c",
+    "watch_teams.py": "e472b0515323f88b0d09a8ad86de5f49d0595d7074dad5159a954f200cfd8663",
+    "watch_track.mjs": "89e391d999e57f27f5a8c4e8dd734e604b4b20f6a73126b69c28e6c19c248c28",
+    "watch_track.py": "80e914a41b26f2bbdcb94dd7c2af40ff78c17cadde5bec7e7b4ff9f833471983",
+    "watch_trail.py": "7d05aa05e19d42819d14f1bb9a1e64261f696d66df2d6590c5b2b72b28ebb820"
+  },
+  "rankEligible": false,
+  "reduced": [
+    [
+      "Artificer",
+      "Barbarian",
+      "Druid"
+    ],
+    [
+      "Artificer",
+      "Bard",
+      "Paladin"
+    ],
+    [
+      "Artificer",
+      "Cleric",
+      "Wizard"
+    ],
+    [
+      "Artificer",
+      "Fighter",
+      "Warlock"
+    ],
+    [
+      "Artificer",
+      "Monk",
+      "Ranger"
+    ],
+    [
+      "Artificer",
+      "Rogue",
+      "Sorcerer"
+    ],
+    [
+      "Barbarian",
+      "Bard",
+      "Fighter"
+    ],
+    [
+      "Barbarian",
+      "Cleric",
+      "Ranger"
+    ],
+    [
+      "Barbarian",
+      "Monk",
+      "Wizard"
+    ],
+    [
+      "Barbarian",
+      "Paladin",
+      "Rogue"
+    ],
+    [
+      "Barbarian",
+      "Sorcerer",
+      "Warlock"
+    ],
+    [
+      "Bard",
+      "Cleric",
+      "Monk"
+    ],
+    [
+      "Bard",
+      "Druid",
+      "Rogue"
+    ],
+    [
+      "Bard",
+      "Ranger",
+      "Sorcerer"
+    ],
+    [
+      "Bard",
+      "Warlock",
+      "Wizard"
+    ],
+    [
+      "Cleric",
+      "Druid",
+      "Paladin"
+    ],
+    [
+      "Cleric",
+      "Fighter",
+      "Sorcerer"
+    ],
+    [
+      "Cleric",
+      "Rogue",
+      "Warlock"
+    ],
+    [
+      "Druid",
+      "Fighter",
+      "Ranger"
+    ],
+    [
+      "Druid",
+      "Monk",
+      "Warlock"
+    ],
+    [
+      "Druid",
+      "Sorcerer",
+      "Wizard"
+    ],
+    [
+      "Fighter",
+      "Monk",
+      "Rogue"
+    ],
+    [
+      "Fighter",
+      "Paladin",
+      "Wizard"
+    ],
+    [
+      "Monk",
+      "Paladin",
+      "Sorcerer"
+    ],
+    [
+      "Paladin",
+      "Ranger",
+      "Warlock"
+    ],
+    [
+      "Ranger",
+      "Rogue",
+      "Wizard"
+    ]
+  ],
+  "seeds": {
+    "approach": [
+      379577,
+      379579
+    ],
+    "fixed": [
+      923407,
+      923413
+    ],
+    "journey": [
+      408937,
+      408953
+    ],
+    "stress": [
+      163601,
+      163613
+    ],
+    "swap": [
+      849317,
+      849323
+    ],
+    "trios": [
+      652019,
+      652033
+    ]
+  },
+  "selection": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "source": "d429b77ad61d9a17a3cb27de8a51afff30b7132fed609c8e9ac7a588c27dcf80",
+  "track": "b750491c09c94aae53eb97e7dce87a9fe3073f26c69519ee8616d22630679600",
+  "trios": 286
+}

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>后援到了，能休息了吗？ · 死于赛尔</title>
+<style>
+:root{color-scheme:light dark;--paper:#f5f5eb;--face:#fffef8;--ink:#173f37;--soft:#45655e;--line:#d3d9ca;--green:#176153;--rust:#963f22;--wash:#e5eee6;--dull:#cedacf}
+@media(prefers-color-scheme:dark){:root{--paper:#102320;--face:#162c26;--ink:#e4f3e7;--soft:#b6d1c2;--line:#38594f;--green:#91dbb6;--rust:#ffb487;--wash:#203a32;--dull:#476259}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.72 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1024px;margin:auto;padding:25px 5% 60px}
+nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:8px 19px;font-size:.94rem}
+nav b{margin-right:auto}
+a{color:inherit;text-underline-offset:.22em}
+header{margin:32px 0 22px}header p{max-width:48em}
+h1,h2{font-family:serif;line-height:1.38;text-wrap:balance}h1{font-size:clamp(1.9rem,4.3vw,2.7rem);margin:4px 0 10px}h2{margin:5px 0 15px;font-size:1.52rem}
+p{margin:7px 0 11px}small,.sub,footer{color:var(--soft);font-size:.93rem}
+form,.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+label{font-weight:620;font-size:.95rem}
+select{display:block;width:100%;cursor:pointer;color:var(--ink);background:var(--face);border:1px solid var(--line);border-radius:7px;font:inherit;font-weight:450;margin:4px 0 0;min-height:44px;padding:5px 8px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:4px}
+#scope{margin:13px 0 23px}
+section{margin:16px 0 28px;padding:21px 24px;border:1px solid var(--line);border-radius:11px;background:var(--face)}
+.kicker{color:var(--rust);font-size:.89rem;font-weight:670;letter-spacing:.08em}
+.metrics{margin:18px 0}
+.metrics div{border-radius:7px;padding:12px 14px;line-height:1.4;background:var(--wash)}.metrics strong{display:block;font-size:2rem;margin:4px 0 2px}
+.metrics div:first-child strong,em{color:var(--rust);font-style:normal;font-weight:700}
+.line{display:grid;grid-template-columns:10em 1fr 3em;align-items:center;gap:1em;margin:9px 0}
+.line b{text-align:right} .track{border-radius:3px;background:var(--wash);overflow:hidden}
+.bar{height:12px;background:var(--green)}.new .bar{background:var(--rust)}.new b{color:var(--rust)}
+hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+.verdict{background:var(--wash);border-inline-start:4px solid var(--green);padding:10px 14px;margin:18px 0 6px}
+.verdict p{margin:2px 0}
+summary{cursor:pointer;font-weight:630}
+details{margin:16px 0 0}
+footer{margin-top:20px}
+@media(max-width:650px){main{padding:16px 4% 35px}header{margin-top:22px}form{grid-template-columns:1fr;gap:8px}nav b{width:100%}#ritual .metrics{grid-template-columns:1fr}form label:last-child{grid-column:1/-1}
+.line{grid-template-columns:8.25em 1fr 2.2em;gap:8px;font-size:.92rem}section{padding:15px 4%}.metrics{gap:7px;grid-template-columns:1fr 1fr}
+.metrics div:first-child{grid-column:1/-1}.metrics div{padding:10px}.metrics strong{font-size:1.65rem}body{font-size:15px}h2{font-size:1.3rem}small,.sub{font-size:.91rem}}
+
+.readout{font-size:1.09rem;font-weight:620}
+.line{grid-template-columns:minmax(5em,9em) 1fr 3em}
+.scenes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.scene{padding:0 0 0 14px;border-left:3px solid var(--line)}
+.scene b{display:block}
+a:hover{color:var(--rust)}
+label select{min-width:0}
+h3{font-size:1rem;margin:10px 0 0}
+@media(max-width:610px){.scenes{grid-template-columns:1fr}.line{grid-template-columns:6em 1fr 2em}form label{min-width:0}}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+h3{font-size:1.05rem}.quote{border-left:3px solid var(--rust);padding-left:14px}.tabular{width:100%;border-collapse:collapse;text-align:right;font-size:.98rem}.tabular td,.tabular th{padding:6px 3px;border-bottom:1px solid var(--line)}.tabular th:first-child{text-align:left}.compare{background:var(--wash)}
+@media(max-width:680px){.split{grid-template-columns:1fr}.tabular{font-size:.9rem} .metrics div strong{font-size:1.4rem}}
+</style>
+<main>
+<nav><b>冒险日研究　2E</b><a href="vault.html">知情与反应</a><a href="rejoin.html">急救和交接</a><a href="soul.html">缚魂</a><a href="index.html">权重预览</a></nav>
+<header><h1>后援到了，能休息了吗？</h1>
+<p>法师已经把钥印交给后援。三名同伴却还留在地城里。来人能接手任务，只说明这一段路走通了。原队能否回去、有没有空休息、身上的防护还能维持多久，各有自己的答案。</p>
+<p class="sub">同一支四人队　／　九级和十级　／　回放对照，未写入职业总榜</p></header>
+<section><div class="kicker">01　／　第一段委托</div>
+<h2>这一个四环位，花在什么时候？</h2>
+<form id="initial">
+<label>牧师的选择<select id="plan"><option value="aid4">出发前施放援助术</option><option value="ward-key">防死结界保护法师</option><option value="ward-medic">防死结界保护牧师</option><option value="banish-local">遇见巨魔时尝试放逐</option><option value="keep">先保留法术位</option></select></label>
+<label>查看开局<select id="sample"><option value="all">全部开局</option><option value="9">九级</option><option value="10">十级</option><option value="A">第一批</option><option value="B">第二批</option></select></label>
+<label>全页量距<select id="measure"><option value="square">每个斜格 5 尺</option><option value="alternating">5、10 尺交替</option></select></label>
+</form>
+<div id="first" aria-live="polite"></div>
+<details><summary>任务完成和人员安危分别怎么看？</summary>
+<p>完整交付需要破坏两座黑门，并让后援两人实际走通。确认死亡、稳定昏迷和安危未决各自保留。高环位也可以花在后面的治疗或其他施法上。</p>
+<p>这里比较固定队伍里的行动。没有替换职业，也没有给某种团风设置人口比例。下面三组按各自标出的样本展示，沿用本页选择的量距。</p></details></section>
+<section>
+<div class="kicker">02　／　放逐的两个疑点</div>
+<h2>巨魔回来的时候，看到了什么？</h2>
+<p>暂时把巨魔送走，可以让队伍抢先通过。它属于巨人，一分钟后仍会回来。若牧师失去专注，它会更早回来。</p>
+<div id="trial" aria-live="polite"></div>
+<p class="sub">同批 32 个开局。屏障阻断组实际花了动作和法术位。循迹组可以寻找北门方向的足迹。去向明显组不用检定，但仍须自己移动、使用钥印和接战。</p>
+</section>
+<section><div class="kicker">03　／　交付后再接到任务</div>
+<h2>同样一小时，能休息还是要搬运物资？</h2>
+<p>这是利用原书补员另设的压力对照。两种安排都过一小时，再去 35 区。休息组要实际会合并完成短休。搬运组不能同时取得休息收益。原先的任务结果已经保留。</p>
+<form id="after">
+<label>施法顺序<select id="method"><option value="aid4">出发前用援助术</option><option value="late">等第二段再用援助术</option><option value="ward-key">出发前保护法师</option><option value="ward-medic">出发前保护牧师</option><option value="banish-local">在第一段放逐巨魔</option><option value="keep">保留给其他行动</option></select></label>
+<label>比较范围<select id="part"><option value="all">16 个原始开局</option><option value="shared">全部做法都能接战</option></select></label>
+</form>
+<div id="later" aria-live="polite"></div>
+<p class="sub">初始装备按 20 支箭。多带一壶箭的对照另列。援助术和防死结界都持续八小时，已触发的结界会终止。这里用的是短休，不能把牧师的法术位全数补回。</p>
+</section>
+<section><div class="kicker">04　／　另一条回程</div>
+<h2>三名同伴，各自有钥印吗？</h2>
+<form id="keys">
+<label>第一段的安排<select id="approach"><option value="banish-local">尝试放逐巨魔</option><option value="keep">保留法术位</option></select></label>
+<label>收集范围<select id="search"><option value="0">只捡沿途钥印</option><option value="1">另查目击倒地的红袍巫师</option></select></label>
+</form>
+<div id="house" aria-live="polite"></div>
+<p class="sub">原队尝试回门房休整，后援仍持有他们收到的钥印。这里单独测试门房可供休息的条件，不把这条路线的收益加到 33 区的短休组。</p></section>
+<footer><a href="../work-notes/2026-12-24-horizon.md">原文依据和案例</a><a href="../work-notes/horizon-20261224/summary.csv">初始开局</a><a href="../work-notes/horizon-20261224/windows.csv">后续行动</a><a href="../work-notes/horizon-20261224/access.csv">回程明细</a></footer>
+</main>
+<script>
+'use strict';
+const data=@@HORIZON@@;
+const el=id=>document.getElementById(id),val=id=>el(id).value;
+const metric=(s,v)=>'<div>'+s+'<strong>'+v+'</strong></div>';
+const num=(a,b)=>a+' / '+b;
+function table(head,body){
+ const row=(group,key)=>'<tr>'+group.map((text,i)=>i===0||key?'<th scope="'+(key?'col':'row')+'">'+text+'</th>':'<td>'+text+'</td>').join('')+'</tr>';
+ return '<table class="tabular"><thead>'+row(head,true)+'</thead><tbody>'+body.map(g=>row(g,false)).join('')+'</tbody></table>';
+}
+function show(){
+ const mode=val('measure')+'/', plan=val('plan'), key=mode+val('sample')+'/';
+ const x=data.open[key+plan], b=data.open[key+'keep'];
+ const note=plan==='aid4'?'法师、牧师和魔契师的当前生命与上限各增加 15 点。':
+ plan.startsWith('ward-')?'结界触发 '+x.triggered+' 次。其中 '+x.immediate+' 次在同一个六秒时段又倒地。':
+ plan==='banish-local'?'本项假设允许暂时放逐。巨魔离场 '+x.away+' 次，'+x.later+' 次回来时全队已经过了白门。':'出发时不预支四环位。其后仍可治疗或用其他法术。';
+ el('first').innerHTML='<div class="metrics">'+metric('完整交付',num(x.full,x.n))+metric('后援通过',x.passed)+metric('死亡人次',x.dead)+'</div><p>'+note+'</p>'+
+ table(['结果','保留','所选做法'],[['两门都完成',b.both,x.both],['四人都还有生命值',b.allUp,x.allUp],['稳定昏迷人次',b.stable,x.stable],['四环位总支出',b.paid,x.paid]])+
+ '<p class="verdict">同开局多确认 '+x.gain+' 场完整交付，少确认 '+x.loss+' 场。仍未确认完整交付的有 '+(x.n-x.full)+' 场。</p>';
+ const arms=['keep','banish-blocked','banish-local','tracks-test','tracks-clear'];
+ const names=['未放逐','被屏障阻断','未追踪足迹','搜索足迹','去向明显'];
+ el('trial').innerHTML=table(['情况','循迹接敌','完整交付','死亡人次'],arms.map((p,i)=>{
+  const z=data.open[mode+'stride/'+p];return [names[i],i<3?'—':z.caught,z.full,z.dead];
+ }));
+ const phase=mode+val('part')+'/'+val('method')+'/', r=data.after[phase+'rest'],d=data.after[phase+'duty'];
+ el('later').innerHTML='<p class="readout">每组 '+r.n+' 个开局</p>'+table(['确认结果','搬运','短休'],[['第一段完整交付',d.firstFull,r.firstFull],['进入第二段交战',d.engaged,r.engaged],['两段都完成',d.complete,r.complete],['两段完成且四人清醒',d.bothStanding,r.bothStanding],['第二段倒地人次',d.fell,r.fell],['实际花费生命骰',d.spentHD,r.spentHD],['最后剩余四环位合计',d.remaining,r.remaining]])+
+ '<p class="verdict">'+(val('part')==='all'?'保留第一段未能交付或无法继续的队伍。':'只看六种做法、两种时间安排都能到场的共同开局。这个范围适合比较打完所付的代价。')+'</p>';
+ const g=data.keys[mode+val('approach')+'/'+val('search')];
+ el('house').innerHTML='<div class="metrics">'+metric('全员回去并休息',num(g.sheltered,g.n))+metric('到门前仍缺钥印',g.short)+metric('未进入取钥环节',g.n-g.checked)+'</div>';
+}
+for(const f of document.forms)f.onchange=show;
+show();
+</script>

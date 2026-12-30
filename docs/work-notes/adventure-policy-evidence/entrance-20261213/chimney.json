@@ -1,0 +1,208 @@
+{
+  "criterion": "1E-mountain-door-interior-v2",
+  "expedition": {
+    "actors": [
+      "Wizard:3:0:0:0:0",
+      "Cleric:3:0:0:0:0",
+      "Warlock:3:0:0:0:0",
+      "Rogue:3:0:0:0:0"
+    ],
+    "alternativeKit": {
+      "build": "docs/work-notes/base-class-trial/cards.py",
+      "dexteritySleight": 5,
+      "fixtureGrantsRope": false,
+      "itemCp": 100,
+      "itemLb": 5,
+      "oneKnot": "4/5",
+      "requiresAdequateRopeAndAnchor": true,
+      "sourceHash": "421083ac7037dcdd1dcb91a777c2de34bde322981226f25a640647c880ee846f",
+      "sources": {
+        "market": [
+          "adventure/adventure-tftyp-tfof.json",
+          "/adventureData/0/data/1/entries/4/entries/5/entries/1/entries/0",
+          "c9978c17f467e24ea81130dbfed070e95240e96e5f156542e86167d2ba5695c0"
+        ],
+        "pack": [
+          "items.json",
+          "/item/364",
+          "a2d87aaeb89c831caec379e387aa0ad3b4e3bad2d04714608a219153b9793c2d"
+        ],
+        "rope": [
+          "items.json",
+          "/item/1938",
+          "2c90804d532448e6a1bf7dde699baef71caece92f25efdc3f324572a39c1fa3f"
+        ],
+        "start": [
+          "class/class-rogue.json",
+          "/class/1/startingEquipment",
+          "15e84d8e47bca9f97160a9afe8b7c92c408e010d1b5307459f6c392f3a225ca2"
+        ]
+      }
+    },
+    "anchored": {
+      "allFirst": "81/256",
+      "atLeastOneFall": "246559/2560000"
+    },
+    "bare": {
+      "allFirst": "1/256",
+      "atLeastOneFall": "1852719/2560000"
+    },
+    "exact": {
+      "allBare": "1/256",
+      "allRope": "81/256",
+      "anySaveBare": "153439/160000",
+      "anySaveRope": "29679/160000",
+      "firstBare": "1/4",
+      "firstRope": "3/4",
+      "locateB": "1",
+      "passive": "1",
+      "survival": "4/5"
+    },
+    "gear": [
+      "Arrows (20)",
+      "Breastplate",
+      "Component Pouch",
+      "Leather Armor",
+      "Quiver",
+      "Rapier",
+      "Shield",
+      "Shortbow"
+    ],
+    "oneKnotThenFirstDescent": "81/320",
+    "skills": [
+      [
+        [
+          -1,
+          1,
+          false,
+          false
+        ],
+        [
+          3,
+          1,
+          false,
+          true
+        ],
+        [
+          1,
+          1,
+          false,
+          false
+        ]
+      ],
+      [
+        [
+          -1,
+          1,
+          false,
+          false
+        ],
+        [
+          5,
+          1,
+          false,
+          true
+        ],
+        [
+          5,
+          1,
+          false,
+          true
+        ]
+      ],
+      [
+        [
+          -1,
+          1,
+          false,
+          false
+        ],
+        [
+          3,
+          1,
+          false,
+          true
+        ],
+        [
+          1,
+          1,
+          false,
+          false
+        ]
+      ],
+      [
+        [
+          -1,
+          1,
+          false,
+          false
+        ],
+        [
+          3,
+          1,
+          false,
+          true
+        ],
+        [
+          3,
+          1,
+          false,
+          true
+        ]
+      ]
+    ],
+    "template": "a57541f6a8f69f1f070b725126c25a16cff96b30a99662687e7fcfc9efba6773"
+  },
+  "generation": {
+    "decision_policy.py": "9e6967f162a6952d870c773e7774bb4ca8c00ff7d7da399296e04e78b3e2d158",
+    "decision_trials.py": "016a03ff54cb2d6ed1baa6f6b1c95f285aa73f0e47666d276a31a589c9b881fd",
+    "field_challenges.py": "90cb5f0a6e3a8cdd81a501dff896c7c773498a5eb057f16b65c1db4e63ce2481",
+    "field_experiments.py": "3e57dd999c46ef5cd9df7e927d8a76bfa7d55c541eef961c959ac90c61cfb873",
+    "field_report.py": "7c7c6498e72d07941eb40c36df6fb0080092d3203bd48ee5ffbdafc11eb50bb3",
+    "mountain_entry.py": "73b150944e3fb67d4734338a9be20455e8e10b9be7caf0c27c0731749668f5d6"
+  },
+  "level": 3,
+  "native": "0641f1183bb5e079e4db173766814053c67b30b42e437807ee4ea4f650d530f6",
+  "options": 1265,
+  "paired": "533743695e05246c873b134e8dc1191bfc1ccdc291863fed0440500a378cec10",
+  "rankEligible": false,
+  "rooms": {
+    "10": {
+      "page": 41,
+      "pointer": "/adventureData/0/data/1/entries/7/entries/13",
+      "sha256": "96a3999ff18312b9fdfc8f255e06621e7dda4e597d7079e517ade3e56a96dee6"
+    },
+    "15": {
+      "page": 43,
+      "pointer": "/adventureData/0/data/1/entries/8/entries/6",
+      "sha256": "7a5ecf28e7c654d3e7ab7cc3f3cad9fb98bb90b2ac5c84dde8dadc6acbd2171c"
+    },
+    "2": {
+      "page": 37,
+      "pointer": "/adventureData/0/data/1/entries/7/entries/5",
+      "sha256": "bc18e47354a29869924b0af7245bd60ec0b2089970ade9b419af7de4af7646d8"
+    },
+    "21": {
+      "page": 46,
+      "pointer": "/adventureData/0/data/1/entries/8/entries/13",
+      "sha256": "5bb98be165a8b7106e426538dd379dbb7a3760ac30590d00c54bb91aa9f04425"
+    },
+    "3": {
+      "page": 38,
+      "pointer": "/adventureData/0/data/1/entries/7/entries/6",
+      "sha256": "720e96322d719722e21dd4058a10e450da75aad596bdfc3f158a0e68c6d2fb52"
+    },
+    "7": {
+      "page": 40,
+      "pointer": "/adventureData/0/data/1/entries/7/entries/10",
+      "sha256": "d58008f745ed5ed54ff77a7f8b492d31cbf18c64e96a65dfe13819f8d0a1d5c0"
+    },
+    "hills": {
+      "page": 35,
+      "pointer": "/adventureData/0/data/1/entries/5/entries/3/entries/4",
+      "sha256": "490bf64080947ca457c36b5dcdb37db954ace1b60cee5e07e069d78fbc0c9d05"
+    }
+  },
+  "script": "658377c8873e49c7960ce2b8fd1b23c609b3c88dcc866aaf22d99d0d78c22d22",
+  "subjects": 574
+}

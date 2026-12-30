@@ -60,7 +60,7 @@ export function fieldAid(a,dist,missing,main,bonus,d,ctx={}){""")
     return files
 
 
-def materialize(store,label):
+def materialize(store,label, *, historical_named=False):
     ordered=label.endswith(":meetings")
     if ordered:label=label.removesuffix(":meetings")
     steel=label.endswith(":steel")
@@ -109,6 +109,9 @@ def materialize(store,label):
     if getattr(store, 'route_revision', False) or hasattr(store, 'workspace'):
         from .route_revision import install
         files=install(files)
+    if label=='named' and not historical_named:
+        from .career_rules import install as paid_turns
+        paid_turns(files,named=True)
     file_hash={k:hashlib.sha256(v.encode()).hexdigest() for k,v in files.items()}
     version=hashlib.sha256(packed(sorted(file_hash.items())).encode()).hexdigest()
     cache=Path(getattr(store,"runtime_cache",ROOT/"tmp/strength-vectors/runtime"))/version

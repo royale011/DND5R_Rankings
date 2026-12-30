@@ -1,0 +1,62 @@
+{
+  "files": {
+    "5etools-homebrew/collection/1985 Games; Obojima - Tales from Yatamon.json": "8c23cffa77be77544a86db425bc07b316ab7c205ca46ba020b934203ddce2a18",
+    "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json": "99f9669e075da7fe3f8ac4a72c59fd8cc72f8a7b3332bf021056ea7610cc3559",
+    "5etools-homebrew/collection/Avantris; Crooked Moon.json": "994180becfd0d128ab6d150f58cc5f3a0efc0f660852edaaf62e1639eb7dc0ee",
+    "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json": "89045a6d09e8dbc6abcb48056a74ff4302f229e183ce50e720faffa399230e9d",
+    "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json": "9e7bd2bdc5c42f402804f623e6423bcfda82026ef455c6b4f77a2f2a65b03111",
+    "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json": "1722659550249bb925b9ab2f98b3f74f6256525b967653c84ed7757b27eb6aaf",
+    "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json": "f26d1196df1d180b033186b6a00f2355b0a97686fad09baa82cce43469cdd5a1",
+    "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json": "e59325a5022650322ae5a27d978cec8ff6a9bff79abc68f39ada7a921db765a9",
+    "5etools-src/data/class/class-rogue.json": "a58cad58bb99170a89e98d460c7cf429a7e5ce7ce1eb6587f61617c1cd5459fb",
+    "5etools-src/data/spells/spells-xphb.json": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+    "5etools-unearthed-arcana/subclass/Unearthed Arcana - Fighter, Rogue, and Wizard.json": "ff085c87663a50e56f9931dc3ea2232ebc1a060d42e6126627cdcae2f2aa975c",
+    "5etools-unearthed-arcana/subclass/Unearthed Arcana - Three Subclasses.json": "5afe282bc2dd558f03102f8ace75141077f31ca26683dcd70ef215226b9bc07f"
+  },
+  "subjects": {
+    "Rogue/Scion of the Three/FRHoF": [
+      "5etools-src/data/class/class-rogue.json",
+      "/subclass/22"
+    ],
+    "Rogue/Sinner/CrookedMoon24": [
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json",
+      "/subclass/24"
+    ],
+    "Sorcerer/Crimson Sorcery/CrookedMoon24": [
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json",
+      "/subclass/9"
+    ],
+    "Tamer/Leader/HelianasGuidetoMonsterHunting": [
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json",
+      "/subclass/5"
+    ],
+    "Warlock/Astral Griffon Patron/24GriffonsSaddlebag1": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json",
+      "/subclass/1"
+    ],
+    "Warlock/Coven Patron/ObojimaTalesYatamon": [
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from Yatamon.json",
+      "/subclass/0"
+    ],
+    "Warlock/The Predator/HumblewoodTales": [
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json",
+      "/subclass/2"
+    ],
+    "Wizard/Leyline Magic/HumblewoodTales": [
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json",
+      "/subclass/1"
+    ],
+    "Wizard/Magic Missile Mage/ValdaPlayerPack2": [
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json",
+      "/subclass/5"
+    ],
+    "Wizard/Psionics (UA)/UAFighterRogueWizard": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Fighter, Rogue, and Wizard.json",
+      "/subclass/0"
+    ],
+    "Wizard/School of Invention (UA)/UAThreeSubclasses": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Three Subclasses.json",
+      "/subclass/2"
+    ]
+  }
+}

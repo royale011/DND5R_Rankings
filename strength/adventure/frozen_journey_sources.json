@@ -1,0 +1,187 @@
+{
+  "bard": [
+    "class/class-bard.json",
+    "/classFeature/28",
+    "3ad86ef5a32cb057e5bb2a4bcdd4d553449af86cdc9f3f8ecead01d5d64e1377"
+  ],
+  "berries": [
+    "spells/spells-xphb.json",
+    "/spell/164",
+    "80c1a54f712e96e391b77c3cf4d9b5288f9d83e1754d60cf08db5fb165b5c3bd"
+  ],
+  "buyer": [
+    "adventure/adventure-fs.json",
+    "/adventureData/0/data/0/entries/7/entries/3",
+    "30e1d4521c1734e1109d752194b465bfddd35224c5c0a063e5294c3032b45282"
+  ],
+  "chest": [
+    "adventure/adventure-fs.json",
+    "/adventureData/0/data/0/entries/11/entries/5",
+    "f8e28867839e168d9c5771f39baf90651a1587e20e677dce69799ac8ab49e5f0"
+  ],
+  "cold": [
+    "adventure/adventure-fs.json",
+    "/adventureData/0/data/0/entries/6/entries/2",
+    "7b87cea20c564a000708123c620a3dafa40742663219428654e0e897ac2458f5"
+  ],
+  "cold2024": [
+    "trapshazards.json",
+    "/hazard/19",
+    "e46b385f31abd192054f551b70f8053dc92c8c2f4881a70fade29f283f4b0fb2"
+  ],
+  "conclusion": [
+    "adventure/adventure-fs.json",
+    "/adventureData/0/data/0/entries/12",
+    "2b0ddf9a88a6adb976717c63b19dbf32110c3c061986079980a4e70aab506dbb"
+  ],
+  "condition": [
+    "conditionsdiseases.json",
+    "/disease/8",
+    "d98dd0d6dd5fe16110c2d0204b4759cec71a7fc4561abf951e67de7630f33ac4"
+  ],
+  "druid": [
+    "class/class-druid.json",
+    "/class/1/startingEquipment",
+    "09fb202dbe0a33c86c13d04339f9c3f0544010e240198b84b598cf547293fcb0"
+  ],
+  "egw": [
+    "book/book-egw.json",
+    "/bookData/0/data/4/entries/12/entries/4",
+    "37eca496261c7f47232f51b17639c2009ec547434bb65b13df56456cfcaa092d"
+  ],
+  "floor": [
+    "adventure/adventure-fs.json",
+    "/adventureData/0/data/0/entries/6/entries/4",
+    "ecff186c60c53f99fa892fdbd41db61630f5488fe820e2097f23ca5a5bb96ed0"
+  ],
+  "focus": [
+    "class/class-druid.json",
+    "/classFeature/22",
+    "c0ba8b9af106fb51b136a35157c241d52c932d42d587a7b0ffe715b3fb3f03ea"
+  ],
+  "food": [
+    "trapshazards.json",
+    "/hazard/45",
+    "f3cb8eb5ca234fb8bf3c049f17769425f9e7fed7b55b438f9ed3aa42a46c7a2c"
+  ],
+  "frost": [
+    "trapshazards.json",
+    "/hazard/18",
+    "0a129507601ee65829b6667bea6d9d428d02359a26e5ca645565ac7c1fff61ef"
+  ],
+  "guidance": [
+    "spells/spells-xphb.json",
+    "/spell/171",
+    "0bc91bb41b340340221573d6cb4e76971acfc766d760e1656d161626b4d90d03"
+  ],
+  "ice": [
+    "book/book-phb.json",
+    "/bookData/0/data/8/entries/8/entries/2/entries/3",
+    "182b0585be2750ec1487fc739069f5fbdc69200edcfd2e6de3c9e9a2ed2242c2"
+  ],
+  "infection": [
+    "adventure/adventure-fs.json",
+    "/adventureData/0/data/0/entries/5/entries/5/entries/3",
+    "b35441f679f552b37b5bef37fadf283a0f93280cdcd62d8439a4cecfb3f014c8"
+  ],
+  "normal": [
+    "book/book-xphb.json",
+    "/bookData/0/data/1/entries/15/entries/6/entries/3",
+    "f22bdb03fc45241d07ef72bede98a835500222b9924329437d6ff12a72f1acef"
+  ],
+  "orvo": [
+    "adventure/adventure-fs.json",
+    "/adventureData/0/data/0/entries/7/entries/4",
+    "f4838d5e27ac495bafe7f92f1d8387efcb6b6265ddc0ed7c7bd2003582a25a6e"
+  ],
+  "pace": [
+    "adventure/adventure-fs.json",
+    "/adventureData/0/data/0/entries/8/entries/1",
+    "11db857d8190f38a61954a73e93fdae9a17bf801d8c171a9bd7be3f61ec69298"
+  ],
+  "packBurglar": [
+    "items.json",
+    "/item/364",
+    "a2d87aaeb89c831caec379e387aa0ad3b4e3bad2d04714608a219153b9793c2d"
+  ],
+  "packEntertainer": [
+    "items.json",
+    "/item/748",
+    "d49de6be4bb0f2c0918b328e5a735205542db3bc04ac63fcd39f23d2986ac040"
+  ],
+  "packExplorer": [
+    "items.json",
+    "/item/764",
+    "3eb2359deec1e28602cfb244f72019feb3fbfb093e2cf6cf94861cc9e63053d5"
+  ],
+  "packPriest": [
+    "items.json",
+    "/item/1742",
+    "ca9c9c926961f0e908242d1ab11c5978c7e353a2dbc99d00a1e2c87bd1e0842e"
+  ],
+  "packScholar": [
+    "items.json",
+    "/item/1994",
+    "813e94f012e06dee494cc3ef4a83e69aae05d8c111a3affadbf2981dfb5cdc69"
+  ],
+  "prepare": [
+    "adventure/adventure-fs.json",
+    "/adventureData/0/data/0/entries/5/entries/5/entries/2",
+    "809484d95eeb44376544bf685a1e9ca35f8d7b3bc504e609e870e4009807af9c"
+  ],
+  "ranger": [
+    "class/class-ranger.json",
+    "/class/1/startingEquipment",
+    "4c745afd73c7c3ac797a6131ee5276796efad2bd802497060482d3a6da021961"
+  ],
+  "rangerFocus": [
+    "class/class-ranger.json",
+    "/classFeature/32",
+    "5d7d63827dd1c8d78c1e15345a695be35c7ad57aeb6a2e7274a720bad446eaa7"
+  ],
+  "rations": [
+    "adventure/adventure-fs.json",
+    "/adventureData/0/data/0/entries/7/entries/2",
+    "3d97cf16b76bf47c97b393737ddf6112db1ad10b84a5bfd89d7604a3eead2cb7"
+  ],
+  "rest": [
+    "variantrules.json",
+    "/variantrule/147",
+    "8e4401307279c9fdaa94916ce964a32b34a8b4008edcd7ea3f6ac96fb2a85052"
+  ],
+  "scout": [
+    "adventure/adventure-fs.json",
+    "/adventureData/0/data/0/entries/8/entries/2",
+    "4fb4d24c9fb66159050cbde9d31aedf0f0bc8858b216c0ac41d2ddd4155a9bcc"
+  ],
+  "ship": [
+    "adventure/adventure-fs.json",
+    "/adventureData/0/data/0/entries/6/entries/5",
+    "5e4c07ab1ccde739f13a8bb6ba7246c1b2d6f5dfd58b3564cf2b608ef31af02d"
+  ],
+  "sprig": [
+    "items.json",
+    "/item/2228",
+    "34c5246d00dc31beb4a29dfed8bdff214e21e539e1a67762d62a4168294bcbd0"
+  ],
+  "terrain": [
+    "book/book-xdmg.json",
+    "/bookData/0/data/1/entries/8/entries/6/entries/3",
+    "be4d79b116f01e6c9e4949385bdd38a3ef5e82e5f97a42b6b8731c4afce167bf"
+  ],
+  "trading": [
+    "adventure/adventure-fs.json",
+    "/adventureData/0/data/0/entries/8/entries/0",
+    "531a3b7ccbf3d4b8f82084bdb50ed1fbb9c6494fda103b5e21c5fde4290bea09"
+  ],
+  "unit": [
+    "items.json",
+    "/item/1797",
+    "e2e592fb57fdf2164f7d46300fc471f4a96231ee60fa18800c719e23c76edab3"
+  ],
+  "water": [
+    "trapshazards.json",
+    "/hazard/11",
+    "da792b25f3981deb27d1a660151948ffe7e3a0b1d322489b1ee936a701c08bff"
+  ]
+}

@@ -1,0 +1,741 @@
+﻿method,mode,n,leg,x,y,height,cost,cumulative
+walk,square,1,approach,4,4,0,5,5
+walk,square,2,approach,3,5,0,5,10
+walk,square,3,approach,2,6,0,5,15
+walk,square,4,approach,1,6,0,5,20
+walk,square,5,scale,1,6,5,10,30
+walk,square,6,scale,1,6,10,10,40
+walk,square,7,duct,0,6,10,15,55
+walk,square,8,emerge,-1,6,10,5,60
+walk,square,9,lower,-1,6,5,10,70
+walk,square,10,lower,-1,6,0,10,80
+walk,square,11,east aisle,-1,5,0,5,85
+walk,square,12,east aisle,-1,4,0,5,90
+walk,square,13,east aisle,-1,3,0,5,95
+walk,square,14,east aisle,-1,2,0,5,100
+walk,square,15,east aisle,-1,1,0,5,105
+walk,square,16,east aisle,-1,0,0,5,110
+walk,square,17,east aisle,-1,-1,0,5,115
+walk,square,18,V14,0,-1,0,5,120
+walk,square,19,V14,1,-1,0,5,125
+walk,square,20,V14,2,-1,0,5,130
+walk,square,21,V14,3,-1,0,5,135
+walk,square,22,V14,4,-1,0,5,140
+walk,square,23,V14,5,-1,0,5,145
+walk,square,24,V14,6,-1,0,5,150
+walk,square,25,V15,6,0,0,5,155
+walk,square,26,stairs,6,0,5,10,165
+walk,square,27,stairs,6,0,10,10,175
+walk,square,28,stairs,6,0,15,10,185
+walk,square,29,stairs,6,0,20,10,195
+walk,square,30,stairs,6,0,25,10,205
+walk,square,31,stairs,6,0,30,10,215
+walk,square,32,attic,5,0,30,5,220
+walk,square,33,attic,4,0,30,5,225
+walk,square,34,attic,4,1,30,5,230
+walk,square,35,skylight,4,1,35,10,240
+walk,square,36,skylight,4,1,40,10,250
+walk,square,37,skylight,4,1,45,10,260
+walk,square,38,skylight,4,1,50,10,270
+walk,square,39,skylight,4,1,55,10,280
+walk,square,40,skylight,4,1,60,10,290
+walk,square,41,outside,4,1,65,5,295
+walk,square,42,edge,5,1,65,5,300
+walk,square,43,edge,6,1,65,5,305
+walk,square,44,edge,7,1,65,5,310
+walk,square,45,edge,8,1,65,5,315
+walk,square,46,edge,9,1,65,5,320
+walk,square,47,edge,10,1,65,5,325
+walk,square,48,drop,10,1,60,0,325
+walk,square,49,drop,10,1,55,0,325
+walk,square,50,drop,10,1,50,0,325
+walk,square,51,drop,10,1,45,0,325
+walk,square,52,drop,10,1,40,0,325
+walk,square,53,drop,10,1,35,0,325
+walk,square,54,drop,10,1,30,0,325
+walk,square,55,drop,10,1,25,0,325
+walk,square,56,drop,10,1,20,0,325
+walk,square,57,drop,10,1,15,0,325
+walk,square,58,drop,10,1,10,0,325
+walk,square,59,drop,10,1,5,0,325
+walk,square,60,drop,10,1,0,0,325
+walk,square,61,drop,10,1,-5,0,325
+walk,square,62,drop,10,1,-10,0,325
+walk,square,63,drop,10,1,-15,0,325
+walk,square,64,drop,10,1,-20,0,325
+walk,square,65,drop,10,1,-25,0,325
+walk,square,66,drop,10,1,-30,0,325
+walk,alternating,1,approach,4,4,0,5,5
+walk,alternating,2,approach,3,5,0,5,10
+walk,alternating,3,approach,2,6,0,10,20
+walk,alternating,4,approach,1,6,0,5,25
+walk,alternating,5,scale,1,6,5,10,35
+walk,alternating,6,scale,1,6,10,10,45
+walk,alternating,7,duct,0,6,10,15,60
+walk,alternating,8,emerge,-1,6,10,5,65
+walk,alternating,9,lower,-1,6,5,10,75
+walk,alternating,10,lower,-1,6,0,10,85
+walk,alternating,11,east aisle,-1,5,0,5,90
+walk,alternating,12,east aisle,-1,4,0,5,95
+walk,alternating,13,east aisle,-1,3,0,5,100
+walk,alternating,14,east aisle,-1,2,0,5,105
+walk,alternating,15,east aisle,-1,1,0,5,110
+walk,alternating,16,east aisle,-1,0,0,5,115
+walk,alternating,17,east aisle,-1,-1,0,5,120
+walk,alternating,18,V14,0,-1,0,5,125
+walk,alternating,19,V14,1,-1,0,5,130
+walk,alternating,20,V14,2,-1,0,5,135
+walk,alternating,21,V14,3,-1,0,5,140
+walk,alternating,22,V14,4,-1,0,5,145
+walk,alternating,23,V14,5,-1,0,5,150
+walk,alternating,24,V14,6,-1,0,5,155
+walk,alternating,25,V15,6,0,0,5,160
+walk,alternating,26,stairs,6,0,5,10,170
+walk,alternating,27,stairs,6,0,10,10,180
+walk,alternating,28,stairs,6,0,15,10,190
+walk,alternating,29,stairs,6,0,20,10,200
+walk,alternating,30,stairs,6,0,25,10,210
+walk,alternating,31,stairs,6,0,30,10,220
+walk,alternating,32,attic,5,0,30,5,225
+walk,alternating,33,attic,4,0,30,5,230
+walk,alternating,34,attic,4,1,30,5,235
+walk,alternating,35,skylight,4,1,35,10,245
+walk,alternating,36,skylight,4,1,40,10,255
+walk,alternating,37,skylight,4,1,45,10,265
+walk,alternating,38,skylight,4,1,50,10,275
+walk,alternating,39,skylight,4,1,55,10,285
+walk,alternating,40,skylight,4,1,60,10,295
+walk,alternating,41,outside,4,1,65,5,300
+walk,alternating,42,edge,5,1,65,5,305
+walk,alternating,43,edge,6,1,65,5,310
+walk,alternating,44,edge,7,1,65,5,315
+walk,alternating,45,edge,8,1,65,5,320
+walk,alternating,46,edge,9,1,65,5,325
+walk,alternating,47,edge,10,1,65,5,330
+walk,alternating,48,drop,10,1,60,0,330
+walk,alternating,49,drop,10,1,55,0,330
+walk,alternating,50,drop,10,1,50,0,330
+walk,alternating,51,drop,10,1,45,0,330
+walk,alternating,52,drop,10,1,40,0,330
+walk,alternating,53,drop,10,1,35,0,330
+walk,alternating,54,drop,10,1,30,0,330
+walk,alternating,55,drop,10,1,25,0,330
+walk,alternating,56,drop,10,1,20,0,330
+walk,alternating,57,drop,10,1,15,0,330
+walk,alternating,58,drop,10,1,10,0,330
+walk,alternating,59,drop,10,1,5,0,330
+walk,alternating,60,drop,10,1,0,0,330
+walk,alternating,61,drop,10,1,-5,0,330
+walk,alternating,62,drop,10,1,-10,0,330
+walk,alternating,63,drop,10,1,-15,0,330
+walk,alternating,64,drop,10,1,-20,0,330
+walk,alternating,65,drop,10,1,-25,0,330
+walk,alternating,66,drop,10,1,-30,0,330
+fly,square,1,approach,4,4,0,5,5
+fly,square,2,approach,3,5,5,5,10
+fly,square,3,approach,2,6,10,5,15
+fly,square,4,approach,1,6,10,5,20
+fly,square,5,duct,0,6,10,5,25
+fly,square,6,emerge,-1,6,10,5,30
+fly,square,7,east aisle,-1,5,10,5,35
+fly,square,8,east aisle,-1,4,10,5,40
+fly,square,9,east aisle,-1,3,10,5,45
+fly,square,10,east aisle,-1,2,10,5,50
+fly,square,11,east aisle,-1,1,10,5,55
+fly,square,12,east aisle,-1,0,10,5,60
+fly,square,13,east aisle,-1,-1,10,5,65
+fly,square,14,V14,0,-1,10,5,70
+fly,square,15,V14,1,-1,10,5,75
+fly,square,16,V14,2,-1,10,5,80
+fly,square,17,V14,3,-1,10,5,85
+fly,square,18,V14,4,-1,10,5,90
+fly,square,19,V14,5,-1,10,5,95
+fly,square,20,V14,6,-1,10,5,100
+fly,square,21,V15,6,0,10,5,105
+fly,square,22,stairs,6,0,15,5,110
+fly,square,23,stairs,6,0,20,5,115
+fly,square,24,stairs,6,0,25,5,120
+fly,square,25,stairs,6,0,30,5,125
+fly,square,26,stairs,6,0,35,5,130
+fly,square,27,stairs,6,0,40,5,135
+fly,square,28,attic,5,0,40,5,140
+fly,square,29,attic,4,0,40,5,145
+fly,square,30,attic,4,1,40,5,150
+fly,square,31,skylight,4,1,45,5,155
+fly,square,32,skylight,4,1,50,5,160
+fly,square,33,skylight,4,1,55,5,165
+fly,square,34,skylight,4,1,60,5,170
+fly,square,35,outside,4,1,65,5,175
+fly,square,36,edge,5,1,65,5,180
+fly,square,37,edge,6,1,65,5,185
+fly,square,38,edge,7,1,65,5,190
+fly,square,39,edge,8,1,65,5,195
+fly,square,40,edge,9,1,65,5,200
+fly,square,41,edge,10,1,65,5,205
+fly,square,42,descent,10,1,60,5,210
+fly,square,43,descent,10,1,55,5,215
+fly,square,44,descent,10,1,50,5,220
+fly,square,45,descent,10,1,45,5,225
+fly,square,46,descent,10,1,40,5,230
+fly,square,47,descent,10,1,35,5,235
+fly,square,48,descent,10,1,30,5,240
+fly,square,49,descent,10,1,25,5,245
+fly,square,50,descent,10,1,20,5,250
+fly,square,51,descent,10,1,15,5,255
+fly,square,52,descent,10,1,10,5,260
+fly,square,53,descent,10,1,5,5,265
+fly,square,54,descent,10,1,0,5,270
+fly,square,55,descent,10,1,-5,5,275
+fly,square,56,descent,10,1,-10,5,280
+fly,square,57,descent,10,1,-15,5,285
+fly,square,58,descent,10,1,-20,5,290
+fly,square,59,descent,10,1,-25,5,295
+fly,square,60,descent,10,1,-30,5,300
+fly,alternating,1,approach,4,4,0,5,5
+fly,alternating,2,approach,3,5,5,5,10
+fly,alternating,3,approach,2,6,10,10,20
+fly,alternating,4,approach,1,6,10,5,25
+fly,alternating,5,duct,0,6,10,5,30
+fly,alternating,6,emerge,-1,6,10,5,35
+fly,alternating,7,east aisle,-1,5,10,5,40
+fly,alternating,8,east aisle,-1,4,10,5,45
+fly,alternating,9,east aisle,-1,3,10,5,50
+fly,alternating,10,east aisle,-1,2,10,5,55
+fly,alternating,11,east aisle,-1,1,10,5,60
+fly,alternating,12,east aisle,-1,0,10,5,65
+fly,alternating,13,east aisle,-1,-1,10,5,70
+fly,alternating,14,V14,0,-1,10,5,75
+fly,alternating,15,V14,1,-1,10,5,80
+fly,alternating,16,V14,2,-1,10,5,85
+fly,alternating,17,V14,3,-1,10,5,90
+fly,alternating,18,V14,4,-1,10,5,95
+fly,alternating,19,V14,5,-1,10,5,100
+fly,alternating,20,V14,6,-1,10,5,105
+fly,alternating,21,V15,6,0,10,5,110
+fly,alternating,22,stairs,6,0,15,5,115
+fly,alternating,23,stairs,6,0,20,5,120
+fly,alternating,24,stairs,6,0,25,5,125
+fly,alternating,25,stairs,6,0,30,5,130
+fly,alternating,26,stairs,6,0,35,5,135
+fly,alternating,27,stairs,6,0,40,5,140
+fly,alternating,28,attic,5,0,40,5,145
+fly,alternating,29,attic,4,0,40,5,150
+fly,alternating,30,attic,4,1,40,5,155
+fly,alternating,31,skylight,4,1,45,5,160
+fly,alternating,32,skylight,4,1,50,5,165
+fly,alternating,33,skylight,4,1,55,5,170
+fly,alternating,34,skylight,4,1,60,5,175
+fly,alternating,35,outside,4,1,65,5,180
+fly,alternating,36,edge,5,1,65,5,185
+fly,alternating,37,edge,6,1,65,5,190
+fly,alternating,38,edge,7,1,65,5,195
+fly,alternating,39,edge,8,1,65,5,200
+fly,alternating,40,edge,9,1,65,5,205
+fly,alternating,41,edge,10,1,65,5,210
+fly,alternating,42,descent,10,1,60,5,215
+fly,alternating,43,descent,10,1,55,5,220
+fly,alternating,44,descent,10,1,50,5,225
+fly,alternating,45,descent,10,1,45,5,230
+fly,alternating,46,descent,10,1,40,5,235
+fly,alternating,47,descent,10,1,35,5,240
+fly,alternating,48,descent,10,1,30,5,245
+fly,alternating,49,descent,10,1,25,5,250
+fly,alternating,50,descent,10,1,20,5,255
+fly,alternating,51,descent,10,1,15,5,260
+fly,alternating,52,descent,10,1,10,5,265
+fly,alternating,53,descent,10,1,5,5,270
+fly,alternating,54,descent,10,1,0,5,275
+fly,alternating,55,descent,10,1,-5,5,280
+fly,alternating,56,descent,10,1,-10,5,285
+fly,alternating,57,descent,10,1,-15,5,290
+fly,alternating,58,descent,10,1,-20,5,295
+fly,alternating,59,descent,10,1,-25,5,300
+fly,alternating,60,descent,10,1,-30,5,305
+narrow,square,1,approach,4,4,0,5,5
+narrow,square,2,approach,3,5,5,5,10
+narrow,square,3,approach,2,6,10,5,15
+narrow,square,4,approach,1,6,10,5,20
+narrow,square,5,duct,0,6,10,10,30
+narrow,square,6,emerge,-1,6,10,5,35
+narrow,square,7,east aisle,-1,5,10,5,40
+narrow,square,8,east aisle,-1,4,10,5,45
+narrow,square,9,east aisle,-1,3,10,5,50
+narrow,square,10,east aisle,-1,2,10,5,55
+narrow,square,11,east aisle,-1,1,10,5,60
+narrow,square,12,east aisle,-1,0,10,5,65
+narrow,square,13,east aisle,-1,-1,10,5,70
+narrow,square,14,V14,0,-1,10,5,75
+narrow,square,15,V14,1,-1,10,5,80
+narrow,square,16,V14,2,-1,10,5,85
+narrow,square,17,V14,3,-1,10,5,90
+narrow,square,18,V14,4,-1,10,5,95
+narrow,square,19,V14,5,-1,10,5,100
+narrow,square,20,V14,6,-1,10,5,105
+narrow,square,21,V15,6,0,10,5,110
+narrow,square,22,stairs,6,0,15,5,115
+narrow,square,23,stairs,6,0,20,5,120
+narrow,square,24,stairs,6,0,25,5,125
+narrow,square,25,stairs,6,0,30,5,130
+narrow,square,26,stairs,6,0,35,5,135
+narrow,square,27,stairs,6,0,40,5,140
+narrow,square,28,attic,5,0,40,5,145
+narrow,square,29,attic,4,0,40,5,150
+narrow,square,30,attic,4,1,40,5,155
+narrow,square,31,skylight,4,1,45,5,160
+narrow,square,32,skylight,4,1,50,5,165
+narrow,square,33,skylight,4,1,55,5,170
+narrow,square,34,skylight,4,1,60,5,175
+narrow,square,35,outside,4,1,65,5,180
+narrow,square,36,edge,5,1,65,5,185
+narrow,square,37,edge,6,1,65,5,190
+narrow,square,38,edge,7,1,65,5,195
+narrow,square,39,edge,8,1,65,5,200
+narrow,square,40,edge,9,1,65,5,205
+narrow,square,41,edge,10,1,65,5,210
+narrow,square,42,descent,10,1,60,5,215
+narrow,square,43,descent,10,1,55,5,220
+narrow,square,44,descent,10,1,50,5,225
+narrow,square,45,descent,10,1,45,5,230
+narrow,square,46,descent,10,1,40,5,235
+narrow,square,47,descent,10,1,35,5,240
+narrow,square,48,descent,10,1,30,5,245
+narrow,square,49,descent,10,1,25,5,250
+narrow,square,50,descent,10,1,20,5,255
+narrow,square,51,descent,10,1,15,5,260
+narrow,square,52,descent,10,1,10,5,265
+narrow,square,53,descent,10,1,5,5,270
+narrow,square,54,descent,10,1,0,5,275
+narrow,square,55,descent,10,1,-5,5,280
+narrow,square,56,descent,10,1,-10,5,285
+narrow,square,57,descent,10,1,-15,5,290
+narrow,square,58,descent,10,1,-20,5,295
+narrow,square,59,descent,10,1,-25,5,300
+narrow,square,60,descent,10,1,-30,5,305
+narrow,alternating,1,approach,4,4,0,5,5
+narrow,alternating,2,approach,3,5,5,5,10
+narrow,alternating,3,approach,2,6,10,10,20
+narrow,alternating,4,approach,1,6,10,5,25
+narrow,alternating,5,duct,0,6,10,10,35
+narrow,alternating,6,emerge,-1,6,10,5,40
+narrow,alternating,7,east aisle,-1,5,10,5,45
+narrow,alternating,8,east aisle,-1,4,10,5,50
+narrow,alternating,9,east aisle,-1,3,10,5,55
+narrow,alternating,10,east aisle,-1,2,10,5,60
+narrow,alternating,11,east aisle,-1,1,10,5,65
+narrow,alternating,12,east aisle,-1,0,10,5,70
+narrow,alternating,13,east aisle,-1,-1,10,5,75
+narrow,alternating,14,V14,0,-1,10,5,80
+narrow,alternating,15,V14,1,-1,10,5,85
+narrow,alternating,16,V14,2,-1,10,5,90
+narrow,alternating,17,V14,3,-1,10,5,95
+narrow,alternating,18,V14,4,-1,10,5,100
+narrow,alternating,19,V14,5,-1,10,5,105
+narrow,alternating,20,V14,6,-1,10,5,110
+narrow,alternating,21,V15,6,0,10,5,115
+narrow,alternating,22,stairs,6,0,15,5,120
+narrow,alternating,23,stairs,6,0,20,5,125
+narrow,alternating,24,stairs,6,0,25,5,130
+narrow,alternating,25,stairs,6,0,30,5,135
+narrow,alternating,26,stairs,6,0,35,5,140
+narrow,alternating,27,stairs,6,0,40,5,145
+narrow,alternating,28,attic,5,0,40,5,150
+narrow,alternating,29,attic,4,0,40,5,155
+narrow,alternating,30,attic,4,1,40,5,160
+narrow,alternating,31,skylight,4,1,45,5,165
+narrow,alternating,32,skylight,4,1,50,5,170
+narrow,alternating,33,skylight,4,1,55,5,175
+narrow,alternating,34,skylight,4,1,60,5,180
+narrow,alternating,35,outside,4,1,65,5,185
+narrow,alternating,36,edge,5,1,65,5,190
+narrow,alternating,37,edge,6,1,65,5,195
+narrow,alternating,38,edge,7,1,65,5,200
+narrow,alternating,39,edge,8,1,65,5,205
+narrow,alternating,40,edge,9,1,65,5,210
+narrow,alternating,41,edge,10,1,65,5,215
+narrow,alternating,42,descent,10,1,60,5,220
+narrow,alternating,43,descent,10,1,55,5,225
+narrow,alternating,44,descent,10,1,50,5,230
+narrow,alternating,45,descent,10,1,45,5,235
+narrow,alternating,46,descent,10,1,40,5,240
+narrow,alternating,47,descent,10,1,35,5,245
+narrow,alternating,48,descent,10,1,30,5,250
+narrow,alternating,49,descent,10,1,25,5,255
+narrow,alternating,50,descent,10,1,20,5,260
+narrow,alternating,51,descent,10,1,15,5,265
+narrow,alternating,52,descent,10,1,10,5,270
+narrow,alternating,53,descent,10,1,5,5,275
+narrow,alternating,54,descent,10,1,0,5,280
+narrow,alternating,55,descent,10,1,-5,5,285
+narrow,alternating,56,descent,10,1,-10,5,290
+narrow,alternating,57,descent,10,1,-15,5,295
+narrow,alternating,58,descent,10,1,-20,5,300
+narrow,alternating,59,descent,10,1,-25,5,305
+narrow,alternating,60,descent,10,1,-30,5,310
+vertical,square,1,lift,5,4,5,5,5
+vertical,square,2,lift,5,4,10,5,10
+vertical,square,3,approach,4,4,10,5,15
+vertical,square,4,approach,3,5,10,5,20
+vertical,square,5,approach,2,6,10,5,25
+vertical,square,6,approach,1,6,10,5,30
+vertical,square,7,duct,0,6,10,5,35
+vertical,square,8,emerge,-1,6,10,5,40
+vertical,square,9,east aisle,-1,5,10,5,45
+vertical,square,10,east aisle,-1,4,10,5,50
+vertical,square,11,east aisle,-1,3,10,5,55
+vertical,square,12,east aisle,-1,2,10,5,60
+vertical,square,13,east aisle,-1,1,10,5,65
+vertical,square,14,east aisle,-1,0,10,5,70
+vertical,square,15,east aisle,-1,-1,10,5,75
+vertical,square,16,V14,0,-1,10,5,80
+vertical,square,17,V14,1,-1,10,5,85
+vertical,square,18,V14,2,-1,10,5,90
+vertical,square,19,V14,3,-1,10,5,95
+vertical,square,20,V14,4,-1,10,5,100
+vertical,square,21,V14,5,-1,10,5,105
+vertical,square,22,V14,6,-1,10,5,110
+vertical,square,23,V15,6,0,10,5,115
+vertical,square,24,stairs,6,0,15,5,120
+vertical,square,25,stairs,6,0,20,5,125
+vertical,square,26,stairs,6,0,25,5,130
+vertical,square,27,stairs,6,0,30,5,135
+vertical,square,28,stairs,6,0,35,5,140
+vertical,square,29,stairs,6,0,40,5,145
+vertical,square,30,attic,5,0,40,5,150
+vertical,square,31,attic,4,0,40,5,155
+vertical,square,32,attic,4,1,40,5,160
+vertical,square,33,skylight,4,1,45,5,165
+vertical,square,34,skylight,4,1,50,5,170
+vertical,square,35,skylight,4,1,55,5,175
+vertical,square,36,skylight,4,1,60,5,180
+vertical,square,37,outside,4,1,65,5,185
+vertical,square,38,edge,5,1,65,5,190
+vertical,square,39,edge,6,1,65,5,195
+vertical,square,40,edge,7,1,65,5,200
+vertical,square,41,edge,8,1,65,5,205
+vertical,square,42,edge,9,1,65,5,210
+vertical,square,43,edge,10,1,65,5,215
+vertical,square,44,descent,10,1,60,5,220
+vertical,square,45,descent,10,1,55,5,225
+vertical,square,46,descent,10,1,50,5,230
+vertical,square,47,descent,10,1,45,5,235
+vertical,square,48,descent,10,1,40,5,240
+vertical,square,49,descent,10,1,35,5,245
+vertical,square,50,descent,10,1,30,5,250
+vertical,square,51,descent,10,1,25,5,255
+vertical,square,52,descent,10,1,20,5,260
+vertical,square,53,descent,10,1,15,5,265
+vertical,square,54,descent,10,1,10,5,270
+vertical,square,55,descent,10,1,5,5,275
+vertical,square,56,descent,10,1,0,5,280
+vertical,square,57,descent,10,1,-5,5,285
+vertical,square,58,descent,10,1,-10,5,290
+vertical,square,59,descent,10,1,-15,5,295
+vertical,square,60,descent,10,1,-20,5,300
+vertical,square,61,descent,10,1,-25,5,305
+vertical,square,62,descent,10,1,-30,5,310
+vertical,alternating,1,lift,5,4,5,5,5
+vertical,alternating,2,lift,5,4,10,5,10
+vertical,alternating,3,approach,4,4,10,5,15
+vertical,alternating,4,approach,3,5,10,5,20
+vertical,alternating,5,approach,2,6,10,10,30
+vertical,alternating,6,approach,1,6,10,5,35
+vertical,alternating,7,duct,0,6,10,5,40
+vertical,alternating,8,emerge,-1,6,10,5,45
+vertical,alternating,9,east aisle,-1,5,10,5,50
+vertical,alternating,10,east aisle,-1,4,10,5,55
+vertical,alternating,11,east aisle,-1,3,10,5,60
+vertical,alternating,12,east aisle,-1,2,10,5,65
+vertical,alternating,13,east aisle,-1,1,10,5,70
+vertical,alternating,14,east aisle,-1,0,10,5,75
+vertical,alternating,15,east aisle,-1,-1,10,5,80
+vertical,alternating,16,V14,0,-1,10,5,85
+vertical,alternating,17,V14,1,-1,10,5,90
+vertical,alternating,18,V14,2,-1,10,5,95
+vertical,alternating,19,V14,3,-1,10,5,100
+vertical,alternating,20,V14,4,-1,10,5,105
+vertical,alternating,21,V14,5,-1,10,5,110
+vertical,alternating,22,V14,6,-1,10,5,115
+vertical,alternating,23,V15,6,0,10,5,120
+vertical,alternating,24,stairs,6,0,15,5,125
+vertical,alternating,25,stairs,6,0,20,5,130
+vertical,alternating,26,stairs,6,0,25,5,135
+vertical,alternating,27,stairs,6,0,30,5,140
+vertical,alternating,28,stairs,6,0,35,5,145
+vertical,alternating,29,stairs,6,0,40,5,150
+vertical,alternating,30,attic,5,0,40,5,155
+vertical,alternating,31,attic,4,0,40,5,160
+vertical,alternating,32,attic,4,1,40,5,165
+vertical,alternating,33,skylight,4,1,45,5,170
+vertical,alternating,34,skylight,4,1,50,5,175
+vertical,alternating,35,skylight,4,1,55,5,180
+vertical,alternating,36,skylight,4,1,60,5,185
+vertical,alternating,37,outside,4,1,65,5,190
+vertical,alternating,38,edge,5,1,65,5,195
+vertical,alternating,39,edge,6,1,65,5,200
+vertical,alternating,40,edge,7,1,65,5,205
+vertical,alternating,41,edge,8,1,65,5,210
+vertical,alternating,42,edge,9,1,65,5,215
+vertical,alternating,43,edge,10,1,65,5,220
+vertical,alternating,44,descent,10,1,60,5,225
+vertical,alternating,45,descent,10,1,55,5,230
+vertical,alternating,46,descent,10,1,50,5,235
+vertical,alternating,47,descent,10,1,45,5,240
+vertical,alternating,48,descent,10,1,40,5,245
+vertical,alternating,49,descent,10,1,35,5,250
+vertical,alternating,50,descent,10,1,30,5,255
+vertical,alternating,51,descent,10,1,25,5,260
+vertical,alternating,52,descent,10,1,20,5,265
+vertical,alternating,53,descent,10,1,15,5,270
+vertical,alternating,54,descent,10,1,10,5,275
+vertical,alternating,55,descent,10,1,5,5,280
+vertical,alternating,56,descent,10,1,0,5,285
+vertical,alternating,57,descent,10,1,-5,5,290
+vertical,alternating,58,descent,10,1,-10,5,295
+vertical,alternating,59,descent,10,1,-15,5,300
+vertical,alternating,60,descent,10,1,-20,5,305
+vertical,alternating,61,descent,10,1,-25,5,310
+vertical,alternating,62,descent,10,1,-30,5,315
+vertical-narrow,square,1,lift,5,4,5,5,5
+vertical-narrow,square,2,lift,5,4,10,5,10
+vertical-narrow,square,3,approach,4,4,10,5,15
+vertical-narrow,square,4,approach,3,5,10,5,20
+vertical-narrow,square,5,approach,2,6,10,5,25
+vertical-narrow,square,6,approach,1,6,10,5,30
+vertical-narrow,square,7,duct,0,6,10,10,40
+vertical-narrow,square,8,emerge,-1,6,10,5,45
+vertical-narrow,square,9,east aisle,-1,5,10,5,50
+vertical-narrow,square,10,east aisle,-1,4,10,5,55
+vertical-narrow,square,11,east aisle,-1,3,10,5,60
+vertical-narrow,square,12,east aisle,-1,2,10,5,65
+vertical-narrow,square,13,east aisle,-1,1,10,5,70
+vertical-narrow,square,14,east aisle,-1,0,10,5,75
+vertical-narrow,square,15,east aisle,-1,-1,10,5,80
+vertical-narrow,square,16,V14,0,-1,10,5,85
+vertical-narrow,square,17,V14,1,-1,10,5,90
+vertical-narrow,square,18,V14,2,-1,10,5,95
+vertical-narrow,square,19,V14,3,-1,10,5,100
+vertical-narrow,square,20,V14,4,-1,10,5,105
+vertical-narrow,square,21,V14,5,-1,10,5,110
+vertical-narrow,square,22,V14,6,-1,10,5,115
+vertical-narrow,square,23,V15,6,0,10,5,120
+vertical-narrow,square,24,stairs,6,0,15,5,125
+vertical-narrow,square,25,stairs,6,0,20,5,130
+vertical-narrow,square,26,stairs,6,0,25,5,135
+vertical-narrow,square,27,stairs,6,0,30,5,140
+vertical-narrow,square,28,stairs,6,0,35,5,145
+vertical-narrow,square,29,stairs,6,0,40,5,150
+vertical-narrow,square,30,attic,5,0,40,5,155
+vertical-narrow,square,31,attic,4,0,40,5,160
+vertical-narrow,square,32,attic,4,1,40,5,165
+vertical-narrow,square,33,skylight,4,1,45,5,170
+vertical-narrow,square,34,skylight,4,1,50,5,175
+vertical-narrow,square,35,skylight,4,1,55,5,180
+vertical-narrow,square,36,skylight,4,1,60,5,185
+vertical-narrow,square,37,outside,4,1,65,5,190
+vertical-narrow,square,38,edge,5,1,65,5,195
+vertical-narrow,square,39,edge,6,1,65,5,200
+vertical-narrow,square,40,edge,7,1,65,5,205
+vertical-narrow,square,41,edge,8,1,65,5,210
+vertical-narrow,square,42,edge,9,1,65,5,215
+vertical-narrow,square,43,edge,10,1,65,5,220
+vertical-narrow,square,44,descent,10,1,60,5,225
+vertical-narrow,square,45,descent,10,1,55,5,230
+vertical-narrow,square,46,descent,10,1,50,5,235
+vertical-narrow,square,47,descent,10,1,45,5,240
+vertical-narrow,square,48,descent,10,1,40,5,245
+vertical-narrow,square,49,descent,10,1,35,5,250
+vertical-narrow,square,50,descent,10,1,30,5,255
+vertical-narrow,square,51,descent,10,1,25,5,260
+vertical-narrow,square,52,descent,10,1,20,5,265
+vertical-narrow,square,53,descent,10,1,15,5,270
+vertical-narrow,square,54,descent,10,1,10,5,275
+vertical-narrow,square,55,descent,10,1,5,5,280
+vertical-narrow,square,56,descent,10,1,0,5,285
+vertical-narrow,square,57,descent,10,1,-5,5,290
+vertical-narrow,square,58,descent,10,1,-10,5,295
+vertical-narrow,square,59,descent,10,1,-15,5,300
+vertical-narrow,square,60,descent,10,1,-20,5,305
+vertical-narrow,square,61,descent,10,1,-25,5,310
+vertical-narrow,square,62,descent,10,1,-30,5,315
+vertical-narrow,alternating,1,lift,5,4,5,5,5
+vertical-narrow,alternating,2,lift,5,4,10,5,10
+vertical-narrow,alternating,3,approach,4,4,10,5,15
+vertical-narrow,alternating,4,approach,3,5,10,5,20
+vertical-narrow,alternating,5,approach,2,6,10,10,30
+vertical-narrow,alternating,6,approach,1,6,10,5,35
+vertical-narrow,alternating,7,duct,0,6,10,10,45
+vertical-narrow,alternating,8,emerge,-1,6,10,5,50
+vertical-narrow,alternating,9,east aisle,-1,5,10,5,55
+vertical-narrow,alternating,10,east aisle,-1,4,10,5,60
+vertical-narrow,alternating,11,east aisle,-1,3,10,5,65
+vertical-narrow,alternating,12,east aisle,-1,2,10,5,70
+vertical-narrow,alternating,13,east aisle,-1,1,10,5,75
+vertical-narrow,alternating,14,east aisle,-1,0,10,5,80
+vertical-narrow,alternating,15,east aisle,-1,-1,10,5,85
+vertical-narrow,alternating,16,V14,0,-1,10,5,90
+vertical-narrow,alternating,17,V14,1,-1,10,5,95
+vertical-narrow,alternating,18,V14,2,-1,10,5,100
+vertical-narrow,alternating,19,V14,3,-1,10,5,105
+vertical-narrow,alternating,20,V14,4,-1,10,5,110
+vertical-narrow,alternating,21,V14,5,-1,10,5,115
+vertical-narrow,alternating,22,V14,6,-1,10,5,120
+vertical-narrow,alternating,23,V15,6,0,10,5,125
+vertical-narrow,alternating,24,stairs,6,0,15,5,130
+vertical-narrow,alternating,25,stairs,6,0,20,5,135
+vertical-narrow,alternating,26,stairs,6,0,25,5,140
+vertical-narrow,alternating,27,stairs,6,0,30,5,145
+vertical-narrow,alternating,28,stairs,6,0,35,5,150
+vertical-narrow,alternating,29,stairs,6,0,40,5,155
+vertical-narrow,alternating,30,attic,5,0,40,5,160
+vertical-narrow,alternating,31,attic,4,0,40,5,165
+vertical-narrow,alternating,32,attic,4,1,40,5,170
+vertical-narrow,alternating,33,skylight,4,1,45,5,175
+vertical-narrow,alternating,34,skylight,4,1,50,5,180
+vertical-narrow,alternating,35,skylight,4,1,55,5,185
+vertical-narrow,alternating,36,skylight,4,1,60,5,190
+vertical-narrow,alternating,37,outside,4,1,65,5,195
+vertical-narrow,alternating,38,edge,5,1,65,5,200
+vertical-narrow,alternating,39,edge,6,1,65,5,205
+vertical-narrow,alternating,40,edge,7,1,65,5,210
+vertical-narrow,alternating,41,edge,8,1,65,5,215
+vertical-narrow,alternating,42,edge,9,1,65,5,220
+vertical-narrow,alternating,43,edge,10,1,65,5,225
+vertical-narrow,alternating,44,descent,10,1,60,5,230
+vertical-narrow,alternating,45,descent,10,1,55,5,235
+vertical-narrow,alternating,46,descent,10,1,50,5,240
+vertical-narrow,alternating,47,descent,10,1,45,5,245
+vertical-narrow,alternating,48,descent,10,1,40,5,250
+vertical-narrow,alternating,49,descent,10,1,35,5,255
+vertical-narrow,alternating,50,descent,10,1,30,5,260
+vertical-narrow,alternating,51,descent,10,1,25,5,265
+vertical-narrow,alternating,52,descent,10,1,20,5,270
+vertical-narrow,alternating,53,descent,10,1,15,5,275
+vertical-narrow,alternating,54,descent,10,1,10,5,280
+vertical-narrow,alternating,55,descent,10,1,5,5,285
+vertical-narrow,alternating,56,descent,10,1,0,5,290
+vertical-narrow,alternating,57,descent,10,1,-5,5,295
+vertical-narrow,alternating,58,descent,10,1,-10,5,300
+vertical-narrow,alternating,59,descent,10,1,-15,5,305
+vertical-narrow,alternating,60,descent,10,1,-20,5,310
+vertical-narrow,alternating,61,descent,10,1,-25,5,315
+vertical-narrow,alternating,62,descent,10,1,-30,5,320
+two-axes,square,1,approach,4,4,5,5,5
+two-axes,square,2,approach,3,5,5,5,10
+two-axes,square,3,approach,2,6,5,5,15
+two-axes,square,4,approach,1,6,10,5,20
+two-axes,square,5,duct,0,6,10,5,25
+two-axes,square,6,emerge,-1,6,10,5,30
+two-axes,square,7,east aisle,-1,5,10,5,35
+two-axes,square,8,east aisle,-1,4,10,5,40
+two-axes,square,9,east aisle,-1,3,10,5,45
+two-axes,square,10,east aisle,-1,2,10,5,50
+two-axes,square,11,east aisle,-1,1,10,5,55
+two-axes,square,12,east aisle,-1,0,10,5,60
+two-axes,square,13,east aisle,-1,-1,10,5,65
+two-axes,square,14,V14,0,-1,10,5,70
+two-axes,square,15,V14,1,-1,10,5,75
+two-axes,square,16,V14,2,-1,10,5,80
+two-axes,square,17,V14,3,-1,10,5,85
+two-axes,square,18,V14,4,-1,10,5,90
+two-axes,square,19,V14,5,-1,10,5,95
+two-axes,square,20,V14,6,-1,10,5,100
+two-axes,square,21,V15,6,0,10,5,105
+two-axes,square,22,stairs,6,0,15,5,110
+two-axes,square,23,stairs,6,0,20,5,115
+two-axes,square,24,stairs,6,0,25,5,120
+two-axes,square,25,stairs,6,0,30,5,125
+two-axes,square,26,stairs,6,0,35,5,130
+two-axes,square,27,stairs,6,0,40,5,135
+two-axes,square,28,attic,5,0,40,5,140
+two-axes,square,29,attic,4,0,40,5,145
+two-axes,square,30,attic,4,1,40,5,150
+two-axes,square,31,skylight,4,1,45,5,155
+two-axes,square,32,skylight,4,1,50,5,160
+two-axes,square,33,skylight,4,1,55,5,165
+two-axes,square,34,skylight,4,1,60,5,170
+two-axes,square,35,outside,4,1,65,5,175
+two-axes,square,36,edge,5,1,65,5,180
+two-axes,square,37,edge,6,1,65,5,185
+two-axes,square,38,edge,7,1,65,5,190
+two-axes,square,39,edge,8,1,65,5,195
+two-axes,square,40,edge,9,1,65,5,200
+two-axes,square,41,edge,10,1,65,5,205
+two-axes,square,42,descent,10,1,60,5,210
+two-axes,square,43,descent,10,1,55,5,215
+two-axes,square,44,descent,10,1,50,5,220
+two-axes,square,45,descent,10,1,45,5,225
+two-axes,square,46,descent,10,1,40,5,230
+two-axes,square,47,descent,10,1,35,5,235
+two-axes,square,48,descent,10,1,30,5,240
+two-axes,square,49,descent,10,1,25,5,245
+two-axes,square,50,descent,10,1,20,5,250
+two-axes,square,51,descent,10,1,15,5,255
+two-axes,square,52,descent,10,1,10,5,260
+two-axes,square,53,descent,10,1,5,5,265
+two-axes,square,54,descent,10,1,0,5,270
+two-axes,square,55,descent,10,1,-5,5,275
+two-axes,square,56,descent,10,1,-10,5,280
+two-axes,square,57,descent,10,1,-15,5,285
+two-axes,square,58,descent,10,1,-20,5,290
+two-axes,square,59,descent,10,1,-25,5,295
+two-axes,square,60,descent,10,1,-30,5,300
+two-axes,alternating,1,approach,4,4,5,5,5
+two-axes,alternating,2,approach,3,5,5,10,15
+two-axes,alternating,3,approach,2,6,5,5,20
+two-axes,alternating,4,approach,1,6,10,10,30
+two-axes,alternating,5,duct,0,6,10,5,35
+two-axes,alternating,6,emerge,-1,6,10,5,40
+two-axes,alternating,7,east aisle,-1,5,10,5,45
+two-axes,alternating,8,east aisle,-1,4,10,5,50
+two-axes,alternating,9,east aisle,-1,3,10,5,55
+two-axes,alternating,10,east aisle,-1,2,10,5,60
+two-axes,alternating,11,east aisle,-1,1,10,5,65
+two-axes,alternating,12,east aisle,-1,0,10,5,70
+two-axes,alternating,13,east aisle,-1,-1,10,5,75
+two-axes,alternating,14,V14,0,-1,10,5,80
+two-axes,alternating,15,V14,1,-1,10,5,85
+two-axes,alternating,16,V14,2,-1,10,5,90
+two-axes,alternating,17,V14,3,-1,10,5,95
+two-axes,alternating,18,V14,4,-1,10,5,100
+two-axes,alternating,19,V14,5,-1,10,5,105
+two-axes,alternating,20,V14,6,-1,10,5,110
+two-axes,alternating,21,V15,6,0,10,5,115
+two-axes,alternating,22,stairs,6,0,15,5,120
+two-axes,alternating,23,stairs,6,0,20,5,125
+two-axes,alternating,24,stairs,6,0,25,5,130
+two-axes,alternating,25,stairs,6,0,30,5,135
+two-axes,alternating,26,stairs,6,0,35,5,140
+two-axes,alternating,27,stairs,6,0,40,5,145
+two-axes,alternating,28,attic,5,0,40,5,150
+two-axes,alternating,29,attic,4,0,40,5,155
+two-axes,alternating,30,attic,4,1,40,5,160
+two-axes,alternating,31,skylight,4,1,45,5,165
+two-axes,alternating,32,skylight,4,1,50,5,170
+two-axes,alternating,33,skylight,4,1,55,5,175
+two-axes,alternating,34,skylight,4,1,60,5,180
+two-axes,alternating,35,outside,4,1,65,5,185
+two-axes,alternating,36,edge,5,1,65,5,190
+two-axes,alternating,37,edge,6,1,65,5,195
+two-axes,alternating,38,edge,7,1,65,5,200
+two-axes,alternating,39,edge,8,1,65,5,205
+two-axes,alternating,40,edge,9,1,65,5,210
+two-axes,alternating,41,edge,10,1,65,5,215
+two-axes,alternating,42,descent,10,1,60,5,220
+two-axes,alternating,43,descent,10,1,55,5,225
+two-axes,alternating,44,descent,10,1,50,5,230
+two-axes,alternating,45,descent,10,1,45,5,235
+two-axes,alternating,46,descent,10,1,40,5,240
+two-axes,alternating,47,descent,10,1,35,5,245
+two-axes,alternating,48,descent,10,1,30,5,250
+two-axes,alternating,49,descent,10,1,25,5,255
+two-axes,alternating,50,descent,10,1,20,5,260
+two-axes,alternating,51,descent,10,1,15,5,265
+two-axes,alternating,52,descent,10,1,10,5,270
+two-axes,alternating,53,descent,10,1,5,5,275
+two-axes,alternating,54,descent,10,1,0,5,280
+two-axes,alternating,55,descent,10,1,-5,5,285
+two-axes,alternating,56,descent,10,1,-10,5,290
+two-axes,alternating,57,descent,10,1,-15,5,295
+two-axes,alternating,58,descent,10,1,-20,5,300
+two-axes,alternating,59,descent,10,1,-25,5,305
+two-axes,alternating,60,descent,10,1,-30,5,310

@@ -1,0 +1,219 @@
+{
+  "alerts": {
+    "full-chief-fighting": [
+      274,
+      "823bf413ba9f36f4addfe988134460e383f7066ea219519ba2cde9b44098b840"
+    ],
+    "full-chief-living": [
+      241,
+      "fae2052fd1b2e405548248a06937cdf7058e8091db09dab004bd11505b268527"
+    ],
+    "full-post-fighting": [
+      274,
+      "518f44dc5abc61c9df38df957e28058423efd14f7c9b4471b34b5ec5fcd193f4"
+    ],
+    "full-post-living": [
+      241,
+      "96cf2d6d3031b641b66cc0da0210470f0319445fca12d36d74aed9794769cd21"
+    ],
+    "ref-chief-fighting": [
+      499,
+      "74b8d194e85575e8dd6eaf0e79a2527e552f8c496162f42af1f41dca351ed957"
+    ],
+    "ref-chief-living": [
+      125,
+      "b723cae7ab96d042774d2d27e0e78e2f1d6bca295b94a652a9f999292d1a2c61"
+    ],
+    "ref-post-fighting": [
+      499,
+      "ca489c233cbef06f9a0d5c247b2ea9c8075c8d855214ed08e1c64430e6678d81"
+    ],
+    "ref-post-living": [
+      125,
+      "a1532d4884e0abb8c74b8081864c96c71197b55d4ae8917abc6c88af4d5d5b89"
+    ]
+  },
+  "basis": {
+    "captive_initiative.py": "902ffd1f21f72af62479d3e4daad5315a08b55fc62418c5d37306ceb6d9032c2",
+    "captive_order.py": "2a7e918681eee5480745f8fa0227d89be3cb54de6e27bf175b355bd29851354d",
+    "captive_sentries.py": "af7f5253dd4284ea566522fe0001d4ce4024de27ad48aa6837d42758c28761a7",
+    "runner.json": "e8f5636a9b370f1c0b52133e9ab94dcc91a9ac6d14c53568745982f19bf2c2d5"
+  },
+  "dispatches": 2278,
+  "executed": 5751,
+  "files": [
+    [
+      "messages.csv.gz",
+      2278,
+      "7eb00f383bd720d9b26b3d113721fd0b04fa96fb888ac7c01af4010c94738041"
+    ],
+    [
+      "groups.csv.gz",
+      5751,
+      "725177e09a90bfba9c179771ecb282b248dfec3d07375db7d47ed7970f266e68"
+    ],
+    [
+      "group-teams.csv",
+      384,
+      "04720d7abbf5dae41085b0af9b9155b8ed87297fa8ce8325492bf264d6a86947"
+    ],
+    [
+      "group-paired.csv",
+      192,
+      "1ea580638391ec1cd351ddbc684ae56e6bfd8a994b7866824279ddf4a5c30e53"
+    ],
+    [
+      "group-effects.csv",
+      240,
+      "e8e83add5b958c09e1fd244a71b4121aec10bc11f052c444ccf7cb8bc4a64573"
+    ],
+    [
+      "history-all.csv",
+      239,
+      "5ded9421b019403763e8716f67f75ae7761ed98e19a4fe13365b78131f214816"
+    ],
+    [
+      "sentries.csv",
+      16,
+      "ffadd12a09b399978f9fae20c4ef0af222f369cdf5c148f81cf399b43c0a4b31"
+    ]
+  ],
+  "geometry": {
+    "able": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "adapt": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "blunt": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "close": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "full-chief": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "full-post": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ordinary": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ref-chief": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ref-post": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "unguided": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "inputs": {
+    "able-full": [
+      291,
+      "10c9a0900d3a30fed59b8921c11cd749fe1250adb955725fc91d82282ef57813"
+    ],
+    "able-ref": [
+      527,
+      "1b78c1aa361e92d6a409017202e25bf57d3f9e4017ebb248306c54241eb6640b"
+    ],
+    "adapt-full": [
+      108,
+      "38436f1db09aebfbab24e16544d4a71a7f6c35647cc21e27779ba11336558bf5"
+    ],
+    "adapt-ref": [
+      278,
+      "6ec8c806ee73434b16b1f4f2bdfd21edc840877a011a0565b013325eb83901ae"
+    ],
+    "blunt-full": [
+      572,
+      "fd5eab6c79410fbcf0e31f269753444f3b672252222a584776541ed7e33b4bac"
+    ],
+    "blunt-ref": [
+      782,
+      "ef217854d99fa026c5424ec10081ae4f29b8be200a46cad2be094cedc9fa07d7"
+    ],
+    "close-full": [
+      47,
+      "a2d8f9e7fd6fdc64457b24c3860213eea9079c8870fd1694d968b667d46042a4"
+    ],
+    "close-ref": [
+      201,
+      "febbfa8014508def86d3b10800cc75ba98dc04d4ea51c50c47c07047223fa391"
+    ],
+    "ordinary-full": [
+      1024,
+      "d66701546f306759a5276f8a56b4af0ac5e252b805952144c653076c6f2f506c"
+    ],
+    "ordinary-ref": [
+      1024,
+      "7fd2625bdec92a6279b7139ccfe9c45f6d58509494cf42b819a484cf1802822c"
+    ],
+    "unguided-full": [
+      379,
+      "0b218b14797daa66cb819b60b28492d48c1df984e2588f64e4998320d9ff7bb2"
+    ],
+    "unguided-ref": [
+      518,
+      "d0afe4fca2617d4eb908a0fd829ed04fe0d89aee5a8d7c944f7703f1a797d7e5"
+    ]
+  },
+  "primary": "square",
+  "programs": {
+    "1": "524dfff1f7777ab0ac048fbc62fd40b620e9cdbe86d6c053922568e8852a652b",
+    "2": "3a1a700728429c7ebd591cf970a5439a8d09382f1bf3cd7aff8ba3ad7e62d424",
+    "main": "49387315576e9b9160a5832224f2ab5f1afc0b5bf76860820f2ad62c63fd502f"
+  },
+  "rankEligible": false,
+  "rules": {
+    "ref": "5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/16/entries/2/entries/2",
+    "sha256": "588c2015e1bf5c5d8382020fbfe2b1c4c979931807f26e56e7c9175acc0b11e6"
+  },
+  "runners": {
+    "1": "eb37f3fb1e48c4cb197116488cd1776e5d28b84287e00723f4439461339b7abb",
+    "2": "0e85844624abc14ee9a0cda832d6ff9c84e32cc402ac729a95b165a9f7a519d8",
+    "main": "ddfe6aebc986e4ccc887e5c5cbc567935550bf73f97176107cc4c0bfda66c1cd"
+  },
+  "sentries": {
+    "Breastplate": {
+      "ref": "5etools-src/data/items-base.json#/baseitem/24",
+      "sha256": "ea022bbf290f58b7fa2e7318af40fd1edb5cd56b18a7378e6e0479577596c9ee"
+    },
+    "Chain Shirt": {
+      "ref": "5etools-src/data/items-base.json#/baseitem/36",
+      "sha256": "c5a34860d5c0d54e0b5a5656e49645d52aace50b36feafdb4a119182dac0e594"
+    },
+    "Leather Armor": {
+      "ref": "5etools-src/data/items-base.json#/baseitem/106",
+      "sha256": "1a72047d2c9becd5358cb0422edc5f887f6a0bcf0a67248b1fa03ba4c7c67ebd"
+    },
+    "Scale Mail": {
+      "ref": "5etools-src/data/items-base.json#/baseitem/167",
+      "sha256": "25f42cfb71d694456a49f9793cc5b22253df1b84d2dc91d09ecd339d814dd9e8"
+    },
+    "boss": {
+      "ref": "5etools-src/data/bestiary/bestiary-mm.json#/monster/197",
+      "sha256": "8b7abcbb9cf65968bc83d5a7d3ceff6f8decd5b3da5e7557d8b454dd92ae6c35"
+    },
+    "goblin": {
+      "ref": "5etools-src/data/bestiary/bestiary-mm.json#/monster/196",
+      "sha256": "e45b3a67913119f3def784166eaac8059eec00f18b52a1c1d1c36217c34ec003"
+    },
+    "sentry": {
+      "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/3",
+      "sha256": "7ca48542ac4d560b59a3d11e132f924cf3b2f34c77f568a766fb4322fd77feca"
+    }
+  }
+}

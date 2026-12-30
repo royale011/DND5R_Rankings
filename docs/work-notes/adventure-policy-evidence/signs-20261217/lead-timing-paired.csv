@@ -1,0 +1,13 @@
+﻿plan,versus,class,n,gainContain,loseContain,gainStop,loseStop,changedDelivery,changedBody,sameCastChecks
+wait,hunch,Cleric,128,7,4,0,6,15,58,0
+two,wait,Cleric,128,0,25,0,25,25,26,0
+wait,hunch,Paladin,128,21,2,0,3,26,64,0
+two,wait,Paladin,128,0,18,0,18,18,19,0
+wait,hunch,Wizard,128,7,4,0,6,15,58,0
+two,wait,Wizard,128,0,25,0,25,25,26,0
+wait,hunch,Fighter,128,5,12,0,15,20,30,17
+two,wait,Fighter,128,0,34,0,34,34,34,19
+wait,hunch,Barbarian,128,5,12,0,15,20,30,17
+two,wait,Barbarian,128,0,34,0,34,34,34,19
+wait,hunch,Ref,128,5,12,0,15,22,30,17
+two,wait,Ref,128,0,34,0,34,34,34,19

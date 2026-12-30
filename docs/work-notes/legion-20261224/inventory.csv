@@ -1,0 +1,57 @@
+﻿garrison,level,seed,formation,choice,first,short,before,after,priorDeaths,deaths,priorFalls,falls
+entrance,9,7,standard,fixed,174,roaming-Thayan-Warrior-4,1,1,0,1,2,6
+entrance,9,7,standard,flex,174,roaming-Thayan-Warrior-4,1,1,0,1,2,6
+entrance,9,7,standard,ending,174,roaming-Thayan-Warrior-4,1,1,0,0,0,0
+entrance,9,30,standard,fixed,186,roaming-Thayan-Warrior-6 roaming-Thayan-Warrior-7,1,1,0,0,3,4
+entrance,9,30,standard,flex,186,roaming-Thayan-Warrior-6 roaming-Thayan-Warrior-7,1,1,0,0,3,4
+entrance,9,30,standard,ending,186,roaming-Thayan-Warrior-6 roaming-Thayan-Warrior-7,1,1,0,0,3,4
+entrance,9,30,standard,onset,186,roaming-Thayan-Warrior-6,1,1,0,0,3,3
+entrance,9,310020,standard,fixed,210,roaming-Thayan-Warrior-4,1,1,1,1,3,3
+entrance,9,310020,standard,flex,210,roaming-Thayan-Warrior-4,1,1,1,1,3,3
+entrance,9,310027,standard,fixed,204,roaming-Thayan-Warrior-1 roaming-Thayan-Warrior-2,0,0,2,2,7,7
+entrance,9,310027,standard,flex,204,roaming-Thayan-Warrior-1 roaming-Thayan-Warrior-2,0,0,2,2,7,7
+entrance,9,310027,standard,ending,204,roaming-Thayan-Warrior-1 roaming-Thayan-Warrior-2,0,0,2,2,7,7
+entrance,9,310027,standard,onset,222,roaming-Thayan-Warrior-2 roaming-Thayan-Warrior-4,0,0,2,2,7,7
+entrance,10,17,standard,fixed,216,roaming-Thayan-Warrior-4,1,1,0,0,0,3
+entrance,10,17,standard,flex,216,roaming-Thayan-Warrior-4,1,1,0,0,0,3
+entrance,10,17,standard,ending,216,roaming-Thayan-Warrior-4,1,1,0,0,0,1
+entrance,10,310004,standard,fixed,186,roaming-Thayan-Warrior-2 roaming-Thayan-Warrior-3 roaming-Thayan-Warrior-4,1,1,0,0,2,3
+entrance,10,310004,standard,flex,186,roaming-Thayan-Warrior-2 roaming-Thayan-Warrior-3 roaming-Thayan-Warrior-4,1,1,0,0,2,3
+entrance,10,310004,standard,ending,192,roaming-Thayan-Warrior-4,1,1,0,0,2,2
+entrance,10,310004,standard,onset,192,roaming-Thayan-Warrior-4,1,1,0,0,2,2
+post,9,7,standard,fixed,174,roaming-Thayan-Warrior-4,1,1,0,1,2,6
+post,9,7,standard,flex,174,roaming-Thayan-Warrior-4,1,1,0,1,2,6
+post,9,7,standard,ending,174,roaming-Thayan-Warrior-4,1,1,0,0,0,0
+post,9,30,standard,fixed,186,roaming-Thayan-Warrior-6 roaming-Thayan-Warrior-7,1,1,0,0,3,4
+post,9,30,standard,flex,186,roaming-Thayan-Warrior-6 roaming-Thayan-Warrior-7,1,1,0,0,3,4
+post,9,30,standard,ending,186,roaming-Thayan-Warrior-6 roaming-Thayan-Warrior-7,1,1,0,0,3,4
+post,9,30,standard,onset,186,roaming-Thayan-Warrior-6,1,1,0,0,3,3
+post,9,310006,standard,fixed,7548,roaming-Thayan-Warrior-2,1,1,0,0,1,1
+post,9,310006,standard,flex,7548,roaming-Thayan-Warrior-2,1,1,0,0,1,1
+post,9,310007,standard,fixed,3876,roaming-Thayan-Warrior-8,1,1,0,0,3,3
+post,9,310007,standard,flex,3876,roaming-Thayan-Warrior-8,1,1,0,0,3,3
+post,9,310007,standard,ending,3876,roaming-Thayan-Warrior-8,1,1,0,0,3,3
+post,9,310020,standard,fixed,210,roaming-Thayan-Warrior-4,1,1,1,1,3,3
+post,9,310020,standard,flex,210,roaming-Thayan-Warrior-4,1,1,1,1,3,3
+post,9,310027,standard,fixed,204,roaming-Thayan-Warrior-1 roaming-Thayan-Warrior-2,0,0,2,2,7,7
+post,9,310027,standard,flex,204,roaming-Thayan-Warrior-1 roaming-Thayan-Warrior-2,0,0,2,2,7,7
+post,9,310027,standard,ending,204,roaming-Thayan-Warrior-1 roaming-Thayan-Warrior-2,0,0,2,2,7,7
+post,9,310027,standard,onset,222,roaming-Thayan-Warrior-2 roaming-Thayan-Warrior-4,0,0,2,2,7,7
+post,10,12,standard,fixed,7560,roaming-Thayan-Warrior-3,1,1,0,0,3,3
+post,10,12,standard,flex,7560,roaming-Thayan-Warrior-3,1,1,0,0,3,3
+post,10,12,apart,fixed,7560,roaming-Thayan-Warrior-3,1,1,0,0,3,3
+post,10,17,standard,fixed,216,roaming-Thayan-Warrior-4,1,1,0,0,0,3
+post,10,17,standard,flex,216,roaming-Thayan-Warrior-4,1,1,0,0,0,3
+post,10,17,standard,ending,216,roaming-Thayan-Warrior-4,1,1,0,0,0,1
+post,10,27,standard,fixed,3900,roaming-Thayan-Warrior-4,0,0,0,0,1,1
+post,10,27,standard,flex,3900,roaming-Thayan-Warrior-4,0,0,0,0,1,1
+post,10,27,standard,ending,3900,roaming-Thayan-Warrior-4,0,0,0,0,1,1
+post,10,27,standard,onset,3900,roaming-Thayan-Warrior-4,0,0,0,0,1,1
+post,10,310004,standard,fixed,186,roaming-Thayan-Warrior-2 roaming-Thayan-Warrior-3 roaming-Thayan-Warrior-4,1,1,0,0,2,3
+post,10,310004,standard,flex,186,roaming-Thayan-Warrior-2 roaming-Thayan-Warrior-3 roaming-Thayan-Warrior-4,1,1,0,0,2,3
+post,10,310004,standard,ending,192,roaming-Thayan-Warrior-4,1,1,0,0,2,2
+post,10,310004,standard,onset,192,roaming-Thayan-Warrior-4,1,1,0,0,2,2
+post,10,310014,standard,fixed,7554,roaming-Thayan-Warrior-4,1,1,0,0,3,4
+post,10,310014,standard,flex,7554,roaming-Thayan-Warrior-4,1,1,0,0,3,4
+post,10,310022,standard,fixed,7578,roaming-Thayan-Warrior-4,1,1,1,1,1,1
+post,10,310022,standard,flex,7578,roaming-Thayan-Warrior-4,1,1,1,1,1,1

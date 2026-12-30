@@ -1,0 +1,11 @@
+{
+  "documents": {"spells/spells-phb.json":"41731ecfc0b4da49315e65e7999181b276a1cb40ee3136f75b4051e6ba115dd3"},
+  "pins": {
+    "Counterspell": ["spells/spells-phb.json","/spell/77","1f3089931b9178df0c4f7f31b98ccf4b8235edbd1eccb21615ddb587d652dabb","WDMM prepared spell, PHB reaction to seeing a creature casting within 60 ft. No XPHB slot-retention rule. Enemy choice/outcome not simulated."],
+    "Fireball": ["spells/spells-phb.json","/spell/139","229112bf1fda25e401dec2c226ede9668f9db038f60db64f32498276aa5522d2","One main action; pre-resolved history only."],
+    "Chain Lightning": ["spells/spells-phb.json","/spell/43","791b92596feb574a00b392b35eaf313714868897d39f6089ee1580f0eb9f1796","One main action; pre-resolved history only."],
+    "Power Word Kill": ["spells/spells-phb.json","/spell/257","3c9c2bb2af8ec24a5d8ac62a5b4f71406261738b8cab477389f397245ba9c570","One main action; pre-resolved history only."],
+    "Shield": ["items-base.json","/baseitem/175","06f3c5a68434728fca40671cdace8b18504d40df97c94b6d466eb7f17e9cf0df","Identity of the XPHB shield, not proof it is equipped."],
+    "shield-utilize": ["book/book-xphb.json","/bookData/0/data/6/entries/4/entries/4/rows/15/0","e9af12003d6b2ae69bd3d16840b9b5576f77259bea64f6d9cc3f0d56ae09b538","Utilize action to don or doff. Doff does not stow." ]
+  }
+}

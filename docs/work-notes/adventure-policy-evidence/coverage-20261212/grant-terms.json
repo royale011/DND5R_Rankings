@@ -1,0 +1,1631 @@
+{
+  "changes": [
+    {
+      "branch": "",
+      "cell": "/subclass/22/additionalSpells/0/innate/3/0/choose/from/0",
+      "correction": {
+        "lane": "requires-selection",
+        "level": 3
+      },
+      "identity": "Rogue/Scion of the Three/FRHoF",
+      "original": {
+        "gate": 3,
+        "kind": "free",
+        "rank": 0,
+        "resolvedPrint": "XPHB",
+        "spell": "Minor Illusion"
+      },
+      "reported": "minor illusion|xphb#c"
+    },
+    {
+      "branch": "",
+      "cell": "/subclass/24/additionalSpells/0/innate/3/will/0/choose/from/0",
+      "correction": {
+        "lane": "requires-selection",
+        "level": 3
+      },
+      "identity": "Rogue/Sinner/CrookedMoon24",
+      "original": {
+        "gate": 3,
+        "kind": "free",
+        "rank": 0,
+        "resolvedPrint": "XPHB",
+        "spell": "Dancing Lights"
+      },
+      "reported": "Dancing Lights|XPHB"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/164/entries/1/rows/3/1",
+      "correction": {
+        "lane": "always",
+        "level": 9,
+        "uid": "Field of Reaping|CrookedMoon24"
+      },
+      "identity": "Sorcerer/Crimson Sorcery/CrookedMoon24",
+      "original": null,
+      "reported": "Field of Reaping|CrookedMoon24"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/164/entries/1/rows/3/1",
+      "correction": {
+        "lane": "always",
+        "level": 9,
+        "uid": "Mass Cure Wounds|XPHB"
+      },
+      "identity": "Sorcerer/Crimson Sorcery/CrookedMoon24",
+      "original": null,
+      "reported": "Mass Cure Wounds|XPHB"
+    },
+    {
+      "branch": "",
+      "cell": "/subclass/5/additionalSpells/0/prepared/17/0",
+      "correction": {
+        "lane": "learned-outside-limit",
+        "level": 17,
+        "uid": "Dispel Evil and Good|XPHB"
+      },
+      "identity": "Tamer/Leader/HelianasGuidetoMonsterHunting",
+      "original": null,
+      "reported": "dispel of evil and good"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/63/entries/1/rows/2/1",
+      "correction": {
+        "lane": "always",
+        "level": 7,
+        "uid": "Mordenkainen's Private Sanctum|XPHB"
+      },
+      "identity": "Warlock/Astral Griffon Patron/24GriffonsSaddlebag1",
+      "original": null,
+      "reported": "Mordenkainen's Private Sanctum"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/63/entries/1/rows/2/1",
+      "correction": {
+        "lane": "always",
+        "level": 7,
+        "uid": "Leomund's Secret Chest|XPHB"
+      },
+      "identity": "Warlock/Astral Griffon Patron/24GriffonsSaddlebag1",
+      "original": null,
+      "reported": "Leomund's Secret Chest"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/63/entries/1/rows/3/1",
+      "correction": {
+        "lane": "always",
+        "level": 9,
+        "uid": "Legend Lore|XPHB"
+      },
+      "identity": "Warlock/Astral Griffon Patron/24GriffonsSaddlebag1",
+      "original": null,
+      "reported": "Legend Lore"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/63/entries/1/rows/3/1",
+      "correction": {
+        "lane": "always",
+        "level": 9,
+        "uid": "Passwall|XPHB"
+      },
+      "identity": "Warlock/Astral Griffon Patron/24GriffonsSaddlebag1",
+      "original": null,
+      "reported": "Passwall"
+    },
+    {
+      "branch": "",
+      "cell": "/subclass/0/additionalSpells/0/prepared/3/4",
+      "correction": {
+        "lane": "always",
+        "level": 3,
+        "uid": "Shared Vision|ObojimaTallGrass"
+      },
+      "identity": "Warlock/Coven Patron/ObojimaTalesYatamon",
+      "original": null,
+      "reported": "shared vision|ObojimaTallGrass"
+    },
+    {
+      "branch": "",
+      "cell": "/subclass/0/additionalSpells/0/prepared/7/0",
+      "correction": {
+        "lane": "always",
+        "level": 7,
+        "uid": "Pacify Monster|ObojimaTallGrass"
+      },
+      "identity": "Warlock/Coven Patron/ObojimaTalesYatamon",
+      "original": null,
+      "reported": "pacify monster|ObojimaTallGrass"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/23/entries/1/rows/0/1",
+      "correction": {
+        "lane": "always",
+        "level": 3,
+        "uid": "Shared Vision|ObojimaTallGrass"
+      },
+      "identity": "Warlock/Coven Patron/ObojimaTalesYatamon",
+      "original": null,
+      "reported": "Shared Vision|ObojimaTallGrass"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/23/entries/1/rows/2/1",
+      "correction": {
+        "lane": "always",
+        "level": 7,
+        "uid": "Pacify Monster|ObojimaTallGrass"
+      },
+      "identity": "Warlock/Coven Patron/ObojimaTalesYatamon",
+      "original": null,
+      "reported": "Pacify Monster|ObojimaTallGrass"
+    },
+    {
+      "branch": "",
+      "cell": "/subclass/2/additionalSpells/0/expanded/2/1",
+      "correction": {
+        "lane": "list-only",
+        "level": 3,
+        "uid": "Ambush Prey|HumblewoodCampaignSetting"
+      },
+      "identity": "Warlock/The Predator/HumblewoodTales",
+      "original": null,
+      "reported": "ambush prey|HumblewoodCampaignSetting"
+    },
+    {
+      "branch": "Forest",
+      "cell": "/subclass/1/additionalSpells/3/prepared/7/0",
+      "correction": {
+        "lane": "while-attuned",
+        "level": 7,
+        "uid": "Shape Plants|HumblewoodCampaignSetting"
+      },
+      "identity": "Wizard/Leyline Magic/HumblewoodTales",
+      "original": null,
+      "reported": "shape plants|HumblewoodCampaignSetting"
+    },
+    {
+      "branch": "Grassland",
+      "cell": "/subclass/1/additionalSpells/4/prepared/1/0",
+      "correction": {
+        "lane": "while-attuned",
+        "level": 3,
+        "uid": "Elevated Sight|HumblewoodCampaignSetting"
+      },
+      "identity": "Wizard/Leyline Magic/HumblewoodTales",
+      "original": null,
+      "reported": "elevated sight|HumblewoodCampaignSetting"
+    },
+    {
+      "branch": "Swamp",
+      "cell": "/subclass/1/additionalSpells/6/prepared/1/0",
+      "correction": {
+        "lane": "while-attuned",
+        "level": 3,
+        "uid": "Veil of Dusk|HumblewoodCampaignSetting"
+      },
+      "identity": "Wizard/Leyline Magic/HumblewoodTales",
+      "original": null,
+      "reported": "veil of dusk|HumblewoodCampaignSetting"
+    },
+    {
+      "branch": "",
+      "cell": "/subclass/5/additionalSpells/0/known/3/0",
+      "correction": {
+        "lane": "free-book-entry-and-separate-limited-use",
+        "level": 3
+      },
+      "identity": "Wizard/Magic Missile Mage/ValdaPlayerPack2",
+      "original": {
+        "gate": 3,
+        "kind": "always",
+        "rank": 1,
+        "resolvedPrint": "XPHB",
+        "spell": "Magic Missile"
+      },
+      "reported": "Magic Missile|XPHB"
+    },
+    {
+      "branch": "",
+      "cell": "/subclass/0/additionalSpells/0/known/2/_/0/choose/from/0",
+      "correction": {
+        "lane": "requires-selection",
+        "level": 3
+      },
+      "identity": "Wizard/Psionics (UA)/UAFighterRogueWizard",
+      "original": {
+        "gate": 3,
+        "kind": "always",
+        "rank": 0,
+        "resolvedPrint": "XPHB",
+        "spell": "Friends"
+      },
+      "reported": "friends#c"
+    },
+    {
+      "branch": "",
+      "cell": "/subclass/0/additionalSpells/0/known/10/daily/1e/0/choose/from/0",
+      "correction": {
+        "lane": "requires-selection",
+        "level": 10
+      },
+      "identity": "Wizard/Psionics (UA)/UAFighterRogueWizard",
+      "original": {
+        "gate": 10,
+        "kind": "always",
+        "rank": 5,
+        "resolvedPrint": "XPHB",
+        "spell": "Dominate Person"
+      },
+      "reported": "dominate person"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/4/rows/0/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 3,
+        "kind": "always",
+        "rank": 1,
+        "resolvedPrint": "XPHB",
+        "spell": "Burning Hands"
+      },
+      "reported": "burning hands"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/4/rows/1/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 3,
+        "kind": "always",
+        "rank": 1,
+        "resolvedPrint": "XPHB",
+        "spell": "Chromatic Orb"
+      },
+      "reported": "chromatic orb"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/4/rows/2/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 3,
+        "kind": "always",
+        "rank": 1,
+        "resolvedPrint": "XPHB",
+        "spell": "Color Spray"
+      },
+      "reported": "color spray"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/4/rows/3/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 4,
+        "kind": "always",
+        "rank": 1,
+        "resolvedPrint": "XPHB",
+        "spell": "Faerie Fire"
+      },
+      "reported": "faerie fire"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/4/rows/4/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 5,
+        "kind": "always",
+        "rank": 1,
+        "resolvedPrint": "XPHB",
+        "spell": "False Life"
+      },
+      "reported": "false life"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/4/rows/5/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 6,
+        "kind": "always",
+        "rank": 1,
+        "resolvedPrint": "XPHB",
+        "spell": "Fog Cloud"
+      },
+      "reported": "fog cloud"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/4/rows/6/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 7,
+        "kind": "always",
+        "rank": 1,
+        "resolvedPrint": "XPHB",
+        "spell": "Jump"
+      },
+      "reported": "jump"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/4/rows/7/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 8,
+        "kind": "always",
+        "rank": 1,
+        "resolvedPrint": "XPHB",
+        "spell": "Magic Missile"
+      },
+      "reported": "magic missile"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/4/rows/8/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 9,
+        "kind": "always",
+        "rank": 1,
+        "resolvedPrint": "XPHB",
+        "spell": "Thunderwave"
+      },
+      "reported": "thunderwave"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/5/rows/0/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 3,
+        "kind": "always",
+        "rank": 2,
+        "resolvedPrint": "XPHB",
+        "spell": "Blur"
+      },
+      "reported": "blur"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/5/rows/1/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 3,
+        "kind": "always",
+        "rank": 2,
+        "resolvedPrint": "XPHB",
+        "spell": "Darkness"
+      },
+      "reported": "darkness"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/5/rows/2/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 3,
+        "kind": "always",
+        "rank": 2,
+        "resolvedPrint": "XPHB",
+        "spell": "Enlarge/Reduce"
+      },
+      "reported": "enlarge/reduce"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/5/rows/3/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 4,
+        "kind": "always",
+        "rank": 2,
+        "resolvedPrint": "XPHB",
+        "spell": "Gust of Wind"
+      },
+      "reported": "gust of wind"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/5/rows/4/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 5,
+        "kind": "always",
+        "rank": 2,
+        "resolvedPrint": "XPHB",
+        "spell": "Invisibility"
+      },
+      "reported": "invisibility"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/5/rows/5/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 6,
+        "kind": "always",
+        "rank": 2,
+        "resolvedPrint": "XPHB",
+        "spell": "Levitate"
+      },
+      "reported": "levitate"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/5/rows/6/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 7,
+        "kind": "always",
+        "rank": 2,
+        "resolvedPrint": "XPHB",
+        "spell": "Melf's Acid Arrow"
+      },
+      "reported": "Melf's acid arrow"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/5/rows/7/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 8,
+        "kind": "always",
+        "rank": 2,
+        "resolvedPrint": "XPHB",
+        "spell": "Scorching Ray"
+      },
+      "reported": "scorching ray"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/5/rows/8/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 9,
+        "kind": "always",
+        "rank": 2,
+        "resolvedPrint": "XPHB",
+        "spell": "Shatter"
+      },
+      "reported": "shatter"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/6/rows/0/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 3,
+        "kind": "always",
+        "rank": 3,
+        "resolvedPrint": "XPHB",
+        "spell": "Blink"
+      },
+      "reported": "blink"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/6/rows/1/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 3,
+        "kind": "always",
+        "rank": 3,
+        "resolvedPrint": "XPHB",
+        "spell": "Fear"
+      },
+      "reported": "fear"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/6/rows/2/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 3,
+        "kind": "always",
+        "rank": 3,
+        "resolvedPrint": "XPHB",
+        "spell": "Feign Death"
+      },
+      "reported": "feign death"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/6/rows/3/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 4,
+        "kind": "always",
+        "rank": 3,
+        "resolvedPrint": "XPHB",
+        "spell": "Fireball"
+      },
+      "reported": "fireball"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/6/rows/4/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 5,
+        "kind": "always",
+        "rank": 3,
+        "resolvedPrint": "XPHB",
+        "spell": "Fly"
+      },
+      "reported": "fly"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/6/rows/5/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 6,
+        "kind": "always",
+        "rank": 3,
+        "resolvedPrint": "XPHB",
+        "spell": "Gaseous Form"
+      },
+      "reported": "gaseous form"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/6/rows/6/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 7,
+        "kind": "always",
+        "rank": 3,
+        "resolvedPrint": "XPHB",
+        "spell": "Lightning Bolt"
+      },
+      "reported": "lightning bolt"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/6/rows/7/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 8,
+        "kind": "always",
+        "rank": 3,
+        "resolvedPrint": "XPHB",
+        "spell": "Sleet Storm"
+      },
+      "reported": "sleet storm"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/6/rows/8/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 9,
+        "kind": "always",
+        "rank": 3,
+        "resolvedPrint": "XPHB",
+        "spell": "Stinking Cloud"
+      },
+      "reported": "stinking cloud"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/7/rows/0/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 3,
+        "kind": "always",
+        "rank": 4,
+        "resolvedPrint": "XPHB",
+        "spell": "Blight"
+      },
+      "reported": "blight"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/7/rows/1/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 3,
+        "kind": "always",
+        "rank": 4,
+        "resolvedPrint": "XPHB",
+        "spell": "Confusion"
+      },
+      "reported": "confusion"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/7/rows/2/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 3,
+        "kind": "always",
+        "rank": 4,
+        "resolvedPrint": "XPHB",
+        "spell": "Evard's Black Tentacles"
+      },
+      "reported": "Evard's black tentacles"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/7/rows/3/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 4,
+        "kind": "always",
+        "rank": 4,
+        "resolvedPrint": "XPHB",
+        "spell": "Fire Shield"
+      },
+      "reported": "fire shield"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/7/rows/4/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 5,
+        "kind": "always",
+        "rank": 4,
+        "resolvedPrint": "XPHB",
+        "spell": "Greater Invisibility"
+      },
+      "reported": "greater invisibility"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/7/rows/5/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 6,
+        "kind": "always",
+        "rank": 4,
+        "resolvedPrint": "XPHB",
+        "spell": "Ice Storm"
+      },
+      "reported": "ice storm"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/7/rows/6/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 7,
+        "kind": "always",
+        "rank": 4,
+        "resolvedPrint": "XPHB",
+        "spell": "Phantasmal Killer"
+      },
+      "reported": "phantasmal killer"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/7/rows/7/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 8,
+        "kind": "always",
+        "rank": 4,
+        "resolvedPrint": "XPHB",
+        "spell": "Stoneskin"
+      },
+      "reported": "stoneskin"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/7/rows/8/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 9,
+        "kind": "always",
+        "rank": 4,
+        "resolvedPrint": "XPHB",
+        "spell": "Wall of Fire"
+      },
+      "reported": "wall of fire"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/8/rows/0/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 3,
+        "kind": "always",
+        "rank": 5,
+        "resolvedPrint": "XPHB",
+        "spell": "Cloudkill"
+      },
+      "reported": "cloudkill"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/8/rows/1/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 3,
+        "kind": "always",
+        "rank": 5,
+        "resolvedPrint": "XPHB",
+        "spell": "Cone of Cold"
+      },
+      "reported": "cone of cold"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/8/rows/2/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 3,
+        "kind": "always",
+        "rank": 5,
+        "resolvedPrint": "XPHB",
+        "spell": "Destructive Wave"
+      },
+      "reported": "destructive wave"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/8/rows/3/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 4,
+        "kind": "always",
+        "rank": 5,
+        "resolvedPrint": "XPHB",
+        "spell": "Flame Strike"
+      },
+      "reported": "flame strike"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/8/rows/4/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 5,
+        "kind": "always",
+        "rank": 5,
+        "resolvedPrint": "XPHB",
+        "spell": "Hold Monster"
+      },
+      "reported": "hold monster"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/8/rows/5/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 6,
+        "kind": "always",
+        "rank": 5,
+        "resolvedPrint": "XPHB",
+        "spell": "Insect Plague"
+      },
+      "reported": "insect plague"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/8/rows/6/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 7,
+        "kind": "always",
+        "rank": 5,
+        "resolvedPrint": "XPHB",
+        "spell": "Mass Cure Wounds"
+      },
+      "reported": "mass cure wounds"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/8/rows/7/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 8,
+        "kind": "always",
+        "rank": 5,
+        "resolvedPrint": "XPHB",
+        "spell": "Wall of Force"
+      },
+      "reported": "wall of force"
+    },
+    {
+      "branch": "",
+      "cell": "/subclassFeature/15/entries/8/rows/8/1",
+      "correction": {
+        "lane": "random-casting-not-preparation"
+      },
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "original": {
+        "gate": 9,
+        "kind": "always",
+        "rank": 5,
+        "resolvedPrint": "XPHB",
+        "spell": "Wall of Stone"
+      },
+      "reported": "wall of stone"
+    }
+  ],
+  "edition": "adventure-grant-terms-v1",
+  "featureGrants": [
+    {
+      "authority": {
+        "path": "5etools-homebrew/collection/Avantris; Crooked Moon.json",
+        "pointer": "/subclassFeature/164",
+        "sha256": "994180becfd0d128ab6d150f58cc5f3a0efc0f660852edaaf62e1639eb7dc0ee",
+        "sourceId": "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/164",
+        "visibility": "public"
+      },
+      "cell": {
+        "path": "5etools-homebrew/collection/Avantris; Crooked Moon.json",
+        "pointer": "/subclassFeature/164/entries/1/rows/3/1",
+        "sha256": "994180becfd0d128ab6d150f58cc5f3a0efc0f660852edaaf62e1639eb7dc0ee",
+        "sourceId": "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/164/entries/1/rows/3/1",
+        "visibility": "public"
+      },
+      "identity": "Sorcerer/Crimson Sorcery/CrookedMoon24",
+      "lane": "always",
+      "level": 9,
+      "name": "Field of Reaping",
+      "rank": 5,
+      "spellRef": {
+        "path": "5etools-homebrew/collection/Avantris; Crooked Moon.json",
+        "pointer": "/spell/35",
+        "sha256": "994180becfd0d128ab6d150f58cc5f3a0efc0f660852edaaf62e1639eb7dc0ee",
+        "sourceId": "5etools-homebrew/collection/Avantris; Crooked Moon.json#/spell/35",
+        "visibility": "public"
+      },
+      "uid": "Field of Reaping|CrookedMoon24"
+    },
+    {
+      "authority": {
+        "path": "5etools-homebrew/collection/Avantris; Crooked Moon.json",
+        "pointer": "/subclassFeature/164",
+        "sha256": "994180becfd0d128ab6d150f58cc5f3a0efc0f660852edaaf62e1639eb7dc0ee",
+        "sourceId": "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/164",
+        "visibility": "public"
+      },
+      "cell": {
+        "path": "5etools-homebrew/collection/Avantris; Crooked Moon.json",
+        "pointer": "/subclassFeature/164/entries/1/rows/3/1",
+        "sha256": "994180becfd0d128ab6d150f58cc5f3a0efc0f660852edaaf62e1639eb7dc0ee",
+        "sourceId": "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/164/entries/1/rows/3/1",
+        "visibility": "public"
+      },
+      "identity": "Sorcerer/Crimson Sorcery/CrookedMoon24",
+      "lane": "always",
+      "level": 9,
+      "name": "Mass Cure Wounds",
+      "rank": 5,
+      "spellRef": {
+        "path": "5etools-src/data/spells/spells-xphb.json",
+        "pointer": "/spell/224",
+        "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+        "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/224",
+        "visibility": "public"
+      },
+      "uid": "Mass Cure Wounds|XPHB"
+    },
+    {
+      "authority": {
+        "path": "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json",
+        "pointer": "/subclassFeature/63",
+        "sha256": "89045a6d09e8dbc6abcb48056a74ff4302f229e183ce50e720faffa399230e9d",
+        "sourceId": "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/63",
+        "visibility": "public"
+      },
+      "cell": {
+        "path": "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json",
+        "pointer": "/subclassFeature/63/entries/1/rows/2/1",
+        "sha256": "89045a6d09e8dbc6abcb48056a74ff4302f229e183ce50e720faffa399230e9d",
+        "sourceId": "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/63/entries/1/rows/2/1",
+        "visibility": "public"
+      },
+      "identity": "Warlock/Astral Griffon Patron/24GriffonsSaddlebag1",
+      "lane": "always",
+      "level": 7,
+      "name": "Mordenkainen's Private Sanctum",
+      "rank": 4,
+      "spellRef": {
+        "path": "5etools-src/data/spells/spells-xphb.json",
+        "pointer": "/spell/246",
+        "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+        "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/246",
+        "visibility": "public"
+      },
+      "uid": "Mordenkainen's Private Sanctum|XPHB"
+    },
+    {
+      "authority": {
+        "path": "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json",
+        "pointer": "/subclassFeature/63",
+        "sha256": "89045a6d09e8dbc6abcb48056a74ff4302f229e183ce50e720faffa399230e9d",
+        "sourceId": "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/63",
+        "visibility": "public"
+      },
+      "cell": {
+        "path": "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json",
+        "pointer": "/subclassFeature/63/entries/1/rows/2/1",
+        "sha256": "89045a6d09e8dbc6abcb48056a74ff4302f229e183ce50e720faffa399230e9d",
+        "sourceId": "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/63/entries/1/rows/2/1",
+        "visibility": "public"
+      },
+      "identity": "Warlock/Astral Griffon Patron/24GriffonsSaddlebag1",
+      "lane": "always",
+      "level": 7,
+      "name": "Leomund's Secret Chest",
+      "rank": 4,
+      "spellRef": {
+        "path": "5etools-src/data/spells/spells-xphb.json",
+        "pointer": "/spell/205",
+        "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+        "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/205",
+        "visibility": "public"
+      },
+      "uid": "Leomund's Secret Chest|XPHB"
+    },
+    {
+      "authority": {
+        "path": "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json",
+        "pointer": "/subclassFeature/63",
+        "sha256": "89045a6d09e8dbc6abcb48056a74ff4302f229e183ce50e720faffa399230e9d",
+        "sourceId": "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/63",
+        "visibility": "public"
+      },
+      "cell": {
+        "path": "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json",
+        "pointer": "/subclassFeature/63/entries/1/rows/3/1",
+        "sha256": "89045a6d09e8dbc6abcb48056a74ff4302f229e183ce50e720faffa399230e9d",
+        "sourceId": "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/63/entries/1/rows/3/1",
+        "visibility": "public"
+      },
+      "identity": "Warlock/Astral Griffon Patron/24GriffonsSaddlebag1",
+      "lane": "always",
+      "level": 9,
+      "name": "Legend Lore",
+      "rank": 5,
+      "spellRef": {
+        "path": "5etools-src/data/spells/spells-xphb.json",
+        "pointer": "/spell/204",
+        "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+        "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/204",
+        "visibility": "public"
+      },
+      "uid": "Legend Lore|XPHB"
+    },
+    {
+      "authority": {
+        "path": "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json",
+        "pointer": "/subclassFeature/63",
+        "sha256": "89045a6d09e8dbc6abcb48056a74ff4302f229e183ce50e720faffa399230e9d",
+        "sourceId": "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/63",
+        "visibility": "public"
+      },
+      "cell": {
+        "path": "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json",
+        "pointer": "/subclassFeature/63/entries/1/rows/3/1",
+        "sha256": "89045a6d09e8dbc6abcb48056a74ff4302f229e183ce50e720faffa399230e9d",
+        "sourceId": "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/63/entries/1/rows/3/1",
+        "visibility": "public"
+      },
+      "identity": "Warlock/Astral Griffon Patron/24GriffonsSaddlebag1",
+      "lane": "always",
+      "level": 9,
+      "name": "Passwall",
+      "rank": 5,
+      "spellRef": {
+        "path": "5etools-src/data/spells/spells-xphb.json",
+        "pointer": "/spell/255",
+        "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+        "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/255",
+        "visibility": "public"
+      },
+      "uid": "Passwall|XPHB"
+    },
+    {
+      "authority": {
+        "path": "5etools-homebrew/collection/1985 Games; Obojima - Tales from Yatamon.json",
+        "pointer": "/subclassFeature/23",
+        "sha256": "8c23cffa77be77544a86db425bc07b316ab7c205ca46ba020b934203ddce2a18",
+        "sourceId": "5etools-homebrew/collection/1985 Games; Obojima - Tales from Yatamon.json#/subclassFeature/23",
+        "visibility": "public"
+      },
+      "cell": {
+        "path": "5etools-homebrew/collection/1985 Games; Obojima - Tales from Yatamon.json",
+        "pointer": "/subclassFeature/23/entries/1/rows/0/1",
+        "sha256": "8c23cffa77be77544a86db425bc07b316ab7c205ca46ba020b934203ddce2a18",
+        "sourceId": "5etools-homebrew/collection/1985 Games; Obojima - Tales from Yatamon.json#/subclassFeature/23/entries/1/rows/0/1",
+        "visibility": "public"
+      },
+      "identity": "Warlock/Coven Patron/ObojimaTalesYatamon",
+      "lane": "always",
+      "level": 3,
+      "name": "Shared Vision",
+      "rank": 2,
+      "spellRef": {
+        "path": "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json",
+        "pointer": "/spell/34",
+        "sha256": "99f9669e075da7fe3f8ac4a72c59fd8cc72f8a7b3332bf021056ea7610cc3559",
+        "sourceId": "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/spell/34",
+        "visibility": "public"
+      },
+      "uid": "Shared Vision|ObojimaTallGrass"
+    },
+    {
+      "authority": {
+        "path": "5etools-homebrew/collection/1985 Games; Obojima - Tales from Yatamon.json",
+        "pointer": "/subclassFeature/23",
+        "sha256": "8c23cffa77be77544a86db425bc07b316ab7c205ca46ba020b934203ddce2a18",
+        "sourceId": "5etools-homebrew/collection/1985 Games; Obojima - Tales from Yatamon.json#/subclassFeature/23",
+        "visibility": "public"
+      },
+      "cell": {
+        "path": "5etools-homebrew/collection/1985 Games; Obojima - Tales from Yatamon.json",
+        "pointer": "/subclassFeature/23/entries/1/rows/2/1",
+        "sha256": "8c23cffa77be77544a86db425bc07b316ab7c205ca46ba020b934203ddce2a18",
+        "sourceId": "5etools-homebrew/collection/1985 Games; Obojima - Tales from Yatamon.json#/subclassFeature/23/entries/1/rows/2/1",
+        "visibility": "public"
+      },
+      "identity": "Warlock/Coven Patron/ObojimaTalesYatamon",
+      "lane": "always",
+      "level": 7,
+      "name": "Pacify Monster",
+      "rank": 4,
+      "spellRef": {
+        "path": "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json",
+        "pointer": "/spell/24",
+        "sha256": "99f9669e075da7fe3f8ac4a72c59fd8cc72f8a7b3332bf021056ea7610cc3559",
+        "sourceId": "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/spell/24",
+        "visibility": "public"
+      },
+      "uid": "Pacify Monster|ObojimaTallGrass"
+    },
+    {
+      "authority": {
+        "path": "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json",
+        "pointer": "/subclassFeature/9",
+        "sha256": "f26d1196df1d180b033186b6a00f2355b0a97686fad09baa82cce43469cdd5a1",
+        "sourceId": "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/9",
+        "visibility": "public"
+      },
+      "cell": {
+        "path": "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json",
+        "pointer": "/subclassFeature/9/entries/1/rows/4/1",
+        "sha256": "f26d1196df1d180b033186b6a00f2355b0a97686fad09baa82cce43469cdd5a1",
+        "sourceId": "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/9/entries/1/rows/4/1",
+        "visibility": "public"
+      },
+      "identity": "Tamer/Leader/HelianasGuidetoMonsterHunting",
+      "lane": "learned-outside-limit",
+      "level": 17,
+      "name": "Dispel Evil and Good",
+      "rank": 5,
+      "spellRef": {
+        "path": "5etools-src/data/spells/spells-xphb.json",
+        "pointer": "/spell/102",
+        "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+        "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/102",
+        "visibility": "public"
+      },
+      "uid": "Dispel Evil and Good|XPHB"
+    },
+    {
+      "authority": {
+        "path": "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json",
+        "pointer": "/subclassFeature/7",
+        "sha256": "1722659550249bb925b9ab2f98b3f74f6256525b967653c84ed7757b27eb6aaf",
+        "sourceId": "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json#/subclassFeature/7",
+        "visibility": "public"
+      },
+      "cell": {
+        "path": "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json",
+        "pointer": "/table/16",
+        "sha256": "1722659550249bb925b9ab2f98b3f74f6256525b967653c84ed7757b27eb6aaf",
+        "sourceId": "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json#/table/16",
+        "visibility": "public"
+      },
+      "identity": "Warlock/The Predator/HumblewoodTales",
+      "lane": "list-only",
+      "level": 3,
+      "name": "Ambush Prey",
+      "rank": 2,
+      "spellLevel": 2,
+      "spellRef": {
+        "path": "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json",
+        "pointer": "/spell/0",
+        "sha256": "9e7bd2bdc5c42f402804f623e6423bcfda82026ef455c6b4f77a2f2a65b03111",
+        "sourceId": "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json#/spell/0",
+        "visibility": "public"
+      },
+      "uid": "Ambush Prey|HumblewoodCampaignSetting"
+    },
+    {
+      "authority": {
+        "path": "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json",
+        "pointer": "/subclassFeature/15",
+        "sha256": "1722659550249bb925b9ab2f98b3f74f6256525b967653c84ed7757b27eb6aaf",
+        "sourceId": "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json#/subclassFeature/15",
+        "visibility": "public"
+      },
+      "cell": {
+        "path": "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json",
+        "pointer": "/table/8/tables/3",
+        "sha256": "1722659550249bb925b9ab2f98b3f74f6256525b967653c84ed7757b27eb6aaf",
+        "sourceId": "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json#/table/8/tables/3",
+        "visibility": "public"
+      },
+      "identity": "Wizard/Leyline Magic/HumblewoodTales",
+      "lane": "while-attuned",
+      "level": 7,
+      "name": "Shape Plants",
+      "rank": 4,
+      "spellRef": {
+        "path": "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json",
+        "pointer": "/spell/6",
+        "sha256": "9e7bd2bdc5c42f402804f623e6423bcfda82026ef455c6b4f77a2f2a65b03111",
+        "sourceId": "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json#/spell/6",
+        "visibility": "public"
+      },
+      "terrain": "Forest",
+      "uid": "Shape Plants|HumblewoodCampaignSetting"
+    },
+    {
+      "authority": {
+        "path": "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json",
+        "pointer": "/subclassFeature/15",
+        "sha256": "1722659550249bb925b9ab2f98b3f74f6256525b967653c84ed7757b27eb6aaf",
+        "sourceId": "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json#/subclassFeature/15",
+        "visibility": "public"
+      },
+      "cell": {
+        "path": "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json",
+        "pointer": "/table/8/tables/4",
+        "sha256": "1722659550249bb925b9ab2f98b3f74f6256525b967653c84ed7757b27eb6aaf",
+        "sourceId": "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json#/table/8/tables/4",
+        "visibility": "public"
+      },
+      "identity": "Wizard/Leyline Magic/HumblewoodTales",
+      "lane": "while-attuned",
+      "level": 3,
+      "name": "Elevated Sight",
+      "rank": 1,
+      "spellRef": {
+        "path": "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json",
+        "pointer": "/spell/1",
+        "sha256": "9e7bd2bdc5c42f402804f623e6423bcfda82026ef455c6b4f77a2f2a65b03111",
+        "sourceId": "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json#/spell/1",
+        "visibility": "public"
+      },
+      "terrain": "Grassland",
+      "uid": "Elevated Sight|HumblewoodCampaignSetting"
+    },
+    {
+      "authority": {
+        "path": "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json",
+        "pointer": "/subclassFeature/15",
+        "sha256": "1722659550249bb925b9ab2f98b3f74f6256525b967653c84ed7757b27eb6aaf",
+        "sourceId": "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json#/subclassFeature/15",
+        "visibility": "public"
+      },
+      "cell": {
+        "path": "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json",
+        "pointer": "/table/8/tables/6",
+        "sha256": "1722659550249bb925b9ab2f98b3f74f6256525b967653c84ed7757b27eb6aaf",
+        "sourceId": "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json#/table/8/tables/6",
+        "visibility": "public"
+      },
+      "identity": "Wizard/Leyline Magic/HumblewoodTales",
+      "lane": "while-attuned",
+      "level": 3,
+      "name": "Veil of Dusk",
+      "rank": 1,
+      "spellRef": {
+        "path": "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json",
+        "pointer": "/spell/9",
+        "sha256": "9e7bd2bdc5c42f402804f623e6423bcfda82026ef455c6b4f77a2f2a65b03111",
+        "sourceId": "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json#/spell/9",
+        "visibility": "public"
+      },
+      "terrain": "Swamp",
+      "uid": "Veil of Dusk|HumblewoodCampaignSetting"
+    }
+  ],
+  "observedClassification": {
+    "book_addition_not_a_preparation": 22,
+    "book_known_as_always": 1,
+    "choice_flattened": 4,
+    "conditional_encoding_flattened": 97,
+    "conditional_patron_route": 18,
+    "explicit_innate": 14,
+    "explicit_list_only": 164,
+    "explicit_prepared": 2164,
+    "explicit_spell_not_emitted": 7,
+    "known_labeled_always": 183,
+    "level_table_fallback_prepared": 70,
+    "prepared_table_row_not_emitted": 8,
+    "random_table_as_grant": 45,
+    "selector_not_scheduled": 203
+  },
+  "originalAudit": "1d90ea86c448419831a5c22e02f2efc46836ac43e396c50b3f3cf49b6a114ab7",
+  "paymentAuthority": false,
+  "program": "1b5554b4978b991b986086caaec78757caf192ce86bf5ce02ea60acabf5e92b4",
+  "rankingEligible": false,
+  "requiresChoice": [
+    {
+      "ability": "int",
+      "authority": {
+        "path": "5etools-src/data/class/class-rogue.json",
+        "pointer": "/subclassFeature/60",
+        "sha256": "a58cad58bb99170a89e98d460c7cf429a7e5ce7ce1eb6587f61617c1cd5459fb",
+        "sourceId": "5etools-src/data/class/class-rogue.json#/subclassFeature/60",
+        "visibility": "public"
+      },
+      "identity": "Rogue/Scion of the Three/FRHoF",
+      "lane": "allegiance-cantrip",
+      "level": 3,
+      "options": [
+        {
+          "deity": "Bane",
+          "name": "Minor Illusion",
+          "rank": 0,
+          "resistance": "Psychic",
+          "spellRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/237",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/237",
+            "visibility": "public"
+          },
+          "uid": "Minor Illusion|XPHB"
+        },
+        {
+          "deity": "Bhaal",
+          "name": "Blade Ward",
+          "rank": 0,
+          "resistance": "Poison",
+          "spellRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/34",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/34",
+            "visibility": "public"
+          },
+          "uid": "Blade Ward|XPHB"
+        },
+        {
+          "deity": "Myrkul",
+          "name": "Chill Touch",
+          "rank": 0,
+          "resistance": "Necrotic",
+          "spellRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/47",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/47",
+            "visibility": "public"
+          },
+          "uid": "Chill Touch|XPHB"
+        }
+      ],
+      "replacement": "finish-long-rest"
+    },
+    {
+      "ability": "cha",
+      "authority": {
+        "path": "5etools-homebrew/collection/Avantris; Crooked Moon.json",
+        "pointer": "/subclassFeature/157",
+        "sha256": "994180becfd0d128ab6d150f58cc5f3a0efc0f660852edaaf62e1639eb7dc0ee",
+        "sourceId": "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/157",
+        "visibility": "public"
+      },
+      "identity": "Rogue/Sinner/CrookedMoon24",
+      "lane": "one-cantrip",
+      "level": 3,
+      "options": [
+        {
+          "name": "Dancing Lights",
+          "rank": 0,
+          "spellRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/87",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/87",
+            "visibility": "public"
+          },
+          "uid": "Dancing Lights|XPHB"
+        },
+        {
+          "name": "Mage Hand",
+          "rank": 0,
+          "spellRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/217",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/217",
+            "visibility": "public"
+          },
+          "uid": "Mage Hand|XPHB"
+        },
+        {
+          "name": "Minor Illusion",
+          "rank": 0,
+          "spellRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/237",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/237",
+            "visibility": "public"
+          },
+          "uid": "Minor Illusion|XPHB"
+        },
+        {
+          "name": "Mysterious Presence",
+          "rank": 0,
+          "spellRef": {
+            "path": "5etools-homebrew/collection/Avantris; Crooked Moon.json",
+            "pointer": "/spell/59",
+            "sha256": "994180becfd0d128ab6d150f58cc5f3a0efc0f660852edaaf62e1639eb7dc0ee",
+            "sourceId": "5etools-homebrew/collection/Avantris; Crooked Moon.json#/spell/59",
+            "visibility": "public"
+          },
+          "uid": "Mysterious Presence|CrookedMoon24"
+        },
+        {
+          "name": "Prestidigitation",
+          "rank": 0,
+          "spellRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/270",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/270",
+            "visibility": "public"
+          },
+          "uid": "Prestidigitation|XPHB"
+        }
+      ]
+    },
+    {
+      "ability": "int",
+      "authority": {
+        "path": "5etools-unearthed-arcana/subclass/Unearthed Arcana - Fighter, Rogue, and Wizard.json",
+        "pointer": "/subclassFeature/15",
+        "sha256": "ff085c87663a50e56f9931dc3ea2232ebc1a060d42e6126627cdcae2f2aa975c",
+        "sourceId": "5etools-unearthed-arcana/subclass/Unearthed Arcana - Fighter, Rogue, and Wizard.json#/subclassFeature/15",
+        "visibility": "public"
+      },
+      "identity": "Wizard/Psionics (UA)/UAFighterRogueWizard",
+      "lane": "one-cantrip",
+      "level": 3,
+      "options": [
+        {
+          "name": "Friends",
+          "rank": 0,
+          "spellRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/155",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/155",
+            "visibility": "public"
+          },
+          "uid": "Friends|XPHB"
+        },
+        {
+          "name": "Mage Hand",
+          "rank": 0,
+          "spellRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/217",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/217",
+            "visibility": "public"
+          },
+          "uid": "Mage Hand|XPHB"
+        },
+        {
+          "name": "Message",
+          "rank": 0,
+          "spellRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/232",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/232",
+            "visibility": "public"
+          },
+          "uid": "Message|XPHB"
+        }
+      ]
+    },
+    {
+      "ability": "int",
+      "authority": {
+        "path": "5etools-unearthed-arcana/subclass/Unearthed Arcana - Fighter, Rogue, and Wizard.json",
+        "pointer": "/subclassFeature/21",
+        "sha256": "ff085c87663a50e56f9931dc3ea2232ebc1a060d42e6126627cdcae2f2aa975c",
+        "sourceId": "5etools-unearthed-arcana/subclass/Unearthed Arcana - Fighter, Rogue, and Wizard.json#/subclassFeature/21",
+        "visibility": "public"
+      },
+      "identity": "Wizard/Psionics (UA)/UAFighterRogueWizard",
+      "lane": "optional-book-and-once-per-long-rest",
+      "level": 10,
+      "options": [
+        {
+          "name": "Dominate Person",
+          "rank": 5,
+          "spellRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/111",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/111",
+            "visibility": "public"
+          },
+          "uid": "Dominate Person|XPHB"
+        },
+        {
+          "name": "Scrying",
+          "rank": 5,
+          "spellRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/296",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/296",
+            "visibility": "public"
+          },
+          "uid": "Scrying|XPHB"
+        },
+        {
+          "name": "Telekinesis",
+          "rank": 5,
+          "spellRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/348",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/348",
+            "visibility": "public"
+          },
+          "uid": "Telekinesis|XPHB"
+        }
+      ]
+    }
+  ],
+  "termsSource": "e82d04647f74b91266428dbbb07446126a0002feee15c0fdb3ff2c5f9ccbd733"
+}

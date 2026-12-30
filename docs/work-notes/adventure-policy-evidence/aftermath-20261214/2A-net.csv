@@ -1,0 +1,15 @@
+﻿rule,setting,order,comparison,pairs,survivalLow,survivalHigh,selfLow,selfHigh,alliesLow,alliesHigh,togetherLow,togetherHigh,exitLow,exitHigh,allOutLow,allOutHigh
+alternating,street,aid,plan-forward,32,-12.5,17.96875,0.0,6.25,-16.666667,21.875,0.0,0.0,-12.5,17.96875,0.0,0.0
+alternating,street,aid,plan-mundane,32,-32.03125,16.40625,-6.25,6.25,-40.625,19.791667,0.0,0.0,-32.03125,16.40625,0.0,0.0
+alternating,street,aid,plan-usual,32,-17.1875,17.96875,-3.125,6.25,-21.875,21.875,0.0,0.0,-17.1875,17.96875,0.0,0.0
+alternating,street,aid,reference,32,-18.75,16.40625,-6.25,6.25,-22.916667,19.791667,0.0,0.0,-18.75,16.40625,0.0,0.0
+alternating,street,fallBack,plan-aid,32,-17.1875,12.5,-6.25,3.125,-20.833333,15.625,0.0,0.0,-17.1875,12.5,0.0,0.0
+alternating,street,fallBack,plan-ordinaryBack,32,-21.09375,14.0625,-12.5,6.25,-23.958333,16.666667,0.0,0.0,-21.09375,14.0625,0.0,0.0
+alternating,street,fallBack,reference,32,-20.3125,12.5,-15.625,6.25,-21.875,14.583333,0.0,0.0,-20.3125,12.5,0.0,0.0
+square,street,aid,plan-forward,32,-6.25,23.4375,-18.75,12.5,-2.083333,27.083333,0.0,0.0,-6.25,23.4375,0.0,0.0
+square,street,aid,plan-mundane,32,-21.09375,26.5625,-12.5,18.75,-23.958333,29.166667,3.125,3.125,-21.09375,26.5625,3.125,3.125
+square,street,aid,plan-usual,32,-17.1875,25.0,-12.5,15.625,-18.75,28.125,0.0,0.0,-17.1875,25.0,0.0,0.0
+square,street,aid,reference,32,-13.28125,28.125,-18.75,18.75,-11.458333,31.25,3.125,3.125,-13.28125,28.125,3.125,3.125
+square,street,fallBack,plan-aid,32,-23.4375,12.5,-15.625,12.5,-26.041667,12.5,-3.125,-3.125,-23.4375,12.5,-3.125,-3.125
+square,street,fallBack,plan-ordinaryBack,32,-14.0625,20.3125,-9.375,18.75,-15.625,20.833333,0.0,0.0,-14.0625,20.3125,0.0,0.0
+square,street,fallBack,reference,32,-20.3125,18.75,-15.625,18.75,-21.875,18.75,0.0,0.0,-20.3125,18.75,0.0,0.0

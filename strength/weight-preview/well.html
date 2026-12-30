@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>井口下方五尺 · 冒险日 1A</title>
+<style>
+:root{color-scheme:light;--ink:#203830;--muted:#4e645f;--line:#c9d7cd;--teal:#146954;--accent:#894425;--tint:#edf3eb}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:28px clamp(15px,4vw,60px) 44px;max-width:1080px;background:#fafaf5;color:var(--ink);font:16px/1.7 system-ui,"Noto Sans SC",sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--teal);text-underline-offset:.23em}
+nav,footer,.inputs{display:flex;flex-wrap:wrap;gap:10px 24px}
+nav,footer{font-size:.93rem}
+header{margin:36px 0 28px;border-top:3px solid var(--teal);padding-top:18px}
+small,label,caption{font-size:.9rem;font-weight:650}
+small{color:var(--accent);letter-spacing:.06em}
+h1,h2,h3{line-height:1.32;margin:.36em 0 .5em}
+h1{font:700 clamp(1.9rem,5vw,3.2rem)/1.26 serif}
+h2{font-size:1.45rem}h3{font-size:1.12rem}
+p{margin:.5em 0;max-width:54em}p,.hint{color:var(--muted)}
+section{padding:24px 0;border-top:1px solid var(--line)}
+label{display:block;min-width:0}
+select{display:block;border:1px solid #90a99e;border-radius:6px;background:#fff;color:var(--ink);font:inherit;font-size:1rem;padding:9px;max-width:100%;margin:4px 0}
+select:focus-visible,a:focus-visible{outline:3px solid #cd8242;outline-offset:3px}
+.inputs{gap:8px 18px;align-items:end;margin:12px 0}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+article{border:1px solid var(--line);background:#fff;border-radius:9px;padding:16px 18px;min-width:0}
+.big{font-size:1.9em;line-height:1.4;font-weight:750;color:var(--teal)}
+em{font-style:normal;font-size:.96rem;color:var(--muted)}
+progress{width:100%;accent-color:var(--teal);display:block;height:13px;margin:7px 0 9px}
+.delta{background:var(--tint);border-left:4px solid var(--teal);padding:11px 14px;margin:12px 0}
+strong{color:var(--teal)}
+table{width:100%;border-collapse:collapse;margin:.6em 0}
+td,th{border-bottom:1px solid var(--line);padding:9px 6px;text-align:right}
+td:first-child,th:first-child{text-align:left}
+caption{text-align:left;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding-top:16px}
+@media(max-width:580px){body{font-size:15px}.cards{grid-template-columns:1fr}article{padding:10px 14px}table{font-size:.91rem;table-layout:fixed}td,th{padding:7px 3px;vertical-align:top}td:first-child,th:first-child{width:31%}.inputs label{flex-grow:1}select{width:100%}}
+
+:root{--hazard:#98401d;--grey:#c1cfc6}
+.bars{height:10px;border-radius:5px;overflow:hidden;background:#e9ece7;display:flex;margin:10px 0}
+.bars span:first-child{background:var(--teal)}
+.bars span:last-child{background:var(--grey)}
+.key{font-size:.9rem}
+.check{border-left:3px solid var(--hazard);padding-left:12px;margin-top:14px}
+.headline{display:flex;align-items:center;gap:20px}
+.headline>div{flex:1}
+.headline svg{width:148px;flex-shrink:0}
+.inputs label{flex:1 1 132px}
+select{width:100%}
+.wide{flex:2 1 320px!important}
+td,th{font-variant-numeric:tabular-nums} #slotPanel th:first-child,#steps th:first-child,#audit th:first-child{width:49%} td{overflow-wrap:anywhere}
+.mark{background:var(--tint)}
+p b{color:var(--ink)}
+@media(max-width:580px){.headline svg{display:none}.big{font-size:1.7em}h2{font-size:1.2rem}.cards{grid-template-columns:1fr 1fr;gap:8px}article{padding:11px}article h3{font-size:1rem}.big em{font-size:.8rem}.key{font-size:.87rem}}
+</style>
+<nav><a href="captive.html">官道生擒</a><a href="lane.html">← 井口让位</a><a href="#harm">坠落和救援</a><a href="#slots">法术位</a><a href="#roll">站位核查</a></nav>
+<header class="headline"><div><small>冒险日 1A　／　地精巢穴</small>
+<h1>井口下方五尺</h1>
+<p>守卫踩住井口，攀爬者再往上一步就能出井。他能腾出手来反击吗？如果他失去意识，下面的队友来得及接应吗？</p>
+</div>
+<svg viewBox="0 0 154 155" role="img" aria-label="井道位置示意，守卫在上方，攀爬者离井口五尺，离井底二十五尺">
+<path fill="#d9e1d3" d="M0 26h39v106H18v12h108v-12h-14V26h-3V16h-9v108H51V16H8v10Z"/>
+<path d="M8 16h43v108h49V16h24M22 132h101" stroke="#547164" stroke-width="2" fill="none"/>
+<path d="M113 16h13m-6 0v18m-7 0h13m-6 0v90m-7 0h13M60 34h40m-40 18h40m-40 18h40m-40 18h40m-40 18h40" fill="none" stroke="#859f8f" stroke-dasharray="3 2"/>
+<circle cx="75" cy="12" r="8" fill="#98401d"/><circle cx="75" cy="31" r="8" fill="#126951"/>
+<path d="M75 46v64m-5-5 5 6 5-6" fill="none" stroke="#98401d" stroke-width="1.8"/>
+<g font-size="11" fill="#29483c"><text x="125" y="30">5 尺</text><text x="124" y="83">25 尺</text><text x="17" y="12">井口</text><text x="64" y="152">井底</text></g></svg></header>
+<main>
+<div class="inputs">
+<label>开场<select id="set"><option value="repeat/all">新两批合计</option><option value="repeat/c">新第一批</option><option value="repeat/d">新第二批</option><option value="initial/all">原两批合计</option><option value="initial/a">原第一批</option><option value="initial/b">原第二批</option></select></label>
+<label>角色等级<select id="level"><option value="2">二级</option><option value="1">一级</option></select></label>
+<label>斜格量距<select id="grid"><option value="square">每格 5 尺</option><option value="alternating">交替 5／10 尺</option></select></label>
+<label class="wide">结算范围<select id="dice"><option value="current">修复站位，按实际返程结算</option><option value="before">修复站位，保留返程旧停点</option></select></label>
+<label class="wide">要比较的做法<select id="arm">
+<option value="exit">击倒守卫后，有余力就当轮出井</option>
+<option value="hands">严格限制井下出手，有条件就先退</option>
+<option value="open">可以交战，击倒守卫后等下轮</option>
+<option value="bump">当轮出井，坠落途中可能撞落同伴</option>
+<option value="sides">当轮出井，井底另有避让空间</option>
+<option value="reserve">当轮出井，不在井下交锋中用羽落术</option>
+<option value="noAid">当轮出井，不派人专程下井急救</option>
+<option value="cover">当轮出井，井沿给双方半身掩护</option>
+</select></label>
+</div>
+<p id="explain" class="check"></p>
+<p id="condition" class="hint"></p>
+<section aria-live="polite"><h2>把希尔达活着送回村</h2>
+<div class="cards" id="teams"></div>
+<p class="key">深绿为确认送回，灰绿为未决。分母包含未到井口的开场。两队各自决定行动，都按实际交付结算。</p>
+<div class="delta" id="net"></div>
+<div id="comparison"></div></section>
+<section id="harm"><h2>跌下去以后，谁受了影响？</h2>
+<div id="steps"></div>
+<p>这里只统计上层交锋期间的井道坠落和井底施救，另见<a href="../work-notes/well-20261221/home.csv.gz">返程施救记录</a>。坠落按人次计，途中碰撞不会多算一次落地。有人已经倒在井底时，才核对落地撞击。治疗与死亡豁免在原先攻顺序中继续。</p>
+<p class="check">生还看冒险者是否实际回到村庄。仍活着但没有确认回村的人单列。这里没有给冒险、救人或施法另外加减分。</p></section>
+<section id="slots"><h2>要为意外留一个法术位吗？</h2>
+<p>只看法师队，固定为有余力便当轮出井，并接完返程。保留组只在官道和 H6 停用会花掉最后一个法术位的魔法飞弹。护盾术和其他实际支出仍然允许。</p>
+<div id="slotPanel"></div>
+<p>“有余量”指进入上层交锋时还剩法术位。能看见坠落的人、满足施法条件且实际支付，才记录井中羽落术。</p></section>
+<section id="roll"><h2>为什么隔离旧结果？</h2>
+<p>旧程序让前段的敌人沿直线接近，有时会停在倒地角色的位置上。两套量距都用了这段旧程序。现已从官道开始重跑，按所选量距付费，队员、敌人和人质各自占位。</p>
+<div id="audit"></div><p class="key">这里按所选等级和量距合并同组两批，零距离攻击按出现的场数计。旧结果只用来检验程序，不用于职业比较。</p></section>
+</main>
+<footer><a href="../work-notes/2026-12-21-well.md">裁定与现场复盘</a><a href="../work-notes/well-20261221/falls.csv">交战坠落</a><a href="../work-notes/well-20261221/paired-current.csv">同场净增</a><a href="../work-notes/well-20261221/history-current.csv">方向汇总</a></footer>
+<script>
+'use strict';
+const data=@@DATA@@;
+const id=k=>document.getElementById(k),value=k=>id(k).value,sign=n=>n>0?'+'+n:String(n);
+const table=(title,cols,rows)=>'<table><caption>'+title+'</caption><thead><tr>'+cols.map(c=>'<th scope="col">'+c+'</th>').join('')+'</tr></thead><tbody>'+rows.map(([name,...cells])=>'<tr><th scope="row">'+name+'</th>'+cells.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+function update(){
+ const cohort=[value('set'),value('grid'),value('level')].join('/'),mode=value('dice'),arm=value('arm');
+ const group=k=>['full','ref'].map(role=>data.teams[[mode,cohort,k,role].join('/')]);
+ const [a,b]=group(arm),n=a[0],delta=a[1]-b[1];
+ id('explain').textContent=mode==='current'?'会合后按实际位置施救。有人死亡时，仍查幸存者能否把凭据交给叶米克并送人回村。':'对照组在部分返程伤亡处提前停止。表中的未决保留原样。';
+ id('condition').textContent=(value('grid')===data.primary?'主量距':'量距对照')+' · 每队 '+n+' 场。'+({exit:'当轮剩余移动必须够再爬五尺，通常需付十尺移动。',hands:'不给井下攻击机会，能退就用撤离回到十尺深处。',open:'守卫倒下后的空位可能被其他敌人抢先占住。',bump:'额外压力对照。途经同伴时做敏捷豁免，失败可能一起坠落。',sides:'只取消井底的撞击，坠落者自行承担落地伤害。',reserve:'此前的自行防坠保持原样，交锋中关闭井道救援用的羽落术。',noAid:'已经在井底的人仍会施救。',cover:'对穿过井沿的攻击加 2 点防护等级。'})[arm];
+ id('teams').innerHTML=[a,b].map((v,i)=>'<article><h3>'+(i?'普通替补队':'法师队')+'</h3><div class="big">'+v[1]+' <em>／ '+n+' 场</em></div><div class="bars"><span style="width:'+100*v[1]/n+'%"></span><span style="width:'+100*v[2]/n+'%"></span></div>未决 '+v[2]+' 场</article>').join('');
+ id('net').innerHTML='送回净增 <strong>'+sign(delta)+' 场</strong>。若将未决分别向两端放宽，差值范围为 '+sign(delta-b[2])+' 到 '+sign(delta+a[2])+' 场。';
+ id('comparison').innerHTML=table('相同开场，分别结算',['应对','法师队','替补队','差值'],[['按上方选择',a[1],b[1],sign(delta)],...['hands','open','exit'].filter(k=>k!==arm).map(k=>{
+  const [x,y]=group(k);return [{hands:'限制出手',open:'下轮出井',exit:'当轮出井'}[k],x[1],y[1],sign(x[1]-y[1])];
+ })]);
+ const labels=['接触守卫的场数','守卫向下攻击次数','击倒后当轮出井人次','坠落人次','被打昏后坠落人次','途中被撞落人次','撞到井底同伴次数','因坠落伤害增加的死亡豁免失败次数','井中羽落术次数','专程下井救援次数','交战中井底急救次数','确认回村人次','死亡人次','安危未定人次'];
+ id('steps').innerHTML=table('任务、伤亡和施救分别看',['本组记录','法师队','替补队'],labels.map((t,i)=>[t,a[3+i],b[3+i]]));
+ const use=data.slots[cohort+'/spend'],save=data.slots[cohort+'/hold'];
+ id('slotPanel').innerHTML=table('相同开场，每组 '+n+' 场',['法师队','照常使用','保留一格'],['能答复叶米克','实际进场','进场有余量','井中羽落术次数','确认送回'].map((s,j)=>[s,use[j+1],save[j+1]]));
+ const space=who=>data.space[[value('set').split('/')[0],value('grid'),value('level'),who].join('/')];
+ const u=space('full'),v=space('ref');
+ id('audit').innerHTML=table('每队 '+u[0]+' 场，独立核对前段',['检查项','法师队','替补队'],[
+ ['旧官道重叠',u[1],v[1]],['旧 H6 移动后重叠',u[3],v[3]],['旧零距离攻击',u[4],v[4]],
+ ['官道可留活口',u[7],v[7]],['新零距离攻击',0,0],['复核移动次数',u[5],v[5]],['复核攻击次数',u[6],v[6]]]);
+}
+id('grid').value=data.primary;
+document.querySelectorAll('select').forEach(e=>e.addEventListener('change',update));update();
+</script></html>

@@ -160,7 +160,12 @@ def public_data(scale):
         who=Subject(key,info['具名构筑'],'',info['20级组成'],'具名构筑','具名构筑','具名稿','',20)
         builds.append(Entry.measured(who,route,r['主副版本'],ENVIRONMENTS[r['环境']],r['Tier'],r['未舍入综合分'],r['综合分'],scale,r['综合档位']))
     audit_pairs(builds)
-    if len(printed)!=proof['careers'] or len(builds)!=2*proof['scores']:raise ValueError('missing build progressions')
+    from strength.build_scope import catalog, summary
+    active=summary(catalog())
+    expected={(v['identity'],routes.get(v['variant'],v['variant'])) for v in active['eligible']}
+    if (build_manifest.get('admission')!=active or set(printed)!=expected or
+            len(builds)!=2*active['scores'] or {(r.who.key,r.route) for r in builds}!=expected):
+        raise ValueError('missing or unqualified build progressions')
     return subjects,entries,main,builds,version,build_version
 
 
@@ -258,7 +263,7 @@ def render_public():
            '## 关联出版物','','关联书对照采用另一套实际开放的资源。原书结果见公开总览。','']
     for typ in ('本职','子职'):
         lines+=['### '+typ,'',*career_table([r for r in related if r.who.kind==typ],base=typ=='本职'),'']
-    lines+=['## 具名构筑','','15 份稿本共 16 条已测路线。CME 炮台的原稿主线与战士 2 级变体分别列出，四份稿本按原文前置补足 27 点购点。','',*career_table(named,extra=True)]
+    lines+=['## 具名构筑','',f'{len({r.who.key for r in named})} 篇构筑共 {len({(r.who.key,r.route) for r in named})} 条参评路线。微元素炮台的原稿主线与战士 2 级变体分别列出。Dora、Pistolero 和微元素炮台按原稿前提补足 27 点购点。','',*career_table(named,extra=True)]
     write_md(OUT/'其他路线.md',lines)
     write_csv(OUT/'公开全部分数.csv',[*entries,*builds])
     files=['README.md',*tiers,'其他路线.md','公开全部分数.csv']

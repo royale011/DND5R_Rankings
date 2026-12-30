@@ -1,0 +1,4862 @@
+{
+  "schema": "wizard-joint-support-v1",
+  "population_weights": null,
+  "formal_score": null,
+  "examples": [
+    {
+      "level": 10,
+      "now": 777600,
+      "seen": [
+        "control_for_martials:level1",
+        "control_for_martials:level2",
+        "control_for_martials:level3",
+        "control_for_martials:level4",
+        "control_for_martials:level5",
+        "control_for_martials:level6",
+        "control_for_martials:level7",
+        "control_for_martials:level8",
+        "control_for_martials:level9",
+        "control_for_martials:level10",
+        "control_for_martials:initial-preparation"
+      ],
+      "events": [
+        {
+          "id": "control_for_martials:level1",
+          "at": 0,
+          "wizard_level": 1,
+          "ordinary": [
+            "Shield|XPHB",
+            "Mage Armor|XPHB",
+            "Sleep|XPHB",
+            "Feather Fall|XPHB",
+            "Comprehend Languages|XPHB",
+            "Find Familiar|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "control_for_martials:level2",
+          "at": 86400,
+          "wizard_level": 2,
+          "ordinary": [
+            "Detect Magic|XPHB",
+            "Unseen Servant|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "control_for_martials:level3",
+          "at": 172800,
+          "wizard_level": 3,
+          "ordinary": [
+            "Web|XPHB",
+            "Misty Step|XPHB"
+          ],
+          "savant": [
+            "Augury|XPHB",
+            "See Invisibility|XPHB"
+          ]
+        },
+        {
+          "id": "control_for_martials:level4",
+          "at": 259200,
+          "wizard_level": 4,
+          "ordinary": [
+            "Invisibility|XPHB",
+            "Rope Trick|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "control_for_martials:level5",
+          "at": 345600,
+          "wizard_level": 5,
+          "ordinary": [
+            "Hypnotic Pattern|XPHB",
+            "Leomund's Tiny Hut|XPHB"
+          ],
+          "savant": [
+            "Clairvoyance|XPHB"
+          ]
+        },
+        {
+          "id": "control_for_martials:level6",
+          "at": 432000,
+          "wizard_level": 6,
+          "ordinary": [
+            "Slow|XPHB",
+            "Fly|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "control_for_martials:level7",
+          "at": 518400,
+          "wizard_level": 7,
+          "ordinary": [
+            "Polymorph|XPHB",
+            "Dimension Door|XPHB"
+          ],
+          "savant": [
+            "Divination|XPHB"
+          ]
+        },
+        {
+          "id": "control_for_martials:level8",
+          "at": 604800,
+          "wizard_level": 8,
+          "ordinary": [
+            "Arcane Eye|XPHB",
+            "Water Breathing|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "control_for_martials:level9",
+          "at": 691200,
+          "wizard_level": 9,
+          "ordinary": [
+            "Wall of Force|XPHB",
+            "Telekinesis|XPHB"
+          ],
+          "savant": [
+            "Scrying|XPHB"
+          ]
+        },
+        {
+          "id": "control_for_martials:level10",
+          "at": 777600,
+          "wizard_level": 10,
+          "ordinary": [
+            "Rary's Telepathic Bond|XPHB",
+            "Counterspell|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "control_for_martials:initial-preparation",
+          "at": 777600,
+          "ordinary": [
+            "Shield|XPHB",
+            "Mage Armor|XPHB",
+            "Web|XPHB",
+            "Misty Step|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Slow|XPHB",
+            "Fly|XPHB",
+            "Polymorph|XPHB",
+            "Dimension Door|XPHB",
+            "Arcane Eye|XPHB",
+            "Wall of Force|XPHB",
+            "Telekinesis|XPHB",
+            "Counterspell|XPHB",
+            "See Invisibility|XPHB",
+            "Feather Fall|XPHB"
+          ]
+        }
+      ],
+      "book": {
+        "Shield|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Mage Armor|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Sleep|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Feather Fall|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Comprehend Languages|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Find Familiar|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Detect Magic|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level2",
+            "wizard_level": 2,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Unseen Servant|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level2",
+            "wizard_level": 2,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Web|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Misty Step|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Augury|XPHB": [
+          {
+            "basis": "savant-initial",
+            "event_id": "control_for_martials:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/133",
+              "sha256": "7446e6b3569b77ea0e68fce23018592c1c9d063c0ed912118c0f95c0c0da03d5"
+            }
+          }
+        ],
+        "See Invisibility|XPHB": [
+          {
+            "basis": "savant-initial",
+            "event_id": "control_for_martials:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/133",
+              "sha256": "7446e6b3569b77ea0e68fce23018592c1c9d063c0ed912118c0f95c0c0da03d5"
+            }
+          }
+        ],
+        "Invisibility|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level4",
+            "wizard_level": 4,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Rope Trick|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level4",
+            "wizard_level": 4,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Hypnotic Pattern|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level5",
+            "wizard_level": 5,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Leomund's Tiny Hut|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level5",
+            "wizard_level": 5,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Clairvoyance|XPHB": [
+          {
+            "basis": "savant-new-slot-level",
+            "event_id": "control_for_martials:level5",
+            "wizard_level": 5,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/133",
+              "sha256": "7446e6b3569b77ea0e68fce23018592c1c9d063c0ed912118c0f95c0c0da03d5"
+            }
+          }
+        ],
+        "Slow|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level6",
+            "wizard_level": 6,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Fly|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level6",
+            "wizard_level": 6,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Polymorph|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level7",
+            "wizard_level": 7,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Dimension Door|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level7",
+            "wizard_level": 7,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Divination|XPHB": [
+          {
+            "basis": "savant-new-slot-level",
+            "event_id": "control_for_martials:level7",
+            "wizard_level": 7,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/133",
+              "sha256": "7446e6b3569b77ea0e68fce23018592c1c9d063c0ed912118c0f95c0c0da03d5"
+            }
+          }
+        ],
+        "Arcane Eye|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level8",
+            "wizard_level": 8,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Water Breathing|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level8",
+            "wizard_level": 8,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Wall of Force|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level9",
+            "wizard_level": 9,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Telekinesis|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level9",
+            "wizard_level": 9,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Scrying|XPHB": [
+          {
+            "basis": "savant-new-slot-level",
+            "event_id": "control_for_martials:level9",
+            "wizard_level": 9,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/133",
+              "sha256": "7446e6b3569b77ea0e68fce23018592c1c9d063c0ed912118c0f95c0c0da03d5"
+            }
+          }
+        ],
+        "Rary's Telepathic Bond|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level10",
+            "wizard_level": 10,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Counterspell|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level10",
+            "wizard_level": 10,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ]
+      },
+      "ordinary_paid": [
+        "Shield|XPHB",
+        "Mage Armor|XPHB",
+        "Sleep|XPHB",
+        "Feather Fall|XPHB",
+        "Comprehend Languages|XPHB",
+        "Find Familiar|XPHB",
+        "Detect Magic|XPHB",
+        "Unseen Servant|XPHB",
+        "Web|XPHB",
+        "Misty Step|XPHB",
+        "Invisibility|XPHB",
+        "Rope Trick|XPHB",
+        "Hypnotic Pattern|XPHB",
+        "Leomund's Tiny Hut|XPHB",
+        "Slow|XPHB",
+        "Fly|XPHB",
+        "Polymorph|XPHB",
+        "Dimension Door|XPHB",
+        "Arcane Eye|XPHB",
+        "Water Breathing|XPHB",
+        "Wall of Force|XPHB",
+        "Telekinesis|XPHB",
+        "Rary's Telepathic Bond|XPHB",
+        "Counterspell|XPHB"
+      ],
+      "savant_paid": [
+        "Augury|XPHB",
+        "See Invisibility|XPHB",
+        "Clairvoyance|XPHB",
+        "Divination|XPHB",
+        "Scrying|XPHB"
+      ],
+      "always": {},
+      "prepared": [
+        "Shield|XPHB",
+        "Mage Armor|XPHB",
+        "Web|XPHB",
+        "Misty Step|XPHB",
+        "Hypnotic Pattern|XPHB",
+        "Slow|XPHB",
+        "Fly|XPHB",
+        "Polymorph|XPHB",
+        "Dimension Door|XPHB",
+        "Arcane Eye|XPHB",
+        "Wall of Force|XPHB",
+        "Telekinesis|XPHB",
+        "Counterspell|XPHB",
+        "See Invisibility|XPHB",
+        "Feather Fall|XPHB"
+      ],
+      "information": [],
+      "texts": {},
+      "money_gp": null,
+      "history": [
+        {
+          "id": "control_for_martials:level1",
+          "at": 0,
+          "wizard_level": 1,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Shield|XPHB",
+            "Mage Armor|XPHB",
+            "Sleep|XPHB",
+            "Feather Fall|XPHB",
+            "Comprehend Languages|XPHB",
+            "Find Familiar|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "control_for_martials:level2",
+          "at": 86400,
+          "wizard_level": 2,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Detect Magic|XPHB",
+            "Unseen Servant|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "control_for_martials:level3",
+          "at": 172800,
+          "wizard_level": 3,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Web|XPHB",
+            "Misty Step|XPHB"
+          ],
+          "savant": [
+            "Augury|XPHB",
+            "See Invisibility|XPHB"
+          ],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "control_for_martials:level4",
+          "at": 259200,
+          "wizard_level": 4,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Invisibility|XPHB",
+            "Rope Trick|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "control_for_martials:level5",
+          "at": 345600,
+          "wizard_level": 5,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Hypnotic Pattern|XPHB",
+            "Leomund's Tiny Hut|XPHB"
+          ],
+          "savant": [
+            "Clairvoyance|XPHB"
+          ],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "control_for_martials:level6",
+          "at": 432000,
+          "wizard_level": 6,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Slow|XPHB",
+            "Fly|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "control_for_martials:level7",
+          "at": 518400,
+          "wizard_level": 7,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Polymorph|XPHB",
+            "Dimension Door|XPHB"
+          ],
+          "savant": [
+            "Divination|XPHB"
+          ],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "control_for_martials:level8",
+          "at": 604800,
+          "wizard_level": 8,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Arcane Eye|XPHB",
+            "Water Breathing|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "control_for_martials:level9",
+          "at": 691200,
+          "wizard_level": 9,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Wall of Force|XPHB",
+            "Telekinesis|XPHB"
+          ],
+          "savant": [
+            "Scrying|XPHB"
+          ],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "control_for_martials:level10",
+          "at": 777600,
+          "wizard_level": 10,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Rary's Telepathic Bond|XPHB",
+            "Counterspell|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        }
+      ],
+      "last_lr": null,
+      "occupied": [],
+      "execution_bound": false,
+      "native_receipts": null,
+      "formal_score": null,
+      "population_probability": null,
+      "scope": "Wizard leveled-book/preparation choices only; not full character, effects, XP, rests, copying or custody execution",
+      "savant_level3": "initial-two",
+      "subclass": "Diviner",
+      "policy": {
+        "allowed_books": [
+          "XPHB"
+        ],
+        "sample_date": "2026-12-10",
+        "history_mode": "initial-reconstruction"
+      },
+      "intended_use": "candidate support and development sensitivity comparison, not frequency-weighted ability ranking",
+      "confirmation_environment_status": "not evaluated; confirmation must use environments not used to develop these choices",
+      "ritual_book": [
+        "Comprehend Languages|XPHB",
+        "Find Familiar|XPHB",
+        "Detect Magic|XPHB",
+        "Unseen Servant|XPHB",
+        "Augury|XPHB",
+        "Leomund's Tiny Hut|XPHB",
+        "Divination|XPHB",
+        "Water Breathing|XPHB",
+        "Rary's Telepathic Bond|XPHB"
+      ],
+      "unbound": [
+        "18+ Mastery/Signature",
+        "other origins/feats/species/cantrip choices",
+        "native information/rest/copy/custody/payment",
+        "subclass effects and independent free-use payment"
+      ],
+      "profile": "control_for_martials",
+      "condition": "队伍主要由武器角色组成；另一来源未承诺提供侦察仪式或主要控制；无已知外部文本供应。",
+      "support_refs": [
+        "c10",
+        "c7",
+        "budget"
+      ],
+      "ordering_status": "authored conditional sensitivity example, not observed frequency",
+      "weight": null,
+      "other_build_choices": "not sampled or modified; no species/origin/feat grant is inferred"
+    },
+    {
+      "level": 10,
+      "now": 777600,
+      "seen": [
+        "control_for_martials:level1",
+        "control_for_martials:level2",
+        "control_for_martials:level3",
+        "control_for_martials:level4",
+        "control_for_martials:level5",
+        "control_for_martials:level6",
+        "control_for_martials:level7",
+        "control_for_martials:level8",
+        "control_for_martials:level9",
+        "control_for_martials:level10",
+        "control_for_martials:initial-preparation"
+      ],
+      "events": [
+        {
+          "id": "control_for_martials:level1",
+          "at": 0,
+          "wizard_level": 1,
+          "ordinary": [
+            "Shield|XPHB",
+            "Mage Armor|XPHB",
+            "Sleep|XPHB",
+            "Feather Fall|XPHB",
+            "Comprehend Languages|XPHB",
+            "Find Familiar|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "control_for_martials:level2",
+          "at": 86400,
+          "wizard_level": 2,
+          "ordinary": [
+            "Detect Magic|XPHB",
+            "Unseen Servant|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "control_for_martials:level3",
+          "at": 172800,
+          "wizard_level": 3,
+          "ordinary": [
+            "Web|XPHB",
+            "Misty Step|XPHB"
+          ],
+          "savant": [
+            "Augury|XPHB",
+            "See Invisibility|XPHB",
+            "Detect Thoughts|XPHB"
+          ]
+        },
+        {
+          "id": "control_for_martials:level4",
+          "at": 259200,
+          "wizard_level": 4,
+          "ordinary": [
+            "Invisibility|XPHB",
+            "Rope Trick|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "control_for_martials:level5",
+          "at": 345600,
+          "wizard_level": 5,
+          "ordinary": [
+            "Hypnotic Pattern|XPHB",
+            "Leomund's Tiny Hut|XPHB"
+          ],
+          "savant": [
+            "Clairvoyance|XPHB"
+          ]
+        },
+        {
+          "id": "control_for_martials:level6",
+          "at": 432000,
+          "wizard_level": 6,
+          "ordinary": [
+            "Slow|XPHB",
+            "Fly|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "control_for_martials:level7",
+          "at": 518400,
+          "wizard_level": 7,
+          "ordinary": [
+            "Polymorph|XPHB",
+            "Dimension Door|XPHB"
+          ],
+          "savant": [
+            "Divination|XPHB"
+          ]
+        },
+        {
+          "id": "control_for_martials:level8",
+          "at": 604800,
+          "wizard_level": 8,
+          "ordinary": [
+            "Arcane Eye|XPHB",
+            "Water Breathing|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "control_for_martials:level9",
+          "at": 691200,
+          "wizard_level": 9,
+          "ordinary": [
+            "Wall of Force|XPHB",
+            "Telekinesis|XPHB"
+          ],
+          "savant": [
+            "Scrying|XPHB"
+          ]
+        },
+        {
+          "id": "control_for_martials:level10",
+          "at": 777600,
+          "wizard_level": 10,
+          "ordinary": [
+            "Rary's Telepathic Bond|XPHB",
+            "Counterspell|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "control_for_martials:initial-preparation",
+          "at": 777600,
+          "ordinary": [
+            "Shield|XPHB",
+            "Mage Armor|XPHB",
+            "Web|XPHB",
+            "Misty Step|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Slow|XPHB",
+            "Fly|XPHB",
+            "Polymorph|XPHB",
+            "Dimension Door|XPHB",
+            "Arcane Eye|XPHB",
+            "Wall of Force|XPHB",
+            "Telekinesis|XPHB",
+            "Counterspell|XPHB",
+            "See Invisibility|XPHB",
+            "Feather Fall|XPHB"
+          ]
+        }
+      ],
+      "book": {
+        "Shield|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Mage Armor|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Sleep|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Feather Fall|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Comprehend Languages|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Find Familiar|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Detect Magic|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level2",
+            "wizard_level": 2,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Unseen Servant|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level2",
+            "wizard_level": 2,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Web|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Misty Step|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Augury|XPHB": [
+          {
+            "basis": "savant-initial",
+            "event_id": "control_for_martials:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/133",
+              "sha256": "7446e6b3569b77ea0e68fce23018592c1c9d063c0ed912118c0f95c0c0da03d5"
+            }
+          }
+        ],
+        "See Invisibility|XPHB": [
+          {
+            "basis": "savant-initial",
+            "event_id": "control_for_martials:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/133",
+              "sha256": "7446e6b3569b77ea0e68fce23018592c1c9d063c0ed912118c0f95c0c0da03d5"
+            }
+          }
+        ],
+        "Detect Thoughts|XPHB": [
+          {
+            "basis": "savant-new-slot-level",
+            "event_id": "control_for_martials:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/133",
+              "sha256": "7446e6b3569b77ea0e68fce23018592c1c9d063c0ed912118c0f95c0c0da03d5"
+            }
+          }
+        ],
+        "Invisibility|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level4",
+            "wizard_level": 4,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Rope Trick|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level4",
+            "wizard_level": 4,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Hypnotic Pattern|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level5",
+            "wizard_level": 5,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Leomund's Tiny Hut|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level5",
+            "wizard_level": 5,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Clairvoyance|XPHB": [
+          {
+            "basis": "savant-new-slot-level",
+            "event_id": "control_for_martials:level5",
+            "wizard_level": 5,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/133",
+              "sha256": "7446e6b3569b77ea0e68fce23018592c1c9d063c0ed912118c0f95c0c0da03d5"
+            }
+          }
+        ],
+        "Slow|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level6",
+            "wizard_level": 6,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Fly|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level6",
+            "wizard_level": 6,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Polymorph|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level7",
+            "wizard_level": 7,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Dimension Door|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level7",
+            "wizard_level": 7,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Divination|XPHB": [
+          {
+            "basis": "savant-new-slot-level",
+            "event_id": "control_for_martials:level7",
+            "wizard_level": 7,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/133",
+              "sha256": "7446e6b3569b77ea0e68fce23018592c1c9d063c0ed912118c0f95c0c0da03d5"
+            }
+          }
+        ],
+        "Arcane Eye|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level8",
+            "wizard_level": 8,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Water Breathing|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level8",
+            "wizard_level": 8,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Wall of Force|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level9",
+            "wizard_level": 9,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Telekinesis|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level9",
+            "wizard_level": 9,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Scrying|XPHB": [
+          {
+            "basis": "savant-new-slot-level",
+            "event_id": "control_for_martials:level9",
+            "wizard_level": 9,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/133",
+              "sha256": "7446e6b3569b77ea0e68fce23018592c1c9d063c0ed912118c0f95c0c0da03d5"
+            }
+          }
+        ],
+        "Rary's Telepathic Bond|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level10",
+            "wizard_level": 10,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Counterspell|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "control_for_martials:level10",
+            "wizard_level": 10,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ]
+      },
+      "ordinary_paid": [
+        "Shield|XPHB",
+        "Mage Armor|XPHB",
+        "Sleep|XPHB",
+        "Feather Fall|XPHB",
+        "Comprehend Languages|XPHB",
+        "Find Familiar|XPHB",
+        "Detect Magic|XPHB",
+        "Unseen Servant|XPHB",
+        "Web|XPHB",
+        "Misty Step|XPHB",
+        "Invisibility|XPHB",
+        "Rope Trick|XPHB",
+        "Hypnotic Pattern|XPHB",
+        "Leomund's Tiny Hut|XPHB",
+        "Slow|XPHB",
+        "Fly|XPHB",
+        "Polymorph|XPHB",
+        "Dimension Door|XPHB",
+        "Arcane Eye|XPHB",
+        "Water Breathing|XPHB",
+        "Wall of Force|XPHB",
+        "Telekinesis|XPHB",
+        "Rary's Telepathic Bond|XPHB",
+        "Counterspell|XPHB"
+      ],
+      "savant_paid": [
+        "Augury|XPHB",
+        "See Invisibility|XPHB",
+        "Detect Thoughts|XPHB",
+        "Clairvoyance|XPHB",
+        "Divination|XPHB",
+        "Scrying|XPHB"
+      ],
+      "always": {},
+      "prepared": [
+        "Shield|XPHB",
+        "Mage Armor|XPHB",
+        "Web|XPHB",
+        "Misty Step|XPHB",
+        "Hypnotic Pattern|XPHB",
+        "Slow|XPHB",
+        "Fly|XPHB",
+        "Polymorph|XPHB",
+        "Dimension Door|XPHB",
+        "Arcane Eye|XPHB",
+        "Wall of Force|XPHB",
+        "Telekinesis|XPHB",
+        "Counterspell|XPHB",
+        "See Invisibility|XPHB",
+        "Feather Fall|XPHB"
+      ],
+      "information": [],
+      "texts": {},
+      "money_gp": null,
+      "history": [
+        {
+          "id": "control_for_martials:level1",
+          "at": 0,
+          "wizard_level": 1,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Shield|XPHB",
+            "Mage Armor|XPHB",
+            "Sleep|XPHB",
+            "Feather Fall|XPHB",
+            "Comprehend Languages|XPHB",
+            "Find Familiar|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "control_for_martials:level2",
+          "at": 86400,
+          "wizard_level": 2,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Detect Magic|XPHB",
+            "Unseen Servant|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "control_for_martials:level3",
+          "at": 172800,
+          "wizard_level": 3,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Web|XPHB",
+            "Misty Step|XPHB"
+          ],
+          "savant": [
+            "Augury|XPHB",
+            "See Invisibility|XPHB",
+            "Detect Thoughts|XPHB"
+          ],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "control_for_martials:level4",
+          "at": 259200,
+          "wizard_level": 4,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Invisibility|XPHB",
+            "Rope Trick|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "control_for_martials:level5",
+          "at": 345600,
+          "wizard_level": 5,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Hypnotic Pattern|XPHB",
+            "Leomund's Tiny Hut|XPHB"
+          ],
+          "savant": [
+            "Clairvoyance|XPHB"
+          ],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "control_for_martials:level6",
+          "at": 432000,
+          "wizard_level": 6,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Slow|XPHB",
+            "Fly|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "control_for_martials:level7",
+          "at": 518400,
+          "wizard_level": 7,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Polymorph|XPHB",
+            "Dimension Door|XPHB"
+          ],
+          "savant": [
+            "Divination|XPHB"
+          ],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "control_for_martials:level8",
+          "at": 604800,
+          "wizard_level": 8,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Arcane Eye|XPHB",
+            "Water Breathing|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "control_for_martials:level9",
+          "at": 691200,
+          "wizard_level": 9,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Wall of Force|XPHB",
+            "Telekinesis|XPHB"
+          ],
+          "savant": [
+            "Scrying|XPHB"
+          ],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "control_for_martials:level10",
+          "at": 777600,
+          "wizard_level": 10,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Rary's Telepathic Bond|XPHB",
+            "Counterspell|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        }
+      ],
+      "last_lr": null,
+      "occupied": [],
+      "execution_bound": false,
+      "native_receipts": null,
+      "formal_score": null,
+      "population_probability": null,
+      "scope": "Wizard leveled-book/preparation choices only; not full character, effects, XP, rests, copying or custody execution",
+      "savant_level3": "initial-two-plus-new-slot",
+      "subclass": "Diviner",
+      "policy": {
+        "allowed_books": [
+          "XPHB"
+        ],
+        "sample_date": "2026-12-10",
+        "history_mode": "initial-reconstruction"
+      },
+      "intended_use": "candidate support and development sensitivity comparison, not frequency-weighted ability ranking",
+      "confirmation_environment_status": "not evaluated; confirmation must use environments not used to develop these choices",
+      "ritual_book": [
+        "Comprehend Languages|XPHB",
+        "Find Familiar|XPHB",
+        "Detect Magic|XPHB",
+        "Unseen Servant|XPHB",
+        "Augury|XPHB",
+        "Leomund's Tiny Hut|XPHB",
+        "Divination|XPHB",
+        "Water Breathing|XPHB",
+        "Rary's Telepathic Bond|XPHB"
+      ],
+      "unbound": [
+        "18+ Mastery/Signature",
+        "other origins/feats/species/cantrip choices",
+        "native information/rest/copy/custody/payment",
+        "subclass effects and independent free-use payment"
+      ],
+      "profile": "control_for_martials",
+      "condition": "队伍主要由武器角色组成；另一来源未承诺提供侦察仪式或主要控制；无已知外部文本供应。",
+      "support_refs": [
+        "c10",
+        "c7",
+        "budget"
+      ],
+      "ordering_status": "authored conditional sensitivity example, not observed frequency",
+      "weight": null,
+      "other_build_choices": "not sampled or modified; no species/origin/feat grant is inferred"
+    },
+    {
+      "level": 10,
+      "now": 777600,
+      "seen": [
+        "damage_with_other_control:level1",
+        "damage_with_other_control:level2",
+        "damage_with_other_control:level3",
+        "damage_with_other_control:level4",
+        "damage_with_other_control:level5",
+        "damage_with_other_control:level6",
+        "damage_with_other_control:level7",
+        "damage_with_other_control:level8",
+        "damage_with_other_control:level9",
+        "damage_with_other_control:level10",
+        "damage_with_other_control:initial-preparation"
+      ],
+      "events": [
+        {
+          "id": "damage_with_other_control:level1",
+          "at": 0,
+          "wizard_level": 1,
+          "ordinary": [
+            "Detect Magic|XPHB",
+            "Feather Fall|XPHB",
+            "Mage Armor|XPHB",
+            "Magic Missile|XPHB",
+            "Sleep|XPHB",
+            "Thunderwave|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "damage_with_other_control:level2",
+          "at": 86400,
+          "wizard_level": 2,
+          "ordinary": [
+            "Shield|XPHB",
+            "Find Familiar|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "damage_with_other_control:level3",
+          "at": 172800,
+          "wizard_level": 3,
+          "ordinary": [
+            "Web|XPHB",
+            "Misty Step|XPHB"
+          ],
+          "savant": [
+            "Scorching Ray|XPHB",
+            "Shatter|XPHB"
+          ]
+        },
+        {
+          "id": "damage_with_other_control:level4",
+          "at": 259200,
+          "wizard_level": 4,
+          "ordinary": [
+            "Mirror Image|XPHB",
+            "Invisibility|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "damage_with_other_control:level5",
+          "at": 345600,
+          "wizard_level": 5,
+          "ordinary": [
+            "Fly|XPHB",
+            "Hypnotic Pattern|XPHB"
+          ],
+          "savant": [
+            "Fireball|XPHB"
+          ]
+        },
+        {
+          "id": "damage_with_other_control:level6",
+          "at": 432000,
+          "wizard_level": 6,
+          "ordinary": [
+            "Counterspell|XPHB",
+            "Leomund's Tiny Hut|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "damage_with_other_control:level7",
+          "at": 518400,
+          "wizard_level": 7,
+          "ordinary": [
+            "Dimension Door|XPHB",
+            "Polymorph|XPHB"
+          ],
+          "savant": [
+            "Wall of Fire|XPHB"
+          ]
+        },
+        {
+          "id": "damage_with_other_control:level8",
+          "at": 604800,
+          "wizard_level": 8,
+          "ordinary": [
+            "Greater Invisibility|XPHB",
+            "Rope Trick|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "damage_with_other_control:level9",
+          "at": 691200,
+          "wizard_level": 9,
+          "ordinary": [
+            "Wall of Force|XPHB",
+            "Rary's Telepathic Bond|XPHB"
+          ],
+          "savant": [
+            "Cone of Cold|XPHB"
+          ]
+        },
+        {
+          "id": "damage_with_other_control:level10",
+          "at": 777600,
+          "wizard_level": 10,
+          "ordinary": [
+            "Synaptic Static|XPHB",
+            "Dispel Magic|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "damage_with_other_control:initial-preparation",
+          "at": 777600,
+          "ordinary": [
+            "Shield|XPHB",
+            "Mage Armor|XPHB",
+            "Magic Missile|XPHB",
+            "Misty Step|XPHB",
+            "Scorching Ray|XPHB",
+            "Mirror Image|XPHB",
+            "Fly|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Counterspell|XPHB",
+            "Dimension Door|XPHB",
+            "Polymorph|XPHB",
+            "Wall of Force|XPHB",
+            "Synaptic Static|XPHB",
+            "Dispel Magic|XPHB",
+            "Fireball|XPHB"
+          ]
+        }
+      ],
+      "book": {
+        "Detect Magic|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Feather Fall|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Mage Armor|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Magic Missile|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Sleep|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Thunderwave|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Shield|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level2",
+            "wizard_level": 2,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Find Familiar|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level2",
+            "wizard_level": 2,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Web|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Misty Step|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Scorching Ray|XPHB": [
+          {
+            "basis": "savant-initial",
+            "event_id": "damage_with_other_control:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/139",
+              "sha256": "005737aead28c92db0f79e64850a449d257000e77da2d82d64fe707ec4a42482"
+            }
+          }
+        ],
+        "Shatter|XPHB": [
+          {
+            "basis": "savant-initial",
+            "event_id": "damage_with_other_control:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/139",
+              "sha256": "005737aead28c92db0f79e64850a449d257000e77da2d82d64fe707ec4a42482"
+            }
+          }
+        ],
+        "Mirror Image|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level4",
+            "wizard_level": 4,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Invisibility|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level4",
+            "wizard_level": 4,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Fly|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level5",
+            "wizard_level": 5,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Hypnotic Pattern|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level5",
+            "wizard_level": 5,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Fireball|XPHB": [
+          {
+            "basis": "savant-new-slot-level",
+            "event_id": "damage_with_other_control:level5",
+            "wizard_level": 5,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/139",
+              "sha256": "005737aead28c92db0f79e64850a449d257000e77da2d82d64fe707ec4a42482"
+            }
+          }
+        ],
+        "Counterspell|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level6",
+            "wizard_level": 6,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Leomund's Tiny Hut|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level6",
+            "wizard_level": 6,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Dimension Door|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level7",
+            "wizard_level": 7,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Polymorph|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level7",
+            "wizard_level": 7,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Wall of Fire|XPHB": [
+          {
+            "basis": "savant-new-slot-level",
+            "event_id": "damage_with_other_control:level7",
+            "wizard_level": 7,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/139",
+              "sha256": "005737aead28c92db0f79e64850a449d257000e77da2d82d64fe707ec4a42482"
+            }
+          }
+        ],
+        "Greater Invisibility|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level8",
+            "wizard_level": 8,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Rope Trick|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level8",
+            "wizard_level": 8,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Wall of Force|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level9",
+            "wizard_level": 9,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Rary's Telepathic Bond|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level9",
+            "wizard_level": 9,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Cone of Cold|XPHB": [
+          {
+            "basis": "savant-new-slot-level",
+            "event_id": "damage_with_other_control:level9",
+            "wizard_level": 9,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/139",
+              "sha256": "005737aead28c92db0f79e64850a449d257000e77da2d82d64fe707ec4a42482"
+            }
+          }
+        ],
+        "Synaptic Static|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level10",
+            "wizard_level": 10,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Dispel Magic|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level10",
+            "wizard_level": 10,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ]
+      },
+      "ordinary_paid": [
+        "Detect Magic|XPHB",
+        "Feather Fall|XPHB",
+        "Mage Armor|XPHB",
+        "Magic Missile|XPHB",
+        "Sleep|XPHB",
+        "Thunderwave|XPHB",
+        "Shield|XPHB",
+        "Find Familiar|XPHB",
+        "Web|XPHB",
+        "Misty Step|XPHB",
+        "Mirror Image|XPHB",
+        "Invisibility|XPHB",
+        "Fly|XPHB",
+        "Hypnotic Pattern|XPHB",
+        "Counterspell|XPHB",
+        "Leomund's Tiny Hut|XPHB",
+        "Dimension Door|XPHB",
+        "Polymorph|XPHB",
+        "Greater Invisibility|XPHB",
+        "Rope Trick|XPHB",
+        "Wall of Force|XPHB",
+        "Rary's Telepathic Bond|XPHB",
+        "Synaptic Static|XPHB",
+        "Dispel Magic|XPHB"
+      ],
+      "savant_paid": [
+        "Scorching Ray|XPHB",
+        "Shatter|XPHB",
+        "Fireball|XPHB",
+        "Wall of Fire|XPHB",
+        "Cone of Cold|XPHB"
+      ],
+      "always": {},
+      "prepared": [
+        "Shield|XPHB",
+        "Mage Armor|XPHB",
+        "Magic Missile|XPHB",
+        "Misty Step|XPHB",
+        "Scorching Ray|XPHB",
+        "Mirror Image|XPHB",
+        "Fly|XPHB",
+        "Hypnotic Pattern|XPHB",
+        "Counterspell|XPHB",
+        "Dimension Door|XPHB",
+        "Polymorph|XPHB",
+        "Wall of Force|XPHB",
+        "Synaptic Static|XPHB",
+        "Dispel Magic|XPHB",
+        "Fireball|XPHB"
+      ],
+      "information": [],
+      "texts": {},
+      "money_gp": null,
+      "history": [
+        {
+          "id": "damage_with_other_control:level1",
+          "at": 0,
+          "wizard_level": 1,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Detect Magic|XPHB",
+            "Feather Fall|XPHB",
+            "Mage Armor|XPHB",
+            "Magic Missile|XPHB",
+            "Sleep|XPHB",
+            "Thunderwave|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "damage_with_other_control:level2",
+          "at": 86400,
+          "wizard_level": 2,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Shield|XPHB",
+            "Find Familiar|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "damage_with_other_control:level3",
+          "at": 172800,
+          "wizard_level": 3,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Web|XPHB",
+            "Misty Step|XPHB"
+          ],
+          "savant": [
+            "Scorching Ray|XPHB",
+            "Shatter|XPHB"
+          ],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "damage_with_other_control:level4",
+          "at": 259200,
+          "wizard_level": 4,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Mirror Image|XPHB",
+            "Invisibility|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "damage_with_other_control:level5",
+          "at": 345600,
+          "wizard_level": 5,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Fly|XPHB",
+            "Hypnotic Pattern|XPHB"
+          ],
+          "savant": [
+            "Fireball|XPHB"
+          ],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "damage_with_other_control:level6",
+          "at": 432000,
+          "wizard_level": 6,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Counterspell|XPHB",
+            "Leomund's Tiny Hut|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "damage_with_other_control:level7",
+          "at": 518400,
+          "wizard_level": 7,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Dimension Door|XPHB",
+            "Polymorph|XPHB"
+          ],
+          "savant": [
+            "Wall of Fire|XPHB"
+          ],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "damage_with_other_control:level8",
+          "at": 604800,
+          "wizard_level": 8,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Greater Invisibility|XPHB",
+            "Rope Trick|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "damage_with_other_control:level9",
+          "at": 691200,
+          "wizard_level": 9,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Wall of Force|XPHB",
+            "Rary's Telepathic Bond|XPHB"
+          ],
+          "savant": [
+            "Cone of Cold|XPHB"
+          ],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "damage_with_other_control:level10",
+          "at": 777600,
+          "wizard_level": 10,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Synaptic Static|XPHB",
+            "Dispel Magic|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        }
+      ],
+      "last_lr": null,
+      "occupied": [],
+      "execution_bound": false,
+      "native_receipts": null,
+      "formal_score": null,
+      "population_probability": null,
+      "scope": "Wizard leveled-book/preparation choices only; not full character, effects, XP, rests, copying or custody execution",
+      "savant_level3": "initial-two",
+      "subclass": "Evoker",
+      "policy": {
+        "allowed_books": [
+          "XPHB"
+        ],
+        "sample_date": "2026-12-10",
+        "history_mode": "initial-reconstruction"
+      },
+      "intended_use": "candidate support and development sensitivity comparison, not frequency-weighted ability ranking",
+      "confirmation_environment_status": "not evaluated; confirmation must use environments not used to develop these choices",
+      "ritual_book": [
+        "Detect Magic|XPHB",
+        "Find Familiar|XPHB",
+        "Leomund's Tiny Hut|XPHB",
+        "Rary's Telepathic Bond|XPHB"
+      ],
+      "unbound": [
+        "18+ Mastery/Signature",
+        "other origins/feats/species/cantrip choices",
+        "native information/rest/copy/custody/payment",
+        "subclass effects and independent free-use payment"
+      ],
+      "profile": "damage_with_other_control",
+      "condition": "已有队友承担部分控制，选择若干输出及机动；未假定每环都要新的输出术。初始六道沿XPHB推荐，护盾术延至二级取得。",
+      "support_refs": [
+        "budget",
+        "c7",
+        "beginner",
+        "rule:spellcasting"
+      ],
+      "ordering_status": "authored conditional sensitivity example, not observed frequency",
+      "weight": null,
+      "other_build_choices": "not sampled or modified; no species/origin/feat grant is inferred"
+    },
+    {
+      "level": 10,
+      "now": 777600,
+      "seen": [
+        "damage_with_other_control:level1",
+        "damage_with_other_control:level2",
+        "damage_with_other_control:level3",
+        "damage_with_other_control:level4",
+        "damage_with_other_control:level5",
+        "damage_with_other_control:level6",
+        "damage_with_other_control:level7",
+        "damage_with_other_control:level8",
+        "damage_with_other_control:level9",
+        "damage_with_other_control:level10",
+        "damage_with_other_control:initial-preparation"
+      ],
+      "events": [
+        {
+          "id": "damage_with_other_control:level1",
+          "at": 0,
+          "wizard_level": 1,
+          "ordinary": [
+            "Detect Magic|XPHB",
+            "Feather Fall|XPHB",
+            "Mage Armor|XPHB",
+            "Magic Missile|XPHB",
+            "Sleep|XPHB",
+            "Thunderwave|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "damage_with_other_control:level2",
+          "at": 86400,
+          "wizard_level": 2,
+          "ordinary": [
+            "Shield|XPHB",
+            "Find Familiar|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "damage_with_other_control:level3",
+          "at": 172800,
+          "wizard_level": 3,
+          "ordinary": [
+            "Web|XPHB",
+            "Misty Step|XPHB"
+          ],
+          "savant": [
+            "Scorching Ray|XPHB",
+            "Shatter|XPHB",
+            "Chromatic Orb|XPHB"
+          ]
+        },
+        {
+          "id": "damage_with_other_control:level4",
+          "at": 259200,
+          "wizard_level": 4,
+          "ordinary": [
+            "Mirror Image|XPHB",
+            "Invisibility|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "damage_with_other_control:level5",
+          "at": 345600,
+          "wizard_level": 5,
+          "ordinary": [
+            "Fly|XPHB",
+            "Hypnotic Pattern|XPHB"
+          ],
+          "savant": [
+            "Fireball|XPHB"
+          ]
+        },
+        {
+          "id": "damage_with_other_control:level6",
+          "at": 432000,
+          "wizard_level": 6,
+          "ordinary": [
+            "Counterspell|XPHB",
+            "Leomund's Tiny Hut|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "damage_with_other_control:level7",
+          "at": 518400,
+          "wizard_level": 7,
+          "ordinary": [
+            "Dimension Door|XPHB",
+            "Polymorph|XPHB"
+          ],
+          "savant": [
+            "Wall of Fire|XPHB"
+          ]
+        },
+        {
+          "id": "damage_with_other_control:level8",
+          "at": 604800,
+          "wizard_level": 8,
+          "ordinary": [
+            "Greater Invisibility|XPHB",
+            "Rope Trick|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "damage_with_other_control:level9",
+          "at": 691200,
+          "wizard_level": 9,
+          "ordinary": [
+            "Wall of Force|XPHB",
+            "Rary's Telepathic Bond|XPHB"
+          ],
+          "savant": [
+            "Cone of Cold|XPHB"
+          ]
+        },
+        {
+          "id": "damage_with_other_control:level10",
+          "at": 777600,
+          "wizard_level": 10,
+          "ordinary": [
+            "Synaptic Static|XPHB",
+            "Dispel Magic|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "damage_with_other_control:initial-preparation",
+          "at": 777600,
+          "ordinary": [
+            "Shield|XPHB",
+            "Mage Armor|XPHB",
+            "Magic Missile|XPHB",
+            "Misty Step|XPHB",
+            "Scorching Ray|XPHB",
+            "Mirror Image|XPHB",
+            "Fly|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Counterspell|XPHB",
+            "Dimension Door|XPHB",
+            "Polymorph|XPHB",
+            "Wall of Force|XPHB",
+            "Synaptic Static|XPHB",
+            "Dispel Magic|XPHB",
+            "Fireball|XPHB"
+          ]
+        }
+      ],
+      "book": {
+        "Detect Magic|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Feather Fall|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Mage Armor|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Magic Missile|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Sleep|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Thunderwave|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Shield|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level2",
+            "wizard_level": 2,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Find Familiar|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level2",
+            "wizard_level": 2,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Web|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Misty Step|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Scorching Ray|XPHB": [
+          {
+            "basis": "savant-initial",
+            "event_id": "damage_with_other_control:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/139",
+              "sha256": "005737aead28c92db0f79e64850a449d257000e77da2d82d64fe707ec4a42482"
+            }
+          }
+        ],
+        "Shatter|XPHB": [
+          {
+            "basis": "savant-initial",
+            "event_id": "damage_with_other_control:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/139",
+              "sha256": "005737aead28c92db0f79e64850a449d257000e77da2d82d64fe707ec4a42482"
+            }
+          }
+        ],
+        "Chromatic Orb|XPHB": [
+          {
+            "basis": "savant-new-slot-level",
+            "event_id": "damage_with_other_control:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/139",
+              "sha256": "005737aead28c92db0f79e64850a449d257000e77da2d82d64fe707ec4a42482"
+            }
+          }
+        ],
+        "Mirror Image|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level4",
+            "wizard_level": 4,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Invisibility|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level4",
+            "wizard_level": 4,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Fly|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level5",
+            "wizard_level": 5,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Hypnotic Pattern|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level5",
+            "wizard_level": 5,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Fireball|XPHB": [
+          {
+            "basis": "savant-new-slot-level",
+            "event_id": "damage_with_other_control:level5",
+            "wizard_level": 5,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/139",
+              "sha256": "005737aead28c92db0f79e64850a449d257000e77da2d82d64fe707ec4a42482"
+            }
+          }
+        ],
+        "Counterspell|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level6",
+            "wizard_level": 6,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Leomund's Tiny Hut|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level6",
+            "wizard_level": 6,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Dimension Door|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level7",
+            "wizard_level": 7,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Polymorph|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level7",
+            "wizard_level": 7,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Wall of Fire|XPHB": [
+          {
+            "basis": "savant-new-slot-level",
+            "event_id": "damage_with_other_control:level7",
+            "wizard_level": 7,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/139",
+              "sha256": "005737aead28c92db0f79e64850a449d257000e77da2d82d64fe707ec4a42482"
+            }
+          }
+        ],
+        "Greater Invisibility|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level8",
+            "wizard_level": 8,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Rope Trick|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level8",
+            "wizard_level": 8,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Wall of Force|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level9",
+            "wizard_level": 9,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Rary's Telepathic Bond|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level9",
+            "wizard_level": 9,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Cone of Cold|XPHB": [
+          {
+            "basis": "savant-new-slot-level",
+            "event_id": "damage_with_other_control:level9",
+            "wizard_level": 9,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/139",
+              "sha256": "005737aead28c92db0f79e64850a449d257000e77da2d82d64fe707ec4a42482"
+            }
+          }
+        ],
+        "Synaptic Static|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level10",
+            "wizard_level": 10,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Dispel Magic|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "damage_with_other_control:level10",
+            "wizard_level": 10,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ]
+      },
+      "ordinary_paid": [
+        "Detect Magic|XPHB",
+        "Feather Fall|XPHB",
+        "Mage Armor|XPHB",
+        "Magic Missile|XPHB",
+        "Sleep|XPHB",
+        "Thunderwave|XPHB",
+        "Shield|XPHB",
+        "Find Familiar|XPHB",
+        "Web|XPHB",
+        "Misty Step|XPHB",
+        "Mirror Image|XPHB",
+        "Invisibility|XPHB",
+        "Fly|XPHB",
+        "Hypnotic Pattern|XPHB",
+        "Counterspell|XPHB",
+        "Leomund's Tiny Hut|XPHB",
+        "Dimension Door|XPHB",
+        "Polymorph|XPHB",
+        "Greater Invisibility|XPHB",
+        "Rope Trick|XPHB",
+        "Wall of Force|XPHB",
+        "Rary's Telepathic Bond|XPHB",
+        "Synaptic Static|XPHB",
+        "Dispel Magic|XPHB"
+      ],
+      "savant_paid": [
+        "Scorching Ray|XPHB",
+        "Shatter|XPHB",
+        "Chromatic Orb|XPHB",
+        "Fireball|XPHB",
+        "Wall of Fire|XPHB",
+        "Cone of Cold|XPHB"
+      ],
+      "always": {},
+      "prepared": [
+        "Shield|XPHB",
+        "Mage Armor|XPHB",
+        "Magic Missile|XPHB",
+        "Misty Step|XPHB",
+        "Scorching Ray|XPHB",
+        "Mirror Image|XPHB",
+        "Fly|XPHB",
+        "Hypnotic Pattern|XPHB",
+        "Counterspell|XPHB",
+        "Dimension Door|XPHB",
+        "Polymorph|XPHB",
+        "Wall of Force|XPHB",
+        "Synaptic Static|XPHB",
+        "Dispel Magic|XPHB",
+        "Fireball|XPHB"
+      ],
+      "information": [],
+      "texts": {},
+      "money_gp": null,
+      "history": [
+        {
+          "id": "damage_with_other_control:level1",
+          "at": 0,
+          "wizard_level": 1,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Detect Magic|XPHB",
+            "Feather Fall|XPHB",
+            "Mage Armor|XPHB",
+            "Magic Missile|XPHB",
+            "Sleep|XPHB",
+            "Thunderwave|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "damage_with_other_control:level2",
+          "at": 86400,
+          "wizard_level": 2,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Shield|XPHB",
+            "Find Familiar|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "damage_with_other_control:level3",
+          "at": 172800,
+          "wizard_level": 3,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Web|XPHB",
+            "Misty Step|XPHB"
+          ],
+          "savant": [
+            "Scorching Ray|XPHB",
+            "Shatter|XPHB",
+            "Chromatic Orb|XPHB"
+          ],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "damage_with_other_control:level4",
+          "at": 259200,
+          "wizard_level": 4,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Mirror Image|XPHB",
+            "Invisibility|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "damage_with_other_control:level5",
+          "at": 345600,
+          "wizard_level": 5,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Fly|XPHB",
+            "Hypnotic Pattern|XPHB"
+          ],
+          "savant": [
+            "Fireball|XPHB"
+          ],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "damage_with_other_control:level6",
+          "at": 432000,
+          "wizard_level": 6,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Counterspell|XPHB",
+            "Leomund's Tiny Hut|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "damage_with_other_control:level7",
+          "at": 518400,
+          "wizard_level": 7,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Dimension Door|XPHB",
+            "Polymorph|XPHB"
+          ],
+          "savant": [
+            "Wall of Fire|XPHB"
+          ],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "damage_with_other_control:level8",
+          "at": 604800,
+          "wizard_level": 8,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Greater Invisibility|XPHB",
+            "Rope Trick|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "damage_with_other_control:level9",
+          "at": 691200,
+          "wizard_level": 9,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Wall of Force|XPHB",
+            "Rary's Telepathic Bond|XPHB"
+          ],
+          "savant": [
+            "Cone of Cold|XPHB"
+          ],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "damage_with_other_control:level10",
+          "at": 777600,
+          "wizard_level": 10,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Synaptic Static|XPHB",
+            "Dispel Magic|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        }
+      ],
+      "last_lr": null,
+      "occupied": [],
+      "execution_bound": false,
+      "native_receipts": null,
+      "formal_score": null,
+      "population_probability": null,
+      "scope": "Wizard leveled-book/preparation choices only; not full character, effects, XP, rests, copying or custody execution",
+      "savant_level3": "initial-two-plus-new-slot",
+      "subclass": "Evoker",
+      "policy": {
+        "allowed_books": [
+          "XPHB"
+        ],
+        "sample_date": "2026-12-10",
+        "history_mode": "initial-reconstruction"
+      },
+      "intended_use": "candidate support and development sensitivity comparison, not frequency-weighted ability ranking",
+      "confirmation_environment_status": "not evaluated; confirmation must use environments not used to develop these choices",
+      "ritual_book": [
+        "Detect Magic|XPHB",
+        "Find Familiar|XPHB",
+        "Leomund's Tiny Hut|XPHB",
+        "Rary's Telepathic Bond|XPHB"
+      ],
+      "unbound": [
+        "18+ Mastery/Signature",
+        "other origins/feats/species/cantrip choices",
+        "native information/rest/copy/custody/payment",
+        "subclass effects and independent free-use payment"
+      ],
+      "profile": "damage_with_other_control",
+      "condition": "已有队友承担部分控制，选择若干输出及机动；未假定每环都要新的输出术。初始六道沿XPHB推荐，护盾术延至二级取得。",
+      "support_refs": [
+        "budget",
+        "c7",
+        "beginner",
+        "rule:spellcasting"
+      ],
+      "ordering_status": "authored conditional sensitivity example, not observed frequency",
+      "weight": null,
+      "other_build_choices": "not sampled or modified; no species/origin/feat grant is inferred"
+    },
+    {
+      "level": 10,
+      "now": 777600,
+      "seen": [
+        "defence_and_utility:level1",
+        "defence_and_utility:level2",
+        "defence_and_utility:level3",
+        "defence_and_utility:level4",
+        "defence_and_utility:level5",
+        "defence_and_utility:level6",
+        "defence_and_utility:level7",
+        "defence_and_utility:level8",
+        "defence_and_utility:level9",
+        "defence_and_utility:level10",
+        "defence_and_utility:initial-preparation"
+      ],
+      "events": [
+        {
+          "id": "defence_and_utility:level1",
+          "at": 0,
+          "wizard_level": 1,
+          "ordinary": [
+            "Shield|XPHB",
+            "Mage Armor|XPHB",
+            "Magic Missile|XPHB",
+            "Sleep|XPHB",
+            "Detect Magic|XPHB",
+            "Comprehend Languages|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "defence_and_utility:level2",
+          "at": 86400,
+          "wizard_level": 2,
+          "ordinary": [
+            "Find Familiar|XPHB",
+            "Feather Fall|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "defence_and_utility:level3",
+          "at": 172800,
+          "wizard_level": 3,
+          "ordinary": [
+            "Web|XPHB",
+            "Misty Step|XPHB"
+          ],
+          "savant": [
+            "Alarm|XPHB",
+            "Protection from Evil and Good|XPHB"
+          ]
+        },
+        {
+          "id": "defence_and_utility:level4",
+          "at": 259200,
+          "wizard_level": 4,
+          "ordinary": [
+            "Mirror Image|XPHB",
+            "See Invisibility|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "defence_and_utility:level5",
+          "at": 345600,
+          "wizard_level": 5,
+          "ordinary": [
+            "Hypnotic Pattern|XPHB",
+            "Leomund's Tiny Hut|XPHB"
+          ],
+          "savant": [
+            "Counterspell|XPHB"
+          ]
+        },
+        {
+          "id": "defence_and_utility:level6",
+          "at": 432000,
+          "wizard_level": 6,
+          "ordinary": [
+            "Dispel Magic|XPHB",
+            "Fly|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "defence_and_utility:level7",
+          "at": 518400,
+          "wizard_level": 7,
+          "ordinary": [
+            "Dimension Door|XPHB",
+            "Polymorph|XPHB"
+          ],
+          "savant": [
+            "Banishment|XPHB"
+          ]
+        },
+        {
+          "id": "defence_and_utility:level8",
+          "at": 604800,
+          "wizard_level": 8,
+          "ordinary": [
+            "Water Breathing|XPHB",
+            "Arcane Eye|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "defence_and_utility:level9",
+          "at": 691200,
+          "wizard_level": 9,
+          "ordinary": [
+            "Wall of Force|XPHB",
+            "Telekinesis|XPHB"
+          ],
+          "savant": [
+            "Remove Curse|XPHB"
+          ]
+        },
+        {
+          "id": "defence_and_utility:level10",
+          "at": 777600,
+          "wizard_level": 10,
+          "ordinary": [
+            "Slow|XPHB",
+            "Rary's Telepathic Bond|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "defence_and_utility:initial-preparation",
+          "at": 777600,
+          "ordinary": [
+            "Shield|XPHB",
+            "Mage Armor|XPHB",
+            "Web|XPHB",
+            "Misty Step|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Mirror Image|XPHB",
+            "See Invisibility|XPHB",
+            "Fly|XPHB",
+            "Dimension Door|XPHB",
+            "Polymorph|XPHB",
+            "Wall of Force|XPHB",
+            "Telekinesis|XPHB",
+            "Slow|XPHB",
+            "Banishment|XPHB",
+            "Protection from Evil and Good|XPHB"
+          ]
+        }
+      ],
+      "book": {
+        "Shield|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Mage Armor|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Magic Missile|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Sleep|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Detect Magic|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Comprehend Languages|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Find Familiar|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level2",
+            "wizard_level": 2,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Feather Fall|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level2",
+            "wizard_level": 2,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Web|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Misty Step|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Alarm|XPHB": [
+          {
+            "basis": "savant-initial",
+            "event_id": "defence_and_utility:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/127",
+              "sha256": "685ca78689dfa2d53fc137a5301cbb3c4d78cdebe58d5b98a3aed9f5d6e7302e"
+            }
+          }
+        ],
+        "Protection from Evil and Good|XPHB": [
+          {
+            "basis": "savant-initial",
+            "event_id": "defence_and_utility:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/127",
+              "sha256": "685ca78689dfa2d53fc137a5301cbb3c4d78cdebe58d5b98a3aed9f5d6e7302e"
+            }
+          }
+        ],
+        "Mirror Image|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level4",
+            "wizard_level": 4,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "See Invisibility|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level4",
+            "wizard_level": 4,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Hypnotic Pattern|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level5",
+            "wizard_level": 5,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Leomund's Tiny Hut|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level5",
+            "wizard_level": 5,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Counterspell|XPHB": [
+          {
+            "basis": "savant-new-slot-level",
+            "event_id": "defence_and_utility:level5",
+            "wizard_level": 5,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/127",
+              "sha256": "685ca78689dfa2d53fc137a5301cbb3c4d78cdebe58d5b98a3aed9f5d6e7302e"
+            }
+          }
+        ],
+        "Dispel Magic|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level6",
+            "wizard_level": 6,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Fly|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level6",
+            "wizard_level": 6,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Dimension Door|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level7",
+            "wizard_level": 7,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Polymorph|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level7",
+            "wizard_level": 7,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Banishment|XPHB": [
+          {
+            "basis": "savant-new-slot-level",
+            "event_id": "defence_and_utility:level7",
+            "wizard_level": 7,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/127",
+              "sha256": "685ca78689dfa2d53fc137a5301cbb3c4d78cdebe58d5b98a3aed9f5d6e7302e"
+            }
+          }
+        ],
+        "Water Breathing|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level8",
+            "wizard_level": 8,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Arcane Eye|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level8",
+            "wizard_level": 8,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Wall of Force|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level9",
+            "wizard_level": 9,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Telekinesis|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level9",
+            "wizard_level": 9,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Remove Curse|XPHB": [
+          {
+            "basis": "savant-new-slot-level",
+            "event_id": "defence_and_utility:level9",
+            "wizard_level": 9,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/127",
+              "sha256": "685ca78689dfa2d53fc137a5301cbb3c4d78cdebe58d5b98a3aed9f5d6e7302e"
+            }
+          }
+        ],
+        "Slow|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level10",
+            "wizard_level": 10,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Rary's Telepathic Bond|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level10",
+            "wizard_level": 10,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ]
+      },
+      "ordinary_paid": [
+        "Shield|XPHB",
+        "Mage Armor|XPHB",
+        "Magic Missile|XPHB",
+        "Sleep|XPHB",
+        "Detect Magic|XPHB",
+        "Comprehend Languages|XPHB",
+        "Find Familiar|XPHB",
+        "Feather Fall|XPHB",
+        "Web|XPHB",
+        "Misty Step|XPHB",
+        "Mirror Image|XPHB",
+        "See Invisibility|XPHB",
+        "Hypnotic Pattern|XPHB",
+        "Leomund's Tiny Hut|XPHB",
+        "Dispel Magic|XPHB",
+        "Fly|XPHB",
+        "Dimension Door|XPHB",
+        "Polymorph|XPHB",
+        "Water Breathing|XPHB",
+        "Arcane Eye|XPHB",
+        "Wall of Force|XPHB",
+        "Telekinesis|XPHB",
+        "Slow|XPHB",
+        "Rary's Telepathic Bond|XPHB"
+      ],
+      "savant_paid": [
+        "Alarm|XPHB",
+        "Protection from Evil and Good|XPHB",
+        "Counterspell|XPHB",
+        "Banishment|XPHB",
+        "Remove Curse|XPHB"
+      ],
+      "always": {
+        "Counterspell|XPHB": {
+          "feature": "Spell Breaker",
+          "source_ref": {
+            "path": "5etools-src/data/class/class-wizard.json",
+            "pointer": "/subclassFeature/130",
+            "sha256": "616d4b11dc99b89af5a9890112077b8ce1b254d54d75ce8f9e17c0a37f809817"
+          },
+          "occupies_ordinary": false
+        },
+        "Dispel Magic|XPHB": {
+          "feature": "Spell Breaker",
+          "source_ref": {
+            "path": "5etools-src/data/class/class-wizard.json",
+            "pointer": "/subclassFeature/130",
+            "sha256": "616d4b11dc99b89af5a9890112077b8ce1b254d54d75ce8f9e17c0a37f809817"
+          },
+          "occupies_ordinary": false
+        }
+      },
+      "prepared": [
+        "Shield|XPHB",
+        "Mage Armor|XPHB",
+        "Web|XPHB",
+        "Misty Step|XPHB",
+        "Hypnotic Pattern|XPHB",
+        "Mirror Image|XPHB",
+        "See Invisibility|XPHB",
+        "Fly|XPHB",
+        "Dimension Door|XPHB",
+        "Polymorph|XPHB",
+        "Wall of Force|XPHB",
+        "Telekinesis|XPHB",
+        "Slow|XPHB",
+        "Banishment|XPHB",
+        "Protection from Evil and Good|XPHB"
+      ],
+      "information": [],
+      "texts": {},
+      "money_gp": null,
+      "history": [
+        {
+          "id": "defence_and_utility:level1",
+          "at": 0,
+          "wizard_level": 1,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Shield|XPHB",
+            "Mage Armor|XPHB",
+            "Magic Missile|XPHB",
+            "Sleep|XPHB",
+            "Detect Magic|XPHB",
+            "Comprehend Languages|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "defence_and_utility:level2",
+          "at": 86400,
+          "wizard_level": 2,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Find Familiar|XPHB",
+            "Feather Fall|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "defence_and_utility:level3",
+          "at": 172800,
+          "wizard_level": 3,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Web|XPHB",
+            "Misty Step|XPHB"
+          ],
+          "savant": [
+            "Alarm|XPHB",
+            "Protection from Evil and Good|XPHB"
+          ],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "defence_and_utility:level4",
+          "at": 259200,
+          "wizard_level": 4,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Mirror Image|XPHB",
+            "See Invisibility|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "defence_and_utility:level5",
+          "at": 345600,
+          "wizard_level": 5,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Hypnotic Pattern|XPHB",
+            "Leomund's Tiny Hut|XPHB"
+          ],
+          "savant": [
+            "Counterspell|XPHB"
+          ],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "defence_and_utility:level6",
+          "at": 432000,
+          "wizard_level": 6,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Dispel Magic|XPHB",
+            "Fly|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "defence_and_utility:level7",
+          "at": 518400,
+          "wizard_level": 7,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Dimension Door|XPHB",
+            "Polymorph|XPHB"
+          ],
+          "savant": [
+            "Banishment|XPHB"
+          ],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "defence_and_utility:level8",
+          "at": 604800,
+          "wizard_level": 8,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Water Breathing|XPHB",
+            "Arcane Eye|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "defence_and_utility:level9",
+          "at": 691200,
+          "wizard_level": 9,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Wall of Force|XPHB",
+            "Telekinesis|XPHB"
+          ],
+          "savant": [
+            "Remove Curse|XPHB"
+          ],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "defence_and_utility:level10",
+          "at": 777600,
+          "wizard_level": 10,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Slow|XPHB",
+            "Rary's Telepathic Bond|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        }
+      ],
+      "last_lr": null,
+      "occupied": [],
+      "execution_bound": false,
+      "native_receipts": null,
+      "formal_score": null,
+      "population_probability": null,
+      "scope": "Wizard leveled-book/preparation choices only; not full character, effects, XP, rests, copying or custody execution",
+      "savant_level3": "initial-two",
+      "subclass": "Abjurer",
+      "policy": {
+        "allowed_books": [
+          "XPHB"
+        ],
+        "sample_date": "2026-12-10",
+        "history_mode": "initial-reconstruction"
+      },
+      "intended_use": "candidate support and development sensitivity comparison, not frequency-weighted ability ranking",
+      "confirmation_environment_status": "not evaluated; confirmation must use environments not used to develop these choices",
+      "ritual_book": [
+        "Detect Magic|XPHB",
+        "Comprehend Languages|XPHB",
+        "Find Familiar|XPHB",
+        "Alarm|XPHB",
+        "Leomund's Tiny Hut|XPHB",
+        "Water Breathing|XPHB",
+        "Rary's Telepathic Bond|XPHB"
+      ],
+      "unbound": [
+        "18+ Mastery/Signature",
+        "other origins/feats/species/cantrip choices",
+        "native information/rest/copy/custody/payment",
+        "subclass effects and independent free-use payment"
+      ],
+      "profile": "defence_and_utility",
+      "condition": "较重视自身防护与通用支援；预计学派本身会在十级给出独立始终准备，但不退还之前实际付出的入书选择。",
+      "support_refs": [
+        "c10",
+        "c7",
+        "budget",
+        "guide"
+      ],
+      "ordering_status": "authored conditional sensitivity example, not observed frequency",
+      "weight": null,
+      "other_build_choices": "not sampled or modified; no species/origin/feat grant is inferred"
+    },
+    {
+      "level": 10,
+      "now": 777600,
+      "seen": [
+        "defence_and_utility:level1",
+        "defence_and_utility:level2",
+        "defence_and_utility:level3",
+        "defence_and_utility:level4",
+        "defence_and_utility:level5",
+        "defence_and_utility:level6",
+        "defence_and_utility:level7",
+        "defence_and_utility:level8",
+        "defence_and_utility:level9",
+        "defence_and_utility:level10",
+        "defence_and_utility:initial-preparation"
+      ],
+      "events": [
+        {
+          "id": "defence_and_utility:level1",
+          "at": 0,
+          "wizard_level": 1,
+          "ordinary": [
+            "Shield|XPHB",
+            "Mage Armor|XPHB",
+            "Magic Missile|XPHB",
+            "Sleep|XPHB",
+            "Detect Magic|XPHB",
+            "Comprehend Languages|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "defence_and_utility:level2",
+          "at": 86400,
+          "wizard_level": 2,
+          "ordinary": [
+            "Find Familiar|XPHB",
+            "Feather Fall|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "defence_and_utility:level3",
+          "at": 172800,
+          "wizard_level": 3,
+          "ordinary": [
+            "Web|XPHB",
+            "Misty Step|XPHB"
+          ],
+          "savant": [
+            "Alarm|XPHB",
+            "Protection from Evil and Good|XPHB",
+            "Arcane Lock|XPHB"
+          ]
+        },
+        {
+          "id": "defence_and_utility:level4",
+          "at": 259200,
+          "wizard_level": 4,
+          "ordinary": [
+            "Mirror Image|XPHB",
+            "See Invisibility|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "defence_and_utility:level5",
+          "at": 345600,
+          "wizard_level": 5,
+          "ordinary": [
+            "Hypnotic Pattern|XPHB",
+            "Leomund's Tiny Hut|XPHB"
+          ],
+          "savant": [
+            "Counterspell|XPHB"
+          ]
+        },
+        {
+          "id": "defence_and_utility:level6",
+          "at": 432000,
+          "wizard_level": 6,
+          "ordinary": [
+            "Dispel Magic|XPHB",
+            "Fly|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "defence_and_utility:level7",
+          "at": 518400,
+          "wizard_level": 7,
+          "ordinary": [
+            "Dimension Door|XPHB",
+            "Polymorph|XPHB"
+          ],
+          "savant": [
+            "Banishment|XPHB"
+          ]
+        },
+        {
+          "id": "defence_and_utility:level8",
+          "at": 604800,
+          "wizard_level": 8,
+          "ordinary": [
+            "Water Breathing|XPHB",
+            "Arcane Eye|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "defence_and_utility:level9",
+          "at": 691200,
+          "wizard_level": 9,
+          "ordinary": [
+            "Wall of Force|XPHB",
+            "Telekinesis|XPHB"
+          ],
+          "savant": [
+            "Remove Curse|XPHB"
+          ]
+        },
+        {
+          "id": "defence_and_utility:level10",
+          "at": 777600,
+          "wizard_level": 10,
+          "ordinary": [
+            "Slow|XPHB",
+            "Rary's Telepathic Bond|XPHB"
+          ],
+          "savant": []
+        },
+        {
+          "id": "defence_and_utility:initial-preparation",
+          "at": 777600,
+          "ordinary": [
+            "Shield|XPHB",
+            "Mage Armor|XPHB",
+            "Web|XPHB",
+            "Misty Step|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Mirror Image|XPHB",
+            "See Invisibility|XPHB",
+            "Fly|XPHB",
+            "Dimension Door|XPHB",
+            "Polymorph|XPHB",
+            "Wall of Force|XPHB",
+            "Telekinesis|XPHB",
+            "Slow|XPHB",
+            "Banishment|XPHB",
+            "Protection from Evil and Good|XPHB"
+          ]
+        }
+      ],
+      "book": {
+        "Shield|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Mage Armor|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Magic Missile|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Sleep|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Detect Magic|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Comprehend Languages|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level1",
+            "wizard_level": 1,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Find Familiar|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level2",
+            "wizard_level": 2,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Feather Fall|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level2",
+            "wizard_level": 2,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Web|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Misty Step|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Alarm|XPHB": [
+          {
+            "basis": "savant-initial",
+            "event_id": "defence_and_utility:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/127",
+              "sha256": "685ca78689dfa2d53fc137a5301cbb3c4d78cdebe58d5b98a3aed9f5d6e7302e"
+            }
+          }
+        ],
+        "Protection from Evil and Good|XPHB": [
+          {
+            "basis": "savant-initial",
+            "event_id": "defence_and_utility:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/127",
+              "sha256": "685ca78689dfa2d53fc137a5301cbb3c4d78cdebe58d5b98a3aed9f5d6e7302e"
+            }
+          }
+        ],
+        "Arcane Lock|XPHB": [
+          {
+            "basis": "savant-new-slot-level",
+            "event_id": "defence_and_utility:level3",
+            "wizard_level": 3,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/127",
+              "sha256": "685ca78689dfa2d53fc137a5301cbb3c4d78cdebe58d5b98a3aed9f5d6e7302e"
+            }
+          }
+        ],
+        "Mirror Image|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level4",
+            "wizard_level": 4,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "See Invisibility|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level4",
+            "wizard_level": 4,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Hypnotic Pattern|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level5",
+            "wizard_level": 5,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Leomund's Tiny Hut|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level5",
+            "wizard_level": 5,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Counterspell|XPHB": [
+          {
+            "basis": "savant-new-slot-level",
+            "event_id": "defence_and_utility:level5",
+            "wizard_level": 5,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/127",
+              "sha256": "685ca78689dfa2d53fc137a5301cbb3c4d78cdebe58d5b98a3aed9f5d6e7302e"
+            }
+          }
+        ],
+        "Dispel Magic|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level6",
+            "wizard_level": 6,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Fly|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level6",
+            "wizard_level": 6,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Dimension Door|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level7",
+            "wizard_level": 7,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Polymorph|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level7",
+            "wizard_level": 7,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Banishment|XPHB": [
+          {
+            "basis": "savant-new-slot-level",
+            "event_id": "defence_and_utility:level7",
+            "wizard_level": 7,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/127",
+              "sha256": "685ca78689dfa2d53fc137a5301cbb3c4d78cdebe58d5b98a3aed9f5d6e7302e"
+            }
+          }
+        ],
+        "Water Breathing|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level8",
+            "wizard_level": 8,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Arcane Eye|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level8",
+            "wizard_level": 8,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Wall of Force|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level9",
+            "wizard_level": 9,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Telekinesis|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level9",
+            "wizard_level": 9,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Remove Curse|XPHB": [
+          {
+            "basis": "savant-new-slot-level",
+            "event_id": "defence_and_utility:level9",
+            "wizard_level": 9,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/subclassFeature/127",
+              "sha256": "685ca78689dfa2d53fc137a5301cbb3c4d78cdebe58d5b98a3aed9f5d6e7302e"
+            }
+          }
+        ],
+        "Slow|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level10",
+            "wizard_level": 10,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ],
+        "Rary's Telepathic Bond|XPHB": [
+          {
+            "basis": "ordinary-free-book",
+            "event_id": "defence_and_utility:level10",
+            "wizard_level": 10,
+            "rule_ref": {
+              "path": "5etools-src/data/class/class-wizard.json",
+              "pointer": "/classFeature/16",
+              "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+            }
+          }
+        ]
+      },
+      "ordinary_paid": [
+        "Shield|XPHB",
+        "Mage Armor|XPHB",
+        "Magic Missile|XPHB",
+        "Sleep|XPHB",
+        "Detect Magic|XPHB",
+        "Comprehend Languages|XPHB",
+        "Find Familiar|XPHB",
+        "Feather Fall|XPHB",
+        "Web|XPHB",
+        "Misty Step|XPHB",
+        "Mirror Image|XPHB",
+        "See Invisibility|XPHB",
+        "Hypnotic Pattern|XPHB",
+        "Leomund's Tiny Hut|XPHB",
+        "Dispel Magic|XPHB",
+        "Fly|XPHB",
+        "Dimension Door|XPHB",
+        "Polymorph|XPHB",
+        "Water Breathing|XPHB",
+        "Arcane Eye|XPHB",
+        "Wall of Force|XPHB",
+        "Telekinesis|XPHB",
+        "Slow|XPHB",
+        "Rary's Telepathic Bond|XPHB"
+      ],
+      "savant_paid": [
+        "Alarm|XPHB",
+        "Protection from Evil and Good|XPHB",
+        "Arcane Lock|XPHB",
+        "Counterspell|XPHB",
+        "Banishment|XPHB",
+        "Remove Curse|XPHB"
+      ],
+      "always": {
+        "Counterspell|XPHB": {
+          "feature": "Spell Breaker",
+          "source_ref": {
+            "path": "5etools-src/data/class/class-wizard.json",
+            "pointer": "/subclassFeature/130",
+            "sha256": "616d4b11dc99b89af5a9890112077b8ce1b254d54d75ce8f9e17c0a37f809817"
+          },
+          "occupies_ordinary": false
+        },
+        "Dispel Magic|XPHB": {
+          "feature": "Spell Breaker",
+          "source_ref": {
+            "path": "5etools-src/data/class/class-wizard.json",
+            "pointer": "/subclassFeature/130",
+            "sha256": "616d4b11dc99b89af5a9890112077b8ce1b254d54d75ce8f9e17c0a37f809817"
+          },
+          "occupies_ordinary": false
+        }
+      },
+      "prepared": [
+        "Shield|XPHB",
+        "Mage Armor|XPHB",
+        "Web|XPHB",
+        "Misty Step|XPHB",
+        "Hypnotic Pattern|XPHB",
+        "Mirror Image|XPHB",
+        "See Invisibility|XPHB",
+        "Fly|XPHB",
+        "Dimension Door|XPHB",
+        "Polymorph|XPHB",
+        "Wall of Force|XPHB",
+        "Telekinesis|XPHB",
+        "Slow|XPHB",
+        "Banishment|XPHB",
+        "Protection from Evil and Good|XPHB"
+      ],
+      "information": [],
+      "texts": {},
+      "money_gp": null,
+      "history": [
+        {
+          "id": "defence_and_utility:level1",
+          "at": 0,
+          "wizard_level": 1,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Shield|XPHB",
+            "Mage Armor|XPHB",
+            "Magic Missile|XPHB",
+            "Sleep|XPHB",
+            "Detect Magic|XPHB",
+            "Comprehend Languages|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "defence_and_utility:level2",
+          "at": 86400,
+          "wizard_level": 2,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Find Familiar|XPHB",
+            "Feather Fall|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "defence_and_utility:level3",
+          "at": 172800,
+          "wizard_level": 3,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Web|XPHB",
+            "Misty Step|XPHB"
+          ],
+          "savant": [
+            "Alarm|XPHB",
+            "Protection from Evil and Good|XPHB",
+            "Arcane Lock|XPHB"
+          ],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "defence_and_utility:level4",
+          "at": 259200,
+          "wizard_level": 4,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Mirror Image|XPHB",
+            "See Invisibility|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "defence_and_utility:level5",
+          "at": 345600,
+          "wizard_level": 5,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Hypnotic Pattern|XPHB",
+            "Leomund's Tiny Hut|XPHB"
+          ],
+          "savant": [
+            "Counterspell|XPHB"
+          ],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "defence_and_utility:level6",
+          "at": 432000,
+          "wizard_level": 6,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Dispel Magic|XPHB",
+            "Fly|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "defence_and_utility:level7",
+          "at": 518400,
+          "wizard_level": 7,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Dimension Door|XPHB",
+            "Polymorph|XPHB"
+          ],
+          "savant": [
+            "Banishment|XPHB"
+          ],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "defence_and_utility:level8",
+          "at": 604800,
+          "wizard_level": 8,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Water Breathing|XPHB",
+            "Arcane Eye|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "defence_and_utility:level9",
+          "at": 691200,
+          "wizard_level": 9,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Wall of Force|XPHB",
+            "Telekinesis|XPHB"
+          ],
+          "savant": [
+            "Remove Curse|XPHB"
+          ],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        },
+        {
+          "id": "defence_and_utility:level10",
+          "at": 777600,
+          "wizard_level": 10,
+          "selected_on": "2026-12-10",
+          "ordinary": [
+            "Slow|XPHB",
+            "Rary's Telepathic Bond|XPHB"
+          ],
+          "savant": [],
+          "savant_level3": "initial-two-plus-new-slot",
+          "decline_optional_savant": false,
+          "book_access": {
+            "basis": "general-release",
+            "date": "2024-09-17",
+            "table_permission": "explicit allowed_books"
+          }
+        }
+      ],
+      "last_lr": null,
+      "occupied": [],
+      "execution_bound": false,
+      "native_receipts": null,
+      "formal_score": null,
+      "population_probability": null,
+      "scope": "Wizard leveled-book/preparation choices only; not full character, effects, XP, rests, copying or custody execution",
+      "savant_level3": "initial-two-plus-new-slot",
+      "subclass": "Abjurer",
+      "policy": {
+        "allowed_books": [
+          "XPHB"
+        ],
+        "sample_date": "2026-12-10",
+        "history_mode": "initial-reconstruction"
+      },
+      "intended_use": "candidate support and development sensitivity comparison, not frequency-weighted ability ranking",
+      "confirmation_environment_status": "not evaluated; confirmation must use environments not used to develop these choices",
+      "ritual_book": [
+        "Detect Magic|XPHB",
+        "Comprehend Languages|XPHB",
+        "Find Familiar|XPHB",
+        "Alarm|XPHB",
+        "Leomund's Tiny Hut|XPHB",
+        "Water Breathing|XPHB",
+        "Rary's Telepathic Bond|XPHB"
+      ],
+      "unbound": [
+        "18+ Mastery/Signature",
+        "other origins/feats/species/cantrip choices",
+        "native information/rest/copy/custody/payment",
+        "subclass effects and independent free-use payment"
+      ],
+      "profile": "defence_and_utility",
+      "condition": "较重视自身防护与通用支援；预计学派本身会在十级给出独立始终准备，但不退还之前实际付出的入书选择。",
+      "support_refs": [
+        "c10",
+        "c7",
+        "budget",
+        "guide"
+      ],
+      "ordering_status": "authored conditional sensitivity example, not observed frequency",
+      "weight": null,
+      "other_build_choices": "not sampled or modified; no species/origin/feat grant is inferred"
+    }
+  ]
+}

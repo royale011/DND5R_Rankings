@@ -1,0 +1,1340 @@
+{
+  "batches": {
+    "all": [
+      713233,
+      713291
+    ],
+    "fresh": [
+      731207,
+      731219
+    ]
+  },
+  "examples": {
+    "locked": {
+      "activity": 0,
+      "deaths": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "died": 0,
+      "diverted": [
+        4,
+        5,
+        6
+      ],
+      "exposed": [
+        0,
+        null
+      ],
+      "final": [
+        46,
+        46,
+        45
+      ],
+      "firstOpportunity": null,
+      "healingPool": 0,
+      "held": [],
+      "individual": null,
+      "log": [
+        [
+          "recognized",
+          [
+            0,
+            null
+          ],
+          [
+            46,
+            46,
+            45
+          ]
+        ],
+        [
+          "claws",
+          [
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        [
+          "redirect",
+          false,
+          0,
+          4
+        ]
+      ],
+      "order": [
+        4,
+        3,
+        1,
+        5,
+        0,
+        2,
+        6,
+        7
+      ],
+      "party": [
+        35,
+        0,
+        82,
+        7
+      ],
+      "prompt": 1,
+      "rejoined": 0,
+      "seed": 7312070000,
+      "slots": 0,
+      "spells": [],
+      "stable": 0,
+      "troopActions": 3,
+      "uses": [
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "relief": {
+      "death": {
+        "activity": 15,
+        "deaths": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "died": 2,
+        "diverted": [],
+        "exposed": [
+          0,
+          0
+        ],
+        "final": [
+          15,
+          0,
+          45
+        ],
+        "firstOpportunity": [
+          0,
+          0
+        ],
+        "healingPool": 0,
+        "held": [],
+        "individual": true,
+        "log": [
+          [
+            "aim",
+            1,
+            1,
+            10
+          ],
+          [
+            "damage",
+            1,
+            1,
+            37,
+            9
+          ],
+          [
+            "aim",
+            1,
+            1,
+            10
+          ],
+          [
+            "damage",
+            1,
+            1,
+            21,
+            0
+          ],
+          [
+            "aim",
+            2,
+            0,
+            10
+          ],
+          [
+            "aim",
+            2,
+            0,
+            10
+          ],
+          [
+            "damage",
+            2,
+            0,
+            12,
+            34
+          ],
+          [
+            "pummel",
+            1,
+            0,
+            19,
+            15
+          ],
+          [
+            "aim",
+            0,
+            0,
+            5
+          ],
+          [
+            "recognized",
+            [
+              0,
+              0
+            ],
+            [
+              15,
+              0,
+              45
+            ]
+          ],
+          [
+            "invalid",
+            0,
+            1,
+            "Healing Word"
+          ],
+          [
+            "public-warning",
+            0
+          ],
+          [
+            "public-warning",
+            1
+          ],
+          [
+            "arrow",
+            2,
+            11
+          ],
+          [
+            "arrow",
+            3,
+            13
+          ]
+        ],
+        "order": [
+          5,
+          4,
+          0,
+          6,
+          1,
+          2,
+          7,
+          3
+        ],
+        "party": [
+          107,
+          109,
+          82,
+          80
+        ],
+        "prompt": 1,
+        "rejoined": 0,
+        "seed": 7312070001,
+        "slots": 1,
+        "spells": [
+          [
+            0,
+            "Healing Word"
+          ]
+        ],
+        "stable": 0,
+        "troopActions": 2,
+        "uses": [
+          [
+            [
+              "Healing Word",
+              1
+            ]
+          ],
+          [],
+          [],
+          []
+        ]
+      },
+      "saves": {
+        "activity": 15,
+        "deaths": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "died": 0,
+        "diverted": [],
+        "exposed": [
+          0,
+          0
+        ],
+        "final": [
+          15,
+          10,
+          45
+        ],
+        "firstOpportunity": [
+          0,
+          0
+        ],
+        "healingPool": 0,
+        "held": [],
+        "individual": true,
+        "log": [
+          [
+            "aim",
+            1,
+            1,
+            10
+          ],
+          [
+            "damage",
+            1,
+            1,
+            37,
+            9
+          ],
+          [
+            "aim",
+            1,
+            1,
+            10
+          ],
+          [
+            "damage",
+            1,
+            1,
+            21,
+            0
+          ],
+          [
+            "aim",
+            2,
+            0,
+            10
+          ],
+          [
+            "aim",
+            2,
+            0,
+            10
+          ],
+          [
+            "damage",
+            2,
+            0,
+            12,
+            34
+          ],
+          [
+            "pummel",
+            1,
+            0,
+            19,
+            15
+          ],
+          [
+            "aim",
+            0,
+            0,
+            5
+          ],
+          [
+            "recognized",
+            [
+              0,
+              0
+            ],
+            [
+              15,
+              0,
+              45
+            ]
+          ],
+          [
+            "heal",
+            1,
+            10,
+            "Healing Word"
+          ],
+          [
+            "public-warning",
+            0
+          ],
+          [
+            "public-warning",
+            1
+          ],
+          [
+            "arrow",
+            2,
+            11
+          ],
+          [
+            "arrow",
+            3,
+            13
+          ]
+        ],
+        "order": [
+          5,
+          4,
+          0,
+          6,
+          1,
+          2,
+          7,
+          3
+        ],
+        "party": [
+          107,
+          109,
+          82,
+          80
+        ],
+        "prompt": 1,
+        "rejoined": 2,
+        "seed": 7312070001,
+        "slots": 1,
+        "spells": [
+          [
+            0,
+            "Healing Word"
+          ]
+        ],
+        "stable": 0,
+        "troopActions": 3,
+        "uses": [
+          [
+            [
+              "Healing Word",
+              1
+            ]
+          ],
+          [],
+          [],
+          []
+        ]
+      }
+    },
+    "twenty": {
+      "medic": {
+        "activity": 15,
+        "deaths": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "died": 0,
+        "diverted": [],
+        "exposed": [
+          0,
+          1
+        ],
+        "final": [
+          26,
+          0,
+          45
+        ],
+        "firstOpportunity": [
+          0,
+          1
+        ],
+        "healingPool": 0,
+        "held": [],
+        "individual": true,
+        "log": [
+          [
+            "aim",
+            0,
+            0,
+            5
+          ],
+          [
+            "damage",
+            0,
+            0,
+            20,
+            26
+          ],
+          [
+            "aim",
+            1,
+            1,
+            10
+          ],
+          [
+            "aim",
+            1,
+            1,
+            10
+          ],
+          [
+            "damage",
+            1,
+            1,
+            19,
+            27
+          ],
+          [
+            "pummel",
+            0,
+            1,
+            18,
+            9
+          ],
+          [
+            "aim",
+            2,
+            1,
+            10
+          ],
+          [
+            "aim",
+            2,
+            1,
+            10
+          ],
+          [
+            "damage",
+            2,
+            1,
+            8,
+            1
+          ],
+          [
+            "pummel",
+            1,
+            1,
+            9,
+            0
+          ],
+          [
+            "recognized",
+            [
+              0,
+              1
+            ],
+            [
+              26,
+              0,
+              45
+            ]
+          ],
+          [
+            "public-warning",
+            1
+          ],
+          [
+            "bow",
+            0,
+            6
+          ],
+          [
+            "arrow",
+            3,
+            15
+          ],
+          [
+            "crossing",
+            "medicine",
+            "surge",
+            1,
+            55,
+            [
+              50,
+              -5,
+              0
+            ]
+          ],
+          [
+            "militia",
+            2,
+            6
+          ],
+          [
+            "arrow",
+            2,
+            15
+          ]
+        ],
+        "order": [
+          4,
+          5,
+          1,
+          3,
+          0,
+          7,
+          6,
+          2
+        ],
+        "party": [
+          134,
+          109,
+          82,
+          80
+        ],
+        "prompt": 1,
+        "rejoined": 0,
+        "seed": 7312070126,
+        "slots": 0,
+        "spells": [],
+        "stable": 2,
+        "troopActions": 2,
+        "uses": [
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      "without": {
+        "activity": 15,
+        "deaths": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "died": 0,
+        "diverted": [],
+        "exposed": [
+          0,
+          1
+        ],
+        "final": [
+          26,
+          1,
+          45
+        ],
+        "firstOpportunity": [
+          0,
+          1
+        ],
+        "healingPool": 0,
+        "held": [],
+        "individual": true,
+        "log": [
+          [
+            "aim",
+            0,
+            0,
+            5
+          ],
+          [
+            "damage",
+            0,
+            0,
+            20,
+            26
+          ],
+          [
+            "aim",
+            1,
+            1,
+            10
+          ],
+          [
+            "aim",
+            1,
+            1,
+            10
+          ],
+          [
+            "damage",
+            1,
+            1,
+            19,
+            27
+          ],
+          [
+            "pummel",
+            0,
+            1,
+            18,
+            9
+          ],
+          [
+            "aim",
+            2,
+            1,
+            10
+          ],
+          [
+            "aim",
+            2,
+            1,
+            10
+          ],
+          [
+            "damage",
+            2,
+            1,
+            8,
+            1
+          ],
+          [
+            "pummel",
+            1,
+            1,
+            9,
+            0
+          ],
+          [
+            "recognized",
+            [
+              0,
+              1
+            ],
+            [
+              26,
+              0,
+              45
+            ]
+          ],
+          [
+            "public-warning",
+            1
+          ],
+          [
+            "bow",
+            0,
+            6
+          ],
+          [
+            "arrow",
+            3,
+            15
+          ],
+          [
+            "public-warning",
+            0
+          ],
+          [
+            "militia",
+            2,
+            6
+          ],
+          [
+            "heal",
+            1,
+            1,
+            "death20"
+          ],
+          [
+            "arrow",
+            2,
+            15
+          ]
+        ],
+        "order": [
+          4,
+          5,
+          1,
+          3,
+          0,
+          7,
+          6,
+          2
+        ],
+        "party": [
+          134,
+          109,
+          82,
+          80
+        ],
+        "prompt": 1,
+        "rejoined": 0,
+        "seed": 7312070126,
+        "slots": 0,
+        "spells": [],
+        "stable": 0,
+        "troopActions": 3,
+        "uses": [
+          [],
+          [],
+          [],
+          []
+        ]
+      }
+    },
+    "waiting": {
+      "first": {
+        "activity": 11,
+        "deaths": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "died": 0,
+        "diverted": [
+          5,
+          6
+        ],
+        "exposed": [
+          0,
+          3
+        ],
+        "final": [
+          29,
+          46,
+          45
+        ],
+        "firstOpportunity": [
+          0,
+          3
+        ],
+        "healingPool": 0,
+        "held": [],
+        "individual": true,
+        "log": [
+          [
+            "aim",
+            0,
+            0,
+            5
+          ],
+          [
+            "damage",
+            0,
+            0,
+            17,
+            29
+          ],
+          [
+            "recognized",
+            [
+              0,
+              3
+            ],
+            [
+              29,
+              46,
+              45
+            ]
+          ],
+          [
+            "arrow",
+            3,
+            12
+          ],
+          [
+            "public-warning",
+            1
+          ],
+          [
+            "redirect",
+            false,
+            2,
+            4
+          ],
+          [
+            "bow",
+            0,
+            7
+          ],
+          [
+            "arrow",
+            0,
+            19
+          ]
+        ],
+        "order": [
+          4,
+          3,
+          1,
+          5,
+          0,
+          2,
+          6,
+          7
+        ],
+        "party": [
+          80,
+          64,
+          82,
+          80
+        ],
+        "prompt": 1,
+        "rejoined": 0,
+        "seed": 7312070000,
+        "slots": 0,
+        "spells": [],
+        "stable": 0,
+        "troopActions": 3,
+        "uses": [
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      "guide": {
+        "activity": 4,
+        "deaths": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "died": 2,
+        "diverted": [],
+        "exposed": [
+          0,
+          2
+        ],
+        "final": [
+          29,
+          0,
+          45
+        ],
+        "firstOpportunity": [
+          0,
+          3
+        ],
+        "healingPool": 0,
+        "held": [
+          0,
+          1,
+          3
+        ],
+        "individual": true,
+        "log": [
+          [
+            "aim",
+            0,
+            0,
+            5
+          ],
+          [
+            "damage",
+            0,
+            0,
+            17,
+            29
+          ],
+          [
+            "aim",
+            1,
+            1,
+            10
+          ],
+          [
+            "damage",
+            1,
+            1,
+            15,
+            31
+          ],
+          [
+            "aim",
+            1,
+            1,
+            10
+          ],
+          [
+            "pummel",
+            0,
+            1,
+            15,
+            16
+          ],
+          [
+            "aim",
+            2,
+            1,
+            10
+          ],
+          [
+            "damage",
+            2,
+            1,
+            14,
+            2
+          ],
+          [
+            "aim",
+            2,
+            1,
+            10
+          ],
+          [
+            "damage",
+            2,
+            1,
+            16,
+            0
+          ],
+          [
+            "recognized",
+            [
+              0,
+              2
+            ],
+            [
+              29,
+              0,
+              45
+            ]
+          ],
+          [
+            "bow",
+            0,
+            7
+          ],
+          [
+            "arrow",
+            2,
+            18
+          ]
+        ],
+        "order": [
+          4,
+          3,
+          1,
+          5,
+          0,
+          2,
+          6,
+          7
+        ],
+        "party": [
+          80,
+          109,
+          82,
+          80
+        ],
+        "prompt": 0,
+        "rejoined": 0,
+        "seed": 7312070000,
+        "slots": 0,
+        "spells": [],
+        "stable": 0,
+        "troopActions": 2,
+        "uses": [
+          [],
+          [],
+          [],
+          []
+        ]
+      }
+    },
+    "walk": {
+      "activity": 15,
+      "deaths": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "died": 0,
+      "diverted": [],
+      "exposed": [
+        0,
+        0
+      ],
+      "final": [
+        15,
+        1,
+        45
+      ],
+      "firstOpportunity": [
+        0,
+        0
+      ],
+      "healingPool": 1,
+      "held": [],
+      "individual": true,
+      "log": [
+        [
+          "aim",
+          1,
+          1,
+          10
+        ],
+        [
+          "damage",
+          1,
+          1,
+          37,
+          9
+        ],
+        [
+          "aim",
+          1,
+          1,
+          10
+        ],
+        [
+          "damage",
+          1,
+          1,
+          21,
+          0
+        ],
+        [
+          "aim",
+          2,
+          0,
+          10
+        ],
+        [
+          "aim",
+          2,
+          0,
+          10
+        ],
+        [
+          "damage",
+          2,
+          0,
+          12,
+          34
+        ],
+        [
+          "pummel",
+          1,
+          0,
+          19,
+          15
+        ],
+        [
+          "aim",
+          0,
+          0,
+          5
+        ],
+        [
+          "recognized",
+          [
+            0,
+            0
+          ],
+          [
+            15,
+            0,
+            45
+          ]
+        ],
+        [
+          "crossing",
+          "lay",
+          "dash",
+          1,
+          55,
+          [
+            50,
+            -5,
+            0
+          ]
+        ],
+        [
+          "heal",
+          1,
+          1,
+          "Lay on Hands"
+        ],
+        [
+          "public-warning",
+          1
+        ],
+        [
+          "arrow",
+          2,
+          11
+        ],
+        [
+          "arrow",
+          3,
+          13
+        ]
+      ],
+      "order": [
+        5,
+        4,
+        0,
+        6,
+        1,
+        2,
+        7,
+        3
+      ],
+      "party": [
+        108,
+        109,
+        82,
+        80
+      ],
+      "prompt": 1,
+      "rejoined": 2,
+      "seed": 7312070001,
+      "slots": 0,
+      "spells": [],
+      "stable": 0,
+      "troopActions": 3,
+      "uses": [
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  "files": [
+    [
+      "rounds.csv.gz",
+      75760,
+      "0763a20a1c43511b9cf651ec26bb8164eb2f38e4c4e287863eced63b7a308446"
+    ],
+    [
+      "recovery.csv.gz",
+      22480,
+      "599b4284171e5cc1e87337bc29db421d8916fef3d4c5a4b3bdd48dce63962d56"
+    ],
+    [
+      "paths.csv.gz",
+      4128,
+      "4793b8ae7c7a3032e5c96c2e44367e09ce5a1ff2b10429b078ff1a5856464175"
+    ],
+    [
+      "opening.csv.gz",
+      10116,
+      "d6ce29b6e8a132b3c5a53bf2fb3a31292816440e51c4ca4b58d8051b3b64d4b0"
+    ],
+    [
+      "aftermath.csv.gz",
+      5620,
+      "adc3b90ebc844a1ed25447e8dc7671677cec582093c3a9d70815feae57636854"
+    ],
+    [
+      "approach.csv.gz",
+      3372,
+      "ebb0aa3b0de5d8e010f48870bbdbf83f27ef0482cc92dd7338a16ec12a00d665"
+    ],
+    [
+      "directions.csv",
+      710,
+      "13e285ee1478654c16dcd2e4e7b1f805ed1df8590bda1124081b09379a2e6bb2"
+    ],
+    [
+      "opposite.csv.gz",
+      39954,
+      "432421bbbb2e87aa3e12438ffc7720188941cf8607ca8d30ec17a1d99819bfe8"
+    ],
+    [
+      "survivors.csv.gz",
+      1008,
+      "ad119bcbb67928345afdc6de7968609e9bf215ed39b5238756a0ef81080f334b"
+    ],
+    [
+      "handoff.csv",
+      252,
+      "f804308db8cdb23818f2a1cd7b8fdfcbc40971a9943a34ee72374bc30fc72cef"
+    ],
+    [
+      "history.csv",
+      36,
+      "e9b04e5fe899a5f3af6064e232be7d42255be3621bc921b490b887f916fc9a8f"
+    ],
+    [
+      "opening-fresh.csv",
+      252,
+      "75e1da4555c1682ab5dc57f2ec5299f7394faa3f7fa9e3303a29827e151f7493"
+    ],
+    [
+      "aftermath-fresh.csv",
+      140,
+      "e6de93964a99705c7148217e601e510218704553196b4b3bcbefa3fc100f2a84"
+    ],
+    [
+      "approach-fresh.csv",
+      84,
+      "1f01c7d427d46f684fdc31f1a9f1f9646628553dd15c409f3805f0741f7c1fa2"
+    ]
+  ],
+  "movement": "0d21cd4c40478b9c5ad5aac718a56228d53382f0403457dcb399b08b2dc8118e",
+  "panels": "61537ad6276bbcf3bf27720ce9abba62e8f806f6e6186874bd4612759ac88293",
+  "prices": "1938c7c75af7950fc1dc9d3569e48a77ac5fc1e1cfd2d7e40068093a06704eb2",
+  "profiles": 548,
+  "rankEligible": false,
+  "ruler": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "rules": "6215b36bc66a4a01c5fe2b300f68f0801a22d4db488d68e1bb4db8be9f79116f",
+  "script": {
+    "trail_after.py": "0c79c02213dff5a96be99d9eb7ebced4385b699085d9f545e22be2984259c167",
+    "trail_cards.py": "bece5097eb29cf4929e4b83cfb5263f7312fa9e677663b403ef3023ea6c1aa3d",
+    "trail_grid.mjs": "96b5f3c102d1a18c0c6409f1410ac8c818e5c222a6367c9d141f74e1cf6bfccc",
+    "trail_grid.py": "2ab3c33d06a1fb66d6d559fd3185ab6465a442b2a79d49d68191ef8eaca4f0c4",
+    "trail_handoff.py": "aef607cfb17fceebcc10a8e62fefc5bc8204cab2f538f6d1c26bcb54c3a420b1",
+    "trail_line.py": "70f331e392542a6d62da6a62104215240348de6136cfbf047d7dc36f83815c79",
+    "trail_paths.mjs": "c6123829afe19bfd5a7980e2c8a9a7611aa9bdca83e63370885fea1d230eaf91",
+    "trail_paths.py": "245817f66be704fa164cdcd8148e5f9dac675e257529ba1b757b6c04e87c9a32",
+    "trail_reach.py": "be662b6f1d76cf85a9db9787317cc59d0c11c96de7cfebcdb7c09c253a47363b",
+    "trail_report.py": "53aa3023c5c3de26f7fcc77710e4587c60ef29d97246b7c4ae62110fd1e75db1",
+    "trail_rescue.py": "fb40a5463578c88cf8021ec46a92dd658c9d055b5680e992c9d51fa57ed0669f",
+    "trail_round.py": "a3b6917b86201fc5f42fd1d63bc0393d01b72d8bfceb9452638a7db2ce4dea28",
+    "trail_trials.py": "59b0d258a33adbd54626c2b3aa1635b6394f02d3877f87c869b91cb767e8edc5"
+  },
+  "soloSurvival": "4761/8000",
+  "starts": {
+    "all": 128,
+    "fresh": 4096
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "counts": {
+    "plainReplays": 3824,
+    "plainRoutes": 12544,
+    "vesselReplays": 3820,
+    "vesselRoutes": 12544,
+    "withReplays": 2014,
+    "withRoutes": 6400,
+    "withoutReplays": 2014,
+    "withoutRoutes": 6400
+  },
+  "files": {
+    "actions-000.jsonl": "5d29b8b4ceff11b1bd8f3568df897574b9e708a3394f779b066a17b7c2c8e30d",
+    "actions-001.jsonl": "34321c692cbdf50e0ce0cd0ea8630296e0972ae5441b1e25ef42db41959374ef",
+    "actions-002.jsonl": "207b31a8429d1103b7973daea8f798d9cdb5ad29a35355e9933fc6a37f40d936",
+    "cases.csv": "d94e7ee64bb2007f6d0fb8881aab3c32209dde72a4da7494bf84553af6f4e636",
+    "futures.csv": "b07984bdac7709be55cfcedf244b739d87356fae35f9c01ef49e4fa53bddf9b4",
+    "futures.jsonl": "0ac14513316f96e486718a07d753ff377b8bc64078cbc334f4b0da0ff4091314",
+    "groups.csv": "cdf0eda839a3fe5f0a29a5a1df58755a7a62a9e90df7c9cf61eec32e39920b3b",
+    "index.jsonl": "7440f690ca3654c8d07ec772c37eb91812533028dd1773e743f59fda80b576c3",
+    "inputs.json": "39dff02b6d95affbbdaddaf0850b7a339a030584693e59962f2384b624d15c22",
+    "net.csv": "ecaa1a3d5ca839530b4ebe97e1eac6c6cac3981064b5b187a4563301cbb8f1a3",
+    "pairs.csv": "ee4aeacd30804d77f94b726f543e87ae7a5edff704fe3f395db22eb9fd7b39ff"
+  },
+  "formalScore": null,
+  "rankEligible": false,
+  "receipts": {
+    "plain": "6d86dbda8d87cb50f7ae877c8b638d05ce13b836c6dbe34b9c44cc5c730b681e",
+    "vessel": "3f9e8a1c40fa6b76931e22b640cef25c3a3910eab55114fac4ebbe7a7aa21e78",
+    "with": "34ea12f3b58672ca7a93440c8e4f24efc4455feef141d491789c89c5f1226923",
+    "without": "a074ab12953058d06a80a81a4c2b9167370c89e80db60db698cd209a71542728"
+  },
+  "routes": 37888,
+  "sources": {
+    "aftermath_audit.py": "1ce35b2c3d53b2bc3b485cec77e2dd52168ce025335ab70ca874a4cea4f44df5",
+    "aftermath_scores.py": "0732103c3f73d546b90e1d4f4f3511d461d97142311a0cb6abe011063a81c3b8",
+    "card_contracts.mjs": "8ef177b843319433c9ba6a93e0fb8f846a2d1c9c7f06d78562dbb0a401ad76d7",
+    "exit_audit.py": "7558f8fd4c4ab788c54971e7b53dd589fc014c8f93c441dd283e0df96ae72735",
+    "exit_evidence.py": "79946b3a6f0d85396a3ec1b93b89b5b481542414e02868db2f0977485ef7d757",
+    "exit_orders.mjs": "121cf5201df1dc33b31386aecb09df9dc95d909461a028ed283e391516ae9b2b",
+    "exit_replay.mjs": "d26b00a88b85dff0fd6c630720a7771eec6b497b92389ed601bf0104cd6f8692",
+    "exit_report.py": "f91729d10ebc5b0c21762045c79de63f3a76a35f6dc11b708fe603234814a29c",
+    "exit_trials.py": "33d1c251d50d71e203f7c3807187dddb94150ee861b08ac808b3c3c50b766a53",
+    "passage_audit.py": "27bd6661910fccfc3fbacc388d759c7bc31c9506bfec9f5a72efeafe22c74468",
+    "passage_edition.py": "093e47b8db85102a56a859969d7f8465785d8db87c03dcf7f9a9158c64138aad",
+    "passage_evidence.py": "f857dcfe5a4cf1076c2632b224d6932f51115444703009664aca7f471517049d",
+    "passage_futures.mjs": "6acb9dfe9cbfd25bb91068c7512719631be1c0b1ce4980dcb97a09c192ce01d6",
+    "passage_futures.py": "8b99957b9d4dadfdb2b9c7019aa2dfd76e75387903ad0c68435b5153a722277b",
+    "passage_matched.py": "cd672d828e2e70f22427af54c79e0d15732a720a3a94258afa8286828be6f53f",
+    "passage_orders.mjs": "62b5b04988553db6a43d9f31282d1e2d3a95124cbbbe2cac1120d1012eab6770",
+    "passage_programs.json": "f53bd953668e2cc900b81333f57de1ef4d424a0835f437ab0a3beda89ccc670b",
+    "passage_report.py": "7c730e6f6a1dcded0fb948f512730eef1aac5073ce59ed338829c1440e5a8a53",
+    "passage_rogue.mjs": "d1972df11e4116a2b0d6ca6ec9caecbac9201cd2c937eff90af7d4ac96ead599",
+    "passage_score.py": "0bb2de55f7f81af51a6546054c83edce0c1530a6387f0c445839239827a2b36c",
+    "passage_targets.json": "13cdbba932f0eca9c8dc92a65354d046728c16d49d36ba0a0fb44e572d778bfc",
+    "passage_trials.py": "31aed1f44265fdafaf21ef8a65471577b304e2f9666057dd07026f27d8197103",
+    "passage_windows.mjs": "277881798fe4be2cf8be6151ecab1a4ed114485de2dd34277443ff2dd1610c68",
+    "survival_score.py": "3fbbf29122d48dd40bc57ba840d2d85a1d5946b189dbf2e35f8ca93ce2071505"
+  }
+}

@@ -1,0 +1,361 @@
+﻿level,priority,lane,before,after,removed,added,changed,rankEligible
+1,Dispel Magic,close_sustained,2,2,,,False,False
+1,Dispel Magic,ranged_sustained,3,3,,,False,False
+1,Dispel Magic,close_burst,2,2,,,False,False
+1,Dispel Magic,ranged_burst,3,3,,,False,False
+1,Dispel Magic,close_aoe,8,8,,,False,False
+1,Dispel Magic,ranged_aoe,4,4,,,False,False
+1,Fly,close_sustained,2,2,,,False,False
+1,Fly,ranged_sustained,3,3,,,False,False
+1,Fly,close_burst,2,2,,,False,False
+1,Fly,ranged_burst,3,3,,,False,False
+1,Fly,close_aoe,8,8,,,False,False
+1,Fly,ranged_aoe,4,4,,,False,False
+1,Hypnotic Pattern,close_sustained,2,2,,,False,False
+1,Hypnotic Pattern,ranged_sustained,3,3,,,False,False
+1,Hypnotic Pattern,close_burst,2,2,,,False,False
+1,Hypnotic Pattern,ranged_burst,3,3,,,False,False
+1,Hypnotic Pattern,close_aoe,8,8,,,False,False
+1,Hypnotic Pattern,ranged_aoe,4,4,,,False,False
+2,Dispel Magic,close_sustained,3,3,Warlock／Booming Blade,Warlock／True Strike,True,False
+2,Dispel Magic,ranged_sustained,4,5,Warlock／Sacred Flame,Warlock／Create Bonfire / Warlock／True Strike,True,False
+2,Dispel Magic,close_burst,3,3,Warlock／Booming Blade,Warlock／True Strike,True,False
+2,Dispel Magic,ranged_burst,4,5,Warlock／Sacred Flame,Warlock／Create Bonfire / Warlock／True Strike,True,False
+2,Dispel Magic,close_aoe,12,12,,,False,False
+2,Dispel Magic,ranged_aoe,6,6,,,False,False
+2,Fly,close_sustained,3,3,Warlock／Booming Blade,Warlock／True Strike,True,False
+2,Fly,ranged_sustained,4,5,Warlock／Sacred Flame,Warlock／Create Bonfire / Warlock／True Strike,True,False
+2,Fly,close_burst,3,3,Warlock／Booming Blade,Warlock／True Strike,True,False
+2,Fly,ranged_burst,4,5,Warlock／Sacred Flame,Warlock／Create Bonfire / Warlock／True Strike,True,False
+2,Fly,close_aoe,12,12,,,False,False
+2,Fly,ranged_aoe,6,6,,,False,False
+2,Hypnotic Pattern,close_sustained,3,3,Warlock／Booming Blade,Warlock／True Strike,True,False
+2,Hypnotic Pattern,ranged_sustained,4,5,Warlock／Sacred Flame,Warlock／Create Bonfire / Warlock／True Strike,True,False
+2,Hypnotic Pattern,close_burst,3,3,Warlock／Booming Blade,Warlock／True Strike,True,False
+2,Hypnotic Pattern,ranged_burst,4,5,Warlock／Sacred Flame,Warlock／Create Bonfire / Warlock／True Strike,True,False
+2,Hypnotic Pattern,close_aoe,12,12,,,False,False
+2,Hypnotic Pattern,ranged_aoe,6,6,,,False,False
+3,Dispel Magic,close_sustained,3,4,Warlock／Booming Blade,Greatsword／marked / Warlock／True Strike,True,False
+3,Dispel Magic,ranged_sustained,4,7,Warlock／Sacred Flame,Javelin／marked［近投］ / Javelin／marked［长投］ / Warlock／Create Bonfire / Warlock／True Strike,True,False
+3,Dispel Magic,close_burst,3,4,Warlock／Booming Blade,Greatsword／marked / Warlock／True Strike,True,False
+3,Dispel Magic,ranged_burst,4,7,Warlock／Sacred Flame,Javelin／marked［近投］ / Javelin／marked［长投］ / Warlock／Create Bonfire / Warlock／True Strike,True,False
+3,Dispel Magic,close_aoe,12,12,,,False,False
+3,Dispel Magic,ranged_aoe,6,6,,,False,False
+3,Fly,close_sustained,3,4,Warlock／Booming Blade,Greatsword／marked / Warlock／True Strike,True,False
+3,Fly,ranged_sustained,4,7,Warlock／Sacred Flame,Javelin／marked［近投］ / Javelin／marked［长投］ / Warlock／Create Bonfire / Warlock／True Strike,True,False
+3,Fly,close_burst,3,4,Warlock／Booming Blade,Greatsword／marked / Warlock／True Strike,True,False
+3,Fly,ranged_burst,4,7,Warlock／Sacred Flame,Javelin／marked［近投］ / Javelin／marked［长投］ / Warlock／Create Bonfire / Warlock／True Strike,True,False
+3,Fly,close_aoe,12,12,,,False,False
+3,Fly,ranged_aoe,6,6,,,False,False
+3,Hypnotic Pattern,close_sustained,3,4,Warlock／Booming Blade,Greatsword／marked / Warlock／True Strike,True,False
+3,Hypnotic Pattern,ranged_sustained,4,7,Warlock／Sacred Flame,Javelin／marked［近投］ / Javelin／marked［长投］ / Warlock／Create Bonfire / Warlock／True Strike,True,False
+3,Hypnotic Pattern,close_burst,3,4,Warlock／Booming Blade,Greatsword／marked / Warlock／True Strike,True,False
+3,Hypnotic Pattern,ranged_burst,4,7,Warlock／Sacred Flame,Javelin／marked［近投］ / Javelin／marked［长投］ / Warlock／Create Bonfire / Warlock／True Strike,True,False
+3,Hypnotic Pattern,close_aoe,12,12,,,False,False
+3,Hypnotic Pattern,ranged_aoe,6,6,,,False,False
+4,Dispel Magic,close_sustained,3,3,Warlock／Booming Blade,Warlock／True Strike,True,False
+4,Dispel Magic,ranged_sustained,7,9,,Warlock／Create Bonfire / Warlock／True Strike,True,False
+4,Dispel Magic,close_burst,3,3,Warlock／Booming Blade,Warlock／True Strike,True,False
+4,Dispel Magic,ranged_burst,8,10,,Warlock／Create Bonfire / Warlock／True Strike,True,False
+4,Dispel Magic,close_aoe,12,12,,,False,False
+4,Dispel Magic,ranged_aoe,8,8,,,False,False
+4,Fly,close_sustained,3,3,Warlock／Booming Blade,Warlock／True Strike,True,False
+4,Fly,ranged_sustained,7,9,,Warlock／Create Bonfire / Warlock／True Strike,True,False
+4,Fly,close_burst,3,3,Warlock／Booming Blade,Warlock／True Strike,True,False
+4,Fly,ranged_burst,8,10,,Warlock／Create Bonfire / Warlock／True Strike,True,False
+4,Fly,close_aoe,12,12,,,False,False
+4,Fly,ranged_aoe,8,8,,,False,False
+4,Hypnotic Pattern,close_sustained,3,3,Warlock／Booming Blade,Warlock／True Strike,True,False
+4,Hypnotic Pattern,ranged_sustained,7,9,,Warlock／Create Bonfire / Warlock／True Strike,True,False
+4,Hypnotic Pattern,close_burst,3,3,Warlock／Booming Blade,Warlock／True Strike,True,False
+4,Hypnotic Pattern,ranged_burst,8,10,,Warlock／Create Bonfire / Warlock／True Strike,True,False
+4,Hypnotic Pattern,close_aoe,12,12,,,False,False
+4,Hypnotic Pattern,ranged_aoe,8,8,,,False,False
+5,Dispel Magic,close_sustained,4,3,Warlock／Booming Blade,,True,False
+5,Dispel Magic,ranged_sustained,8,9,,Warlock／Create Bonfire,True,False
+5,Dispel Magic,close_burst,4,3,Warlock／Booming Blade,,True,False
+5,Dispel Magic,ranged_burst,9,10,,Warlock／Create Bonfire,True,False
+5,Dispel Magic,close_aoe,12,12,,,False,False
+5,Dispel Magic,ranged_aoe,8,8,,,False,False
+5,Fly,close_sustained,4,3,Warlock／Booming Blade,,True,False
+5,Fly,ranged_sustained,8,9,,Warlock／Create Bonfire,True,False
+5,Fly,close_burst,4,3,Warlock／Booming Blade,,True,False
+5,Fly,ranged_burst,9,10,,Warlock／Create Bonfire,True,False
+5,Fly,close_aoe,12,12,,,False,False
+5,Fly,ranged_aoe,8,8,,,False,False
+5,Hypnotic Pattern,close_sustained,4,3,Warlock／Booming Blade,,True,False
+5,Hypnotic Pattern,ranged_sustained,8,9,,Warlock／Create Bonfire,True,False
+5,Hypnotic Pattern,close_burst,4,3,Warlock／Booming Blade,,True,False
+5,Hypnotic Pattern,ranged_burst,9,10,,Warlock／Create Bonfire,True,False
+5,Hypnotic Pattern,close_aoe,12,12,,,False,False
+5,Hypnotic Pattern,ranged_aoe,8,8,,,False,False
+6,Dispel Magic,close_sustained,6,5,Warlock／Booming Blade,,True,False
+6,Dispel Magic,ranged_sustained,8,9,,Warlock／Create Bonfire,True,False
+6,Dispel Magic,close_burst,6,5,Warlock／Booming Blade,,True,False
+6,Dispel Magic,ranged_burst,9,10,,Warlock／Create Bonfire,True,False
+6,Dispel Magic,close_aoe,12,12,,,False,False
+6,Dispel Magic,ranged_aoe,8,8,,,False,False
+6,Fly,close_sustained,6,5,Warlock／Booming Blade,,True,False
+6,Fly,ranged_sustained,8,9,,Warlock／Create Bonfire,True,False
+6,Fly,close_burst,6,5,Warlock／Booming Blade,,True,False
+6,Fly,ranged_burst,9,10,,Warlock／Create Bonfire,True,False
+6,Fly,close_aoe,12,12,,,False,False
+6,Fly,ranged_aoe,8,8,,,False,False
+6,Hypnotic Pattern,close_sustained,6,5,Warlock／Booming Blade,,True,False
+6,Hypnotic Pattern,ranged_sustained,8,9,,Warlock／Create Bonfire,True,False
+6,Hypnotic Pattern,close_burst,6,5,Warlock／Booming Blade,,True,False
+6,Hypnotic Pattern,ranged_burst,9,10,,Warlock／Create Bonfire,True,False
+6,Hypnotic Pattern,close_aoe,12,12,,,False,False
+6,Hypnotic Pattern,ranged_aoe,8,8,,,False,False
+7,Dispel Magic,close_sustained,6,5,Warlock／Booming Blade,,True,False
+7,Dispel Magic,ranged_sustained,8,9,,Warlock／Create Bonfire,True,False
+7,Dispel Magic,close_burst,6,5,Warlock／Booming Blade,,True,False
+7,Dispel Magic,ranged_burst,9,10,,Warlock／Create Bonfire,True,False
+7,Dispel Magic,close_aoe,12,12,,,False,False
+7,Dispel Magic,ranged_aoe,8,8,,,False,False
+7,Fly,close_sustained,6,5,Warlock／Booming Blade,,True,False
+7,Fly,ranged_sustained,8,9,,Warlock／Create Bonfire,True,False
+7,Fly,close_burst,6,5,Warlock／Booming Blade,,True,False
+7,Fly,ranged_burst,9,10,,Warlock／Create Bonfire,True,False
+7,Fly,close_aoe,12,12,,,False,False
+7,Fly,ranged_aoe,8,8,,,False,False
+7,Hypnotic Pattern,close_sustained,6,5,Warlock／Booming Blade,,True,False
+7,Hypnotic Pattern,ranged_sustained,8,9,,Warlock／Create Bonfire,True,False
+7,Hypnotic Pattern,close_burst,6,5,Warlock／Booming Blade,,True,False
+7,Hypnotic Pattern,ranged_burst,9,10,,Warlock／Create Bonfire,True,False
+7,Hypnotic Pattern,close_aoe,12,12,,,False,False
+7,Hypnotic Pattern,ranged_aoe,8,8,,,False,False
+8,Dispel Magic,close_sustained,6,5,Warlock／Booming Blade,,True,False
+8,Dispel Magic,ranged_sustained,10,11,,Warlock／Create Bonfire,True,False
+8,Dispel Magic,close_burst,6,5,Warlock／Booming Blade,,True,False
+8,Dispel Magic,ranged_burst,11,12,,Warlock／Create Bonfire,True,False
+8,Dispel Magic,close_aoe,12,12,,,False,False
+8,Dispel Magic,ranged_aoe,10,10,,,False,False
+8,Fly,close_sustained,6,5,Warlock／Booming Blade,,True,False
+8,Fly,ranged_sustained,10,11,,Warlock／Create Bonfire,True,False
+8,Fly,close_burst,6,5,Warlock／Booming Blade,,True,False
+8,Fly,ranged_burst,11,12,,Warlock／Create Bonfire,True,False
+8,Fly,close_aoe,12,12,,,False,False
+8,Fly,ranged_aoe,10,10,,,False,False
+8,Hypnotic Pattern,close_sustained,6,5,Warlock／Booming Blade,,True,False
+8,Hypnotic Pattern,ranged_sustained,10,11,,Warlock／Create Bonfire,True,False
+8,Hypnotic Pattern,close_burst,6,5,Warlock／Booming Blade,,True,False
+8,Hypnotic Pattern,ranged_burst,11,12,,Warlock／Create Bonfire,True,False
+8,Hypnotic Pattern,close_aoe,12,12,,,False,False
+8,Hypnotic Pattern,ranged_aoe,10,10,,,False,False
+9,Dispel Magic,close_sustained,6,5,Warlock／Booming Blade,,True,False
+9,Dispel Magic,ranged_sustained,10,11,,Warlock／Create Bonfire,True,False
+9,Dispel Magic,close_burst,6,5,Warlock／Booming Blade,,True,False
+9,Dispel Magic,ranged_burst,11,12,,Warlock／Create Bonfire,True,False
+9,Dispel Magic,close_aoe,12,12,,,False,False
+9,Dispel Magic,ranged_aoe,10,10,,,False,False
+9,Fly,close_sustained,6,5,Warlock／Booming Blade,,True,False
+9,Fly,ranged_sustained,10,11,,Warlock／Create Bonfire,True,False
+9,Fly,close_burst,6,5,Warlock／Booming Blade,,True,False
+9,Fly,ranged_burst,11,12,,Warlock／Create Bonfire,True,False
+9,Fly,close_aoe,12,12,,,False,False
+9,Fly,ranged_aoe,10,10,,,False,False
+9,Hypnotic Pattern,close_sustained,6,5,Warlock／Booming Blade,,True,False
+9,Hypnotic Pattern,ranged_sustained,10,11,,Warlock／Create Bonfire,True,False
+9,Hypnotic Pattern,close_burst,6,5,Warlock／Booming Blade,,True,False
+9,Hypnotic Pattern,ranged_burst,11,12,,Warlock／Create Bonfire,True,False
+9,Hypnotic Pattern,close_aoe,12,12,,,False,False
+9,Hypnotic Pattern,ranged_aoe,10,10,,,False,False
+10,Dispel Magic,close_sustained,8,7,Warlock／Booming Blade,,True,False
+10,Dispel Magic,ranged_sustained,14,15,,Warlock／Create Bonfire,True,False
+10,Dispel Magic,close_burst,6,5,Warlock／Booming Blade,,True,False
+10,Dispel Magic,ranged_burst,15,16,,Warlock／Create Bonfire,True,False
+10,Dispel Magic,close_aoe,12,12,,,False,False
+10,Dispel Magic,ranged_aoe,14,14,,,False,False
+10,Fly,close_sustained,8,7,Warlock／Booming Blade,,True,False
+10,Fly,ranged_sustained,14,15,,Warlock／Create Bonfire,True,False
+10,Fly,close_burst,6,5,Warlock／Booming Blade,,True,False
+10,Fly,ranged_burst,15,16,,Warlock／Create Bonfire,True,False
+10,Fly,close_aoe,12,12,,,False,False
+10,Fly,ranged_aoe,14,14,,,False,False
+10,Hypnotic Pattern,close_sustained,8,7,Warlock／Booming Blade,,True,False
+10,Hypnotic Pattern,ranged_sustained,14,15,,Warlock／Create Bonfire,True,False
+10,Hypnotic Pattern,close_burst,6,5,Warlock／Booming Blade,,True,False
+10,Hypnotic Pattern,ranged_burst,15,16,,Warlock／Create Bonfire,True,False
+10,Hypnotic Pattern,close_aoe,12,12,,,False,False
+10,Hypnotic Pattern,ranged_aoe,14,14,,,False,False
+11,Dispel Magic,close_sustained,8,7,Warlock／Booming Blade,,True,False
+11,Dispel Magic,ranged_sustained,15,15,,,False,False
+11,Dispel Magic,close_burst,6,5,Warlock／Booming Blade,,True,False
+11,Dispel Magic,ranged_burst,16,16,,,False,False
+11,Dispel Magic,close_aoe,12,12,,,False,False
+11,Dispel Magic,ranged_aoe,14,14,,,False,False
+11,Fly,close_sustained,8,7,Warlock／Booming Blade,,True,False
+11,Fly,ranged_sustained,15,15,,,False,False
+11,Fly,close_burst,6,5,Warlock／Booming Blade,,True,False
+11,Fly,ranged_burst,16,16,,,False,False
+11,Fly,close_aoe,12,12,,,False,False
+11,Fly,ranged_aoe,14,14,,,False,False
+11,Hypnotic Pattern,close_sustained,8,7,Warlock／Booming Blade,,True,False
+11,Hypnotic Pattern,ranged_sustained,15,15,,,False,False
+11,Hypnotic Pattern,close_burst,6,5,Warlock／Booming Blade,,True,False
+11,Hypnotic Pattern,ranged_burst,16,16,,,False,False
+11,Hypnotic Pattern,close_aoe,12,12,,,False,False
+11,Hypnotic Pattern,ranged_aoe,14,14,,,False,False
+12,Dispel Magic,close_sustained,8,7,Warlock／Booming Blade,,True,False
+12,Dispel Magic,ranged_sustained,15,15,,,False,False
+12,Dispel Magic,close_burst,6,5,Warlock／Booming Blade,,True,False
+12,Dispel Magic,ranged_burst,16,16,,,False,False
+12,Dispel Magic,close_aoe,12,12,,,False,False
+12,Dispel Magic,ranged_aoe,14,14,,,False,False
+12,Fly,close_sustained,8,7,Warlock／Booming Blade,,True,False
+12,Fly,ranged_sustained,15,15,,,False,False
+12,Fly,close_burst,6,5,Warlock／Booming Blade,,True,False
+12,Fly,ranged_burst,16,16,,,False,False
+12,Fly,close_aoe,12,12,,,False,False
+12,Fly,ranged_aoe,14,14,,,False,False
+12,Hypnotic Pattern,close_sustained,8,7,Warlock／Booming Blade,,True,False
+12,Hypnotic Pattern,ranged_sustained,15,15,,,False,False
+12,Hypnotic Pattern,close_burst,6,5,Warlock／Booming Blade,,True,False
+12,Hypnotic Pattern,ranged_burst,16,16,,,False,False
+12,Hypnotic Pattern,close_aoe,12,12,,,False,False
+12,Hypnotic Pattern,ranged_aoe,14,14,,,False,False
+13,Dispel Magic,close_sustained,8,7,Warlock／Booming Blade,,True,False
+13,Dispel Magic,ranged_sustained,15,15,,,False,False
+13,Dispel Magic,close_burst,6,5,Warlock／Booming Blade,,True,False
+13,Dispel Magic,ranged_burst,16,16,,,False,False
+13,Dispel Magic,close_aoe,12,12,,,False,False
+13,Dispel Magic,ranged_aoe,14,14,,,False,False
+13,Fly,close_sustained,8,7,Warlock／Booming Blade,,True,False
+13,Fly,ranged_sustained,15,15,,,False,False
+13,Fly,close_burst,6,5,Warlock／Booming Blade,,True,False
+13,Fly,ranged_burst,16,16,,,False,False
+13,Fly,close_aoe,12,12,,,False,False
+13,Fly,ranged_aoe,14,14,,,False,False
+13,Hypnotic Pattern,close_sustained,8,7,Warlock／Booming Blade,,True,False
+13,Hypnotic Pattern,ranged_sustained,15,15,,,False,False
+13,Hypnotic Pattern,close_burst,6,5,Warlock／Booming Blade,,True,False
+13,Hypnotic Pattern,ranged_burst,16,16,,,False,False
+13,Hypnotic Pattern,close_aoe,12,12,,,False,False
+13,Hypnotic Pattern,ranged_aoe,14,14,,,False,False
+14,Dispel Magic,close_sustained,8,7,Warlock／Booming Blade,,True,False
+14,Dispel Magic,ranged_sustained,15,15,,,False,False
+14,Dispel Magic,close_burst,6,5,Warlock／Booming Blade,,True,False
+14,Dispel Magic,ranged_burst,16,16,,,False,False
+14,Dispel Magic,close_aoe,12,12,,,False,False
+14,Dispel Magic,ranged_aoe,14,14,,,False,False
+14,Fly,close_sustained,8,7,Warlock／Booming Blade,,True,False
+14,Fly,ranged_sustained,15,15,,,False,False
+14,Fly,close_burst,6,5,Warlock／Booming Blade,,True,False
+14,Fly,ranged_burst,16,16,,,False,False
+14,Fly,close_aoe,12,12,,,False,False
+14,Fly,ranged_aoe,14,14,,,False,False
+14,Hypnotic Pattern,close_sustained,8,7,Warlock／Booming Blade,,True,False
+14,Hypnotic Pattern,ranged_sustained,15,15,,,False,False
+14,Hypnotic Pattern,close_burst,6,5,Warlock／Booming Blade,,True,False
+14,Hypnotic Pattern,ranged_burst,16,16,,,False,False
+14,Hypnotic Pattern,close_aoe,12,12,,,False,False
+14,Hypnotic Pattern,ranged_aoe,14,14,,,False,False
+15,Dispel Magic,close_sustained,8,7,Warlock／Booming Blade,,True,False
+15,Dispel Magic,ranged_sustained,15,15,,,False,False
+15,Dispel Magic,close_burst,6,5,Warlock／Booming Blade,,True,False
+15,Dispel Magic,ranged_burst,16,16,,,False,False
+15,Dispel Magic,close_aoe,12,12,,,False,False
+15,Dispel Magic,ranged_aoe,14,14,,,False,False
+15,Fly,close_sustained,8,7,Warlock／Booming Blade,,True,False
+15,Fly,ranged_sustained,15,15,,,False,False
+15,Fly,close_burst,6,5,Warlock／Booming Blade,,True,False
+15,Fly,ranged_burst,16,16,,,False,False
+15,Fly,close_aoe,12,12,,,False,False
+15,Fly,ranged_aoe,14,14,,,False,False
+15,Hypnotic Pattern,close_sustained,8,7,Warlock／Booming Blade,,True,False
+15,Hypnotic Pattern,ranged_sustained,15,15,,,False,False
+15,Hypnotic Pattern,close_burst,6,5,Warlock／Booming Blade,,True,False
+15,Hypnotic Pattern,ranged_burst,16,16,,,False,False
+15,Hypnotic Pattern,close_aoe,12,12,,,False,False
+15,Hypnotic Pattern,ranged_aoe,14,14,,,False,False
+16,Dispel Magic,close_sustained,8,7,Warlock／Booming Blade,,True,False
+16,Dispel Magic,ranged_sustained,15,16,,Warlock／突触震爆（5环）＋两轮戏法,True,False
+16,Dispel Magic,close_burst,6,5,Warlock／Booming Blade,,True,False
+16,Dispel Magic,ranged_burst,16,18,,Warlock／突触震爆（5环）,True,False
+16,Dispel Magic,close_aoe,12,12,,,False,False
+16,Dispel Magic,ranged_aoe,14,17,,Warlock／突触震爆（5环） / Warlock／贾拉兹光耀风暴（5环）＋突触震爆·三轮,True,False
+16,Fly,close_sustained,8,7,Warlock／Booming Blade,,True,False
+16,Fly,ranged_sustained,15,16,,Warlock／突触震爆（5环）＋两轮戏法,True,False
+16,Fly,close_burst,6,5,Warlock／Booming Blade,,True,False
+16,Fly,ranged_burst,16,18,,Warlock／突触震爆（5环）,True,False
+16,Fly,close_aoe,12,12,,,False,False
+16,Fly,ranged_aoe,14,17,,Warlock／突触震爆（5环） / Warlock／贾拉兹光耀风暴（5环）＋突触震爆·三轮,True,False
+16,Hypnotic Pattern,close_sustained,8,7,Warlock／Booming Blade,,True,False
+16,Hypnotic Pattern,ranged_sustained,15,16,,Warlock／突触震爆（5环）＋两轮戏法,True,False
+16,Hypnotic Pattern,close_burst,6,5,Warlock／Booming Blade,,True,False
+16,Hypnotic Pattern,ranged_burst,16,18,,Warlock／突触震爆（5环）,True,False
+16,Hypnotic Pattern,close_aoe,12,12,,,False,False
+16,Hypnotic Pattern,ranged_aoe,14,17,,Warlock／突触震爆（5环） / Warlock／贾拉兹光耀风暴（5环）＋突触震爆·三轮,True,False
+17,Dispel Magic,close_sustained,8,7,Warlock／Booming Blade,,True,False
+17,Dispel Magic,ranged_sustained,15,16,,Warlock／突触震爆（5环）＋两轮戏法,True,False
+17,Dispel Magic,close_burst,6,5,Warlock／Booming Blade,,True,False
+17,Dispel Magic,ranged_burst,16,18,,Warlock／突触震爆（5环）,True,False
+17,Dispel Magic,close_aoe,12,12,,,False,False
+17,Dispel Magic,ranged_aoe,14,17,,Warlock／突触震爆（5环） / Warlock／贾拉兹光耀风暴（5环）＋突触震爆·三轮,True,False
+17,Fly,close_sustained,8,7,Warlock／Booming Blade,,True,False
+17,Fly,ranged_sustained,15,16,,Warlock／突触震爆（5环）＋两轮戏法,True,False
+17,Fly,close_burst,6,5,Warlock／Booming Blade,,True,False
+17,Fly,ranged_burst,16,18,,Warlock／突触震爆（5环）,True,False
+17,Fly,close_aoe,12,12,,,False,False
+17,Fly,ranged_aoe,14,17,,Warlock／突触震爆（5环） / Warlock／贾拉兹光耀风暴（5环）＋突触震爆·三轮,True,False
+17,Hypnotic Pattern,close_sustained,8,7,Warlock／Booming Blade,,True,False
+17,Hypnotic Pattern,ranged_sustained,15,16,,Warlock／突触震爆（5环）＋两轮戏法,True,False
+17,Hypnotic Pattern,close_burst,6,5,Warlock／Booming Blade,,True,False
+17,Hypnotic Pattern,ranged_burst,16,18,,Warlock／突触震爆（5环）,True,False
+17,Hypnotic Pattern,close_aoe,12,12,,,False,False
+17,Hypnotic Pattern,ranged_aoe,14,17,,Warlock／突触震爆（5环） / Warlock／贾拉兹光耀风暴（5环）＋突触震爆·三轮,True,False
+18,Dispel Magic,close_sustained,8,7,Warlock／Booming Blade,,True,False
+18,Dispel Magic,ranged_sustained,17,19,,Warlock／突触震爆（5环）·三轮分摊法术位 / Warlock／突触震爆（5环）＋两轮戏法,True,False
+18,Dispel Magic,close_burst,6,5,Warlock／Booming Blade,,True,False
+18,Dispel Magic,ranged_burst,16,18,,Warlock／突触震爆（5环）,True,False
+18,Dispel Magic,close_aoe,12,12,,,False,False
+18,Dispel Magic,ranged_aoe,14,17,,Warlock／突触震爆（5环） / Warlock／贾拉兹光耀风暴（5环）＋突触震爆·三轮,True,False
+18,Fly,close_sustained,8,7,Warlock／Booming Blade,,True,False
+18,Fly,ranged_sustained,17,19,,Warlock／突触震爆（5环）·三轮分摊法术位 / Warlock／突触震爆（5环）＋两轮戏法,True,False
+18,Fly,close_burst,6,5,Warlock／Booming Blade,,True,False
+18,Fly,ranged_burst,16,18,,Warlock／突触震爆（5环）,True,False
+18,Fly,close_aoe,12,12,,,False,False
+18,Fly,ranged_aoe,14,17,,Warlock／突触震爆（5环） / Warlock／贾拉兹光耀风暴（5环）＋突触震爆·三轮,True,False
+18,Hypnotic Pattern,close_sustained,8,7,Warlock／Booming Blade,,True,False
+18,Hypnotic Pattern,ranged_sustained,17,19,,Warlock／突触震爆（5环）·三轮分摊法术位 / Warlock／突触震爆（5环）＋两轮戏法,True,False
+18,Hypnotic Pattern,close_burst,6,5,Warlock／Booming Blade,,True,False
+18,Hypnotic Pattern,ranged_burst,16,18,,Warlock／突触震爆（5环）,True,False
+18,Hypnotic Pattern,close_aoe,12,12,,,False,False
+18,Hypnotic Pattern,ranged_aoe,14,17,,Warlock／突触震爆（5环） / Warlock／贾拉兹光耀风暴（5环）＋突触震爆·三轮,True,False
+19,Dispel Magic,close_sustained,8,7,Warlock／Booming Blade,,True,False
+19,Dispel Magic,ranged_sustained,17,19,,Warlock／突触震爆（5环）·三轮分摊法术位 / Warlock／突触震爆（5环）＋两轮戏法,True,False
+19,Dispel Magic,close_burst,6,5,Warlock／Booming Blade,,True,False
+19,Dispel Magic,ranged_burst,16,18,,Warlock／突触震爆（5环）,True,False
+19,Dispel Magic,close_aoe,12,12,,,False,False
+19,Dispel Magic,ranged_aoe,14,17,,Warlock／突触震爆（5环） / Warlock／贾拉兹光耀风暴（5环）＋突触震爆·三轮,True,False
+19,Fly,close_sustained,8,7,Warlock／Booming Blade,,True,False
+19,Fly,ranged_sustained,17,19,,Warlock／突触震爆（5环）·三轮分摊法术位 / Warlock／突触震爆（5环）＋两轮戏法,True,False
+19,Fly,close_burst,6,5,Warlock／Booming Blade,,True,False
+19,Fly,ranged_burst,16,18,,Warlock／突触震爆（5环）,True,False
+19,Fly,close_aoe,12,12,,,False,False
+19,Fly,ranged_aoe,14,17,,Warlock／突触震爆（5环） / Warlock／贾拉兹光耀风暴（5环）＋突触震爆·三轮,True,False
+19,Hypnotic Pattern,close_sustained,8,7,Warlock／Booming Blade,,True,False
+19,Hypnotic Pattern,ranged_sustained,17,19,,Warlock／突触震爆（5环）·三轮分摊法术位 / Warlock／突触震爆（5环）＋两轮戏法,True,False
+19,Hypnotic Pattern,close_burst,6,5,Warlock／Booming Blade,,True,False
+19,Hypnotic Pattern,ranged_burst,16,18,,Warlock／突触震爆（5环）,True,False
+19,Hypnotic Pattern,close_aoe,12,12,,,False,False
+19,Hypnotic Pattern,ranged_aoe,14,17,,Warlock／突触震爆（5环） / Warlock／贾拉兹光耀风暴（5环）＋突触震爆·三轮,True,False
+20,Dispel Magic,close_sustained,8,7,Warlock／Booming Blade,,True,False
+20,Dispel Magic,ranged_sustained,17,19,,Warlock／突触震爆（5环）·三轮分摊法术位 / Warlock／突触震爆（5环）＋两轮戏法,True,False
+20,Dispel Magic,close_burst,6,5,Warlock／Booming Blade,,True,False
+20,Dispel Magic,ranged_burst,16,18,,Warlock／突触震爆（5环）,True,False
+20,Dispel Magic,close_aoe,12,12,,,False,False
+20,Dispel Magic,ranged_aoe,14,17,,Warlock／突触震爆（5环） / Warlock／贾拉兹光耀风暴（5环）＋突触震爆·三轮,True,False
+20,Fly,close_sustained,8,7,Warlock／Booming Blade,,True,False
+20,Fly,ranged_sustained,17,19,,Warlock／突触震爆（5环）·三轮分摊法术位 / Warlock／突触震爆（5环）＋两轮戏法,True,False
+20,Fly,close_burst,6,5,Warlock／Booming Blade,,True,False
+20,Fly,ranged_burst,16,18,,Warlock／突触震爆（5环）,True,False
+20,Fly,close_aoe,12,12,,,False,False
+20,Fly,ranged_aoe,14,17,,Warlock／突触震爆（5环） / Warlock／贾拉兹光耀风暴（5环）＋突触震爆·三轮,True,False
+20,Hypnotic Pattern,close_sustained,8,7,Warlock／Booming Blade,,True,False
+20,Hypnotic Pattern,ranged_sustained,17,19,,Warlock／突触震爆（5环）·三轮分摊法术位 / Warlock／突触震爆（5环）＋两轮戏法,True,False
+20,Hypnotic Pattern,close_burst,6,5,Warlock／Booming Blade,,True,False
+20,Hypnotic Pattern,ranged_burst,16,18,,Warlock／突触震爆（5环）,True,False
+20,Hypnotic Pattern,close_aoe,12,12,,,False,False
+20,Hypnotic Pattern,ranged_aoe,14,17,,Warlock／突触震爆（5环） / Warlock／贾拉兹光耀风暴（5环）＋突触震爆·三轮,True,False

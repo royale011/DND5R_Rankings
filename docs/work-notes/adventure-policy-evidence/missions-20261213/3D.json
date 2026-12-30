@@ -1,0 +1,585 @@
+{
+  "count": 384,
+  "groups": {
+    "lasting-threat": {
+      "batches": [
+        {
+          "complete": 32,
+          "lower": "1",
+          "n": 32,
+          "parts": {
+            "extraction": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "opener": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "origin": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "seal": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            }
+          },
+          "upper": "1"
+        },
+        {
+          "complete": 32,
+          "lower": "1",
+          "n": 32,
+          "parts": {
+            "extraction": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "opener": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "origin": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "seal": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            }
+          },
+          "upper": "1"
+        }
+      ],
+      "complete": 64,
+      "lower": "1",
+      "n": 64,
+      "parts": {
+        "extraction": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "opener": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "origin": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "seal": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        }
+      },
+      "upper": "1"
+    },
+    "no-hearing": {
+      "batches": [
+        {
+          "complete": 32,
+          "lower": "31/40",
+          "n": 32,
+          "parts": {
+            "extraction": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "opener": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "origin": {
+              "no": 32,
+              "unknown": 0,
+              "yes": 0
+            },
+            "seal": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            }
+          },
+          "upper": "31/40"
+        },
+        {
+          "complete": 32,
+          "lower": "31/40",
+          "n": 32,
+          "parts": {
+            "extraction": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "opener": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "origin": {
+              "no": 32,
+              "unknown": 0,
+              "yes": 0
+            },
+            "seal": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            }
+          },
+          "upper": "31/40"
+        }
+      ],
+      "complete": 64,
+      "lower": "31/40",
+      "n": 64,
+      "parts": {
+        "extraction": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "opener": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "origin": {
+          "no": 64,
+          "unknown": 0,
+          "yes": 0
+        },
+        "seal": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        }
+      },
+      "upper": "31/40"
+    },
+    "protected-trip": {
+      "batches": [
+        {
+          "complete": 32,
+          "lower": "1",
+          "n": 32,
+          "parts": {
+            "extraction": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "opener": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "origin": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "seal": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            }
+          },
+          "upper": "1"
+        },
+        {
+          "complete": 32,
+          "lower": "1",
+          "n": 32,
+          "parts": {
+            "extraction": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "opener": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "origin": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "seal": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            }
+          },
+          "upper": "1"
+        }
+      ],
+      "complete": 64,
+      "lower": "1",
+      "n": 64,
+      "parts": {
+        "extraction": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "opener": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "origin": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "seal": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        }
+      },
+      "upper": "1"
+    },
+    "without-fold": {
+      "batches": [
+        {
+          "complete": 32,
+          "lower": "31/40",
+          "n": 32,
+          "parts": {
+            "extraction": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "opener": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "origin": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "seal": {
+              "no": 32,
+              "unknown": 0,
+              "yes": 0
+            }
+          },
+          "upper": "31/40"
+        },
+        {
+          "complete": 32,
+          "lower": "31/40",
+          "n": 32,
+          "parts": {
+            "extraction": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "opener": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "origin": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "seal": {
+              "no": 32,
+              "unknown": 0,
+              "yes": 0
+            }
+          },
+          "upper": "31/40"
+        }
+      ],
+      "complete": 64,
+      "lower": "31/40",
+      "n": 64,
+      "parts": {
+        "extraction": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "opener": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "origin": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "seal": {
+          "no": 64,
+          "unknown": 0,
+          "yes": 0
+        }
+      },
+      "upper": "31/40"
+    },
+    "without-fourth": {
+      "batches": [
+        {
+          "complete": 32,
+          "lower": "1/2",
+          "n": 32,
+          "parts": {
+            "extraction": {
+              "no": 32,
+              "unknown": 0,
+              "yes": 0
+            },
+            "opener": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "origin": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "seal": {
+              "no": 32,
+              "unknown": 0,
+              "yes": 0
+            }
+          },
+          "upper": "1/2"
+        },
+        {
+          "complete": 32,
+          "lower": "1/2",
+          "n": 32,
+          "parts": {
+            "extraction": {
+              "no": 32,
+              "unknown": 0,
+              "yes": 0
+            },
+            "opener": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "origin": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "seal": {
+              "no": 32,
+              "unknown": 0,
+              "yes": 0
+            }
+          },
+          "upper": "1/2"
+        }
+      ],
+      "complete": 64,
+      "lower": "1/2",
+      "n": 64,
+      "parts": {
+        "extraction": {
+          "no": 64,
+          "unknown": 0,
+          "yes": 0
+        },
+        "opener": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "origin": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "seal": {
+          "no": 64,
+          "unknown": 0,
+          "yes": 0
+        }
+      },
+      "upper": "1/2"
+    },
+    "without-screen": {
+      "batches": [
+        {
+          "complete": 32,
+          "lower": "9/40",
+          "n": 32,
+          "parts": {
+            "extraction": {
+              "no": 32,
+              "unknown": 0,
+              "yes": 0
+            },
+            "opener": {
+              "no": 32,
+              "unknown": 0,
+              "yes": 0
+            },
+            "origin": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "seal": {
+              "no": 32,
+              "unknown": 0,
+              "yes": 0
+            }
+          },
+          "upper": "9/40"
+        },
+        {
+          "complete": 32,
+          "lower": "35/128",
+          "n": 32,
+          "parts": {
+            "extraction": {
+              "no": 30,
+              "unknown": 0,
+              "yes": 2
+            },
+            "opener": {
+              "no": 30,
+              "unknown": 0,
+              "yes": 2
+            },
+            "origin": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "seal": {
+              "no": 30,
+              "unknown": 0,
+              "yes": 2
+            }
+          },
+          "upper": "35/128"
+        }
+      ],
+      "complete": 64,
+      "lower": "319/1280",
+      "n": 64,
+      "parts": {
+        "extraction": {
+          "no": 62,
+          "unknown": 0,
+          "yes": 2
+        },
+        "opener": {
+          "no": 62,
+          "unknown": 0,
+          "yes": 2
+        },
+        "origin": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "seal": {
+          "no": 62,
+          "unknown": 0,
+          "yes": 2
+        }
+      },
+      "upper": "319/1280"
+    }
+  },
+  "observations": "cc16456654fb24dd705046d1686a80f30da511f18b19ffd4bbf458549deb60cd",
+  "plan": {
+    "card": "cfcac7b6303d548721fbf113d8b6cb1acb270cee2ed8413bc35143107b35f565",
+    "conditions": {
+      "lasting-threat": {
+        "policy": "protected-trip",
+        "world": {
+          "persistentThreat": true
+        }
+      },
+      "no-hearing": {
+        "policy": "protected-trip",
+        "world": {
+          "deaf": [
+            "Wizard",
+            "Fighter",
+            "Bard",
+            "Rogue"
+          ]
+        }
+      },
+      "protected-trip": {
+        "policy": "protected-trip",
+        "world": {}
+      },
+      "without-fold": {
+        "policy": "without-fold",
+        "world": {}
+      },
+      "without-fourth": {
+        "policy": "without-fourth",
+        "world": {}
+      },
+      "without-screen": {
+        "policy": "without-screen",
+        "world": {}
+      }
+    },
+    "day": "3D",
+    "each": 32,
+    "edition": "93ebf18d0f8bb04f7900d685b0660649b40e153b45ac775d17aecf3b5ca080e4",
+    "first": [
+      946721,
+      978461
+    ],
+    "printed": "2ee810dc54c51d2399ade481a6b6ab59c3d666156f18c29c458325562f3c34f2",
+    "program": {
+      "day_evidence.mjs": "d58dfe6dfd212d7bf4b43abfedc280918e19eb43b205f2a662b52e1d03ffa082",
+      "day_evidence.py": "16064477a3b868f4d0161570de6b272bb6ea2340ff08efd217d2fab1fc747d1a",
+      "mission_outcomes.py": "4bde76fda933c0f5459bd44d8aec78b16085ba8d9aac531c50dafdefa86fc42a",
+      "mission_plan.py": "c2b3c6ac14560c3dd8c6c5738e38c3efd2d5944d8d48d1fea0076491dea31a67",
+      "mission_replay.py": "52de9fc237e9717c9dc99a214eaae1bbf3f57fb08aef495a771b6b64ddc5b0c6",
+      "steading_reassessment.py": "2d0c8269bf8d07cf1fe22b0b835d580f105b181a11597f56e9c91702cd1d7ae2"
+    },
+    "rankEligible": false,
+    "weights": {
+      "extraction": "55/2",
+      "opener": "55/2",
+      "origin": "45/2",
+      "seal": "45/2"
+    }
+  },
+  "rankEligible": false,
+  "scope": "fixed native encounters only"
+}

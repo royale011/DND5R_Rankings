@@ -1,0 +1,79 @@
+﻿rule,subject,partner,cohort,formation,policy,shape,method,enemy,casualties,days,fights,leaderDead,cleared,restored,pending,deadPCs,day,dayLow,dayHigh,pirates,piratesLow,piratesHigh,dayNet,dayNetLow,dayNetHigh,piratesNet,piratesNetLow,piratesNetHigh
+alternating,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,matched,pair,clear,True,consider,nearest,together,13,11,0,0,0,13,0,,65,100,,0,100,,-70/13,35,,-200/13,100
+alternating,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,matched,pair,escape,True,consider,nearest,together,13,11,0,0,0,7,0,,65,1090/13,,0,700/13,,-70/13,245/13,,-200/13,700/13
+alternating,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,matched,pair,observe,True,consider,nearest,together,13,0,0,0,0,11,0,,65,1230/13,,0,1100/13,,-70/13,385/13,,-200/13,1100/13
+alternating,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,matched,pair,recover,True,consider,nearest,together,13,11,0,0,1,9,0,,880/13,1195/13,,0,900/13,,-35/13,350/13,,-200/13,900/13
+alternating,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,matched,pair,recover,True,pace,nearest,together,13,0,0,0,11,2,0,,1230/13,100,,0,200/13,,315/13,35,,-200/13,200/13
+alternating,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,matched,team,clear,True,consider,nearest,together,13,11,0,0,0,13,0,,65,100,,0,100,,-70/13,35,,-200/13,100
+alternating,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,matched,team,clear,prior,consider,nearest,together,13,11,0,0,0,13,0,,65,100,,0,100,,-70/13,35,,-200/13,100
+alternating,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,matched,team,recover,prior,consider,nearest,together,13,11,0,0,1,9,0,,880/13,1195/13,,0,900/13,,-35/13,350/13,,-200/13,900/13
+alternating,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,unseen,team,recover,prior,consider,nearest,together,1,0,0,0,1,0,0,100,100,100,0,0,0,35,35,35,0,0,0
+alternating,Cleric/Light Domain/XPHB:10:0:0:0:0,Ref:10:0:0:0:0,matched,pair,clear,True,consider,nearest,together,13,0,0,0,0,2,0,,65,915/13,,0,200/13,,-70/13,70/13,,-200/13,200/13
+alternating,Cleric/Light Domain/XPHB:10:0:0:0:0,Ref:10:0:0:0:0,matched,pair,escape,True,consider,nearest,together,13,0,0,0,0,2,0,,65,915/13,,0,200/13,,-70/13,70/13,,-200/13,200/13
+alternating,Cleric/Light Domain/XPHB:10:0:0:0:0,Ref:10:0:0:0:0,matched,pair,observe,True,consider,nearest,together,13,0,0,0,0,2,0,,65,915/13,,0,200/13,,-70/13,70/13,,-200/13,200/13
+alternating,Cleric/Light Domain/XPHB:10:0:0:0:0,Ref:10:0:0:0:0,matched,pair,recover,True,consider,nearest,together,13,0,0,0,0,2,0,,65,915/13,,0,200/13,,-70/13,70/13,,-200/13,200/13
+alternating,Cleric/Light Domain/XPHB:10:0:0:0:0,Ref:10:0:0:0:0,matched,team,clear,prior,consider,nearest,together,13,0,0,0,0,2,0,,65,915/13,,0,200/13,,-70/13,70/13,,-200/13,200/13
+alternating,Cleric/Light Domain/XPHB:10:0:0:0:0,Ref:10:0:0:0:0,matched,team,recover,prior,consider,nearest,together,13,0,0,0,0,2,0,,65,915/13,,0,200/13,,-70/13,70/13,,-200/13,200/13
+alternating,Cleric/Light Domain/XPHB:10:0:0:0:0,Ref:10:0:0:0:0,unseen,team,recover,prior,consider,nearest,together,1,0,0,0,0,0,0,65,65,65,0,0,0,0,0,0,0,0,0
+alternating,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,exploration,team,clear,prior,consider,nearest,together,144,144,4,4,3,141,21,,3155/48,100,,25/9,100,,35/48,35,,25/9,100
+alternating,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,matched,pair,clear,True,consider,nearest,together,13,11,0,0,0,13,0,,65,100,,0,100,,-70/13,35,,-200/13,100
+alternating,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,matched,pair,escape,True,consider,nearest,together,13,11,0,0,0,7,0,,65,1090/13,,0,700/13,,-70/13,245/13,,-200/13,700/13
+alternating,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,matched,pair,observe,True,consider,nearest,together,13,0,0,0,0,11,0,,65,1230/13,,0,1100/13,,-70/13,385/13,,-200/13,1100/13
+alternating,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,matched,pair,recover,True,consider,nearest,together,13,11,0,0,1,9,0,,880/13,1195/13,,0,900/13,,-35/13,350/13,,-200/13,900/13
+alternating,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,matched,pair,recover,True,pace,nearest,together,13,0,0,0,11,2,0,,1230/13,100,,0,200/13,,315/13,35,,-200/13,200/13
+alternating,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,matched,team,clear,True,consider,nearest,together,13,11,0,0,0,13,0,,65,100,,0,100,,-70/13,35,,-200/13,100
+alternating,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,matched,team,clear,prior,consider,nearest,together,13,11,1,1,1,12,1,,880/13,100,,100/13,100,,-35/13,35,,-100/13,100
+alternating,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,matched,team,recover,prior,consider,nearest,together,13,11,0,0,3,8,0,,950/13,1230/13,,0,800/13,,35/13,385/13,,-200/13,800/13
+alternating,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,opponent,team,clear,prior,consider,caster,together,128,128,0,0,0,128,44,,65,100,,0,100,,0,35,,0,100
+alternating,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,replication,team,clear,prior,consider,nearest,together,128,128,4,4,4,124,29,,2115/32,100,,25/8,100,,35/32,35,,25/8,100
+alternating,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,replication,team,recover,prior,consider,nearest,together,128,128,0,0,23,92,6,,9125/128,12345/128,,0,575/8,,805/128,4025/128,,0,575/8
+alternating,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,salvage,team,clear,prior,consider,nearest,survivors,3,3,3,3,3,0,1,100,100,100,100,100,100,35,35,35,100,100,100
+alternating,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,unseen,team,recover,prior,consider,nearest,together,1,0,0,0,1,0,0,100,100,100,0,0,0,35,35,35,0,0,0
+alternating,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,watch,team,clear,prior,consider,nearest,together,128,128,4,4,4,113,263,,2115/32,12415/128,,25/8,2925/32,,35/32,4095/128,,25/8,2925/32
+alternating,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,watch,team,recover,prior,consider,nearest,together,128,128,0,0,23,90,112,,9125/128,12275/128,,0,1125/16,,805/128,3955/128,,0,1125/16
+alternating,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,matched,pair,clear,True,consider,nearest,together,13,11,0,0,0,13,1,,65,100,,0,100,,-70/13,35,,-200/13,100
+alternating,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,matched,pair,escape,True,consider,nearest,together,13,11,0,0,0,8,1,,65,1125/13,,0,800/13,,-70/13,280/13,,-200/13,800/13
+alternating,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,matched,pair,observe,True,consider,nearest,together,13,0,0,0,0,11,0,,65,1230/13,,0,1100/13,,-70/13,385/13,,-200/13,1100/13
+alternating,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,matched,pair,recover,True,consider,nearest,together,13,11,0,0,0,11,1,,65,1230/13,,0,1100/13,,-70/13,385/13,,-200/13,1100/13
+alternating,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,matched,team,clear,prior,consider,nearest,together,13,11,0,0,0,13,1,,65,100,,0,100,,-70/13,35,,-200/13,100
+alternating,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,matched,team,recover,prior,consider,nearest,together,13,11,0,0,0,11,1,,65,1230/13,,0,1100/13,,-70/13,385/13,,-200/13,1100/13
+alternating,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,unseen,team,recover,prior,consider,nearest,together,1,0,0,0,1,0,0,100,100,100,0,0,0,35,35,35,0,0,0
+square,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,matched,pair,clear,True,consider,nearest,together,13,11,0,0,0,13,0,,65,100,,0,100,,-70/13,35,,-200/13,100
+square,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,matched,pair,escape,True,consider,nearest,together,13,11,0,0,0,7,0,,65,1090/13,,0,700/13,,-70/13,245/13,,-200/13,700/13
+square,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,matched,pair,observe,True,consider,nearest,together,13,0,0,0,0,11,0,,65,1230/13,,0,1100/13,,-70/13,385/13,,-200/13,1100/13
+square,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,matched,pair,recover,True,consider,nearest,together,13,11,0,0,1,9,0,,880/13,1195/13,,0,900/13,,-35/13,350/13,,-200/13,900/13
+square,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,matched,pair,recover,True,pace,nearest,together,13,11,0,0,0,9,0,,65,1160/13,,0,900/13,,-70/13,315/13,,-200/13,900/13
+square,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,matched,team,clear,True,consider,nearest,together,13,11,0,0,0,13,0,,65,100,,0,100,,-70/13,35,,-200/13,100
+square,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,matched,team,clear,prior,consider,nearest,together,13,11,0,0,0,13,0,,65,100,,0,100,,-70/13,35,,-200/13,100
+square,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,matched,team,recover,prior,consider,nearest,together,13,11,0,0,1,9,0,,880/13,1195/13,,0,900/13,,-35/13,350/13,,-200/13,900/13
+square,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,unseen,team,recover,prior,consider,nearest,together,1,0,0,0,1,0,0,100,100,100,0,0,0,35,35,35,0,0,0
+square,Cleric/Light Domain/XPHB:10:0:0:0:0,Ref:10:0:0:0:0,matched,pair,clear,True,consider,nearest,together,13,0,0,0,0,2,0,,65,915/13,,0,200/13,,-70/13,70/13,,-200/13,200/13
+square,Cleric/Light Domain/XPHB:10:0:0:0:0,Ref:10:0:0:0:0,matched,pair,escape,True,consider,nearest,together,13,0,0,0,0,2,0,,65,915/13,,0,200/13,,-70/13,70/13,,-200/13,200/13
+square,Cleric/Light Domain/XPHB:10:0:0:0:0,Ref:10:0:0:0:0,matched,pair,observe,True,consider,nearest,together,13,0,0,0,0,2,0,,65,915/13,,0,200/13,,-70/13,70/13,,-200/13,200/13
+square,Cleric/Light Domain/XPHB:10:0:0:0:0,Ref:10:0:0:0:0,matched,pair,recover,True,consider,nearest,together,13,0,0,0,0,2,0,,65,915/13,,0,200/13,,-70/13,70/13,,-200/13,200/13
+square,Cleric/Light Domain/XPHB:10:0:0:0:0,Ref:10:0:0:0:0,matched,team,clear,prior,consider,nearest,together,13,0,0,0,0,2,0,,65,915/13,,0,200/13,,-70/13,70/13,,-200/13,200/13
+square,Cleric/Light Domain/XPHB:10:0:0:0:0,Ref:10:0:0:0:0,matched,team,recover,prior,consider,nearest,together,13,0,0,0,0,2,0,,65,915/13,,0,200/13,,-70/13,70/13,,-200/13,200/13
+square,Cleric/Light Domain/XPHB:10:0:0:0:0,Ref:10:0:0:0:0,unseen,team,recover,prior,consider,nearest,together,1,0,0,0,0,0,0,65,65,65,0,0,0,0,0,0,0,0,0
+square,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,exploration,team,clear,prior,consider,nearest,together,144,144,4,4,3,141,21,,3155/48,100,,25/9,100,,35/48,35,,25/9,100
+square,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,matched,pair,clear,True,consider,nearest,together,13,11,0,0,0,13,0,,65,100,,0,100,,-70/13,35,,-200/13,100
+square,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,matched,pair,escape,True,consider,nearest,together,13,11,0,0,0,7,0,,65,1090/13,,0,700/13,,-70/13,245/13,,-200/13,700/13
+square,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,matched,pair,observe,True,consider,nearest,together,13,0,0,0,0,11,0,,65,1230/13,,0,1100/13,,-70/13,385/13,,-200/13,1100/13
+square,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,matched,pair,recover,True,consider,nearest,together,13,11,0,0,1,9,0,,880/13,1195/13,,0,900/13,,-35/13,350/13,,-200/13,900/13
+square,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,matched,pair,recover,True,pace,nearest,together,13,11,0,0,0,9,0,,65,1160/13,,0,900/13,,-70/13,315/13,,-200/13,900/13
+square,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,matched,team,clear,True,consider,nearest,together,13,11,0,0,0,13,0,,65,100,,0,100,,-70/13,35,,-200/13,100
+square,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,matched,team,clear,prior,consider,nearest,together,13,11,1,1,1,12,1,,880/13,100,,100/13,100,,-35/13,35,,-100/13,100
+square,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,matched,team,recover,prior,consider,nearest,together,13,11,0,0,3,8,0,,950/13,1230/13,,0,800/13,,35/13,385/13,,-200/13,800/13
+square,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,opponent,team,clear,prior,consider,caster,together,128,128,0,0,0,128,43,,65,100,,0,100,,0,35,,0,100
+square,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,replication,team,clear,prior,consider,nearest,together,128,128,4,4,4,124,28,,2115/32,100,,25/8,100,,35/32,35,,25/8,100
+square,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,replication,team,recover,prior,consider,nearest,together,128,128,0,0,23,92,6,,9125/128,12345/128,,0,575/8,,805/128,4025/128,,0,575/8
+square,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,salvage,team,clear,prior,consider,nearest,survivors,3,3,3,3,3,0,1,100,100,100,100,100,100,35,35,35,100,100,100
+square,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,unseen,team,recover,prior,consider,nearest,together,1,0,0,0,1,0,0,100,100,100,0,0,0,35,35,35,0,0,0
+square,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,watch,team,clear,prior,consider,nearest,together,128,128,4,4,4,113,261,,2115/32,12415/128,,25/8,2925/32,,35/32,4095/128,,25/8,2925/32
+square,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,watch,team,recover,prior,consider,nearest,together,128,128,0,0,23,90,112,,9125/128,12275/128,,0,1125/16,,805/128,3955/128,,0,1125/16
+square,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,matched,pair,clear,True,consider,nearest,together,13,11,0,0,0,13,1,,65,100,,0,100,,-70/13,35,,-200/13,100
+square,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,matched,pair,escape,True,consider,nearest,together,13,11,0,0,0,8,1,,65,1125/13,,0,800/13,,-70/13,280/13,,-200/13,800/13
+square,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,matched,pair,observe,True,consider,nearest,together,13,0,0,0,0,11,0,,65,1230/13,,0,1100/13,,-70/13,385/13,,-200/13,1100/13
+square,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,matched,pair,recover,True,consider,nearest,together,13,11,0,0,0,11,1,,65,1230/13,,0,1100/13,,-70/13,385/13,,-200/13,1100/13
+square,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,matched,team,clear,prior,consider,nearest,together,13,11,0,0,0,13,1,,65,100,,0,100,,-70/13,35,,-200/13,100
+square,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,matched,team,recover,prior,consider,nearest,together,13,11,0,0,0,11,1,,65,1230/13,,0,1100/13,,-70/13,385/13,,-200/13,1100/13
+square,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,unseen,team,recover,prior,consider,nearest,together,1,0,0,0,1,0,0,100,100,100,0,0,0,35,35,35,0,0,0

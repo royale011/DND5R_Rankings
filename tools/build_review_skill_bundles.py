@@ -89,15 +89,17 @@ def sources(root: Path, profile: str) -> list[Path]:
     return list(dict.fromkeys(result))
 
 
-def validate_skill_links(root: Path, paths: list[Path]) -> None:
+def checked_sources(root: Path, paths: list[Path], entries: dict[Path, str]) -> dict[Path, str]:
+    """Validate the exact text that will be hashed and bundled, including the new core."""
     included = set(paths) | {CORE}
     for path in included:
         if (root / path).resolve() != root.resolve() / path:
             raise ValueError(f"{path}: normative sources must not redirect through symlinks")
-    for source in paths:
+    texts = {p: entries[p] if p in entries else (root / p).read_text(encoding="utf-8") for p in paths}
+    for source, text in texts.items():
         if source.suffix != ".md":
             continue
-        for _, href in LINK.findall((root / source).read_text(encoding="utf-8")):
+        for _, href in LINK.findall(text):
             parts = urlsplit(href)
             if parts.scheme or parts.netloc or not parts.path:
                 continue
@@ -115,14 +117,22 @@ def validate_skill_links(root: Path, paths: list[Path]) -> None:
                 continue  # A route to a different review mode is not a dependency.
             if relative not in included:
                 raise ValueError(f"{source}: unbundled skill reference: {href}")
+    return texts
+
+
+def source_title(path: Path, text: str) -> str:
+    if path.name == "ranking-scale.json":
+        return "量尺版本与顺序"
+    heading = re.search(r"^# (.+)$", text, re.MULTILINE)
+    title = heading.group(1).strip() if heading else path.name
+    return title.replace("[", r"\[").replace("]", r"\]")
 
 
 def bundle(root: Path, profile: str, output: Path, entries: dict[Path, str]) -> tuple[str, dict]:
-    paths = sources(root, profile)
-    validate_skill_links(root, paths)
+    texts = checked_sources(root, sources(root, profile), entries)
     inputs = []
-    for path in [CORE, *paths]:
-        text = entries.get(path, (root / path).read_text(encoding="utf-8"))
+    inputs_by_path = {CORE: (root / CORE).read_text(encoding="utf-8"), **texts}
+    for path, text in inputs_by_path.items():
         inputs.append({"path": path.as_posix(), "sha256": hashlib.sha256(text.encode()).hexdigest()})
     fingerprint = hashlib.sha256(json.dumps(inputs, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
     result = [
@@ -136,10 +146,9 @@ def bundle(root: Path, profile: str, output: Path, entries: dict[Path, str]) -> 
         "全文装不进上下文时改用模块入口分步处理，不以省略证据来补齐评分。\n\n",
         "## 来源目录\n\n",
     ]
-    for i, path in enumerate(paths, 1):
-        result.append(f"- [{path.as_posix()}](#source-{i})\n")
-    for i, path in enumerate(paths, 1):
-        text = entries.get(path, (root / path).read_text(encoding="utf-8"))
+    for i, (path, text) in enumerate(texts.items(), 1):
+        result.append(f"- [{source_title(path, text)}](#source-{i}) `{path.as_posix()}`\n")
+    for i, (path, text) in enumerate(texts.items(), 1):
         if path.name == "SKILL.md" and text.startswith("---\n"):
             text = text.split("---\n", 2)[2]
         result.append(f'\n<a id="source-{i}"></a>\n\n---\n\n')

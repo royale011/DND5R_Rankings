@@ -1,0 +1,107 @@
+{
+  "schema": "adventure-criteria-review-v1",
+  "date": "2026-12-11",
+  "baseHead": "12a49b4746c27cddff8ef5735991019c654294e7",
+  "criteriaRevision": "3D-member-danger-entry-v1",
+  "executionBound": false,
+  "rankingEligible": false,
+  "deliveryManifestSha256": "fc5b70f373ee2b3ad24d6499c73940ed9b4058fda8ee16b9d491b1165b03761e",
+  "files": [
+    {
+      "path": "strength/adventure/card_contracts.mjs",
+      "beforeSha256": "27be6405e6c575d6ef99ed1960c1f4f7c3a22734a09083c24f6faa13c1b779e4",
+      "afterSha256": "7cf91a6fb2a29ec23ec1f22db886912b534d58ba1722aa713c01006d37a52dac"
+    },
+    {
+      "path": "tests/adventure-objectives.test.mjs",
+      "beforeSha256": "2ba822121b11d5dd59a5dc4af0be7b7288077f450af2bac56743bee6af172923",
+      "afterSha256": "fa0933e5cf920df161abeb639af488e6bb74d98f88f674b2bb63082c192de242"
+    },
+    {
+      "path": "docs/work-notes/2026-12-09-adventure-task-review.md",
+      "beforeSha256": "e072a8a2feca0bc70ec0b72b3c9aaa2a9435a1c6c78913d70608d8d3b3930702",
+      "afterSha256": "a3c8c3760ce290c520650263c6c18ff5e05a92f62468fad828cad1c7c29288bb"
+    }
+  ],
+  "rootValidation": {
+    "environment": "NERO-FLOW, physical core 15, thread pools 1",
+    "tests": [
+      {
+        "file": "tests/adventure-objectives.test.mjs",
+        "exitCode": 0,
+        "seconds": 0.312,
+        "pass": [
+          "50"
+        ],
+        "fail": [
+          "0"
+        ],
+        "stdoutSha256": "fbde1c3ad10a951d9cac5cc7d25f4ad97c600f375cf396616268b0f93bd19d28"
+      },
+      {
+        "file": "tests/adventure-session.test.mjs",
+        "exitCode": 0,
+        "seconds": 0.06,
+        "pass": [
+          "13"
+        ],
+        "fail": [
+          "0"
+        ],
+        "stdoutSha256": "9ed434305b0169a93eb3194e20ba6c36befabf373e7cca0c968f345af66be12b"
+      }
+    ],
+    "priorSemanticCases": 9,
+    "sameExpectedOutcomes": true,
+    "unchangedOtherCards": 19,
+    "unchanged4ELevels": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "openerAndOriginUnchanged": true,
+    "weights3D": [
+      {
+        "id": "opener",
+        "weight": [
+          55,
+          2
+        ]
+      },
+      {
+        "id": "extraction",
+        "weight": [
+          55,
+          2
+        ]
+      },
+      {
+        "id": "origin",
+        "weight": [
+          45,
+          2
+        ]
+      },
+      {
+        "id": "seal",
+        "weight": [
+          45,
+          2
+        ]
+      }
+    ],
+    "unchangedFiles": [
+      "strength/adventure/session.mjs",
+      "strength/adventure/objectives.mjs",
+      "docs/work-notes/tier-adventure-days/cards.md",
+      "docs/work-notes/tier-adventure-days/cards.json"
+    ]
+  },
+  "boundaries": [
+    "Synthetic authenticated events verify outcome semantics, not actual portal, spell, item, combat or full adventure execution.",
+    "Complete roster, actual danger entry, lawful return, resources, cooldown, genuine open-to-closed action and real deadline require scene binding.",
+    "Regional incursion versus travel passage mapping remains pending; no Sleeping Stone requirement or regional cure claim added.",
+    "No formal score, DPR or weighting changes."
+  ]
+}

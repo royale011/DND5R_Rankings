@@ -1,0 +1,1755 @@
+{
+  "pairs": [
+    [
+      {
+        "care": {
+          "fresh": {
+            "arrival": 102,
+            "careSlots": 0,
+            "clear": 1,
+            "confirmed": 1,
+            "court": 1,
+            "dead": 0,
+            "delay": 0,
+            "dying": 0,
+            "earlyFly": 0,
+            "feet": 120,
+            "fired": 1,
+            "focus": 0,
+            "heals": 2,
+            "hpBefore": 483,
+            "lay": 0,
+            "metabolism": 0,
+            "norUp": 1,
+            "opened": 1,
+            "pact": 0,
+            "prayer": 0,
+            "restoredHP": 0,
+            "roof": 1,
+            "slots": 7,
+            "spentDice": 0,
+            "stable": 0,
+            "stun": 0,
+            "surge": 0,
+            "wind": 0,
+            "window": 0
+          },
+          "prayer": {
+            "arrival": 103,
+            "careSlots": 0,
+            "clear": 1,
+            "confirmed": 1,
+            "court": 1,
+            "dead": 0,
+            "delay": 1,
+            "dying": 0,
+            "earlyFly": 0,
+            "feet": 120,
+            "fired": 1,
+            "focus": 6,
+            "heals": 4,
+            "hpBefore": 479,
+            "lay": 0,
+            "metabolism": 0,
+            "norUp": 1,
+            "opened": 1,
+            "pact": 0,
+            "prayer": 1,
+            "restoredHP": 258,
+            "roof": 1,
+            "slots": 9,
+            "spentDice": 27,
+            "stable": 0,
+            "stun": 2,
+            "surge": 1,
+            "wind": 0,
+            "window": 0
+          },
+          "raw": {
+            "arrival": 102,
+            "careSlots": 0,
+            "clear": 0,
+            "confirmed": 0,
+            "court": 0,
+            "dead": 2,
+            "delay": 0,
+            "dying": 0,
+            "earlyFly": 0,
+            "feet": 120,
+            "fired": 1,
+            "focus": 0,
+            "heals": 1,
+            "hpBefore": 221,
+            "lay": 0,
+            "metabolism": 1,
+            "norUp": 1,
+            "opened": 0,
+            "pact": 0,
+            "prayer": 0,
+            "restoredHP": 0,
+            "roof": 0,
+            "slots": 2,
+            "spentDice": 0,
+            "stable": 2,
+            "stun": 2,
+            "surge": 0,
+            "wind": 0,
+            "window": 0
+          },
+          "treat": {
+            "arrival": 107,
+            "careSlots": 5,
+            "clear": 0,
+            "confirmed": 0,
+            "court": 0,
+            "dead": 2,
+            "delay": 5,
+            "dying": 0,
+            "earlyFly": 0,
+            "feet": 120,
+            "fired": 1,
+            "focus": 0,
+            "heals": 1,
+            "hpBefore": 332,
+            "lay": 0,
+            "metabolism": 1,
+            "norUp": 1,
+            "opened": 0,
+            "pact": 0,
+            "prayer": 0,
+            "restoredHP": 111,
+            "roof": 0,
+            "slots": 2,
+            "spentDice": 0,
+            "stable": 2,
+            "stun": 2,
+            "surge": 0,
+            "wind": 0,
+            "window": 0
+          }
+        },
+        "hp": [
+          10,
+          95,
+          9,
+          107,
+          46,
+          46,
+          45
+        ],
+        "mode": "square",
+        "name": "Cleric",
+        "orders": {
+          "alone": {
+            "ammunition": [],
+            "events": [
+              [
+                0,
+                null,
+                "commit",
+                "threat",
+                1,
+                "Longbow",
+                120
+              ],
+              [
+                5,
+                3,
+                "reinforcements",
+                "cleared"
+              ],
+              [
+                6,
+                "marilith-b",
+                "land",
+                "marilith-b",
+                [
+                  -5,
+                  8
+                ],
+                true,
+                false
+              ],
+              [
+                6,
+                "Garos",
+                "land",
+                "Garos",
+                [
+                  -4,
+                  3
+                ],
+                false,
+                true
+              ],
+              [
+                7,
+                "Omina",
+                "land",
+                "Omina",
+                [
+                  -4,
+                  3
+                ],
+                false,
+                false
+              ],
+              [
+                17,
+                "after",
+                "audience",
+                "allied",
+                true
+              ],
+              [
+                17,
+                "after",
+                "end-state",
+                "cleared",
+                4
+              ]
+            ],
+            "health": [
+              1,
+              50,
+              17,
+              16
+            ],
+            "stop": "cleared",
+            "values": {
+              "clear": 1,
+              "court": 1,
+              "dead": 0,
+              "delay": 0,
+              "fly": 0,
+              "force": 0,
+              "joined": 1,
+              "late": 0,
+              "opened": 1,
+              "patrolLoss": 0,
+              "prayer": 1,
+              "roof": 1,
+              "sent": 0,
+              "shot": 0,
+              "slots": 17,
+              "up": 4,
+              "walk": 3,
+              "window": 0
+            }
+          },
+          "assist": {
+            "ammunition": [
+              0,
+              0,
+              0
+            ],
+            "events": [
+              [
+                0,
+                null,
+                "commit",
+                "threat",
+                1,
+                "Longbow",
+                120
+              ],
+              [
+                4,
+                "guard",
+                "reinforcements",
+                "cleared"
+              ],
+              [
+                5,
+                "marilith-b",
+                "land",
+                "marilith-b",
+                [
+                  -5,
+                  8
+                ],
+                true,
+                false
+              ],
+              [
+                5,
+                "Garos",
+                "land",
+                "Garos",
+                [
+                  -4,
+                  3
+                ],
+                false,
+                true
+              ],
+              [
+                6,
+                "Omina",
+                "land",
+                "Omina",
+                [
+                  -4,
+                  3
+                ],
+                false,
+                false
+              ],
+              [
+                19,
+                "after",
+                "audience",
+                "allied",
+                true
+              ],
+              [
+                19,
+                "after",
+                "end-state",
+                "cleared",
+                2
+              ]
+            ],
+            "health": [
+              0,
+              16,
+              0,
+              0,
+              46,
+              0,
+              0
+            ],
+            "stop": "cleared",
+            "values": {
+              "clear": 1,
+              "court": 1,
+              "dead": 0,
+              "delay": 0,
+              "fly": 0,
+              "force": 0,
+              "joined": 1,
+              "late": 0,
+              "opened": 1,
+              "patrolLoss": 0,
+              "prayer": 1,
+              "roof": 1,
+              "sent": 3,
+              "shot": 60,
+              "slots": 13,
+              "up": 1,
+              "walk": 3,
+              "window": 0
+            }
+          },
+          "screen": {
+            "ammunition": [
+              4,
+              6,
+              6
+            ],
+            "events": [
+              [
+                0,
+                null,
+                "commit",
+                "threat",
+                1,
+                "Longbow",
+                120
+              ],
+              [
+                2,
+                6,
+                "covered",
+                6,
+                [
+                  -1,
+                  -34
+                ]
+              ],
+              [
+                2,
+                4,
+                "covered",
+                4,
+                [
+                  -4,
+                  -33
+                ]
+              ],
+              [
+                2,
+                5,
+                "covered",
+                5,
+                [
+                  -1,
+                  -33
+                ]
+              ],
+              [
+                4,
+                2,
+                "reinforcements",
+                "cleared"
+              ],
+              [
+                5,
+                "marilith-b",
+                "land",
+                "marilith-b",
+                [
+                  -5,
+                  8
+                ],
+                true,
+                false
+              ],
+              [
+                5,
+                "Garos",
+                "land",
+                "Garos",
+                [
+                  -4,
+                  3
+                ],
+                false,
+                true
+              ],
+              [
+                6,
+                "Omina",
+                "land",
+                "Omina",
+                [
+                  -4,
+                  3
+                ],
+                false,
+                false
+              ],
+              [
+                17,
+                3,
+                "end-state",
+                "offsite",
+                3
+              ]
+            ],
+            "health": [
+              0,
+              0,
+              0,
+              0,
+              46,
+              46,
+              45
+            ],
+            "stop": "offsite",
+            "values": {
+              "clear": 0,
+              "court": 1,
+              "dead": 1,
+              "delay": 0,
+              "departed": 3,
+              "fly": 0,
+              "force": 0,
+              "joined": 1,
+              "late": 0,
+              "opened": 0,
+              "patrolLoss": 0,
+              "prayer": 1,
+              "roof": 1,
+              "sent": 3,
+              "shot": 6,
+              "slots": 13,
+              "up": 0,
+              "walk": 3,
+              "window": 0
+            }
+          }
+        },
+        "participants": [
+          "Barbarian",
+          "Fighter",
+          "Monk",
+          "Cleric"
+        ],
+        "road": {
+          "continued": 1,
+          "dance": 2,
+          "danceFoe": 0,
+          "danceTeam": 2,
+          "dead": 0,
+          "down": 0,
+          "exhaustedAmmo": 0,
+          "fighting": 7,
+          "lostMilitia": 0,
+          "militia": 3,
+          "noWalk": 0,
+          "noWalker": 0,
+          "party": 4,
+          "pending": 0,
+          "selfDead": 0,
+          "selfUp": 1,
+          "spent": 8,
+          "split": 0,
+          "trail": 1,
+          "trailWindow": 0,
+          "wounds": 262
+        },
+        "seat": 3,
+        "seed": 4089370239,
+        "slots": [
+          [],
+          [],
+          [],
+          [
+            1,
+            3,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "walk": 3
+      },
+      {
+        "hp": [
+          0,
+          0,
+          0,
+          80,
+          46,
+          46,
+          45
+        ],
+        "mode": "square",
+        "name": "Ref",
+        "participants": [
+          "Barbarian",
+          "Fighter",
+          "Monk",
+          "Ref"
+        ],
+        "road": {
+          "continued": 0,
+          "dance": 2,
+          "danceFoe": 0,
+          "danceTeam": 4,
+          "dead": 0,
+          "down": 3,
+          "exhaustedAmmo": 0,
+          "fighting": 9,
+          "lostMilitia": 0,
+          "militia": 3,
+          "noWalk": 0,
+          "noWalker": 0,
+          "party": 1,
+          "pending": 0,
+          "selfDead": 0,
+          "selfUp": 1,
+          "spent": 0,
+          "split": 1,
+          "trail": 1,
+          "trailWindow": 0,
+          "wounds": 376
+        },
+        "seat": 3,
+        "seed": 4089370239,
+        "slots": [
+          [],
+          [],
+          [],
+          []
+        ],
+        "walk": null
+      }
+    ],
+    [
+      {
+        "care": {
+          "fresh": {
+            "arrival": 93,
+            "careSlots": 0,
+            "clear": 0,
+            "confirmed": 0,
+            "court": 0,
+            "dead": 2,
+            "delay": 0,
+            "dying": 0,
+            "earlyFly": 0,
+            "feet": 140,
+            "fired": 1,
+            "focus": 0,
+            "heals": 6,
+            "hpBefore": 441,
+            "lay": 0,
+            "metabolism": 0,
+            "norUp": 1,
+            "opened": 0,
+            "pact": 0,
+            "prayer": 0,
+            "restoredHP": 0,
+            "roof": 0,
+            "slots": 14,
+            "spentDice": 0,
+            "stable": 2,
+            "stun": 2,
+            "surge": 0,
+            "wind": 0,
+            "window": 0
+          },
+          "prayer": {
+            "arrival": 94,
+            "careSlots": 0,
+            "clear": 0,
+            "confirmed": 0,
+            "court": 0,
+            "dead": 2,
+            "delay": 1,
+            "dying": 0,
+            "earlyFly": 0,
+            "feet": 140,
+            "fired": 1,
+            "focus": 0,
+            "heals": 6,
+            "hpBefore": 440,
+            "lay": 0,
+            "metabolism": 0,
+            "norUp": 1,
+            "opened": 0,
+            "pact": 0,
+            "prayer": 1,
+            "restoredHP": 331,
+            "roof": 0,
+            "slots": 14,
+            "spentDice": 41,
+            "stable": 2,
+            "stun": 2,
+            "surge": 0,
+            "wind": 0,
+            "window": 0
+          },
+          "raw": {
+            "arrival": 93,
+            "careSlots": 0,
+            "clear": 0,
+            "confirmed": 0,
+            "court": 0,
+            "dead": 3,
+            "delay": 0,
+            "dying": 0,
+            "earlyFly": 0,
+            "feet": 140,
+            "fired": 1,
+            "focus": 0,
+            "heals": 6,
+            "hpBefore": 109,
+            "lay": 0,
+            "metabolism": 0,
+            "norUp": 1,
+            "opened": 0,
+            "pact": 0,
+            "prayer": 0,
+            "restoredHP": 0,
+            "roof": 0,
+            "slots": 6,
+            "spentDice": 0,
+            "stable": 1,
+            "stun": 2,
+            "surge": 0,
+            "wind": 0,
+            "window": 0
+          },
+          "treat": {
+            "arrival": 96,
+            "careSlots": 11,
+            "clear": 0,
+            "confirmed": 0,
+            "court": 0,
+            "dead": 3,
+            "delay": 3,
+            "dying": 0,
+            "earlyFly": 0,
+            "feet": 140,
+            "fired": 1,
+            "focus": 0,
+            "heals": 6,
+            "hpBefore": 265,
+            "lay": 0,
+            "metabolism": 0,
+            "norUp": 1,
+            "opened": 0,
+            "pact": 0,
+            "prayer": 0,
+            "restoredHP": 156,
+            "roof": 0,
+            "slots": 11,
+            "spentDice": 0,
+            "stable": 1,
+            "stun": 2,
+            "surge": 0,
+            "wind": 0,
+            "window": 0
+          }
+        },
+        "hp": [
+          76,
+          5,
+          12,
+          16,
+          46,
+          46,
+          45
+        ],
+        "mode": "square",
+        "name": "Druid",
+        "orders": {
+          "alone": {
+            "ammunition": [],
+            "events": [
+              [
+                0,
+                null,
+                "commit",
+                "threat",
+                0,
+                "Fireball",
+                140
+              ],
+              [
+                10,
+                3,
+                "end-state",
+                "incapacitated",
+                0
+              ]
+            ],
+            "health": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "stop": "incapacitated",
+            "values": {
+              "clear": 0,
+              "court": 0,
+              "dead": 2,
+              "delay": 0,
+              "fly": 0,
+              "force": 0,
+              "joined": 1,
+              "late": 0,
+              "opened": 0,
+              "patrolLoss": 0,
+              "prayer": 1,
+              "roof": 0,
+              "sent": 0,
+              "shot": 0,
+              "slots": 26,
+              "up": 0,
+              "walk": 3,
+              "window": 0
+            }
+          },
+          "assist": {
+            "ammunition": [
+              0,
+              0,
+              0
+            ],
+            "events": [
+              [
+                0,
+                null,
+                "commit",
+                "threat",
+                0,
+                "Fireball",
+                140
+              ],
+              [
+                14,
+                3,
+                "reinforcements",
+                "cleared"
+              ],
+              [
+                15,
+                "marilith-b",
+                "land",
+                "marilith-b",
+                [
+                  -5,
+                  8
+                ],
+                true,
+                false
+              ],
+              [
+                15,
+                "Garos",
+                "land",
+                "Garos",
+                [
+                  -4,
+                  3
+                ],
+                false,
+                true
+              ],
+              [
+                16,
+                "Omina",
+                "land",
+                "Omina",
+                [
+                  -4,
+                  3
+                ],
+                false,
+                false
+              ],
+              [
+                32,
+                3,
+                "end-state",
+                "incapacitated",
+                0
+              ]
+            ],
+            "health": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "stop": "incapacitated",
+            "values": {
+              "clear": 0,
+              "court": 1,
+              "dead": 0,
+              "delay": 0,
+              "fly": 0,
+              "force": 0,
+              "joined": 1,
+              "late": 0,
+              "opened": 0,
+              "patrolLoss": 2,
+              "prayer": 1,
+              "roof": 1,
+              "sent": 3,
+              "shot": 62,
+              "slots": 62,
+              "up": 0,
+              "walk": 3,
+              "window": 0
+            }
+          },
+          "screen": {
+            "ammunition": [
+              4,
+              7,
+              6
+            ],
+            "events": [
+              [
+                0,
+                null,
+                "commit",
+                "threat",
+                0,
+                "Fireball",
+                140
+              ],
+              [
+                2,
+                4,
+                "covered",
+                4,
+                [
+                  -4,
+                  -37
+                ]
+              ],
+              [
+                2,
+                5,
+                "covered",
+                5,
+                [
+                  -1,
+                  -37
+                ]
+              ],
+              [
+                11,
+                3,
+                "reinforcements",
+                "cleared"
+              ],
+              [
+                12,
+                "marilith-b",
+                "land",
+                "marilith-b",
+                [
+                  -5,
+                  8
+                ],
+                true,
+                false
+              ],
+              [
+                12,
+                "Garos",
+                "land",
+                "Garos",
+                [
+                  -4,
+                  3
+                ],
+                false,
+                true
+              ],
+              [
+                13,
+                6,
+                "covered",
+                6,
+                [
+                  -3,
+                  -38
+                ]
+              ],
+              [
+                14,
+                "Omina",
+                "land",
+                "Omina",
+                [
+                  -4,
+                  3
+                ],
+                false,
+                false
+              ],
+              [
+                34,
+                "after",
+                "audience",
+                "allied",
+                true
+              ],
+              [
+                34,
+                "after",
+                "end-state",
+                "cleared",
+                7
+              ]
+            ],
+            "health": [
+              26,
+              18,
+              26,
+              23,
+              46,
+              16,
+              24
+            ],
+            "stop": "cleared",
+            "values": {
+              "clear": 1,
+              "court": 1,
+              "dead": 0,
+              "delay": 0,
+              "departed": 3,
+              "fly": 0,
+              "force": 0,
+              "joined": 1,
+              "late": 0,
+              "opened": 1,
+              "patrolLoss": 0,
+              "prayer": 1,
+              "roof": 1,
+              "sent": 3,
+              "shot": 2,
+              "slots": 57,
+              "up": 4,
+              "walk": 3,
+              "window": 0
+            }
+          }
+        },
+        "participants": [
+          "Cleric",
+          "Bard",
+          "Artificer",
+          "Druid"
+        ],
+        "road": {
+          "continued": 1,
+          "dance": 2,
+          "danceFoe": 0,
+          "danceTeam": 3,
+          "dead": 0,
+          "down": 0,
+          "exhaustedAmmo": 0,
+          "fighting": 7,
+          "lostMilitia": 0,
+          "militia": 3,
+          "noWalk": 0,
+          "noWalker": 0,
+          "party": 4,
+          "pending": 0,
+          "selfDead": 0,
+          "selfUp": 1,
+          "spent": 12,
+          "split": 0,
+          "trail": 1,
+          "trailWindow": 0,
+          "wounds": 332
+        },
+        "seat": 3,
+        "seed": 4089370220,
+        "slots": [
+          [
+            2,
+            3,
+            3,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            3,
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "walk": 3
+      },
+      {
+        "hp": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mode": "square",
+        "name": "Ref",
+        "participants": [
+          "Cleric",
+          "Bard",
+          "Artificer",
+          "Ref"
+        ],
+        "road": {
+          "continued": 0,
+          "dance": 1,
+          "danceFoe": 0,
+          "danceTeam": 2,
+          "dead": 2,
+          "down": 2,
+          "exhaustedAmmo": 0,
+          "fighting": 18,
+          "lostMilitia": 0,
+          "militia": 0,
+          "noWalk": 0,
+          "noWalker": 0,
+          "party": 0,
+          "pending": 0,
+          "selfDead": 1,
+          "selfUp": 0,
+          "spent": 8,
+          "split": 0,
+          "trail": 0,
+          "trailWindow": 0,
+          "wounds": 414
+        },
+        "seat": 3,
+        "seed": 4089370220,
+        "slots": [
+          [
+            0,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            3,
+            3,
+            0,
+            0
+          ],
+          []
+        ],
+        "walk": null
+      }
+    ],
+    [
+      {
+        "care": {
+          "fresh": {
+            "arrival": 92,
+            "careSlots": 0,
+            "clear": 0,
+            "confirmed": 0,
+            "court": 1,
+            "dead": 1,
+            "delay": 0,
+            "dying": 0,
+            "earlyFly": 1,
+            "feet": 70,
+            "fired": 1,
+            "focus": 0,
+            "heals": 3,
+            "hpBefore": 416,
+            "lay": 0,
+            "metabolism": 0,
+            "norUp": 1,
+            "opened": 0,
+            "pact": 0,
+            "prayer": 0,
+            "restoredHP": 0,
+            "roof": 1,
+            "slots": 16,
+            "spentDice": 0,
+            "stable": 3,
+            "stun": 2,
+            "surge": 0,
+            "wind": 0,
+            "window": 0
+          },
+          "prayer": {
+            "arrival": 93,
+            "careSlots": 0,
+            "clear": 1,
+            "confirmed": 0,
+            "court": 1,
+            "dead": 0,
+            "delay": 1,
+            "dying": 0,
+            "earlyFly": 1,
+            "feet": 70,
+            "fired": 1,
+            "focus": 10,
+            "heals": 14,
+            "hpBefore": 416,
+            "lay": 0,
+            "metabolism": 0,
+            "norUp": 1,
+            "opened": 1,
+            "pact": 0,
+            "prayer": 1,
+            "restoredHP": 169,
+            "roof": 1,
+            "slots": 28,
+            "spentDice": 24,
+            "stable": 0,
+            "stun": 2,
+            "surge": 0,
+            "wind": 0,
+            "window": 0
+          },
+          "raw": {
+            "arrival": 92,
+            "careSlots": 0,
+            "clear": 0,
+            "confirmed": 0,
+            "court": 0,
+            "dead": 1,
+            "delay": 0,
+            "dying": 0,
+            "earlyFly": 0,
+            "feet": 70,
+            "fired": 1,
+            "focus": 0,
+            "heals": 2,
+            "hpBefore": 247,
+            "lay": 0,
+            "metabolism": 1,
+            "norUp": 0,
+            "opened": 0,
+            "pact": 0,
+            "prayer": 0,
+            "restoredHP": 0,
+            "roof": 0,
+            "slots": 3,
+            "spentDice": 0,
+            "stable": 3,
+            "stun": 2,
+            "surge": 0,
+            "wind": 0,
+            "window": 0
+          },
+          "treat": {
+            "arrival": 94,
+            "careSlots": 3,
+            "clear": 1,
+            "confirmed": 0,
+            "court": 1,
+            "dead": 0,
+            "delay": 2,
+            "dying": 0,
+            "earlyFly": 1,
+            "feet": 70,
+            "fired": 1,
+            "focus": 0,
+            "heals": 18,
+            "hpBefore": 347,
+            "lay": 59,
+            "metabolism": 1,
+            "norUp": 1,
+            "opened": 1,
+            "pact": 0,
+            "prayer": 0,
+            "restoredHP": 100,
+            "roof": 1,
+            "slots": 30,
+            "spentDice": 0,
+            "stable": 1,
+            "stun": 2,
+            "surge": 0,
+            "wind": 0,
+            "window": 0
+          }
+        },
+        "hp": [
+          11,
+          107,
+          22,
+          107,
+          46,
+          46,
+          45
+        ],
+        "mode": "square",
+        "name": "Monk",
+        "orders": {
+          "alone": {
+            "ammunition": [],
+            "events": [
+              [
+                0,
+                null,
+                "commit",
+                "threat",
+                0,
+                "Dagger",
+                70
+              ],
+              [
+                5,
+                "command",
+                "reinforcements",
+                "cleared"
+              ],
+              [
+                6,
+                "Garos",
+                "land",
+                "Garos",
+                [
+                  -4,
+                  3
+                ],
+                false,
+                true
+              ],
+              [
+                6,
+                "marilith-b",
+                "land",
+                "marilith-b",
+                [
+                  -5,
+                  8
+                ],
+                true,
+                false
+              ],
+              [
+                8,
+                "Omina",
+                "exit-blocked",
+                "Omina",
+                [
+                  -5,
+                  3
+                ]
+              ],
+              [
+                17,
+                "after",
+                "audience",
+                "allied",
+                true
+              ],
+              [
+                17,
+                "after",
+                "end-state",
+                "cleared",
+                4
+              ]
+            ],
+            "health": [
+              20,
+              13,
+              25,
+              21
+            ],
+            "stop": "cleared",
+            "values": {
+              "clear": 1,
+              "court": 1,
+              "dead": 0,
+              "delay": 0,
+              "fly": 0,
+              "force": 0,
+              "joined": 1,
+              "late": 1,
+              "opened": 1,
+              "patrolLoss": 0,
+              "prayer": 1,
+              "roof": 1,
+              "sent": 0,
+              "shot": 0,
+              "slots": 35,
+              "up": 4,
+              "walk": 3,
+              "window": 0
+            }
+          },
+          "assist": {
+            "ammunition": [
+              10,
+              0,
+              4
+            ],
+            "events": [
+              [
+                0,
+                null,
+                "commit",
+                "threat",
+                0,
+                "Dagger",
+                70
+              ],
+              [
+                6,
+                3,
+                "reinforcements",
+                "cleared"
+              ],
+              [
+                7,
+                "marilith-b",
+                "land",
+                "marilith-b",
+                [
+                  -5,
+                  8
+                ],
+                true,
+                false
+              ],
+              [
+                7,
+                "Garos",
+                "land",
+                "Garos",
+                [
+                  -4,
+                  3
+                ],
+                false,
+                true
+              ],
+              [
+                9,
+                "Omina",
+                "land",
+                "Omina",
+                [
+                  -4,
+                  3
+                ],
+                false,
+                false
+              ],
+              [
+                16,
+                6,
+                "end-state",
+                "incapacitated",
+                0
+              ]
+            ],
+            "health": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "stop": "incapacitated",
+            "values": {
+              "clear": 0,
+              "court": 1,
+              "dead": 2,
+              "delay": 0,
+              "fly": 0,
+              "force": 0,
+              "joined": 1,
+              "late": 1,
+              "opened": 0,
+              "patrolLoss": 0,
+              "prayer": 1,
+              "roof": 1,
+              "sent": 3,
+              "shot": 42,
+              "slots": 19,
+              "up": 0,
+              "walk": 3,
+              "window": 0
+            }
+          },
+          "screen": {
+            "ammunition": [
+              18,
+              10,
+              18
+            ],
+            "events": [
+              [
+                0,
+                null,
+                "commit",
+                "threat",
+                0,
+                "Dagger",
+                70
+              ],
+              [
+                2,
+                4,
+                "covered",
+                4,
+                [
+                  -4,
+                  -23
+                ]
+              ],
+              [
+                2,
+                5,
+                "covered",
+                5,
+                [
+                  -1,
+                  -23
+                ]
+              ],
+              [
+                2,
+                6,
+                "covered",
+                6,
+                [
+                  -1,
+                  -24
+                ]
+              ],
+              [
+                6,
+                3,
+                "reinforcements",
+                "cleared"
+              ],
+              [
+                7,
+                "marilith-b",
+                "land",
+                "marilith-b",
+                [
+                  -5,
+                  8
+                ],
+                true,
+                false
+              ],
+              [
+                7,
+                "Garos",
+                "land",
+                "Garos",
+                [
+                  -4,
+                  3
+                ],
+                false,
+                true
+              ],
+              [
+                9,
+                "Omina",
+                "land",
+                "Omina",
+                [
+                  -4,
+                  3
+                ],
+                false,
+                false
+              ],
+              [
+                14,
+                6,
+                "end-state",
+                "offsite",
+                3
+              ]
+            ],
+            "health": [
+              0,
+              0,
+              0,
+              0,
+              46,
+              46,
+              45
+            ],
+            "stop": "offsite",
+            "values": {
+              "clear": 0,
+              "court": 1,
+              "dead": 2,
+              "delay": 0,
+              "departed": 3,
+              "fly": 0,
+              "force": 0,
+              "joined": 1,
+              "late": 1,
+              "opened": 0,
+              "patrolLoss": 0,
+              "prayer": 1,
+              "roof": 1,
+              "sent": 3,
+              "shot": 6,
+              "slots": 19,
+              "up": 0,
+              "walk": 3,
+              "window": 0
+            }
+          }
+        },
+        "participants": [
+          "Monk",
+          "Bard",
+          "Paladin",
+          "Cleric"
+        ],
+        "road": {
+          "continued": 1,
+          "dance": 0,
+          "danceFoe": 0,
+          "danceTeam": 0,
+          "dead": 0,
+          "down": 0,
+          "exhaustedAmmo": 0,
+          "fighting": 6,
+          "lostMilitia": 0,
+          "militia": 3,
+          "noWalk": 0,
+          "noWalker": 0,
+          "party": 4,
+          "pending": 0,
+          "selfDead": 0,
+          "selfUp": 1,
+          "spent": 7,
+          "split": 0,
+          "trail": 1,
+          "trailWindow": 0,
+          "wounds": 169
+        },
+        "seat": 0,
+        "seed": 4089370155,
+        "slots": [
+          [],
+          [
+            2,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            4,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            2,
+            3,
+            3,
+            2,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "walk": 3
+      },
+      {
+        "hp": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mode": "square",
+        "name": "Ref",
+        "participants": [
+          "Ref",
+          "Bard",
+          "Paladin",
+          "Cleric"
+        ],
+        "road": {
+          "continued": 0,
+          "dance": 1,
+          "danceFoe": 0,
+          "danceTeam": 2,
+          "dead": 2,
+          "down": 2,
+          "exhaustedAmmo": 0,
+          "fighting": 11,
+          "lostMilitia": 0,
+          "militia": 0,
+          "noWalk": 0,
+          "noWalker": 0,
+          "party": 0,
+          "pending": 0,
+          "selfDead": 1,
+          "selfUp": 0,
+          "spent": 2,
+          "split": 0,
+          "trail": 0,
+          "trailWindow": 0,
+          "wounds": 402
+        },
+        "seat": 0,
+        "seed": 4089370155,
+        "slots": [
+          [],
+          [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            4,
+            3,
+            3,
+            1,
+            0
+          ],
+          [
+            3,
+            3,
+            3,
+            3,
+            2,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "walk": null
+      }
+    ]
+  ],
+  "program": "e103cee327080b981f3a24c9da37e0edb8152fed21310f87d4c9ebafd7a0f402",
+  "rating": false
+}

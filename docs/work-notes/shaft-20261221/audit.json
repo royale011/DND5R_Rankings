@@ -1,0 +1,496 @@
+{
+  "armor": {
+    "main": "818f138b6d461e4fa0ddf6a8267561d868b9fc7a3ced8eeb9b4acb2de1854220",
+    "offshoot": "b29384aa232b8d305031c4e81d7b03251414804b8da837b6c967c8e25c188075"
+  },
+  "basis": {
+    "docs/work-notes/bell-20261220/ledger.csv": "a71272d664d0c7d90f7cd76ffa83dcda48b8a455aef499d902826ffb6483ec9b",
+    "docs/work-notes/bell-20261220/negotiation.csv": "b953d1f02ec062044669a3fe71fa333903a3f8f0aed9367eeecc1e6f100c9dc4",
+    "docs/work-notes/crag-20261220/audit.json": "df7bf57dffb6d341d85d46a386c311847e57090770b706ae555b2c3c75e8158c",
+    "strength/adventure/aftermath_edition.py": "0b08ce34cb30feecfedcc25528031c045cc759d5203a9920e030a5b9e9fcecf2",
+    "strength/adventure/burden_sheets.py": "cd79b9fd5c38a9055f5e027479acbc6f25c4f05a1e8700d8bd39c13daf666c95",
+    "strength/adventure/den_checkpoint.mjs": "a28b9887ad568a403416b24ba79fbbc6bbf036db300bb03f67f1e2ad8cc7115f",
+    "strength/adventure/ordinary_seat.mjs": "6970df8ec4e8b5aa404acc2e5ba1b06b3aeaf139c0cdc1b943f4298b50ddc092",
+    "strength/adventure/shaft_armor.py": "5458d3bed201cdc1311f733f5d44928a15306746287946b51125736bda3d4806",
+    "strength/adventure/shaft_check.py": "b1792315cfee7d2ce3e8135aeafe04016728d89e8370db5bf25ca644446588d3",
+    "strength/adventure/shaft_costs.py": "9eac8a1598db6d30cf2fc24b758129d8e35b3ed7caa4c3b9eeaea43ac5ad7d26",
+    "strength/adventure/shaft_den.mjs": "19ad482fc354eba774302e0dca373f84ff977fa1be79dc67d0aaea00a9bc9955",
+    "strength/adventure/shaft_edition.py": "7bec174f5208897c9ab0e616e9c9f0bfb7b941a08bae7cc34e3d392e4955da2a",
+    "strength/adventure/shaft_join.js.inc": "5d6bb76f3163895dbd6b47c6a9e1bf9a7d296f3eb04bde7f25bfffb556793e23",
+    "strength/adventure/shaft_kit.js.inc": "dcf559cfd8b3f989eb0587d798b4fb6e9a5f97a679b1e258876d3375dd4fed34",
+    "strength/adventure/shaft_offer.py": "7e4688e7c372d4c33d642eac2d1b474dbcc213342dcb0280c3d57f65798a1cc3",
+    "strength/adventure/shaft_order.mjs": "6af21c662855ef20f20cd10c0dff6f431f0fd73d97136addd36397aaf5739307",
+    "strength/adventure/shaft_order.py": "2b05297dc1681971449c596115b070494e994df74b5f8e70722e47169f4fc9a7",
+    "strength/adventure/shaft_plan.js.inc": "445de908bcaa360efa00a5aa9d31831df4a4a2cd66617d79e457e6a0bb0050b3",
+    "strength/adventure/shaft_protection.py": "572d7ed53c0ae74249c505232cea2aed9105fff6359347b44ca0a45cc4a5b886",
+    "strength/adventure/shaft_react.py": "2d289feb3ed8523e7629a65b1853268c976d20941c742f43fa3fba43aca1c5d8",
+    "strength/adventure/shaft_reference.py": "545a2b67b3c5c32c212bc6823127a4cc8f359d283e48b3abb1ffd342866ff112",
+    "strength/adventure/shaft_rejoin.js.inc": "ffbbb064c8af8a2599fc12598349e106e6d397829e65b4e534855c0bb1f8f2dd",
+    "strength/adventure/shaft_results.py": "b81918d602b008dbab4c524624a5cfaee2f6557f9ecfdabe63c3a1df42c24ac6",
+    "strength/adventure/shaft_revision.py": "fb8421edf46cdbb7bd6e41f4014fc9e20e0f581607dc28e0d1f154015a53f5ed",
+    "strength/adventure/shaft_rules.mjs": "3a950f49f5319384086505bb2510a71c72303a0e888d0581efee12bef158c896",
+    "strength/adventure/shaft_runs.py": "e78fccfab049a19d0aaa8c087ac920d7d49b72f5c1bf0da9f97cb5968d74a83a",
+    "strength/adventure/shaft_sources.json": "fa5fd58e8fa482ca2cde26f886e1960302d2750d08889116bea0ea3214bd7329"
+  },
+  "files": [
+    [
+      "itinerary.csv.gz",
+      14592,
+      "998cb57a4ac15e1000803f3a3d82894d71a2348aed7f1831bb07d4aaec8174e0"
+    ],
+    [
+      "summary.csv",
+      456,
+      "7732de6cd927ca92447332064ed423a760cf4824529a7c2726f5d950aa958950"
+    ],
+    [
+      "paired.csv",
+      180,
+      "acf423bce2213d927721cc6459b9c25ab923746d0dd26459807ddb9e8507ac94"
+    ],
+    [
+      "comparison.csv",
+      156,
+      "219204e9e720c20c426eaf06ebf399a9c13aac7ede834b1347912332f0e911e7"
+    ],
+    [
+      "ledger.csv",
+      198,
+      "98added430ef78d6d73355c3ff71a7b95fc4d3b245ed800fbca6ace028455310"
+    ],
+    [
+      "changes.csv",
+      408,
+      "dc65a23b4057b42939067151ded82a5ff8545768a4100c802cf574ddd46110b6"
+    ],
+    [
+      "order.csv",
+      48,
+      "68d0b37790d4ad07765698cc570a38c28122d56f05096873e14cd53d372edf46"
+    ],
+    [
+      "reactions.csv",
+      104,
+      "22d44659f6c13627c74121373d8effa8e41e90fea94376b39d54383c145cbdc4"
+    ],
+    [
+      "threshold.csv",
+      36,
+      "59747347e445f46b5c27c651030c64fec72453cfdc9b0465fae899d956debf01"
+    ],
+    [
+      "h6.csv.gz",
+      3456,
+      "66b1faaba008700bd3dc4a1e482b0897e77e65144302312b3026255cd81f7ed8"
+    ],
+    [
+      "armor.csv",
+      36,
+      "07eebdbb4565e0d2dc07222c1254e476d2669766757291b6ad1daad7e6d23417"
+    ],
+    [
+      "front.csv",
+      192,
+      "bf7aa423975687d71236daee605326ca46a7932bf267ae22d11c57e6de865b41"
+    ],
+    [
+      "mechanism.csv.gz",
+      11136,
+      "aa513e2db1133b92f8371e1a1cdacb8f1866bcdb8ca2056d51e885a8f59ec12e"
+    ]
+  ],
+  "hashes": {
+    "armor-last": "519679fb74155ade977faa635f5f856e9108f2d07d4aa2b2e2c150428b782cdb",
+    "armor-second": "444112fe0119768d9fe15139738617ff3529ed960a221a2c6cc58430f76e40f2",
+    "armor-shelf": "d7db115f6181cfdedc3c0e71aa35480e1380be3b68ac6774a780b436dfaa755b",
+    "captives": "2655cc3d0f6145300bcab9583e22919aa957e3034c9474394df9edd3c2f85c85",
+    "formation-full-last": "f0670be3debc8e23c3a00371595e657ac6e8bdf2b2a0f05af6b4e93a6a36e27c",
+    "formation-full-leader": "6190d394995278bf6880cac437ca6549f14f7f654e01840e63d5492bfbc7a1b6",
+    "formation-full-second": "98a33e101742d701a4424e12fd126c5d219d5b6433420e5656906c588568ddbc",
+    "formation-full-short-last": "5a7b099f1d321daa6d7044323531000faf209787ac2b5ccdfb9df8f19946f577",
+    "formation-full-short-second": "f419aafcbf76663b193b248952ef4ca5923408c5185cf772130da340e64703cd",
+    "formation-full-signal": "7dde6427d5de74ffff594ca5460eaaab5cb40bba296c634668c6c2dc42d282ea",
+    "formation-ref-last": "1dc2a73982ed5f65e9f8f00081e308b72de2943827b72015433283cda883f7f4",
+    "formation-ref-leader": "50e0390b38fbba071ba25d1d49bce9fe322a1eeb52c95cdad54ec9951d02c08a",
+    "formation-ref-second": "85df1cc0f87aebad7617ff4fa30438dd093bc83ee425d2e54eecfe9fe855039d",
+    "formation-ref-short-last": "e8b385cbcba77dde75abd9b97fbdfb7aec3fd9c0e366959cf2c85ae697056a7d",
+    "formation-ref-short-second": "f4e4d3e7454d8d626e029fd5bb54c6a86b42c8ee17b773ad591eabc1ac2764dd",
+    "formation-ref-signal": "34492bba900a60dfea153a701afddbd8957339b1ad81af07178267956722ddde",
+    "glow": "f5db92f68f15192e4b4e6617732de932cf71f84038c10939dc8161d10a93de3a",
+    "grip": "4487c681d4b19282cc1a065b7f45516589cbdd8ecae66cbb352746ff97fad22e",
+    "grip-glow": "45267cf18a7381025fa1aaf3b41b7de033372ffb594f096d6e49ddc3125a848e",
+    "grip-passive": "91444eb118ddcfb2b5f9c6319602133de95eec548c75db8e4dde6d3a60b9ecd4",
+    "grip-quiet": "84bda560cf59c1254bb630b3c16ece896753d932671aea5b4df947666fa04352",
+    "grip-scout": "13cab03c016838c7e060804fa941e6b200b77a38305d3500a5b2a304b2c3be21",
+    "no-rest": "52f8eccc38f954b2908232546cda99f97cc72dc8da1721bb18d695674cf1163a",
+    "offer-armor-1": "1d730be4e09c2e2c482f0f26bbb96d1afd041684142d13f390a980c3d37c5ea7",
+    "offer-armor-3": "8a550585f605a28acc641419b005d67d9ba5dc5e5745ab4d3c5862351d62e147",
+    "offer-full-1": "e8cfea4e74848aaed951243918ae52cb1350a0bd11419e0fda89c9df3ce2e143",
+    "offer-full-3": "9231ac65bc5f97e78335add7fb6d9753e3f649f0f55d5b54950bf637051a2e67",
+    "offer-ref-1": "767870b97e1af6d0be283044f68731b19d5bd5708f8071c14ddaf66f948b62ba",
+    "offer-ref-3": "0b9991b49cd46e70a6c0b5bcc6ea1dc64df17063f47e2ed70aa6da2c51c53ec3",
+    "pack": "f47b124df25853cab4c825f8b293cca73e19d52b66c5c3621f30a13b3b0175e0",
+    "paid-captives": "64cd4de3ea11b22fc6ecc5ecdb0adb8882e453f90c5238d9271f5875ef7eefe8",
+    "paid-cave": "f4a8e8589fbfff9b7f80b397bc4f98d686d05752632d2532f3a841211410183c",
+    "paid-combined": "59da4db9b8435a1f7c76023cd9370622b157c39900b438558d559bc145f5c1cb",
+    "paid-glow": "ee13354f503c4adb4ddd751dd885e753f676fa73b5c322c75ea66ccf10948f8b",
+    "paid-grip": "e49945e51c003bce796eb207ae6a81572802d42d33bf60f41e120d37c615181d",
+    "paid-grip-glow": "2a24842464fbb83bcd6e79e999da61934da58a8a149871488659ef8a1ab92f4d",
+    "paid-grip-passive": "00c8b7e24ceec7980af211de4fedd16a58ad6a0ef81ade641ad221136a7380c0",
+    "paid-grip-quiet": "b253ec2ea6f26ae95db24d21c26e7c79a4231fd9b51b5f6abf8851ae0e2238ca",
+    "paid-grip-scout": "23b6f581f88c21c965e0e8e903d00c64d010a5821042c0be52e0037905db1f58",
+    "paid-last": "97adda2ca32946834f0415554d47f48d158d01f81f5da45c46169abf2f9d418c",
+    "paid-leader": "32b05f813827db6f241c1ae298650886b11126abb09522822f1755d6b9ffc213",
+    "paid-no-rest": "aed9df68ea4ef2da4a93731ace5cfb6bc42b5c36fb86cfe0b56c8b0648afa633",
+    "paid-pack": "9da2fea92abaf5745c053606239aa7341266a4312bdaa36637640d4cb2bebad1",
+    "paid-passive": "1b5216bcbbb03bdaf55df19ccfc40abb6117f7ea7f2856849d22c6239c34cc2e",
+    "paid-posted": "dce25b03cd50b923039e84923edda2321a2e190b9d2068603477cfe3007ae851",
+    "paid-press": "0e2de514277bbe40906db81228e162792a99e320ccf345ee23d890933a0d9524",
+    "paid-quiet": "eb1159f4302ffe0810f7a1cff1976ae473af36a3d28edd5c6bb69bd2ff2e9d30",
+    "paid-scout": "0b024bbeaf9ef63877f1dca1b932088e2e3f60c35d324416734a3a0d69aacbb9",
+    "paid-second": "cddf2cf18d868098ff83946c22604d16dd2cfa44c39e91a05ba7d9c144c9be5f",
+    "paid-self": "cb791bcdb9a71f3ed107db98b50d6b5c8c11116f8ea2e8b26d232c77e8202a6f",
+    "paid-shelf": "ab7d53a34ebc979862077b569e2a7b31fe808b30a1eb816fbd87ba3c6938c00b",
+    "paid-short-last": "8cf507764eaf31373b7683713fe589b00c9212f5846f7dcf2be9576acd289d6d",
+    "paid-short-second": "b9b1ef85a2dd41330a2b7ca516ed35c251c77e406f2dec20c0bd9ab568e711a7",
+    "paid-signal": "532e90bcdc1db47c233fdb00ac389eecc1d0a921a142b895bcab282831e67cc0",
+    "paid-tandem": "99a98e6bb137925f4c3d5b6228349ab985472036c957d353140f4a060ec781f5",
+    "paid-warning": "ec9ab39086403ef361ccb57f9993b71b246eabe12e62f86859172a927e73a03e",
+    "passive": "fe66f82f2eb69e3bb132251ee3c9483202f30a763c12fa2e95a99d773d98f49d",
+    "posted": "8e64b8d176e33ba813ee9ac16cb1660bd0c5603de5840beb122049045c79e636",
+    "press": "48940cce787002d2e189d6fe9be4c89d31009316c0065a8e7c5bcfda66136948",
+    "quiet": "474d23fafc6342083f0e811afb087126472d9eec0515094ed83df6f02b7d449a",
+    "ref-captives": "a325300099e320ffb81362a51ceefe5ccc3b58604dd4a46471683bafcdf75a14",
+    "ref-glow": "21d54b581b1318a64f113393ada2425365025454ec0a41f028b5a79a09ecb5a7",
+    "ref-grip": "0239960cbdfb956c31b5dc824529268d59273192fde73fe187023cdba7411714",
+    "ref-press": "91398e504985baa468220b80a73312163c5f5a39780f69dcbd232773c924d8e6",
+    "ref-quiet": "61bed14aed593d8436a5072e32eaa89a6712f172d8346f8e40f69b7cbb1e2c40",
+    "ref-scout": "bab071cc53a50076392893813aa152afe4f46ed4edf0c0fb0ca60c7686661c18",
+    "ref-shelf": "c9e9d23a26d19d77ca8796c3f91745a1d133c6c497c855c0351078d6adddcbe2",
+    "ref-tandem": "4e69d713dd53648cf1aff04c6022a3e1f6f33efe793deadcf67beea860cf2bfa",
+    "ref-warning": "efddf1704709f4d5814722454c7cb6001213e52a33e7bb5114cd517acaef482d",
+    "scout": "4b6e6346af89cc1a9a9a17f8bac27593035c046d512566e6c33c6ac5544d7fe7",
+    "shelf": "6dd1a458bcf2d5e0cf4357dbe3714a4900086ee167fc9b073c6beffda30b1083",
+    "tandem": "37ee749932a8e5707a24ece98a82919bb73db5fae9a017b03096070775273f1d",
+    "warning": "81c3892fc589e116dc472459c397f5dc35445684ffa050ea21202709f407e7e4"
+  },
+  "orders": {
+    "1": "363da2f487fc55664b91b3674889aa6e876f17738c04a9c8ab943ee706ac7dd1",
+    "2": "86589864cc1defd8f6435631dcffae5309916a2b5a3a5afde00cee10860a3516",
+    "full": "ba058e4f0b96df16b6f274d844b84250bb793ad39c8c23c53d79770063ad8721"
+  },
+  "parents": [
+    "6400d6f680b789d441ada84c61c949dd9451cbce6eb329c5898057530d568384",
+    "8ae4eb9b6472546f306d9714547efff2fbcaa5c7fe5b143dca67012993187b37",
+    "09213d92e0d6b2f58c157a51b769e85cb276825d6ae81c3310858b8bd754050d",
+    "70fa762f25f2d0fbc2774b63e1a5cbd6bdc2bcf67ced8d37737d1efe170bcefa"
+  ],
+  "primary": "square",
+  "program": "0687a432a78f1ae7efadeee36e34108cace3e9d4c0d146c8d4e657a7f2f821db",
+  "ranges": {
+    "armor-last": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "armor-second": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "armor-shelf": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "captives": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "formation-full-last": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "formation-full-leader": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "formation-full-second": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "formation-full-short-last": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "formation-full-short-second": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "formation-full-signal": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "formation-ref-last": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "formation-ref-leader": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "formation-ref-second": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "formation-ref-short-last": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "formation-ref-short-second": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "formation-ref-signal": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "glow": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "grip": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "grip-glow": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "grip-passive": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "grip-quiet": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "grip-scout": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "no-rest": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "offer-armor-1": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "offer-armor-3": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "offer-full-1": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "offer-full-3": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "offer-ref-1": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "offer-ref-3": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "pack": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-captives": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-cave": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-combined": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-glow": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-grip": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-grip-glow": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-grip-passive": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-grip-quiet": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-grip-scout": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-last": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-leader": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-no-rest": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-pack": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-passive": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-posted": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-press": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-quiet": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-scout": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-second": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-self": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-shelf": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-short-last": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-short-second": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-signal": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-tandem": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "paid-warning": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "passive": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "posted": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "press": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "quiet": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ref-captives": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ref-glow": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ref-grip": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ref-press": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ref-quiet": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ref-scout": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ref-shelf": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ref-tandem": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ref-warning": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "scout": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "shelf": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "tandem": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "warning": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "rankEligible": false,
+  "reaction": {
+    "main": "56b2647d28467149a0a47ba7a5d745414b13abfc8d1b8f7dc7c8d920daafebf7",
+    "offshoot": "e90d4728d3877d3e6aa0985ddaf778a157fcdfc704f429889b44728930a0e797"
+  },
+  "records": 14592,
+  "refs": {
+    "1": "e15cfadc31eab86a603842dcca18f9ec5b4d8dc81c5023b83f76a600bb47ae83",
+    "2": "b0c0dcbcf98850775d898cd5f0da018290cd2dfcf180079922097c11287a760f"
+  },
+  "starts": 192,
+  "total": 28032
+}

@@ -1,0 +1,1170 @@
+{
+  "schema": 1,
+  "method": "exact rational enumeration of independent printed fair dice",
+  "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+  "catalogueSha256": "673989687d68fb532949c4537a5225118e1e57ccf73855c34657dd2a37e2b674",
+  "producerSha256": "5b4024d2726da06ab98d0f38aabca987cee529db1db38180c37e8e58b7dfdf78",
+  "executionBound": false,
+  "rankingEligible": false,
+  "sourceRefs": {
+    "5etools-src/data/book/book-dmg.json#/bookData/0/data/7/entries/5/entries/3/entries/2/entries/7": {
+      "path": "5etools-src/data/book/book-dmg.json",
+      "pointer": "/bookData/0/data/7/entries/5/entries/3/entries/2/entries/7",
+      "documentSha256": "ff686dfad71035bf74e1ad9fd013a411ac3814c1e9189e4e3ddf70295c478d8b",
+      "objectSha256": "347ac0bcc5dbd7319881c2d3a9a0a8fa1f9c027ad6c2d685629a45a251d1f741"
+    },
+    "5etools-src/data/book/book-dmg.json#/bookData/0/data/7/entries/5/entries/3/entries/2/entries/7/tables/0": {
+      "path": "5etools-src/data/book/book-dmg.json",
+      "pointer": "/bookData/0/data/7/entries/5/entries/3/entries/2/entries/7/tables/0",
+      "documentSha256": "ff686dfad71035bf74e1ad9fd013a411ac3814c1e9189e4e3ddf70295c478d8b",
+      "objectSha256": "bc48a1bfe01d1c28c5c441d4de333a1bb984399bfaa6dd7eec4ef259584e8a9d"
+    },
+    "5etools-src/data/book/book-dmg.json#/bookData/0/data/7/entries/6/entries/11/entries/3": {
+      "path": "5etools-src/data/book/book-dmg.json",
+      "pointer": "/bookData/0/data/7/entries/6/entries/11/entries/3",
+      "documentSha256": "ff686dfad71035bf74e1ad9fd013a411ac3814c1e9189e4e3ddf70295c478d8b",
+      "objectSha256": "7c22bf35c24d0272a731c195ff550521fe11bf3a8d4b14e5f07ac436a236ec0d"
+    },
+    "5etools-src/data/book/book-dmg.json#/bookData/0/data/7/entries/6/entries/11/entries/4": {
+      "path": "5etools-src/data/book/book-dmg.json",
+      "pointer": "/bookData/0/data/7/entries/6/entries/11/entries/4",
+      "documentSha256": "ff686dfad71035bf74e1ad9fd013a411ac3814c1e9189e4e3ddf70295c478d8b",
+      "objectSha256": "85bdbceabef2e1be72692396b668d1c4f62d67cbfb5d1ce8cc19418df4f3bfa2"
+    },
+    "5etools-src/data/book/book-dmg.json#/bookData/0/data/7/entries/6/entries/11/entries/5": {
+      "path": "5etools-src/data/book/book-dmg.json",
+      "pointer": "/bookData/0/data/7/entries/6/entries/11/entries/5",
+      "documentSha256": "ff686dfad71035bf74e1ad9fd013a411ac3814c1e9189e4e3ddf70295c478d8b",
+      "objectSha256": "54fdb566b4a53a5c437b20e09d8f9c8607737b4280af2699511ec4559db250be"
+    },
+    "5etools-src/data/book/book-dmg.json#/bookData/0/data/7/entries/6/entries/11/entries/7": {
+      "path": "5etools-src/data/book/book-dmg.json",
+      "pointer": "/bookData/0/data/7/entries/6/entries/11/entries/7",
+      "documentSha256": "ff686dfad71035bf74e1ad9fd013a411ac3814c1e9189e4e3ddf70295c478d8b",
+      "objectSha256": "0a536e02b92deadab56907290f17ba157f485f0497ea557aa7107109588bdabd"
+    },
+    "5etools-src/data/book/book-dmg.json#/bookData/0/data/7/entries/6/entries/11/entries/8": {
+      "path": "5etools-src/data/book/book-dmg.json",
+      "pointer": "/bookData/0/data/7/entries/6/entries/11/entries/8",
+      "documentSha256": "ff686dfad71035bf74e1ad9fd013a411ac3814c1e9189e4e3ddf70295c478d8b",
+      "objectSha256": "997b12e481b8fe828cc06f9793530768064aed4119497ba2202b08a719e07a42"
+    },
+    "5etools-src/data/book/book-dmg.json#/bookData/0/data/7/entries/6/entries/11/entries/9": {
+      "path": "5etools-src/data/book/book-dmg.json",
+      "pointer": "/bookData/0/data/7/entries/6/entries/11/entries/9",
+      "documentSha256": "ff686dfad71035bf74e1ad9fd013a411ac3814c1e9189e4e3ddf70295c478d8b",
+      "objectSha256": "64be7d60644417f1758e28d6d1420b65281de8e590299365aefd48ab6f4cf0d1"
+    },
+    "5etools-src/data/book/book-dmg.json#/bookData/0/data/7/entries/6/entries/11/entries/11": {
+      "path": "5etools-src/data/book/book-dmg.json",
+      "pointer": "/bookData/0/data/7/entries/6/entries/11/entries/11",
+      "documentSha256": "ff686dfad71035bf74e1ad9fd013a411ac3814c1e9189e4e3ddf70295c478d8b",
+      "objectSha256": "213ece7d010460c6b3814a0f88538166c0a23d66254cc36a1fb5ede1acd35754"
+    },
+    "5etools-src/data/book/book-dmg.json#/bookData/0/data/7/entries/6/entries/11/entries/13": {
+      "path": "5etools-src/data/book/book-dmg.json",
+      "pointer": "/bookData/0/data/7/entries/6/entries/11/entries/13",
+      "documentSha256": "ff686dfad71035bf74e1ad9fd013a411ac3814c1e9189e4e3ddf70295c478d8b",
+      "objectSha256": "a1a0e83d8f4dd58925d3aab8776218598662f886bceb451b176f5a10498d7e59"
+    },
+    "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/17/entries/10/entries/2/entries/0/entries/12": {
+      "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+      "pointer": "/adventureData/0/data/1/entries/17/entries/10/entries/2/entries/0/entries/12",
+      "documentSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+      "objectSha256": "c4e458fff3d271be9aa200484ecbdb04f19ebceedcfe664a255bb8e056df4fe1"
+    },
+    "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/17/entries/10/entries/2/entries/0": {
+      "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+      "pointer": "/adventureData/0/data/1/entries/17/entries/10/entries/2/entries/0",
+      "documentSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+      "objectSha256": "97f834051729539cf242cc3904fbe1ca82228f94d2ab45954404cd2285be8753"
+    },
+    "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/9/entries/16/entries/3/entries/0/entries/0": {
+      "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+      "pointer": "/adventureData/0/data/1/entries/9/entries/16/entries/3/entries/0/entries/0",
+      "documentSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+      "objectSha256": "6fcd6874ee71b5531731a0b123848804957789044c9802d93a7f89e8576eaf83"
+    },
+    "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/9/entries/16/entries/3/entries/0": {
+      "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+      "pointer": "/adventureData/0/data/1/entries/9/entries/16/entries/3/entries/0",
+      "documentSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+      "objectSha256": "f029a68491399fe2ac0695c9c6aba59dcd80278ff9714024cbe0e902f768873c"
+    }
+  },
+  "perTableDirectSpellScrolls": {
+    "A": {
+      "0": {
+        "exact": "1/10",
+        "decimal": 0.1
+      },
+      "1": {
+        "exact": "1/5",
+        "decimal": 0.2
+      },
+      "2": {
+        "exact": "1/25",
+        "decimal": 0.04
+      }
+    },
+    "B": {
+      "2": {
+        "exact": "1/20",
+        "decimal": 0.05
+      },
+      "3": {
+        "exact": "1/20",
+        "decimal": 0.05
+      }
+    },
+    "C": {
+      "4": {
+        "exact": "7/100",
+        "decimal": 0.07
+      },
+      "5": {
+        "exact": "1/20",
+        "decimal": 0.05
+      }
+    },
+    "D": {
+      "6": {
+        "exact": "1/10",
+        "decimal": 0.1
+      },
+      "7": {
+        "exact": "7/100",
+        "decimal": 0.07
+      },
+      "8": {
+        "exact": "1/20",
+        "decimal": 0.05
+      }
+    },
+    "E": {
+      "8": {
+        "exact": "3/10",
+        "decimal": 0.3
+      },
+      "9": {
+        "exact": "3/20",
+        "decimal": 0.15
+      }
+    },
+    "F": {},
+    "G": {},
+    "H": {}
+  },
+  "conditionalResults": {
+    "allSpellScrolls": {
+      "hillHoard": {
+        "expectedCount": {
+          "exact": "2841/10000",
+          "decimal": 0.2841
+        },
+        "atLeastOne": {
+          "exact": "309325779891/1562500000000",
+          "decimal": 0.19796849913024
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "1253174220109/1562500000000",
+            "decimal": 0.80203150086976
+          },
+          "1": {
+            "exact": "319658362969/2343750000000",
+            "decimal": 0.13638756820010667
+          },
+          "2": {
+            "exact": "1237121483/29296875000",
+            "decimal": 0.04222707995306667
+          },
+          "3": {
+            "exact": "6956475371/468750000000",
+            "decimal": 0.014840480791466666
+          },
+          "4": {
+            "exact": "3629265181/937500000000",
+            "decimal": 0.0038712161930666666
+          },
+          "5": {
+            "exact": "44015567/73242187500",
+            "decimal": 0.0006009592081066666
+          },
+          "6": {
+            "exact": "24137569/585937500000",
+            "decimal": 4.119478442666667e-05
+          }
+        }
+      },
+      "fireChest3": {
+        "expectedCount": {
+          "exact": "247/100",
+          "decimal": 2.47
+        },
+        "atLeastOne": {
+          "exact": "92669892171691/97656250000000",
+          "decimal": 0.9489396958381159
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "4986357828309/97656250000000",
+            "decimal": 0.05106030416188416
+          },
+          "1": {
+            "exact": "3645814076487/19531250000000",
+            "decimal": 0.1866656807161344
+          },
+          "2": {
+            "exact": "22922108440209/78125000000000",
+            "decimal": 0.2934029880346752
+          },
+          "3": {
+            "exact": "10163322809343/39062500000000",
+            "decimal": 0.2601810639191808
+          },
+          "4": {
+            "exact": "5606722662651/39062500000000",
+            "decimal": 0.1435321001638656
+          },
+          "5": {
+            "exact": "10008342606339/195312500000000",
+            "decimal": 0.05124271414445568
+          },
+          "6": {
+            "exact": "58333998987/4882812500000",
+            "decimal": 0.0119468029925376
+          },
+          "7": {
+            "exact": "70054555213/39062500000000",
+            "decimal": 0.0017933966134528
+          },
+          "8": {
+            "exact": "6490154787/39062500000000",
+            "decimal": 0.0001661479625472
+          },
+          "9": {
+            "exact": "336358719/39062500000000",
+            "decimal": 8.6107832064e-06
+          },
+          "10": {
+            "exact": "74417211/390625000000000",
+            "decimal": 1.9050806016e-07
+          }
+        }
+      }
+    },
+    "level1PlusSpellScrolls": {
+      "hillHoard": {
+        "expectedCount": {
+          "exact": "2281/10000",
+          "decimal": 0.2281
+        },
+        "atLeastOne": {
+          "exact": "277004127451/1562500000000",
+          "decimal": 0.17728264156864
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "1285495872549/1562500000000",
+            "decimal": 0.82271735843136
+          },
+          "1": {
+            "exact": "106665242003/781250000000",
+            "decimal": 0.13653150976384
+          },
+          "2": {
+            "exact": "1255389559/39062500000",
+            "decimal": 0.0321379727104
+          },
+          "3": {
+            "exact": "1138803577/156250000000",
+            "decimal": 0.0072883428928
+          },
+          "4": {
+            "exact": "375519047/312500000000",
+            "decimal": 0.0012016609504
+          },
+          "5": {
+            "exact": "720576/6103515625",
+            "decimal": 0.00011805917184
+          },
+          "6": {
+            "exact": "31104/6103515625",
+            "decimal": 5.09607936e-06
+          }
+        }
+      },
+      "fireChest3": {
+        "expectedCount": {
+          "exact": "207/100",
+          "decimal": 2.07
+        },
+        "atLeastOne": {
+          "exact": "5555564169091/6103515625000",
+          "decimal": 0.9102236334638695
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "547951455909/6103515625000",
+            "decimal": 0.08977636653613057
+          },
+          "1": {
+            "exact": "313246366587/1220703125000",
+            "decimal": 0.2566114235080704
+          },
+          "2": {
+            "exact": "1525576314009/4882812500000",
+            "decimal": 0.3124380291090432
+          },
+          "3": {
+            "exact": "525565745893/2441406250000",
+            "decimal": 0.2152717295177728
+          },
+          "4": {
+            "exact": "113990660763/1220703125000",
+            "decimal": 0.0933811492970496
+          },
+          "5": {
+            "exact": "326070990189/12207031250000",
+            "decimal": 0.02671173551628288
+          },
+          "6": {
+            "exact": "24948718767/4882812500000",
+            "decimal": 0.0051094976034816
+          },
+          "7": {
+            "exact": "394254297/610351562500",
+            "decimal": 0.0006459462402048
+          },
+          "8": {
+            "exact": "31558653/610351562500",
+            "decimal": 5.17056970752e-05
+          },
+          "9": {
+            "exact": "361584/152587890625",
+            "decimal": 2.3696769024e-06
+          },
+          "10": {
+            "exact": "72171/1525878906250",
+            "decimal": 4.729798656e-08
+          }
+        }
+      }
+    },
+    "rankAtMost1": {
+      "hillHoard": {
+        "expectedCount": {
+          "exact": "14/125",
+          "decimal": 0.112
+        },
+        "atLeastOne": {
+          "exact": "31756/390625",
+          "decimal": 0.08129536
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "358869/390625",
+            "decimal": 0.91870464
+          },
+          "1": {
+            "exact": "22046/390625",
+            "decimal": 0.05643776
+          },
+          "2": {
+            "exact": "1542/78125",
+            "decimal": 0.0197376
+          },
+          "3": {
+            "exact": "1042/234375",
+            "decimal": 0.004445866666666667
+          },
+          "4": {
+            "exact": "146/234375",
+            "decimal": 0.0006229333333333334
+          },
+          "5": {
+            "exact": "58/1171875",
+            "decimal": 4.9493333333333336e-05
+          },
+          "6": {
+            "exact": "2/1171875",
+            "decimal": 1.7066666666666667e-06
+          }
+        }
+      },
+      "fireChest3": {
+        "expectedCount": {
+          "exact": "4/5",
+          "decimal": 0.8
+        },
+        "atLeastOne": {
+          "exact": "369/625",
+          "decimal": 0.5904
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "256/625",
+            "decimal": 0.4096
+          },
+          "1": {
+            "exact": "256/625",
+            "decimal": 0.4096
+          },
+          "2": {
+            "exact": "96/625",
+            "decimal": 0.1536
+          },
+          "3": {
+            "exact": "16/625",
+            "decimal": 0.0256
+          },
+          "4": {
+            "exact": "1/625",
+            "decimal": 0.0016
+          }
+        }
+      }
+    },
+    "rankAtMost2": {
+      "hillHoard": {
+        "expectedCount": {
+          "exact": "3163/20000",
+          "decimal": 0.15815
+        },
+        "atLeastOne": {
+          "exact": "2860497114841/25000000000000",
+          "decimal": 0.11441988459364
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "22139502885159/25000000000000",
+            "decimal": 0.88558011540636
+          },
+          "1": {
+            "exact": "251034044887/3125000000000",
+            "decimal": 0.08033089436384
+          },
+          "2": {
+            "exact": "64726942651/2500000000000",
+            "decimal": 0.0258907770604
+          },
+          "3": {
+            "exact": "1075555077/156250000000",
+            "decimal": 0.0068835524928
+          },
+          "4": {
+            "exact": "5957527127/5000000000000",
+            "decimal": 0.0011915054254
+          },
+          "5": {
+            "exact": "720576/6103515625",
+            "decimal": 0.00011805917184
+          },
+          "6": {
+            "exact": "31104/6103515625",
+            "decimal": 5.09607936e-06
+          }
+        }
+      },
+      "fireChest3": {
+        "expectedCount": {
+          "exact": "53/50",
+          "decimal": 1.06
+        },
+        "atLeastOne": {
+          "exact": "109204119/156250000",
+          "decimal": 0.6989063616
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "47045881/156250000",
+            "decimal": 0.3010936384
+          },
+          "1": {
+            "exact": "32189287/78125000",
+            "decimal": 0.4120228736
+          },
+          "2": {
+            "exact": "6907013/31250000",
+            "decimal": 0.221024416
+          },
+          "3": {
+            "exact": "226347/3906250",
+            "decimal": 0.057944832
+          },
+          "4": {
+            "exact": "29241/3906250",
+            "decimal": 0.007485696
+          },
+          "5": {
+            "exact": "4104/9765625",
+            "decimal": 0.0004202496
+          },
+          "6": {
+            "exact": "81/9765625",
+            "decimal": 8.2944e-06
+          }
+        }
+      }
+    },
+    "rankAtMost3": {
+      "hillHoard": {
+        "expectedCount": {
+          "exact": "1819/10000",
+          "decimal": 0.1819
+        },
+        "atLeastOne": {
+          "exact": "210641787451/1562500000000",
+          "decimal": 0.13481074396864
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "1351858212549/1562500000000",
+            "decimal": 0.86518925603136
+          },
+          "1": {
+            "exact": "76219937003/781250000000",
+            "decimal": 0.09756151936384
+          },
+          "2": {
+            "exact": "1127209309/39062500000",
+            "decimal": 0.0288565583104
+          },
+          "3": {
+            "exact": "1105242577/156250000000",
+            "decimal": 0.0070735524928
+          },
+          "4": {
+            "exact": "373737047/312500000000",
+            "decimal": 0.0011959585504
+          },
+          "5": {
+            "exact": "720576/6103515625",
+            "decimal": 0.00011805917184
+          },
+          "6": {
+            "exact": "31104/6103515625",
+            "decimal": 5.09607936e-06
+          }
+        }
+      },
+      "fireChest3": {
+        "expectedCount": {
+          "exact": "29/25",
+          "decimal": 1.16
+        },
+        "atLeastOne": {
+          "exact": "28506499/39062500",
+          "decimal": 0.7297663744
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "10556001/39062500",
+            "decimal": 0.2702336256
+          },
+          "1": {
+            "exact": "7839837/19531250",
+            "decimal": 0.4013996544
+          },
+          "2": {
+            "exact": "1881893/7812500",
+            "decimal": 0.240882304
+          },
+          "3": {
+            "exact": "144894/1953125",
+            "decimal": 0.074185728
+          },
+          "4": {
+            "exact": "23922/1953125",
+            "decimal": 0.012248064
+          },
+          "5": {
+            "exact": "9936/9765625",
+            "decimal": 0.0010174464
+          },
+          "6": {
+            "exact": "324/9765625",
+            "decimal": 3.31776e-05
+          }
+        }
+      }
+    },
+    "rankAtMost4": {
+      "hillHoard": {
+        "expectedCount": {
+          "exact": "4023/20000",
+          "decimal": 0.20115
+        },
+        "atLeastOne": {
+          "exact": "3818993654841/25000000000000",
+          "decimal": 0.15275974619364
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "21181006345159/25000000000000",
+            "decimal": 0.84724025380636
+          },
+          "1": {
+            "exact": "89262004503/781250000000",
+            "decimal": 0.11425536576384
+          },
+          "2": {
+            "exact": "75166331151/2500000000000",
+            "decimal": 0.0300665324604
+          },
+          "3": {
+            "exact": "4448796183/625000000000",
+            "decimal": 0.0071180738928
+          },
+          "4": {
+            "exact": "5983094127/5000000000000",
+            "decimal": 0.0011966188254
+          },
+          "5": {
+            "exact": "720576/6103515625",
+            "decimal": 0.00011805917184
+          },
+          "6": {
+            "exact": "31104/6103515625",
+            "decimal": 5.09607936e-06
+          }
+        }
+      },
+      "fireChest3": {
+        "expectedCount": {
+          "exact": "13/10",
+          "decimal": 1.3
+        },
+        "atLeastOne": {
+          "exact": "299326147351/390625000000",
+          "decimal": 0.76627493721856
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "91298852649/390625000000",
+            "decimal": 0.23372506278144
+          },
+          "1": {
+            "exact": "4667419179/12207031250",
+            "decimal": 0.38235497914368
+          },
+          "2": {
+            "exact": "51157321191/195312500000",
+            "decimal": 0.26192548449792
+          },
+          "3": {
+            "exact": "4760398947/48828125000",
+            "decimal": 0.09749297043456
+          },
+          "4": {
+            "exact": "1674426221/78125000000",
+            "decimal": 0.0214326556288
+          },
+          "5": {
+            "exact": "138583857/48828125000",
+            "decimal": 0.00283819739136
+          },
+          "6": {
+            "exact": "10799919/48828125000",
+            "decimal": 0.00022118234112
+          },
+          "7": {
+            "exact": "113589/12207031250",
+            "decimal": 9.30521088e-06
+          },
+          "8": {
+            "exact": "3969/24414062500",
+            "decimal": 1.6257024e-07
+          }
+        }
+      }
+    },
+    "rankAtMost5": {
+      "hillHoard": {
+        "expectedCount": {
+          "exact": "2149/10000",
+          "decimal": 0.2149
+        },
+        "atLeastOne": {
+          "exact": "256379127451/1562500000000",
+          "decimal": 0.16408264156864
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "1306120872549/1562500000000",
+            "decimal": 0.83591735843136
+          },
+          "1": {
+            "exact": "96352742003/781250000000",
+            "decimal": 0.12333150976384
+          },
+          "2": {
+            "exact": "1255389559/39062500000",
+            "decimal": 0.0321379727104
+          },
+          "3": {
+            "exact": "1138803577/156250000000",
+            "decimal": 0.0072883428928
+          },
+          "4": {
+            "exact": "375519047/312500000000",
+            "decimal": 0.0012016609504
+          },
+          "5": {
+            "exact": "720576/6103515625",
+            "decimal": 0.00011805917184
+          },
+          "6": {
+            "exact": "31104/6103515625",
+            "decimal": 5.09607936e-06
+          }
+        }
+      },
+      "fireChest3": {
+        "expectedCount": {
+          "exact": "7/5",
+          "decimal": 1.4
+        },
+        "atLeastOne": {
+          "exact": "4826239504/6103515625",
+          "decimal": 0.79073108033536
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "1277276121/6103515625",
+            "decimal": 0.20926891966464
+          },
+          "1": {
+            "exact": "2245588587/6103515625",
+            "decimal": 0.36791723409408
+          },
+          "2": {
+            "exact": "6718902037/24414062500",
+            "decimal": 0.27520622743552
+          },
+          "3": {
+            "exact": "1392870183/12207031250",
+            "decimal": 0.11410392539136
+          },
+          "4": {
+            "exact": "139754061/4882812500",
+            "decimal": 0.0286216316928
+          },
+          "5": {
+            "exact": "27117774/6103515625",
+            "decimal": 0.00444297609216
+          },
+          "6": {
+            "exact": "2544858/6103515625",
+            "decimal": 0.00041694953472
+          },
+          "7": {
+            "exact": "132192/6103515625",
+            "decimal": 2.165833728e-05
+          },
+          "8": {
+            "exact": "2916/6103515625",
+            "decimal": 4.7775744e-07
+          }
+        }
+      }
+    },
+    "rankAtMost6": {
+      "hillHoard": {
+        "expectedCount": {
+          "exact": "2209/10000",
+          "decimal": 0.2209
+        },
+        "atLeastOne": {
+          "exact": "265754127451/1562500000000",
+          "decimal": 0.17008264156864
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "1296745872549/1562500000000",
+            "decimal": 0.82991735843136
+          },
+          "1": {
+            "exact": "101040242003/781250000000",
+            "decimal": 0.12933150976384
+          },
+          "2": {
+            "exact": "1255389559/39062500000",
+            "decimal": 0.0321379727104
+          },
+          "3": {
+            "exact": "1138803577/156250000000",
+            "decimal": 0.0072883428928
+          },
+          "4": {
+            "exact": "375519047/312500000000",
+            "decimal": 0.0012016609504
+          },
+          "5": {
+            "exact": "720576/6103515625",
+            "decimal": 0.00011805917184
+          },
+          "6": {
+            "exact": "31104/6103515625",
+            "decimal": 5.09607936e-06
+          }
+        }
+      },
+      "fireChest3": {
+        "expectedCount": {
+          "exact": "3/2",
+          "decimal": 1.5
+        },
+        "atLeastOne": {
+          "exact": "49539671161/61035156250",
+          "decimal": 0.811657972301824
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "11495485089/61035156250",
+            "decimal": 0.188342027698176
+          },
+          "1": {
+            "exact": "10743786702/30517578125",
+            "decimal": 0.352052402651136
+          },
+          "2": {
+            "exact": "69452472681/244140625000",
+            "decimal": 0.284477328101376
+          },
+          "3": {
+            "exact": "31790565331/244140625000",
+            "decimal": 0.130214155595776
+          },
+          "4": {
+            "exact": "9074673111/244140625000",
+            "decimal": 0.037169861062656
+          },
+          "5": {
+            "exact": "1675010169/244140625000",
+            "decimal": 0.006860841652224
+          },
+          "6": {
+            "exact": "25010748/30517578125",
+            "decimal": 0.000819552190464
+          },
+          "7": {
+            "exact": "1867293/30517578125",
+            "decimal": 6.1187457024e-05
+          },
+          "8": {
+            "exact": "79218/30517578125",
+            "decimal": 2.595815424e-06
+          },
+          "9": {
+            "exact": "1458/30517578125",
+            "decimal": 4.7775744e-08
+          }
+        }
+      }
+    },
+    "rankAtMost7": {
+      "hillHoard": {
+        "expectedCount": {
+          "exact": "2251/10000",
+          "decimal": 0.2251
+        },
+        "atLeastOne": {
+          "exact": "272316627451/1562500000000",
+          "decimal": 0.17428264156864
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "1290183372549/1562500000000",
+            "decimal": 0.82571735843136
+          },
+          "1": {
+            "exact": "104321492003/781250000000",
+            "decimal": 0.13353150976384
+          },
+          "2": {
+            "exact": "1255389559/39062500000",
+            "decimal": 0.0321379727104
+          },
+          "3": {
+            "exact": "1138803577/156250000000",
+            "decimal": 0.0072883428928
+          },
+          "4": {
+            "exact": "375519047/312500000000",
+            "decimal": 0.0012016609504
+          },
+          "5": {
+            "exact": "720576/6103515625",
+            "decimal": 0.00011805917184
+          },
+          "6": {
+            "exact": "31104/6103515625",
+            "decimal": 5.09607936e-06
+          }
+        }
+      },
+      "fireChest3": {
+        "expectedCount": {
+          "exact": "157/100",
+          "decimal": 1.57
+        },
+        "atLeastOne": {
+          "exact": "504337644457/610351562500",
+          "decimal": 0.8263067966783488
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "106013918043/610351562500",
+            "decimal": 0.1736932033216512
+          },
+          "1": {
+            "exact": "104048773389/305175781250",
+            "decimal": 0.3409470206410752
+          },
+          "2": {
+            "exact": "710368892987/2441406250000",
+            "decimal": 0.2909670985674752
+          },
+          "3": {
+            "exact": "345437785007/2441406250000",
+            "decimal": 0.1414913167388672
+          },
+          "4": {
+            "exact": "105355521537/2441406250000",
+            "decimal": 0.0431536216215552
+          },
+          "5": {
+            "exact": "20882196153/2441406250000",
+            "decimal": 0.0085533475442688
+          },
+          "6": {
+            "exact": "168056343/152587890625",
+            "decimal": 0.0011013740494848
+          },
+          "7": {
+            "exact": "27117261/305175781250",
+            "decimal": 8.88578408448e-05
+          },
+          "8": {
+            "exact": "622323/152587890625",
+            "decimal": 4.0784560128e-06
+          },
+          "9": {
+            "exact": "12393/152587890625",
+            "decimal": 8.12187648e-08
+          }
+        }
+      }
+    },
+    "rankAtMost8": {
+      "hillHoard": {
+        "expectedCount": {
+          "exact": "2281/10000",
+          "decimal": 0.2281
+        },
+        "atLeastOne": {
+          "exact": "277004127451/1562500000000",
+          "decimal": 0.17728264156864
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "1285495872549/1562500000000",
+            "decimal": 0.82271735843136
+          },
+          "1": {
+            "exact": "106665242003/781250000000",
+            "decimal": 0.13653150976384
+          },
+          "2": {
+            "exact": "1255389559/39062500000",
+            "decimal": 0.0321379727104
+          },
+          "3": {
+            "exact": "1138803577/156250000000",
+            "decimal": 0.0072883428928
+          },
+          "4": {
+            "exact": "375519047/312500000000",
+            "decimal": 0.0012016609504
+          },
+          "5": {
+            "exact": "720576/6103515625",
+            "decimal": 0.00011805917184
+          },
+          "6": {
+            "exact": "31104/6103515625",
+            "decimal": 5.09607936e-06
+          }
+        }
+      },
+      "fireChest3": {
+        "expectedCount": {
+          "exact": "48/25",
+          "decimal": 1.92
+        },
+        "atLeastOne": {
+          "exact": "2703061431467/3051757812500",
+          "decimal": 0.8857391698631065
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "348696381033/3051757812500",
+            "decimal": 0.11426083013689343
+          },
+          "1": {
+            "exact": "34433490069/122070312500",
+            "decimal": 0.282079150645248
+          },
+          "2": {
+            "exact": "749087489517/2441406250000",
+            "decimal": 0.3068262357061632
+          },
+          "3": {
+            "exact": "118019590429/610351562500",
+            "decimal": 0.1933632969588736
+          },
+          "4": {
+            "exact": "95292169149/1220703125000",
+            "decimal": 0.0780633449668608
+          },
+          "5": {
+            "exact": "32137935057/1525878906250",
+            "decimal": 0.02106191711895552
+          },
+          "6": {
+            "exact": "375054381/97656250000",
+            "decimal": 0.00384055686144
+          },
+          "7": {
+            "exact": "142467741/305175781250",
+            "decimal": 0.0004668382937088
+          },
+          "8": {
+            "exact": "11042163/305175781250",
+            "decimal": 3.61829597184e-05
+          },
+          "9": {
+            "exact": "246402/152587890625",
+            "decimal": 1.6148201472e-06
+          },
+          "10": {
+            "exact": "24057/762939453125",
+            "decimal": 3.153199104e-08
+          }
+        }
+      }
+    },
+    "rankAtMost9": {
+      "hillHoard": {
+        "expectedCount": {
+          "exact": "2281/10000",
+          "decimal": 0.2281
+        },
+        "atLeastOne": {
+          "exact": "277004127451/1562500000000",
+          "decimal": 0.17728264156864
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "1285495872549/1562500000000",
+            "decimal": 0.82271735843136
+          },
+          "1": {
+            "exact": "106665242003/781250000000",
+            "decimal": 0.13653150976384
+          },
+          "2": {
+            "exact": "1255389559/39062500000",
+            "decimal": 0.0321379727104
+          },
+          "3": {
+            "exact": "1138803577/156250000000",
+            "decimal": 0.0072883428928
+          },
+          "4": {
+            "exact": "375519047/312500000000",
+            "decimal": 0.0012016609504
+          },
+          "5": {
+            "exact": "720576/6103515625",
+            "decimal": 0.00011805917184
+          },
+          "6": {
+            "exact": "31104/6103515625",
+            "decimal": 5.09607936e-06
+          }
+        }
+      },
+      "fireChest3": {
+        "expectedCount": {
+          "exact": "207/100",
+          "decimal": 2.07
+        },
+        "atLeastOne": {
+          "exact": "5555564169091/6103515625000",
+          "decimal": 0.9102236334638695
+        },
+        "countDistribution": {
+          "0": {
+            "exact": "547951455909/6103515625000",
+            "decimal": 0.08977636653613057
+          },
+          "1": {
+            "exact": "313246366587/1220703125000",
+            "decimal": 0.2566114235080704
+          },
+          "2": {
+            "exact": "1525576314009/4882812500000",
+            "decimal": 0.3124380291090432
+          },
+          "3": {
+            "exact": "525565745893/2441406250000",
+            "decimal": 0.2152717295177728
+          },
+          "4": {
+            "exact": "113990660763/1220703125000",
+            "decimal": 0.0933811492970496
+          },
+          "5": {
+            "exact": "326070990189/12207031250000",
+            "decimal": 0.02671173551628288
+          },
+          "6": {
+            "exact": "24948718767/4882812500000",
+            "decimal": 0.0051094976034816
+          },
+          "7": {
+            "exact": "394254297/610351562500",
+            "decimal": 0.0006459462402048
+          },
+          "8": {
+            "exact": "31558653/610351562500",
+            "decimal": 5.17056970752e-05
+          },
+          "9": {
+            "exact": "361584/152587890625",
+            "decimal": 2.3696769024e-06
+          },
+          "10": {
+            "exact": "72171/1525878906250",
+            "decimal": 4.729798656e-08
+          }
+        }
+      }
+    }
+  },
+  "conditions": [
+    "Only the random-table branch, after the specified treasure event is made available.",
+    "Each printed die is fair and rolls are independent; discarded results are not rerolled.",
+    "Fire chest belongs to a later region, not the hill-stage starting inventory."
+  ],
+  "unknown": [
+    "Probability of locating, reaching, searching, safely taking and retaining the treasure.",
+    "DM selection or substitution policy; named-spell selection within a rank.",
+    "Wizard-list membership, prior duplicates, actual book access and copying budget/check outcome.",
+    "Indirect scrolls from Robe of Useful Items are excluded; Fire chest discards that robe.",
+    "rankAtMost is only rank compatibility, not confirmed eligible Wizard spells or learned spells."
+  ]
+}

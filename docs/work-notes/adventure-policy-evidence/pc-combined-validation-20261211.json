@@ -1,0 +1,154 @@
+{
+  "schema": "adventure-compute-validation-v1",
+  "recordedAt": "2026-12-11T02:16:17.989190+08:00",
+  "scope": "Windows Node replay of selected mechanisms and objective semantics; not a full Python or cold-source run, new success-rate estimate, or ranking.",
+  "rankEligible": false,
+  "sourceHeadBeforeIntegrationCommit": "77ffa266c84c13d46e57561c24dbb107e340f36b",
+  "sourceWorkingTree": true,
+  "programSnapshotSha256": "92d836a381c3306aa2f008072b61aa9b6068d9b75a504a8489e42da7ce048334",
+  "programsUnchangedAfterReplay": true,
+  "originalNative": "58a7dc05e53dd5d57e31b0109eb26bfa850da2f3271b088457ad9de4ce7ef3c7",
+  "host": "NERO-PC",
+  "physicalCoreRepresentatives": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "actualChildAffinityVerified": true,
+  "threadPools": 1,
+  "uniqueNodeScripts": 15,
+  "scriptAttempts": 16,
+  "passedChecks": 173,
+  "initialAttemptAllPass": false,
+  "correctedPackagingFailure": "Supplemental casting fixture initially lacked two public JSON inputs; no test case ran in that failed process. Original package/result retained, only that script rerun in another fresh directory.",
+  "allCommandsCompleted": true,
+  "attempts": [
+    {
+      "id": "adventure-casting.test",
+      "cpu": 12,
+      "exitCode": 1,
+      "testCount": null,
+      "countsAgree": false
+    },
+    {
+      "id": "adventure-information.test",
+      "cpu": 0,
+      "exitCode": 0,
+      "testCount": 18,
+      "countsAgree": true
+    },
+    {
+      "id": "adventure-objectives.test",
+      "cpu": 10,
+      "exitCode": 0,
+      "testCount": 39,
+      "countsAgree": true
+    },
+    {
+      "id": "adventure-preparation.test",
+      "cpu": 14,
+      "exitCode": 0,
+      "testCount": 13,
+      "countsAgree": true
+    },
+    {
+      "id": "adventure-rest.test",
+      "cpu": 4,
+      "exitCode": 0,
+      "testCount": 8,
+      "countsAgree": true
+    },
+    {
+      "id": "adventure-session.test",
+      "cpu": 8,
+      "exitCode": 0,
+      "testCount": 13,
+      "countsAgree": true
+    },
+    {
+      "id": "high-components",
+      "cpu": 4,
+      "exitCode": 0,
+      "testCount": 1,
+      "countsAgree": true
+    },
+    {
+      "id": "high-focus",
+      "cpu": 10,
+      "exitCode": 0,
+      "testCount": 1,
+      "countsAgree": true
+    },
+    {
+      "id": "high-overlap",
+      "cpu": 6,
+      "exitCode": 0,
+      "testCount": 1,
+      "countsAgree": true
+    },
+    {
+      "id": "high-reaction",
+      "cpu": 8,
+      "exitCode": 0,
+      "testCount": 1,
+      "countsAgree": true
+    },
+    {
+      "id": "high-standard",
+      "cpu": 2,
+      "exitCode": 0,
+      "testCount": 10,
+      "countsAgree": true
+    },
+    {
+      "id": "high-unbound",
+      "cpu": 12,
+      "exitCode": 0,
+      "testCount": 1,
+      "countsAgree": true
+    },
+    {
+      "id": "rmi-wizard-combo",
+      "cpu": 6,
+      "exitCode": 0,
+      "testCount": 1,
+      "countsAgree": true
+    },
+    {
+      "id": "rmi",
+      "cpu": 0,
+      "exitCode": 0,
+      "testCount": 31,
+      "countsAgree": true
+    },
+    {
+      "id": "scribing",
+      "cpu": 14,
+      "exitCode": 0,
+      "testCount": 31,
+      "countsAgree": true
+    },
+    {
+      "id": "adventure-casting.test",
+      "cpu": 0,
+      "exitCode": 0,
+      "testCount": 4,
+      "countsAgree": true
+    }
+  ],
+  "privateVerificationSha256": "c4906198bfd41eba7c0a635088cbb8aed32b3829cd80f9b32530c0fdaa5bd4a2",
+  "privateArchiveManifestSha256": "0d5125cf4190c30ecf5a8d046248a2e6ee5a9b33ced285ed1490d16c21df2fd3",
+  "flowIntegration": {
+    "pythonTests": 424,
+    "pythonSeconds": 506.343,
+    "independentNodeTests": 122,
+    "skillBundles": 4,
+    "allPassed": true,
+    "resultsSha256": "9143d08c7b7a072c34211f4c53d168b7aef3345d37a3d64971715eacb09563ef"
+  }
+}

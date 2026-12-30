@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>井口要不要探头？ · 冒险日 1A</title>
+<style>
+:root{--green:#105d4d;--amber:#96401b;--pale:#edf6ee;--line:#cbdcd1;--muted:#48635e}
+*{box-sizing:border-box}
+body{margin:0;background:#faf9f2;color:#183835;font:16px/1.67 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(94%,1000px);margin:auto;padding:18px 0 40px}
+nav,footer{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;font-size:.92rem;color:var(--muted)}
+nav{border-bottom:1px solid var(--line);padding-bottom:12px}nav b{margin-right:auto}
+a{color:var(--green);text-underline-offset:4px}
+h1,h2{font-family:serif;line-height:1.36;margin:.46em 0;text-wrap:balance}
+h1{font-size:clamp(1.7rem,4.7vw,2.65rem)}
+h1 span{display:inline-block}h2{font-size:1.36rem;margin-top:0}
+p{margin:.55em 0}
+fieldset{display:flex;flex-wrap:wrap;padding:0;margin:16px 0;border:0;gap:10px 16px;min-width:0}
+label{min-width:0;display:block;font-size:.95rem;font-weight:650;color:var(--green);flex:1 1 160px}
+label:first-child{flex:2 1 230px}
+select{display:block;width:100%;max-width:100%;font:normal 1rem/1.4 system-ui;color:#183835;background:white;border:1px solid #85a399;border-radius:5px;padding:9px 6px;margin-top:4px}
+:focus-visible{outline:3px solid #a4430f;outline-offset:3px}
+[hidden]{display:none}
+#top{margin-top:6px;border-left:4px solid var(--green);padding-left:12px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.card{background:#e6f1e8;color:var(--green);border-top:3px solid currentColor;padding:12px 15px}
+.card:last-child{background:#faf0df;color:var(--amber)}
+.card b{display:block;font:600 1.94rem/1.34 system-ui;font-variant-numeric:tabular-nums}
+.card small{color:var(--muted)}
+section{background:white;border:1px solid var(--line);border-radius:9px;margin:17px 0;padding:17px 20px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:right;padding:7px 6px;border-bottom:1px solid #e0e9e2}
+th{font-size:.93rem;font-weight:570}th:first-child{text-align:left}
+.note{color:var(--muted);font-size:.92rem}
+.track{display:block;max-width:100%;height:6px;background:#e7eee8;margin-top:2px}
+.track i{display:block;height:100%;background:var(--green)}
+#extra{margin:8px 0 0}
+@media(max-width:700px){section{padding:14px 9px}body{font-size:15px}th,td{font-size:.86rem;padding:7px 3px}fieldset{gap:9px}label{min-width:0;flex-basis:40%}label:first-child{flex-basis:100%}.cards{gap:6px}.card{padding:9px}.card b{font-size:1.5rem}}
+@media(max-width:530px){.cards{grid-template-columns:1fr}.card{display:grid;grid-template-columns:1.3fr 1fr;align-items:center}.card b{text-align:right}.card small{grid-column:1/-1}nav b{flex:0 0 100%}#extra label{flex-basis:100%}select{font-size:.93rem}}
+
+#bar{display:flex;height:14px;border-radius:3px;overflow:hidden;background:#e4ebe8;margin:12px 0}
+#split{display:flex;flex-wrap:wrap;gap:5px 20px}
+#split span{white-space:nowrap}#split i{display:inline-block;width:.66em;height:.66em;border-radius:1px;margin-right:5px}
+summary{cursor:pointer;color:var(--green);font-weight:bold}
+#policy{margin-top:10px}
+#facts{text-wrap:pretty}
+@media(max-width:440px){th,td{font-size:.82rem;padding:7px 2px}td{white-space:nowrap}#extra label{flex-basis:42%}#extra label:nth-child(3){flex-basis:100%}#policy td{font-size:.79rem}#policy th{max-width:6em}}
+
+#choices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 16px}
+#choices label{min-width:0}
+#choices label:last-child{grid-column:auto}
+#choices label.wide{grid-column:span 2}
+#scopeNote{margin-top:2px;font-size:.92rem;color:var(--muted)}
+#visual{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:center}
+#map svg{width:100%;max-height:330px;display:block}
+#outcome{background:#f5f1e7;border-left:4px solid #a65c22;padding:9px 13px}
+#view{display:flex;gap:15px;flex-wrap:wrap;margin:12px 0 5px}
+#view label{flex:0 0 auto}
+tr.emphasis{background:var(--pale);font-weight:bold;color:var(--green)}
+#change{font-size:1.06rem}#leadout{margin-top:12px}
+h3{font-size:1.04rem;color:var(--green);margin:16px 0 5px}
+select{min-width:0} #caseTitle{max-width:100%;overflow-wrap:anywhere}
+@media(max-width:760px){#choices{grid-template-columns:repeat(2,minmax(0,1fr))}#visual{grid-template-columns:1fr}#map svg{max-height:245px}#cases{font-size:.9rem}}
+@media(max-width:490px){tr th:first-child{max-width:7em}#choices{gap:8px} h1{font-size:1.83rem}}
+</style>
+<main>
+<nav><b>冒险日 1A　首领洞</b><a href="mouth.html">撤退与接应</a><a href="turns.html">急救时机</a><a href="scout.html">过溪侦察</a></nav>
+<h1>井口要不要探头？</h1>
+<p>先头队员身后还有人在攀爬。听见警讯、看清守军和暴露行踪，三者会怎样影响交付和生还？</p>
+<fieldset id="choices" aria-label="重放条件">
+<label class="wide">开局范围<select id="scope"><option value="whole">完整组 · 512 对</option><option value="conditions">分工与警戒对照 · 128 对</option></select></label>
+<label>队伍等级<select id="level"><option value="1">一级 · 原章</option><option value="2" selected>二级 · 同阶对照</option></select></label>
+<label>批次<select id="part"><option value="all">两批合看</option><option value="A">第一批</option><option value="B">第二批</option></select></label>
+<label>量距<select id="grid"><option value="square">固定五尺</option><option value="alternating">五尺、十尺交替</option></select></label>
+<label>观察哪队<select id="team"><option value="full">法师队</option><option value="ref">普通替补队</option></select></label>
+<label id="retryLabel" class="wide">第三次上攀失手后<select id="fourth"><option value="">按原退出条件</option><option value="more/">有条件时全队多试一次</option></select></label>
+<label id="leadLabel" hidden>谁在前面<select id="leader"><option value="">原队形</option><option value="lead/">游荡者优先</option></select></label>
+<label id="watchLabel" hidden>守卫狼的反应<select id="watch"><option value="">原地警戒</option><option value="wolf/">有时间就走近</option></select></label>
+<label class="wide">对照哪种做法<select id="method"><option value="listen-regular">留在井沿下听</option><option value="embers-regular">每次都探头 · 余烬微光五尺</option><option value="listen-first" selected>先听，再决定是否看 · 微光五尺</option></select></label>
+</fieldset>
+<p id="scopeNote"></p>
+<div aria-live="polite">
+<div class="cards" id="summary"></div>
+<p id="top"></p>
+<section><h2 id="title"></h2><div id="deliveries"></div><p class="note">货车实际签收占 75 分，希尔达活着回村占 25 分。未决不能推断为死亡。以增援骰各面等份折算，因此会出现小数。</p>
+<h3>两队的任务分</h3><div id="average"></div><p id="change"></p><p class="note">净增等于法师队均分减去替补队均分。两队各按自己的情况行动，差值从未舍入的数据算出。</p></section>
+<section id="timing"><h2>发现之后，谁先行动？</h2><p id="clock"></p><p id="attack"></p></section></div>
+<section id="scene"><h2>同一场交锋的两个视角</h2><p class="note">以下是独立选取的二级法师队实例。固定五尺，守卫原地警戒，余烬周围五尺为微光。上方的汇总筛选不改变个案。</p>
+<label id="caseTitle">选择一次探头<select id="cases"></select></label>
+<fieldset id="view"><label><input type="radio" name="player" value="limited" checked> 先头当时所见</label><label><input type="radio" name="player" value="all"> 复盘看全场</label></fieldset>
+<div id="visual"><div id="map"></div><div><p id="sceneNote"></p><p id="outcome"></p><p class="note">每格五尺。图只标出井口、余烬和这次记录里的守军，用于核对视线。空白位置不表示安全。</p></div></div></section>
+<footer>机制对照，未写入正式评分。<a href="slots.html">预留法术位</a></footer>
+</main>
+<script>
+"use strict";
+const data=@@EVIDENCE@@;
+const el=k=>document.getElementById(k),val=k=>el(k).value,put=(k,v)=>{el(k).textContent=v};
+const fmt=n=>n.toLocaleString('zh-CN',{maximumFractionDigits:3}), signed=n=>(n>0?'+':'')+fmt(n);
+function draw(id,head,body){
+  const line=(a,cap,r)=>'<tr'+(r?' class="emphasis"':'')+'>'+a.map((k,i)=>cap||!i?'<th scope="'+(cap?'col':'row')+'">'+k+'</th>':'<td>'+k+'</td>').join('')+'</tr>';
+  el(id).innerHTML='<table><thead>'+line(head,true,false)+'</thead><tbody>'+body.map((a,i)=>line(a,false,id==='average'&&i===1)).join('')+'</tbody></table>';
+}
+function render(){
+ const full=val('scope')==='whole',hero=val('team'),group=val('scope'),part=val('part'),method=val('method'),grid=val('grid');
+ el('leadLabel').hidden=el('watchLabel').hidden=full;el('retryLabel').hidden=!full;
+ const prefix=full?val('fourth'):val('watch')+val('leader');
+ const row=(action,side=hero)=>data.rows[[group,val('level'),grid,part,side,(prefix==='more/'&&action==='first')?'more':prefix+action].join('|')];
+ const a=row('first'),b=row(method),selective=method==='listen-first';
+ const side=hero==='full'?'法师队':'替补队';
+ put('scopeNote',(full?'完整组沿用原队形。切到 128 对可换领队和守卫反应。':'这组是完整组的子集，沿用原来的攀爬次数。只改有条件换位或能实际赶到的角色。')+(grid===data.primary?' 当前使用主量距。':' 当前是量距对照。'));
+ const cards=method==='listen-regular'?[['能在井下听',b.offered,'不露出光源'],['听见低吼',b.heard,'听见声音不等于知道位置'],['主动退回',b.withdraw,'继续支付下撤和返程成本']]:
+ [['实际探头',b.close,'按整次开局折算'],['看清守军',b.seen,'交锋前看清至少一个目标'],['先被发现',b.detected,'按井口接战处理']];
+ el('summary').innerHTML=cards.map(([k,x,h])=>'<div class="card">'+k+'<b>'+fmt(x)+'</b><small>'+h+'</small></div>').join('');
+ const actions=method==='listen-regular'?'采用听到警讯再决定的做法。':selective?'只在队伍有顾虑、听后仍缺少依据时探头。':'能遮住光源就尝试探头。';
+ put('top',side+'共 '+fmt(a.n)+' 个开局。'+actions+'这组有 '+fmt(b.withdraw)+' 次从井里回撤，'+fmt(b.contact)+' 次进入首领洞交锋。');
+ put('title',side+'最终做到了什么？');
+ draw('deliveries',['结果','直接进','观察后','差值'],[['签收货车','cargo'],['送回希尔达','hostage'],['人质目标未决','openHostage'],['本人脱险','selfSafe'],['另三人脱险','othersSafe'],['队员死亡','dead'],['队员安危未决','unknown']].map(([t,k])=>[t,fmt(a[k]),fmt(b[k]),signed(b[k]-a[k])]));
+ const avg=k=>{const x=row(k,'full').average,y=row(k,'ref').average;return [fmt(x),fmt(y),signed(x-y)]};
+ draw('average',['做法','法师队','替补队','净增'],[['直接进',...avg('first')],['观察后',...avg(method)]]);
+ const x=row(method,'full').average-row('first','full').average,y=row(method,'ref').average-row('first','ref').average;
+ put('change','法师队均分变化 '+signed(x)+'，替补队变化 '+signed(y)+'，净增变化 '+signed(x-y)+' 分。');
+ el('timing').hidden=method==='listen-regular'||prefix!==''||part!=='all';
+ const t=data.turns[[full?'base':'subset',val('level'),grid,hero,selective?'selective':'always'].join('|')];
+ if(!el('timing').hidden&&t){
+  put('clock','先头被发现 '+fmt(t.n)+' 次。其中 '+fmt(t.first)+' 次先头最先能行动，'+fmt(t.ally)+' 次有队友抢先且守军尚未行动，'+fmt(t.after)+' 次先头在守军之后仍能行动，'+fmt(t.down)+' 次已经无法行动。');
+  put('attack','守军先发动攻击 '+fmt(t.earlierAttack)+' 次，先头实际掉生命 '+fmt(t.priorHarm)+' 次。轮到先头前，'+fmt(t.emerged)+' 次已有同伴爬出井口。');
+ }else if(!t)el('timing').hidden=true;
+}
+const heroName={cleric:'牧师',rogue:'游荡者',wizard:'法师',warlock:'魔契师'},kind={Goblin:'地精',Bugbear:'熊地精',Wolf:'狼'};
+for(const [i,t] of data.examples.entries()){
+ el('cases').add(new Option(t.seed+' · '+heroName[t.lead]+'在前'+(t.face!=='0'?' · 增援骰 '+t.face:''),i));
+}
+function scene(){
+ const t=data.examples[Number(val('cases'))],all=document.querySelector('[name="player"]:checked').value==='all';
+ const positions=all?t.guards:t.seen;
+ let s='<svg role="img" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg"><title>井口和余烬示意图</title><rect x="0" y="0" width="400" height="300" rx="9" fill="#173936"/>';
+ const point=a=>[(a[0]-19)*50+50,(a[1]-11)*50+50];
+ for(let x=25;x<375;x+=50)for(let y=25;y<275;y+=50)s+='<rect x="'+x+'" y="'+y+'" width="50" height="50" fill="none" stroke="#365651"/>';
+ s+='<rect x="175" y="75" width="150" height="150" rx="5" fill="#fab758" opacity=".18"/>';
+ function label(at,name,color){
+   const [x,y]=point(at);s+='<circle cx="'+x+'" cy="'+y+'" r="23" fill="'+color+'"/><text x="'+x+'" y="'+(y+5)+'" font-size="'+(name.length>2?13:15)+'" font-weight="bold" text-anchor="middle" fill="#173936">'+name+'</text>';
+ }
+ label([19,11],'井口','#b6ecdb');label([23,13],'余烬','#ffbb60');
+ for(const g of positions)label(g.at,kind[g.kind],all?'#f3e1bf':'#f4f9da');
+ el('map').innerHTML=s+'</svg>';
+ put('sceneNote',all?'当时实际在场的守军有 '+t.guards.length+' 名。'+(t.found.length?'其中 '+t.found.length+' 名先发现了探头者。':'没有守军在观察时先发现他。'):(t.found.length?'观察被打断。队员来不及凭敌方站位决定是否接战。':t.seen.length?'探头者看见了'+t.seen.map(e=>kind[e.kind]).join('和')+'。只有这些位置可以帮助他决定下一步。':'这次没有看清任何守军，仍然可能有人在附近。'));
+ put('outcome','隐匿检定合计 '+t.hide+'。'+({enter:'选择接战。',back:'从井里撤回。',contact:'观察时被发现，立即掷先攻。'})[t.action]+(t.rescued?'送回了希尔达。':'未确认送回希尔达。')+'队员中 '+[...t.life].filter(i=>i==='V').length+' 人确认脱险。');
+}
+el('grid').value=data.primary;
+el('choices').addEventListener('change',render);el('cases').addEventListener('change',scene);el('view').addEventListener('change',scene);
+render();scene();
+</script></html>

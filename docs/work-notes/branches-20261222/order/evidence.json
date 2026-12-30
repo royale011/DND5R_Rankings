@@ -1,0 +1,214 @@
+{
+  "basis": {
+    "branch_formation.py": "c53b6073cb2c037abf96464c6776f407121146729ae6b036bb2ecb67d3a6dc93",
+    "branch_march.py": "f2bb78f7a2a9d3a2356c10cac632ca5a5dac10e3da1e71d6f00e0a766c3fcfc5",
+    "branch_return.py": "790ce5424e969bb25682cd9dc5462f8577bf805cb8f7c6d81a567dfcf4b3ee66",
+    "evidence.json": "56805d61b9c4c77bc0a9dbd2e89c5694d716cd3a29a64bb461e83a31457e6558"
+  },
+  "blocks": {
+    "march/aid-1": [
+      305,
+      "f40bfa351479e481837a13a42d7ec15103c2ee48fd1cd3722295b94f209da1f9"
+    ],
+    "march/aid-2": [
+      203,
+      "4ad2dcde3dfd5baa42ddee21103a00fd3de45eb681523e89f87099f33196282b"
+    ],
+    "march/aid-main": [
+      377,
+      "812ed5fc968bd361f71abc0cd87c4f267c11680cd0a6ba04574b4c4cf62d6cd2"
+    ],
+    "march/faces-1": [
+      1,
+      "adf1fd53efa0381a7f0187ddabdcd233b5f9f644959c17ec3e9387e167ac9261"
+    ],
+    "march/faces-2": [
+      5,
+      "1e2443c8f273fe1375585e7bd0bb2617df178437b7c444d45ccddc7e94bfd41f"
+    ],
+    "march/faces-main": [
+      10,
+      "4af751cc35bf13645653c21099c06d7f19b5a5addf7e1b9c9c162eb7da535307"
+    ],
+    "order/aid-1": [
+      305,
+      "07689ac56ed8c4510636093c13a52f99efd40893cd226303230d50654ea7147c"
+    ],
+    "order/aid-2": [
+      203,
+      "65b12fc6bb3c6d5d424da9bce5808900ef9ede3aeb38e610395a97b8fa4d9c8a"
+    ],
+    "order/aid-main": [
+      377,
+      "b9341fd1386c4d4e66b44120bab77c07e4374fc323d4a05e397ded5b2dbbd62d"
+    ],
+    "order/faces-1": [
+      1,
+      "c3d9afabd5733a8462e233cb31a23ef5787b6552e823010749de608166a1192d"
+    ],
+    "order/faces-2": [
+      5,
+      "262500b4d29b760cdfe237d81df707e6081b0332d58b6729dd6d0d5be25de4ea"
+    ],
+    "order/faces-main": [
+      10,
+      "ab676f48755230b77dbbf220191fea7f28151a64a76b77cec221f4922ffc02bd"
+    ],
+    "recovering-last/aid-1": [
+      305,
+      "bbeac76505d7e4b04024575e3fef6258e22e0e1f6808ee0dbb34ca374f4c2b99"
+    ],
+    "recovering-last/aid-2": [
+      203,
+      "e939d2bca2d884ac9c79dcbf7dbf42f33a6aa432d89369d7a2bc65c5b93816ed"
+    ],
+    "recovering-last/aid-main": [
+      377,
+      "5bed0f6f0cd86d53d29eafa443604818e975a316da209a5afafd37aeebafd5e5"
+    ],
+    "recovering-last/faces-1": [
+      1,
+      "2659d6ac8eaca874b42887fbe0c16d90794c9b1e0563a3263e87750c04336960"
+    ],
+    "recovering-last/faces-2": [
+      5,
+      "1db9b83838b35ed2d24e71950712bec3a73000af5a82d898b5f5b92e7bdfc8a0"
+    ],
+    "recovering-last/faces-main": [
+      10,
+      "41bead32f72be3ebd481491110462b46468018cc04e948c5cbf3a7c35e37769b"
+    ]
+  },
+  "files": [
+    [
+      "routes.csv.gz",
+      2703,
+      "173a74705dca94c6aef6c8af234c0f3b40cf08fe0d0db110df24b3b8c015abe8"
+    ],
+    [
+      "result.csv",
+      60,
+      "267dfe1162ed36cf8f01ec60b330e88d35f1d47e5b8b76c25304f469b363b543"
+    ],
+    [
+      "history.csv",
+      260,
+      "9a74968ca7114e190e47d44818850345d82ad6916c131e2c101e45f941c85b19"
+    ]
+  ],
+  "formed": {
+    "aid-1": "29165752a0f9f0b23fcfb072d684ca541fb7110798644bfb84a62900c061e9f3",
+    "aid-2": "82d4fb3d24e61bbb598d2556726667f0e03c29bdb09f1b1a63596a0809ff457f",
+    "aid-main": "895d7c8861173b33534461d07a0478c0d347f5816c0fd213fe800f77646d6c44",
+    "faces-1": "b8a3c2ddf7ba21b9ca09cd6c81dca01a331e7ae989ba58e37102584e5eac7088",
+    "faces-2": "9d134cee88e8ef58a8187cbc366e0314e379d0234f27c586c3cc5ac06f9c8342",
+    "faces-main": "3cac01acdbde68329d401bd0e9239c95247f0bc1d887751b88965792d14dd56d"
+  },
+  "geometry": {
+    "march/aid-1": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "march/aid-2": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "march/aid-main": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "march/faces-1": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "march/faces-2": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "march/faces-main": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "order/aid-1": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "order/aid-2": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "order/aid-main": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "order/faces-1": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "order/faces-2": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "order/faces-main": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "recovering-last/aid-1": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "recovering-last/aid-2": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "recovering-last/aid-main": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "recovering-last/faces-1": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "recovering-last/faces-2": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "recovering-last/faces-main": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "primary": "square",
+  "rankEligible": false,
+  "scoresWritten": false,
+  "secondVisit": {
+    "aid-1": "1e39e97f7e1d27f57f264b01bd7f128f058f73a9fa71f7b3063aee7a7e18c938",
+    "aid-2": "1118cdec35a35abd964ad9aded8b8e2f3d9082c12e7201687fbee1c548f3abd4",
+    "aid-main": "8929839299512bfa2c8296c22ecd07def9b32418a4a64d1cd8e484e13fbf193e",
+    "faces-1": "bbe340d7354cd8f1f222beb8f3243a174d564e19a6b88a6f8a4a7a38c3d8cadb",
+    "faces-2": "69d8118ea7a84bb357aa3e0c41937469f0e3743d77ceeda2c8d85cb9d9d2e846",
+    "faces-main": "1f3c3a3c0d48edcdd37dac5c9b5084b36f730b515ab6ccbadf9e8dab0989427b"
+  },
+  "sources": {
+    "end": [
+      "book/book-xphb.json",
+      "/bookData/0/data/1/entries/16/entries/2/entries/4",
+      "6da76aa057f992ab75e0a579273ce9c1058e325d2a0908a47ad14074af41e230"
+    ],
+    "formation": [
+      "book/book-xphb.json",
+      "/bookData/0/data/1/entries/15/entries/6/entries/2",
+      "2d7e000c6c88807eec8e10d33c789cefd6bbf108498cdcb7e15a15672e1b9238"
+    ],
+    "slope": [
+      "adventure/adventure-pabtso.json",
+      "/adventureData/0/data/1/entries/7/entries/4/entries/5/entries/6",
+      "a2ae89de556f33b593d5956fc575ff15a2e83d81d493642cb9da0ca86aedbd54"
+    ],
+    "start": [
+      "book/book-xphb.json",
+      "/bookData/0/data/1/entries/16/entries/2/entries/2",
+      "588c2015e1bf5c5d8382020fbfe2b1c4c979931807f26e56e7c9175acc0b11e6"
+    ]
+  }
+}

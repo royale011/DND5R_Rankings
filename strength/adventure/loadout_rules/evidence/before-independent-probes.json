@@ -1,0 +1,70 @@
+[
+  {
+    "case": "four Bard positions all resolve to one spell",
+    "result": {
+      "nominal_count": 4,
+      "canonical_count": 1,
+      "status": "valid-under-declared-initial-history"
+    },
+    "accepted": true
+  },
+  {
+    "case": "Tome accepts one cantrip under three letter-case spellings",
+    "result": {
+      "status": "choice-shape-valid-under-declared-sources",
+      "book_custody_verified": false,
+      "runtime_authority": false
+    },
+    "accepted": true
+  },
+  {
+    "case": "Tome fails to exclude differently cased known Guidance",
+    "result": {
+      "status": "choice-shape-valid-under-declared-sources",
+      "book_custody_verified": false,
+      "runtime_authority": false
+    },
+    "accepted": true
+  },
+  {
+    "case": "Ritual Caster fills PB4 with only two distinct spells",
+    "result": {
+      "nominal_count": 4,
+      "canonical_count": 2
+    },
+    "accepted": true
+  },
+  {
+    "case": "normal character progression invents level21 PB7 ritual choice",
+    "result": {
+      "after_level": 21,
+      "pb": 7,
+      "declared_choices": 7,
+      "runtime_authority": false
+    },
+    "accepted": true
+  },
+  {
+    "case": "Wizard21 source rest window accepted while model excludes it",
+    "result": {
+      "declared_window_consumed": true,
+      "runtime_authority": false
+    },
+    "accepted": true
+  },
+  {
+    "case": "Wizard21 model baseline correctly rejects",
+    "accepted": false,
+    "error": "Invalid: outside actual model/published career"
+  },
+  {
+    "case": "EFA Artificer membership helper",
+    "helper_result": false,
+    "actual_source_membership": [
+      {
+        "name": "Artificer",
+        "source": "EFA"
+      }
+    ]
+  }
+]

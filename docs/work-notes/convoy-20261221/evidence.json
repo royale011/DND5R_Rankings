@@ -1,0 +1,398 @@
+{
+  "basis": {
+    "captive_audit.py": "c5a64e69775695134f6834f9b865771f8028025db52feefea63d1ce0292ad8ca",
+    "convoy_audit.py": "2c407a7ec90dd91da644fa175fb711463d48ad1ad243510fe5b9a11273621ca3",
+    "convoy_balance.py": "6a9aac3c17186f2cf361ba54c0c691938da7851ae9e0c5c8a442372f53076513",
+    "convoy_changes.py": "89443219bb84831c6ddcc3751c0bd1a89d711adaeddaed57a87496092bb1b26a",
+    "convoy_check.py": "ac23fc86ecdf2df1dea6459b42d37696bf8adcb52a7b2e8037dd2755350c0680",
+    "convoy_control.py": "71a1583f3b2336c7a9ac27ad600c25aa6d137b3aae2e2f17ce634bee6a51ef6e",
+    "convoy_dispatch.js.inc": "7348929b76c7c8f5185aa2915773db8ce7ae39df2e5bf5595042c87cac5cca09",
+    "convoy_edition.py": "b4f044c89700495c79b4bb0a70b15bb9120a1440b514e8e6619950de80ee3e3c",
+    "convoy_follow.py": "1833cb3e48977ddb01885f978f435259e664daf6916c884a808e8628fab69312",
+    "convoy_inputs.py": "4227423e5e3d8154310a1004a901b39fdf6c27918d0ef8324f6de2d9fe46df94",
+    "convoy_policy.py": "0679a5c3fb84aee0e576d72f56a599dca9051ba05ce03fdd11dd63f058fac0d9",
+    "convoy_proof.js.inc": "e7a574d73d66a73e2e4f37e8740bdacd710718147d2f428eab7f3bf0908ec65d",
+    "convoy_report.py": "6e442c285dfcbae57f4ee9a9ef15e7cd56968d21aaf4580b4fe0b9c75c0cd44c",
+    "convoy_runs.py": "487e86b13310005c4471f49f61cd0c38783280b14cdd483cf2c3c2af1f15c72f",
+    "driver.json": "b63ff4946b159541830b9af25c55d82dad7fd8739c9443c97ab080757cf867a4",
+    "evidence.json": "22aa9f2705bd0debd99ebe246c219aa0283cc9d5efb3a590f989ed8a95c2a76e",
+    "grid_policy.py": "333879410744074820896ce40f9535a3b6db549822c283257e8bc55f39d0ff96",
+    "junction_sources.json": "0571ad6361abb4a02acc8a7d32aeb49085b92e64738cb9eee397c52e11870303",
+    "priority_balance.py": "07d395f52fb8f42fb34f1636dbaffb6812c4f27bd081b2602f7ec3dafb01e0ee",
+    "wagon_sources.json": "9319de3de854cde8b9b1bd95abfaff520ffbe09bdda4c90cb70901e43ce52392",
+    "well_audit.py": "919babf62468dc1d04a0e6d56230bc2a3249416fe7e27994db9807cf4e906d53"
+  },
+  "files": [
+    [
+      "teams.csv",
+      768,
+      "edb39bae6ef5afdf35eb40f5d750519a1ca45c45420909b84210eeb322a459fb"
+    ],
+    [
+      "paired.csv",
+      384,
+      "d3213707f9cdf7e7f9a405b48340485c9090f0fc5838b184e578daa32c2a82d7"
+    ],
+    [
+      "changes.csv",
+      264,
+      "2ad555e85357bf998671974062b130344ee6dbcf41b90fa069673ddd5f10f3eb"
+    ],
+    [
+      "branches.csv",
+      288,
+      "3f03ce5869bce7970253f0f997ffdf21aef9a7fce5c38827cd8f74d0bd9fd3d2"
+    ],
+    [
+      "roles.csv",
+      24,
+      "cb2f9ced1c634d3d814a9d765e026cb0b02775ae818b5853ae06dfdf5c4f1b0d"
+    ],
+    [
+      "transitions.csv",
+      190,
+      "8b60020d95c9f4116bb4ddbef6609591271c3ce046b5a2f2bd43fdcd2232ae23"
+    ],
+    [
+      "windows.csv.gz",
+      2921,
+      "ab72dfc521cf53c6aa08e8db0e780610e2a6b9d28586725f6569ee69387eb9e4"
+    ],
+    [
+      "assignments.csv",
+      64,
+      "c0533add19464f881e74e988cf737ac5b380ac515ba9e649c2804c4c4140c9bd"
+    ],
+    [
+      "endpoints.csv",
+      628,
+      "687b23b07c889b7f409cac00eb12bb4ef7d66217727dac1375a829999b9e48d2"
+    ],
+    [
+      "portions.csv",
+      32,
+      "29f93b779674267014a18749d4d37058e28837ed2c1e6755f9fe3c8d32979fed"
+    ],
+    [
+      "history.csv",
+      247,
+      "3e4675058428aafb3ab69e328fe3155395f5f212da4133df9d703cc512574353"
+    ],
+    [
+      "profiles.csv",
+      16,
+      "75740f0e3ebd0a06cb4fbd6e6dbd958dd9fd2ea78aa708ed3e0524e1abd252c4"
+    ],
+    [
+      "observations.csv.gz",
+      16384,
+      "6eeb6ea70ab9ae01df84e19fceca69d4306e44a341cbe8b17c0a1a55c9ae5641"
+    ],
+    [
+      "decisions.csv.gz",
+      4096,
+      "332dcd35d38b723015dc6939734896bbc50a2f5e61b2a4831eb47e6fc1f7f7d4"
+    ],
+    [
+      "original.csv.gz",
+      4096,
+      "7aac294548dd5410fd684f3d0c57f3b3963c0f44cc14c282bbca6b931c2b4d24"
+    ]
+  ],
+  "geometry": {
+    "archive-1-cleric-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "archive-1-cleric-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "archive-1-rogue-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "archive-1-rogue-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "archive-1-warlock-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "archive-1-warlock-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "archive-1-wizard-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "archive-1-wizard-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "archive-2-cleric-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "archive-2-cleric-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "archive-2-rogue-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "archive-2-rogue-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "archive-2-warlock-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "archive-2-warlock-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "archive-2-wizard-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "archive-2-wizard-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "repeat-1-cleric-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "repeat-1-cleric-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "repeat-1-rogue-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "repeat-1-rogue-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "repeat-1-warlock-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "repeat-1-warlock-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "repeat-1-wizard-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "repeat-1-wizard-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "repeat-2-cleric-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "repeat-2-cleric-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "repeat-2-rogue-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "repeat-2-rogue-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "repeat-2-warlock-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "repeat-2-warlock-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "repeat-2-wizard-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "repeat-2-wizard-ref": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "jointControl": {
+    "full": [
+      64,
+      "08434d753fe894b20aecb2a492e796fe1a8ce8cb08efd9ed77c1416aa58b1f4a"
+    ],
+    "ref": [
+      64,
+      "261ee42015210dc490c6a3cc2d733f89276512dbcaffd021077f2c9c187afb26"
+    ]
+  },
+  "models": [
+    "deliver",
+    "pursue",
+    "regular",
+    "cautious",
+    "bold",
+    "noSplit",
+    "noReport",
+    "sameDriver",
+    "avoidKnown",
+    "window",
+    "injury",
+    "capacity",
+    "wizard",
+    "cleric",
+    "warlock",
+    "rogue"
+  ],
+  "primary": "square",
+  "programs": {
+    "1": "2bc5c5166f97b09a7b2d6a37a127f04aa5bc22224655e024545fe7017551ff6c",
+    "2": "f089e60efb189dee2a9a2cd28a76c5ddb4a2998e5d6da73bbd9136ad464c8623",
+    "main": "265b4d602a614429ca2bbe4a1f0e1c02de8470cb2799ee302b934fc98eab7d74"
+  },
+  "rankEligible": false,
+  "raw": {
+    "archive-1-cleric-full": [
+      512,
+      "35a9d28b01d78bd137ea16e35652f751b67bb1124c60b6eabcb3b8015578e7f0"
+    ],
+    "archive-1-cleric-ref": [
+      512,
+      "b993b9da306df16a9a4880e22776d03ff39435449a33f4a67fabe0cddf3b006f"
+    ],
+    "archive-1-rogue-full": [
+      512,
+      "61cf02853dc5e36f2a961c62ff333cfa8b685597770021d7e6a426a4ad90563c"
+    ],
+    "archive-1-rogue-ref": [
+      512,
+      "26cb0bd73764f6c6cd59efbcec29f9b91518cd2afb6295d35f48fb89967d79f5"
+    ],
+    "archive-1-warlock-full": [
+      512,
+      "bae8851f9ba75e71cbf6cb011c155823164eb2925ee84aaf157468543d01d0f9"
+    ],
+    "archive-1-warlock-ref": [
+      512,
+      "fdb72f905dcd7aad59db3a3c929fd6ed0d548b383b5f4d6668bbe867d5170c64"
+    ],
+    "archive-1-wizard-full": [
+      512,
+      "644ad53db4870beb92b580cf08ac13493cf9320c112655e54b471b0612759838"
+    ],
+    "archive-1-wizard-ref": [
+      512,
+      "cacbe59eb62c49a19d0986e8e8477dce21f89f1e5cbdc18edb83257a9697b83c"
+    ],
+    "archive-2-cleric-full": [
+      512,
+      "a0409007ec685b637c8182f736c2edfa8068d4717cf44983b92377c06579b7f2"
+    ],
+    "archive-2-cleric-ref": [
+      512,
+      "40f84d5782e7db47dcd1c101864868314ec1fb9f8fdf895b075ffe24b1e316b3"
+    ],
+    "archive-2-rogue-full": [
+      512,
+      "c76b2f8f3c75e410d82c71ce0585c35a771391f0c1b1ffc8ef64a336a999d26f"
+    ],
+    "archive-2-rogue-ref": [
+      512,
+      "407d659fb780214fb9dcd83d44fd497d830fb95093437592eb278925b7d6021d"
+    ],
+    "archive-2-warlock-full": [
+      512,
+      "d4f516c902f0d567fd9ee9998e8b9081af3d6b8e42af13d442d36adac1a47c2d"
+    ],
+    "archive-2-warlock-ref": [
+      512,
+      "446c0a49e481f2ae9c622fef1ee34fd05ce17f1668f1abbae0fc6e4076623205"
+    ],
+    "archive-2-wizard-full": [
+      512,
+      "69da4363ffa88cf5c2aa0050753760b0fb31f0994c88871e53044a0978e1c486"
+    ],
+    "archive-2-wizard-ref": [
+      512,
+      "5262992ac3f46de69430b794d48bebc0054d8bdbbb8d51a16eef7ac6f5e5b03e"
+    ],
+    "repeat-1-cleric-full": [
+      512,
+      "28ea8b217abe0f9b4c17422ce492002fbac62622343fc61afbb82b9f3bd11e8c"
+    ],
+    "repeat-1-cleric-ref": [
+      512,
+      "cc6fa759e34e26c46837e0b62a33197de13427595b030f0a64332fdfd17387b4"
+    ],
+    "repeat-1-rogue-full": [
+      512,
+      "f086def29dcab4b9e529c7ab3f690cb725d5f4fb1deb42db9a79cca3f8a8fddb"
+    ],
+    "repeat-1-rogue-ref": [
+      512,
+      "6173124cafba8b2e9995149e9966791225b1e70d5b801de8f8e7f4d7c7e906ec"
+    ],
+    "repeat-1-warlock-full": [
+      512,
+      "95b487409aeb5a6e8056c7e20a9f4e8745ab4658233269ceb9e915fd5cca782c"
+    ],
+    "repeat-1-warlock-ref": [
+      512,
+      "1735b39683f0afe9deb9d1c1b6e72ee73f81f1c29c10046a032303c9fcce9e84"
+    ],
+    "repeat-1-wizard-full": [
+      512,
+      "cd3bfb95b33eee6eed386acd828d096a206e8e9975883b8af8e335771de782ce"
+    ],
+    "repeat-1-wizard-ref": [
+      512,
+      "a84fcc863fb93781a8326e006a9e65ae747615d6d3ad9a06731eda1d042d6163"
+    ],
+    "repeat-2-cleric-full": [
+      512,
+      "9e70ea81e48646501930ab35f937e8f618bf30066de3681df33990b4eff76647"
+    ],
+    "repeat-2-cleric-ref": [
+      512,
+      "a8b3bea092bb14dcf0cd51df57fdb99446670319a5c473702531d5ed1352b906"
+    ],
+    "repeat-2-rogue-full": [
+      512,
+      "36bbe68d71241dc9ccd721f0cb57ec16fb99832b876521a8f8047cf30bef828d"
+    ],
+    "repeat-2-rogue-ref": [
+      512,
+      "fd84370fef3e16f6a913940c74e843bdbf953c3994d775669077524aa3666e59"
+    ],
+    "repeat-2-warlock-full": [
+      512,
+      "51e909c6fa337b7d28e2df47c97e92267eaf72a998bcd7a91d120be544307ed6"
+    ],
+    "repeat-2-warlock-ref": [
+      512,
+      "1412128d85b07a783215911760039ffebb6c0b05d51c37d2f3820cbba3db4bb2"
+    ],
+    "repeat-2-wizard-full": [
+      512,
+      "e17974aea9188fda9dd40b65e9a146c14b083bc5f72f90b574e8f5f7e3817f35"
+    ],
+    "repeat-2-wizard-ref": [
+      512,
+      "254477d7746ac3f4c201f84587376c4058bd6119ac75cdf81aa973cd20f52a6f"
+    ]
+  },
+  "scoresWritten": false
+}

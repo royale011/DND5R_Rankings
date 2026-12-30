@@ -1,0 +1,507 @@
+{
+  "basis": {
+    "docs/work-notes/approach-20261221/routes.csv.gz": "74ac47b26342ab89c1d02ce587c04ba0135d33bd473745ef676f90b79fb1d263",
+    "docs/work-notes/base-class-trial/cards.py": "421083ac7037dcdd1dcb91a777c2de34bde322981226f25a640647c880ee846f",
+    "docs/work-notes/picket-20261221/evidence.json": "973f0544491ac5876b38f82c71b5f697f40beaa6a212ebaa604c8d88022888ca",
+    "strength/adventure/advance_after.js.inc": "3fd4c8ac63489d275a09c3465007c5b83487ea6004cc94c7b5e251476fa7c004",
+    "strength/adventure/advance_after.py": "3ec9f0676995d534ac75721fd007ae0e3f0f65c455b4b19578369029e2617033",
+    "strength/adventure/advance_audit.py": "bac787e9ab67b141aa5d4d963419fd437606ec9ca5fdcd99750e57d2f2b79ec7",
+    "strength/adventure/advance_guidance.js.inc": "15b73d84bee0b7ed4b7e1d955131860ebe8da5073edefb7d0508fb7a0910ebc2",
+    "strength/adventure/advance_kennel.py": "ee2c014468ec1107ae24f4f8c1ef0b73badc1b561898f7ad6e9547d1606ae279",
+    "strength/adventure/advance_observe.py": "bb0172868b36eb84b747c98310d8dd1219b70dfe67878fb664b9a39dae2d87b6",
+    "strength/adventure/advance_report.py": "9e0f1f5672b1621a659cf721e0b9d7d29118a958a7f4f99ddc08532ca1f501ae",
+    "strength/adventure/advance_rest.py": "c879e639381338f218fc9a1182867f67adef352fff85c6731287a2801ed09ceb",
+    "strength/adventure/advance_runs.py": "fea4735b542ce9f051a0001314645bacb2716c0aa41b190325a33760babb759e",
+    "strength/adventure/advance_trail.js.inc": "c8f5c0418611af596f7ca5e450c62776f0d6bef8f7e7608a8b9240d0282292ac",
+    "strength/adventure/advance_window.mjs": "dd569145e581a6898477b83cbf2ecb3de8870ddbe6ae90d6365256b16d7cdc94",
+    "strength/adventure/grid_policy.py": "333879410744074820896ce40f9535a3b6db549822c283257e8bc55f39d0ff96",
+    "strength/adventure/margin_review.py": "a83f1d76871c5492e2d0191b31907a4bcf997aa0cc49d8bdcda0cad807898b8a"
+  },
+  "cells": {
+    "armor-scout-full": [
+      172,
+      "29b0a8ced1f6b3fd0c3f25542d19869ffa42ef7090b5a8e08ff6989f450f5fac"
+    ],
+    "armor-scout-ref": [
+      0,
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "armor-wade-full": [
+      172,
+      "0c602472f3c40925fb32525db15841766b834cc160a544217603b41c4cf84082"
+    ],
+    "armor-wade-ref": [
+      0,
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "before-scout-full": [
+      172,
+      "d5638f544d526ab0cea81a40d164c5377c642dc7b2af8a6f8dcefa9d0606ebe2"
+    ],
+    "before-wade-full": [
+      172,
+      "d1b4c526932e2fa865b6b62efdb725ca78baf857a121b9b21941993b39e80922"
+    ],
+    "delayed-scout-full": [
+      211,
+      "ec1f543c9e2bdc09d23704416f424ed268d370e2c525c99922a13c83b5559070"
+    ],
+    "delayed-scout-ref": [
+      167,
+      "325ccfffc9ae12f0e1d23e61fcc7457acbe7bf77b52db5f94128e79fceb200b6"
+    ],
+    "delayed-wade-full": [
+      211,
+      "81be7497bec6f04141da81267ab2c48760f46fd01dc9299f1471cf33b97d122d"
+    ],
+    "delayed-wade-ref": [
+      167,
+      "fa88c41085ef22699e67c0be34d0b6151096d0af42821b6bf0de0b5042658c9e"
+    ],
+    "guide-scout-full": [
+      211,
+      "40d49eb0e80dce1648cbfc2d6d04db5cd0867b02035e7eb1d397fe72b33324ff"
+    ],
+    "guide-scout-ref": [
+      167,
+      "c4eec9ee684d031472790e5d48761af190d571cb282e21d2ae9ed8f0dadb6336"
+    ],
+    "guide-wade-full": [
+      211,
+      "8daa786e3ef53bf6914f96e01d6c33af31f8d159b825a6568cd7dcaa29a7b3f7"
+    ],
+    "guide-wade-ref": [
+      167,
+      "8c6b3e81eb9f7a5bf3007d1f5da2dcd28d9916f4ee4d0d5e5150809ddda753e7"
+    ],
+    "habit-scout-full": [
+      211,
+      "c23352e7c0fa68165ccbc368a771853d68bdb563176495eb233c95bcaad59d72"
+    ],
+    "habit-scout-ref": [
+      167,
+      "93afd1fadbf0bf49f320cfe97d96fd60fdd628231ac2c1813e9c9ca0f782adcc"
+    ],
+    "habit-wade-full": [
+      211,
+      "f43ff24d0d8b76b865ee766d6324b05ee7a2f025cb5576ee43eec57ca0b6c5ca"
+    ],
+    "habit-wade-ref": [
+      167,
+      "3409fd38842465eefadb4fc6e3c222a330c764e022aadfb819c2275bcff7902f"
+    ],
+    "hostile-scout-full": [
+      8,
+      "b1a8a0deb3b1792ab67b5a392dc26e9e92f40dcfa3631e944dd9b94a3e466d90"
+    ],
+    "hostile-scout-ref": [
+      6,
+      "3630a1ff0567219274319cbd5899d4cbaa13e2a0d9249abf5965e32d7d99053e"
+    ],
+    "hostile-wade-full": [
+      6,
+      "75f4a896719b87a3b58f6dcdd61efb40c1f67eff87e9a6d0b56c6eb72a4cbb48"
+    ],
+    "hostile-wade-ref": [
+      5,
+      "3f7f2097bda26f317320b2b4a9d0cf44857d5bba2b41a0b853e5ddb3aed49dbf"
+    ],
+    "initial-scout-full": [
+      211,
+      "a0e22e66c83a23a7ae99187b31d649a1b151470992f382c907a73c70c660b770"
+    ],
+    "initial-scout-ref": [
+      167,
+      "e9bce1bbdfbc5008d640041404f6e3f6c23101ce4e9bbf32ef89e548591fd02d"
+    ],
+    "initial-wade-full": [
+      211,
+      "9ae842ea8b5a0bf4adc52c2e90ad9eaf70dadb0af1984c99080e72588105a49f"
+    ],
+    "initial-wade-ref": [
+      167,
+      "a6988897638fe18229184cdcfe09387365217403e66e43c22b33027e292efd53"
+    ],
+    "neutralHelp-scout-full": [
+      8,
+      "13dfab150d073cd2e6612159d3a8ab5c554f5d5b9562b3faed7330b183f5ab32"
+    ],
+    "neutralHelp-scout-ref": [
+      6,
+      "ba2977fdb47f830377fc1ce4a70871a67c752fa93dec34b035a1340869e6e18f"
+    ],
+    "neutralHelp-wade-full": [
+      6,
+      "50e015f4dd9feb6a473e4d215b3f9a71800ce5431aa4ea993ea28e178a526c48"
+    ],
+    "neutralHelp-wade-ref": [
+      5,
+      "ffd0a62ea61b66cedf562a742a9e28ee7d9e7cf7fd9e9f592808b6d3e5cd1c83"
+    ],
+    "ordinary-scout-full": [
+      211,
+      "48f2d272322718ca120122b7438ecddefbf9c2efc405aa6f7c800e63f4ddecea"
+    ],
+    "ordinary-scout-ref": [
+      167,
+      "f84f4bcd4104dadaadb9c2993f06e236e011a808dff2e992641969b262214e07"
+    ],
+    "ordinary-wade-full": [
+      211,
+      "ced97d6323c7f53027e3f8ebfe70faca87faa8b4008a4326bebb7b43750d056c"
+    ],
+    "ordinary-wade-ref": [
+      167,
+      "2074f7f2120374846aa2092ef7580f9fce161487083bc71afd3888f82910e749"
+    ],
+    "parley-scout-full": [
+      8,
+      "5e2be40fd05c6afb229ee81ea7060da3404867d7902881c5340bb6da324d21ab"
+    ],
+    "parley-scout-ref": [
+      6,
+      "6caac7d602d36fbf2c429bb31b529da741c3bafe62f6a0e65b71729c6ffdc781"
+    ],
+    "parley-wade-full": [
+      6,
+      "9504210ea7a74e51582d70e5918dfaac562b95cab1eb311be9c68b0997ab03e3"
+    ],
+    "parley-wade-ref": [
+      5,
+      "97495475badd5246b6fe2c0217d6e631091804e00ce8d6fa6a930eee4ec111ff"
+    ],
+    "screen-scout-full": [
+      92,
+      "1c2638627d98e9349be7680fa9cb7b186db0d80b02f9417dbe8cb0a96c6727c5"
+    ],
+    "screen-scout-ref": [
+      79,
+      "724ccaedbff1c17613139f87bcb2c546cd7b6b6231b5adb10954aeb00a36ec3b"
+    ],
+    "screen-wade-full": [
+      91,
+      "77353df9ece79c90ab59426542ebca21760439dbaf6eab17b94e38c152caf6a5"
+    ],
+    "screen-wade-ref": [
+      77,
+      "8e1cc036e97caf19645fe00b82c3843aa8b12546dc565056e2669ff6cd41cf7f"
+    ],
+    "steps-scout-full": [
+      211,
+      "ff04e536c7c798d638c3698a1139473ea10b887df37460956822b23096c7210d"
+    ],
+    "steps-scout-ref": [
+      167,
+      "7cef3cee5bd8bc7a1d209b576d702372ccb03b3784dbe291831521cc41dbe6c9"
+    ],
+    "steps-wade-full": [
+      211,
+      "9a9bb6195e52959f6410aedffa98c8b28307483fc17f64a6eeab9fbf13aa0934"
+    ],
+    "steps-wade-ref": [
+      167,
+      "fcfa4d4d10ef1781032f3ba9294d6ae16f3e577e0fdef74969c7887bbb7bb7d8"
+    ],
+    "touched-scout-full": [
+      8,
+      "66368c2aab54d62a13b4071460c1003372efc8c7b8f83620f080b667b862d65f"
+    ],
+    "touched-scout-ref": [
+      6,
+      "f4215a2347e8268c5a9aa5e34b980bfa513fd18e45de820de9dd6f157b4247cb"
+    ],
+    "touched-wade-full": [
+      6,
+      "111ebd8c583fba8bc60ae7c94463de91639b2d51a0a09aa2a7915dc9164f1bb0"
+    ],
+    "touched-wade-ref": [
+      5,
+      "68240ec2b2adfff799b76ad5c2eefa8a275b2ae893f1b7def3da0f6d1d7b7cbd"
+    ]
+  },
+  "files": [
+    [
+      "arrival.csv.gz",
+      4536,
+      "d98467c24f82498aed2f6dd6794e91c167a2b6e38312fc477436c8f205886fa3"
+    ],
+    [
+      "summary.csv",
+      120,
+      "a643e0485c063a62eb74b776bb79f36ff9ab0c069c1f1f529629ce8a20ac4a7b"
+    ],
+    [
+      "paired.csv",
+      120,
+      "7b660b377dbd1882f5d603f9bb2899da1bfa1ea3e0de2284695e9752ecb273fb"
+    ],
+    [
+      "history.csv",
+      252,
+      "16bc7980a78c8fbf68834ad624fccbbee95d1a7052d2dd03f673416cbc67074f"
+    ],
+    [
+      "armor.csv.gz",
+      344,
+      "1d60395b28778b0c577ed9d0441b4093960ff2d8f62163591dd3377f131951eb"
+    ],
+    [
+      "slots.csv",
+      48,
+      "2ef9dc21e1dc8f63c1e03d475b7f8441ec60c7c89ae7d04bcac71757872a059e"
+    ],
+    [
+      "cover.csv.gz",
+      339,
+      "6bdd434f804b08c7db237a0a5e3043bfeac64deba8b7b8cfa0baf43ce88c7265"
+    ],
+    [
+      "kennel.csv",
+      100,
+      "2e65ec4b6504725156f12581c35e21b66da431f444e93ffe0ee19e7fb88a1966"
+    ]
+  ],
+  "geometry": {
+    "armor-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "armor-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "before-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "before-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "delayed-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "delayed-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "delayed-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "delayed-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "guide-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "guide-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "guide-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "guide-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "habit-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "habit-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "habit-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "habit-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "initial-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "initial-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "initial-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "initial-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ordinary-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ordinary-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ordinary-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ordinary-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "steps-scout-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "steps-scout-ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "steps-wade-full": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "steps-wade-ref": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "primary": "square",
+  "programs": {
+    "exit": {
+      "1": "d0056f335327dae0cc6fe471026ab376e855d544067b96df95fdc099a8bd80d6",
+      "2": "8e64b9b69f05d3b8257ac0f51bfd29f8baadcd8ab2088689b54ce96c2d2d263e",
+      "main": "352e46c06ec667d19c5c74fb2d24b9c2f50a98643bbfb1982938640d9420e58e"
+    },
+    "kennel": {
+      "1": "2b8a2ce80c1183f55a68fb32506c31341474326d35447d39e43520e2926ef4b6",
+      "2": "a0c573b54b6bb87b285df1c7988f0835bfb280cb98d3de48ae6a22849e94fb4d",
+      "main": "a0b6a0bbbaa411371a3f531f9ec75ff44a3ec5aac5dd0beee6d5fbfd5a2424c9"
+    },
+    "rest": {
+      "main": "94b790bf2fe86797a6ef48cce3e3fc13d9034e5c7373c0f97728954ca08b88e2"
+    },
+    "road": {
+      "1": "f9b47778168a9a1bf0762238c15ffb2cd3891728994f9f025ee79b5707bceb63",
+      "2": "18c8e854a2144c16371b0f8ef16af50014875970916ed47e2a5d5ca5dfc716de",
+      "main": "1b7dd7fe92ee1ae187a62fcf67fccc9a4016ea6cddd2a9f845d9429c004f60d6"
+    }
+  },
+  "rankEligible": false,
+  "scoresWritten": false,
+  "sources": {
+    "Aid": {
+      "ref": "5etools-src/data/spells/spells-xphb.json#/spell/1",
+      "sha256": "3661289f26a3cbb6d51fcbdd463eba50c8368dc9cdcc3fe3b55b6dea0e15a044"
+    },
+    "Arcane Recovery": {
+      "ref": "5etools-src/data/class/class-wizard.json#/classFeature/14",
+      "sha256": "0b9cff301ae387423ae6703ba4e6abe08be2a242538e9c5bf2cce468c0cc56dc"
+    },
+    "Armor of Agathys": {
+      "ref": "5etools-src/data/spells/spells-xphb.json#/spell/16",
+      "sha256": "cfd979c6603a4bb18951ca2db8c4513b0facdb82e088604a148bbb3a90d6bb63"
+    },
+    "Bless": {
+      "ref": "5etools-src/data/spells/spells-xphb.json#/spell/35",
+      "sha256": "a3e491b4af93c1f5e79733d5f6eb40762896e588dbc09a2a136deae2cfd3ede8"
+    },
+    "Duration": {
+      "ref": "5etools-src/data/book/book-xphb.json#/bookData/0/data/7/entries/3/entries/7",
+      "sha256": "b5f5378ad2d8ba5b812d3e593fae0a4bc969c7929b12bb27ef4069a6cdd0b693"
+    },
+    "Goblin Trail": {
+      "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/6/entries/6",
+      "sha256": "7413cf9120d9392d4eb9bed03ccf0c25297c500c89e664e9aab809a9da3d8f88"
+    },
+    "Guidance": {
+      "ref": "5etools-src/data/spells/spells-xphb.json#/spell/171",
+      "sha256": "0bc91bb41b340340221573d6cb4e76971acfc766d760e1656d161626b4d90d03"
+    },
+    "Hide": {
+      "ref": "5etools-src/data/actions.json#/action/23",
+      "sha256": "23b43a20ca75af8a05f263a63d1926d3ae0db8abc3d740a5c3d932ecec55493b"
+    },
+    "Hostile [Attitude]": {
+      "ref": "5etools-src/data/variantrules.json#/variantrule/129",
+      "sha256": "2d63f956eb55426b49b616889e19fffddb6f59fcc481749f2120436f5e073212"
+    },
+    "Influence": {
+      "ref": "5etools-src/data/actions.json#/action/27",
+      "sha256": "46c1d269efb45157c49374b936109d538109a97bcf92619366ee2b2cb5bae033"
+    },
+    "Light": {
+      "ref": "5etools-src/data/spells/spells-xphb.json#/spell/209",
+      "sha256": "c1afdc9f41c18e55e1d2b739bf0ce7427cc22d69012f89bbb5df7bd04c5d7060"
+    },
+    "Mage Armor": {
+      "ref": "5etools-src/data/spells/spells-xphb.json#/spell/216",
+      "sha256": "2f279cbeb120b134c4a29ad92ccc97a127cf933dd1cef433423d4b9503d85bab"
+    },
+    "Perception and Encounters": {
+      "ref": "5etools-src/data/book/book-xdmg.json#/bookData/0/data/1/entries/8/entries/5/entries/4",
+      "sha256": "99d9b03cad3d18ba4a53c6d3cc78811f422fa6fc9dc74316ec81ddd2a336cc65"
+    },
+    "Rolling Initiative": {
+      "ref": "5etools-src/data/book/book-xdmg.json#/bookData/0/data/1/entries/9/entries/1",
+      "sha256": "e895ce1c5399d45b46312c809404eb859e115c8e2755693fb9c06dd1bbd5df3b"
+    },
+    "Short Rest": {
+      "ref": "5etools-src/data/variantrules.json#/variantrule/195",
+      "sha256": "3d5bd4a9cef1c5f5969b0678efc54ee84ec456d4865da3eb2b0a764ea4a824cd"
+    },
+    "Spirit Guardians": {
+      "ref": "5etools-src/data/spells/spells-xphb.json#/spell/322",
+      "sha256": "62164ee87c51a63a91017182a07380688e1c49cff0a3c9a9ea1091c03988eb04"
+    },
+    "Tinderbox": {
+      "ref": "5etools-src/data/items.json#/item/2397",
+      "sha256": "75654ae95b0a7d325d871fd90606c59c950fc4e5a4852ecf35991a3d5cb1a1b0"
+    },
+    "Verbal (V)": {
+      "ref": "5etools-src/data/book/book-xphb.json#/bookData/0/data/7/entries/3/entries/6/entries/2",
+      "sha256": "0d5f1d582b36513eb12e9df7f914f695ff3de0b30f612098ea178e5c0bffa1e5"
+    },
+    "What the Cragmaws Know": {
+      "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/6/entries/5",
+      "sha256": "8aafe2b4b9bfda5b75185ae16045f31f949532ee8971e83e324fdd8a2cfd10e1"
+    },
+    "Wolf": {
+      "ref": "5etools-src/data/bestiary/bestiary-mm.json#/monster/425",
+      "sha256": "b60cee8fca8452f08864ef28699dc29bf6d80f17428d4005cbc0ba24b4378b18"
+    },
+    "bridge": {
+      "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/6",
+      "sha256": "9d452161dd84d6f9a2477562852b77c33217160cc54aec5d17eb98a39dab0991"
+    },
+    "entrance": {
+      "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/2",
+      "sha256": "820c454f6e883c747187cdede08f6b360edb6d2ec19b20af8b136aa06f4e2fb1"
+    },
+    "features": {
+      "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/3",
+      "sha256": "52c4550f67db32410f54f676f486cffc0426e34b810a6c701f3b46b818733941"
+    },
+    "guards": {
+      "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/3",
+      "sha256": "7ca48542ac4d560b59a3d11e132f924cf3b2f34c77f568a766fb4322fd77feca"
+    },
+    "kennel": {
+      "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/4",
+      "sha256": "59a4405c3505e518122a40c90ba18a8c025f453d494c38ef009f60cf77acb2d3"
+    },
+    "passage": {
+      "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/5",
+      "sha256": "4e37743f527977459a9b252d0678c8f23f90e1d93d187c22b931cabd3509d187"
+    }
+  }
+}

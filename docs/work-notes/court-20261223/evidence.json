@@ -1,0 +1,120 @@
+{
+  "drivers": {
+    "alternate": "0fc43f1e4c2aba0015606cae7e955ed36e393287e8e1e60f62f1fbe528798a91",
+    "company": "a2ffb6e6eb73dd1b9590c16b4cbf1597de858fbd452a07a69bc6e539e35a01f0",
+    "delay/museum": "9fe08d3b0056ab77a8854cb414a8844513353a5a9b5968a72ca769b05538394c",
+    "garrison": "cc7880ff3514c6761bbaf0507a0a94723daf28695450fef347c41186819b688c",
+    "inquiry": "5c517eb74606a4e78493a8c4d4d32d211e89339bfbe172358ad1a6f12259a5b6",
+    "museum": "ba0b9cbfc6281d5c98e77441d0351866ef06ed6ef9ed46997435663a26d66206",
+    "pause": "949bd1b6cc346ba1e43892638fcaea34f8bd8b47134acdbbb506faeddd6abf45",
+    "token": "1baf7535f68ab3e37f3c8edecd47bf7b1a8b5027fc76566fba4b8336293e7b6e",
+    "watch": "ca8a1443f8ae3811076a5915cc523dc2cc4624a736207aaf8d7aa51391ea955d"
+  },
+  "exhibit": {
+    "sketch": "d9d940f471ffe9fceb29d64a9a010fcd2d79a1ccae88b1d59e54fd2f009f4cf7",
+    "source": "adventure/adventure-kftgv.json",
+    "texts": {
+      "/adventureData/0/data/1/entries/5": "1944361c77c8562fb01dae0f35f6b6d7776db2f5dc50c5df858ccacd580596ce",
+      "/adventureData/0/data/1/entries/6/entries/4": "b76f201070a8b952ada05c0f6d23c7cf0c0557812ae77c292789634e935d40e1",
+      "/adventureData/0/data/1/entries/6/entries/5": "244fc59d70a783c8f63a68ccc45ea35a1c45681f257695a33dee15f3682900a4",
+      "/adventureData/0/data/1/entries/7/entries/2/entries/10": "c0e8502c6a6f8303bc101bc81c9a2b3a698ffb5af6da460f8cfd9befd1cafe51",
+      "/adventureData/0/data/1/entries/7/entries/2/entries/11": "17c776f645583d7aab88c759790a6e18ea895479b46f1e2ad50c97769ffc170c",
+      "/adventureData/0/data/1/entries/7/entries/2/entries/14": "a6d3ddc72bfbcefe92b156c4f69b4aa79b8ccec27bc4792f6040ad34e40feee5"
+    }
+  },
+  "files": {
+    "court_alternate.py": "e0c4859a3505cef4d17f21e474a69cb2e8e721bb6d46f97fb0dd8608215f628e",
+    "court_audit.py": "1a83b40586353e4fbd72561ee63b4d6d18b02f6e177ebbc38d56c61b68d84b12",
+    "court_company.py": "e05e182527e2c13d552ad52f86ddb715db117185e850a1a3e74155ef237c0cef",
+    "court_discover.js.inc": "45f86a9774c6b02720c051829b3999fbf061b326c608da1cad11bde176367d47",
+    "court_inquiry.py": "2b15050a8eada12e6722bcadf72edfd4bfcefe5fdbbec290d75686c3fe734830",
+    "court_patrol.js.inc": "e705eda3fa9dcc1196e00d7a229433e4237a87c4beae1547636132a23a5c796f",
+    "court_patrol.py": "923cfecce19f12f43836b43226e574f6e1642909b0834dbcb6aef2c6cf9aa034",
+    "court_pause.py": "b6600287063dc9ab58455d266110b0b50464f1b4def2b3cca17978313acddf14",
+    "court_report.py": "ee9668c425d3d4bf57a3588aeec5f42f7ae4e23dc4828ecf9420b92cce059db5",
+    "court_results.py": "18f353160fe53effe0958b1ef1095a8d4749c525bd5ea97dd8dee235a7c6e940",
+    "court_route.mjs": "9098ab496152f5ece912be88c19911f2a6c0b73b3ee8fad83f6f0ed74d6ebade",
+    "court_token.py": "6ed1caf1e444a8e301e509c6f6a95e12f706de776e1a77e08a7cfa73d0f40b13",
+    "court_visit.js.inc": "93f0d0420c7b74e6fa35be57a44d1d646d92b0e421cfbf9deaf6a47d75633b4d",
+    "court_watch.py": "8e5bc522afe19c91b72270559aba949fdb1b7c89dea294e5a3678a488df46a14",
+    "exhibit_delay.py": "cb142dbc94d4af37a434a7079ef27d30b5f7eee60cc4e02c123b6608cc5c7f65",
+    "exhibit_duty.py": "53ef6ec1d1c5d06d35da378fede446f246ac7857dc366fe137879a53acf4e2b5"
+  },
+  "previous": "297317c496ee0f436ca89bcfcf8fb0809443259d0817aee313dfa1bdf162b03b",
+  "programs": {
+    "alternate": "279a67dfa46ccbbe8bb6765e949deddb4a8704514fd773a0967bec3e25cd2089",
+    "company": "259ffbaa5a473df10f5ab6978c0ef05a76df537c136f965cf93c8b3b05dfa379",
+    "delay/museum": "cbb6a161f5653ca5ad3411f1600cc7ab27bf9a4fab2eed8d8eb013a55eb1f9bd",
+    "garrison": "a0769f2b481a7a71c0fe70e3b9014d41aace162481784d9249846d3c52dd1fc4",
+    "inquiry": "e5ba776e99b2af7ceb247203821b8b6253bab88183ba866faad53945296f644b",
+    "museum": "cbb6a161f5653ca5ad3411f1600cc7ab27bf9a4fab2eed8d8eb013a55eb1f9bd",
+    "pause": "b0eb9c8415711a93f6ad5e8cce133089675d7ec777b5be8634c409cc59d7fdfd",
+    "token": "fca88d0af41e4b3cee9703b85a2ddb16d6bb68cd14a246c7cd678237b6eed1f1",
+    "watch": "96056f39cbce9cf3754e456bac52fd7d87c44bcdfd2687537c72b2e39c54faa9"
+  },
+  "rankEligible": false,
+  "scoresWritten": false,
+  "tables": [
+    [
+      "replays.csv.gz",
+      3716,
+      "bf2e28b52ecf3c0854f2a9c5884ad74d88461f812a07522f4c86c547880e2c28"
+    ],
+    [
+      "scenarios.csv",
+      180,
+      "13eb0936332348836b35c89d614b060b4cc285e224028789aafdc6d95949b59d"
+    ],
+    [
+      "conditions.csv",
+      120,
+      "e529143414df9b35139f96c8085cc113b313a697b555c990f717f2243d0b8b92"
+    ],
+    [
+      "pairs.csv",
+      100,
+      "ce64c06cc59b442a9bbce909b3dc877e4ecffbb45f05f59f28c366e1d8494916"
+    ],
+    [
+      "patrol.csv",
+      36,
+      "97366d24510757ba85b79015015c73446484ac48eb1a027a72293b627851616d"
+    ],
+    [
+      "returns.csv",
+      1668,
+      "d8349420e047eea9c2656a7c76c9fe413dec4283f695a84a99d3c764912c83ab"
+    ],
+    [
+      "museum.csv",
+      60,
+      "5f60acf1ca2d9daf489515784b1edbf2fd6c4fd049126e505a8461b1d4b92f28"
+    ]
+  ],
+  "version": "library-and-watch-v1",
+  "ward": {
+    "/adventureData/0/data/1/entries/5/entries/4/entries/4": "01f49f1950c49fa0c93b663524c1cbaab0ffadda4493cd1499121b25a25fedfd",
+    "/adventureData/0/data/1/entries/5/entries/4/entries/5": "c21ede765a77cbcfbd3e2101c0c81d199602fd216c6a6aeff03ea2f27698c406",
+    "/adventureData/0/data/1/entries/5/entries/5": "223c205ca9b0cf7e2d55b56f0a4846907d254cfbe58e187e9694e7e914d3bb4b",
+    "/adventureData/0/data/1/entries/5/entries/6": "7ffb736d6c5111c560bc4a569b029e9ce0d309074dea8ca3b85bf067ba4a7abe",
+    "/adventureData/0/data/1/entries/5/entries/7": "5b2bcb48acd3a60abfd3e6820a9b2482705d20935a21d01717eae47d62b34d91",
+    "/adventureData/0/data/1/entries/5/entries/9": "c099451634a91dc84679f5a1133473091a1dd47af5dd1b43e19b5215a58a9cd1",
+    "/adventureData/0/data/1/entries/6/entries/10": "c0312f101c51d9fc1c56202255d6e9ac793543ab8e4cc822e35a8e5c230abd9b",
+    "/adventureData/0/data/1/entries/9/entries/5": "feef2ac7f2c4d49d897fa6c646cc70193bda198a9e01bb2547290d0d43b8e097",
+    "/adventureData/0/data/1/entries/9/entries/6": "5aeb8ac65af0eb1f127452f10d1e7ef42e8b43917b0caeb04af5b14c5f1c1bfa",
+    "actions.json#/action/6": "321afcc200fc43d7d384dd2ee23279f2219f86f762988cfa129e0732c6696afc",
+    "class/class-rogue.json#/classFeature/27": "9ed9fe97a68894ac4a20182992407380d73a07e3ce4993fbd577431dac729576",
+    "class/class-wizard.json#/classFeature/14": "0b9cff301ae387423ae6703ba4e6abe08be2a242538e9c5bf2cce468c0cc56dc",
+    "court": {
+      "image": "fff7d134d7f6d26a12e3114daab3075f89096ddb2a06c048cc4eb4dc013e9244",
+      "meta": "dae41ae01049ee3421cc2a5a65c0ac81716a14b456817f519f0fa5bf6de82b78",
+      "ref": "/adventureData/0/data/1/entries/9/entries/2"
+    },
+    "player": {
+      "image": "c0e2a403c070a8468cf49c12b60c1bc5e0e1b42da77aa75c02d936132e577998",
+      "meta": "2c93cfbf7190a4e532928f6e129731eb30a146a41aa488dbc1b0d46234fe5fa1",
+      "ref": "/adventureData/0/data/1/entries/6/entries/11"
+    },
+    "variantrules.json#/variantrule/195": "3d5bd4a9cef1c5f5969b0678efc54ee84ec456d4865da3eb2b0a764ea4a824cd"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "bell": {
+    "adventure/dismantle.mjs": {
+      "origin": "2ec7312937d14bff8bb0d2e3a3cf2df25d4cb0b95ae2fb14f8841cdc7549444d",
+      "target": "64699fe5dfee663fa2c83fb8c00ace48746b7b77e8f7b5b54346bdf02824a97d",
+      "changes": [
+        [
+          242,
+          249,
+          "    const reach=(a,b)=>{const ds=place[a].map((v,i)=>Math.abs(v-place[b][i])).sort((x,y)=>x-y);return ds[1]+(ruler==='alternating'?Math.floor(ds[0]/10)*5:0)};\n"
+        ],
+        [
+          258,
+          259,
+          "           const price=Math.max(Math.abs(saved[0]-x),Math.abs(saved[1]-y));\n"
+        ],
+        [
+          590,
+          591,
+          ""
+        ],
+        [
+          697,
+          718,
+          ""
+        ],
+        [
+          721,
+          722,
+          "    const picks=ids.filter(k=>central.has(k)&&zone(k)===cave&&!pc(k).dead&&pc(k).hp<pc(k).p.hp&&radius(k,id)<=60)\n"
+        ],
+        [
+          787,
+          788,
+          ""
+        ],
+        [
+          823,
+          824,
+          "    const allies=ids.filter(k=>central.has(k)&&zone(k)===cave&&!pc(k).dead&&pc(k).hp*2<=pc(k).p.hp&&\n"
+        ],
+        [
+          840,
+          841,
+          ""
+        ],
+        [
+          880,
+          881,
+          ""
+        ],
+        [
+          882,
+          883,
+          ""
+        ]
+      ]
+    },
+    "adventure/field_run.mjs": {
+      "origin": "e43905d63f4d9922197f1312f8ac8c2e183eaecc19e13600bc2e80cc17933530",
+      "target": "71bd2bcc293a4f6a9bc1d40fc30787cde45982bde9cccab32d3ca44e5dc0713b",
+      "changes": [
+        [
+          6,
+          7,
+          ""
+        ],
+        [
+          14,
+          15,
+          "    const request={...decisions[j],seatPick,behind,edition:version??'updated',contactPlan:policy??'release'};\n"
+        ],
+        [
+          20,
+          21,
+          "     const seen=outcome.notes.filter(n=>['unreality-ejected','expended','touched','crowd-persuasion','chime-resolution','foresight-paid','neverember-pattern-save','outer-short-rest','balcony-conclusion','field-care','denied-care','long-cooldown','personal-short-rest','companion-touch','counterspell-resolution','injury','death-save'].includes(n.kind));\n"
+        ]
+      ]
+    }
+  },
+  "throne": {
+    "king.mjs": {
+      "origin": "6c8e09d5f3e02d6b66e6e526355ea3a8e351eee3c15b1fe1a93e4fa9f67be555",
+      "target": "c21db4584d7a59b47c9d17a4323158c484bb458b49c67d013c5df85be3c38f9e",
+      "changes": [
+        [
+          597,
+          598,
+          "  let sawWard=false,harmed=0,storm=0;\n"
+        ],
+        [
+          755,
+          756,
+          "      retreat:false,held:false,blessed:blessing,owner:HERO,hostileReactionWitnessed:sawWard});\n"
+        ],
+        [
+          762,
+          763,
+          "      defile=false;sawWard=true;\n"
+        ],
+        [
+          923,
+          924,
+          "        defile = true;\n"
+        ]
+      ]
+    },
+    "divine_plan.mjs": {
+      "origin": "cfdac74dc86206e87b3ce034fe99ba38fbcd6d0d86f34c734462662fcb51a0a5",
+      "target": "4bb9982e7b2eeaa05b4713635486ea227b0ed06a3cff657ecf66ee4fdf8366b0",
+      "changes": [
+        [
+          22,
+          31,
+          ""
+        ],
+        [
+          44,
+          45,
+          "    if(has('Mass Cure Wounds','intervention'))return cast('Mass Cure Wounds','intervention','unprepared prayer, several injuries');\n"
+        ],
+        [
+          51,
+          52,
+          " if(!retreat&&groupHarm>=3&&incoming>=80&&exposed.length>=3&&!down.length){\n"
+        ],
+        [
+          56,
+          60,
+          ""
+        ]
+      ]
+    }
+  }
+}

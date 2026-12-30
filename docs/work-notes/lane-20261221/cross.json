@@ -1,0 +1,89 @@
+{
+  "basis": {
+    "contest_audit.py": "9a28def4ac4dddefbd22fee12837dae006617be305ff008b3ef6b440c465bd85",
+    "contest_sources.json": "12a3d09e4f665d28fef33aa312653372a79c7ebdf4d126367ad9c287c7f5fca3",
+    "draw_cove.py": "ebb8d1da4f26ce2e767bb93e896ca1dd8570d7bb576457b1df6198bc6096533d",
+    "field_compare.mjs": "11d47c704b8152168a1403106098678a50945b1bfd20a69d6ce7e85e66b392d8",
+    "lane_compare.py": "bead2767a8503e3fbc6e49457f763d497ce4a6d7c98f05fe5e642751813bf933",
+    "lane_cove.js.inc": "93839a8d65c616b11edff88af9616a0949b7ca25a8faad5b42f3e40be6f9d9ce",
+    "lane_cove.py": "964ace97dd017ed683c1a645b563e3b1d0bc44e7f94432717f6eb007d29d095b",
+    "lane_dragon.py": "beae22f3d8a74c7a8b2a76fc7cd4c0f7a6bac439bf050858080b24b4c091a0ba",
+    "lane_field.py": "91406e733bcc2d736117ebf3a4ab94dd447ff0fc53d40167d1418e2aaebc35b0",
+    "lane_mounts.py": "6797fd3e1a0dfb93d8f99d228f8eb10168355d8841d07113c363a982b8f4398f",
+    "lane_road.mjs": "cae2967ab356f4bd97ef1a8c87d452ed9591fd10c358a6529def04f613d698c0",
+    "lane_rules.mjs": "edec8cd15f0001130fd5e3f0631e5f3d6eae2745612b93832396bc72cf18263c"
+  },
+  "cove": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "dragon": {
+    "alternating-0-0-fixed": "0809dc1108183fd1f9b35c71c76fb178ce26e7fde3842bbe8e2367e0e86cc1da",
+    "alternating-0-0-spread": "72430c8f65b8e4b3efbab75c6e8b9e6765e6a6e30310bf3e2813a61c4cc82486",
+    "alternating-0-0-ties": "3eb2afd1770a76fcc75cd6803fc501245ae955e7717a09b70c8e502e33c0daea",
+    "alternating-1-0-fixed": "2bc00548e181f51a4f75c8d0d710a826311244cd3a0fddec51eb20483db882cc",
+    "alternating-1-0-spread": "c1ada26ac7b0c5b8dbbbad5dde3a78159b6a11dfc0533e51b7de83ee1b99c273",
+    "alternating-1-0-ties": "12f03fa12b2e2d8476fb7b00f40c8bff3fba2059edae346635882554ee752ab5",
+    "square-0-0-fixed": "852c10f1498808d1c039187aa4232ff64c97f625736448ee8662be2bae4afca6",
+    "square-0-0-spread": "14cd9bb3555205aab7cfca2c6242f435014ab9a5132966e11ccd9fda2e02a039",
+    "square-0-0-ties": "344c5bdd27ab105e6e73c14018f50d6e3de9612071d73cb11b819ae8b0585290",
+    "square-1-0-fixed": "444c535b08ba80a0098ac37d8b39ba57da9ca3354960d4bca64463ec7b42abd0",
+    "square-1-0-spread": "4bef23fd1e7bceb901fedf70b81a255abc1ef385be9ed35d3221e90d5b10d5ef",
+    "square-1-0-ties": "80d1a6b57d782c675e376e5f925c167c2ea609576335d6a48dceb1a0bc331239"
+  },
+  "field": {
+    "1E-continuous-choice": "27eecdf95675b5f7194f918a04bbaa3fa52f0987167f977bc4487571bbb7768c",
+    "1E-continuous-preserve": "beb0349741a57c4cb1711d4894d4f955d904b202ea9d27d3a4f43277f840f3c2",
+    "2A-alternating-choice": "ef4ed4b565468873fa3bc99039f0456f75d3bd077779468fc004cfb364a191c5",
+    "2A-alternating-preserve": "e11cd773ecd596e37634d055cf989381f0994e0bb8afb90960916582acccd3b6",
+    "2A-square-choice": "46769f7c19918387fb3c667fca90ab41615af9512eba38f2dbf3a4679464c4b0",
+    "2A-square-preserve": "2a3a3c1c2c01db0bcbb9ee349cd4bf5ee5b2f04e541766e7c8a99f4320dc7920"
+  },
+  "files": [
+    [
+      "approaches.csv.gz",
+      288,
+      "725677c060f2a0ef0df63d8985cc9317a05e6b5a9aee3ea828ee801fb1971ae6"
+    ],
+    [
+      "town.csv",
+      3,
+      "00d1c99e6c473f5f983bf4093cb73ddabaa0524933bcb68a06c311845fd3bac9"
+    ],
+    [
+      "mounted.csv.gz",
+      96,
+      "92b0980952ee0e0c8aeb1b5a59408c1bbddf19c9188708c9b47cf5c6b0c4dd68"
+    ],
+    [
+      "rider.csv",
+      2,
+      "ca2a2c8c4c8330c09522e93c3063b441a0abe0e28961c9fcccf8223aeb85f267"
+    ],
+    [
+      "bay.csv.gz",
+      1536,
+      "d90c0b1e5d77c29ec555e2e24fabf13e318fd08ff4b59807ecd4ee4b12f8a793"
+    ],
+    [
+      "dragon.csv",
+      12,
+      "17f386e56ecafe5f9fcda383156ea4dbd8a7f834b2d6058add65b039d6cb6a53"
+    ]
+  ],
+  "mounted": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "rankEligible": false,
+  "rider": {
+    "2A-alternating-choice": "366dc8fd266dbf79cdf278979a8136be8ba97f0f136b9b8a2c7d59b697683872",
+    "2A-alternating-preserve": "ce30f661cbe85ce4cb59808000bc8b1243bd843ba5352c6f7ee870f09c5857f4",
+    "2A-square-choice": "be426f00417c07254a32a18a237e5e82de48213447e1c20a04eb7fce34eb548a",
+    "2A-square-preserve": "f529882622a8095095e55c8ddb682dd6044076e05ce3efc8f1f001fc05c99ac7"
+  },
+  "street": {
+    "primary": "square",
+    "quarantined": {}
+  }
+}

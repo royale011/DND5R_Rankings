@@ -1,0 +1,2427 @@
+{
+  "schema": 1,
+  "asOf": "2026-12-11",
+  "scope": "Conditional acquisition timing and ordinary opportunity budgets only",
+  "probabilityModel": null,
+  "rankingEligible": false,
+  "spellEffectsExecuted": false,
+  "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+  "routes": [
+    {
+      "id": "low_coverage",
+      "label": "低环恢复与防护先补缺",
+      "condition": "在十级选择前已知队伍未由他人承担 Prayer of Healing/复苏支持；角色决定优先补自己的防护和恢复候选。不是所有队伍的默认选择。",
+      "conditionExecutionBound": false,
+      "pickAt20": "Bard:20:0:0:0:0",
+      "admittedBooks": [
+        "XPHB"
+      ],
+      "originalProfileSha256": "fd904d77a534eb4ebc40911a2489a8d4605990815ad8ed21bd16a9c3ac583ad4",
+      "sourcePacketSha256": "7e14226904e83deaca3ca7163a03796da2476f2d4a1d29bb5b39c98c1f339d91",
+      "originalStatModifiers": [
+        -1,
+        2,
+        5,
+        0,
+        1,
+        5
+      ],
+      "originalFamilyWeightPreserved": 0.4725,
+      "populationWeightUsed": null,
+      "firstOrdinarySelection": {
+        "Comprehend Languages|XPHB": 1,
+        "Dissonant Whispers|XPHB": 1,
+        "Faerie Fire|XPHB": 1,
+        "Healing Word|XPHB": 1,
+        "Detect Magic|XPHB": 2,
+        "Suggestion|XPHB": 3,
+        "Invisibility|XPHB": 4,
+        "Dispel Magic|XPHB": 5,
+        "Hypnotic Pattern|XPHB": 5,
+        "Mass Healing Word|XPHB": 6,
+        "Dimension Door|XPHB": 7,
+        "Polymorph|XPHB": 8,
+        "Greater Restoration|XPHB": 9,
+        "Synaptic Static|XPHB": 9,
+        "Prayer of Healing|XPHB": 10,
+        "Shield|XPHB": 10,
+        "Revivify|XPHB": 11,
+        "Wall of Force|XPHB": 11,
+        "Aura of Vitality|XPHB": 12,
+        "Counterspell|XPHB": 13,
+        "Teleport|XPHB": 13,
+        "Misty Step|XPHB": 14,
+        "Heal|XPHB": 15,
+        "Mind Blank|XPHB": 15,
+        "Mass Suggestion|XPHB": 16,
+        "Foresight|XPHB": 17,
+        "Wish|XPHB": 17,
+        "Contingency|XPHB": 18,
+        "True Polymorph|XPHB": 18,
+        "Forcecage|XPHB": 19,
+        "Power Word Stun|XPHB": 20
+      },
+      "firstIndependentGrant": {
+        "Power Word Heal|XPHB": 20,
+        "Power Word Kill|XPHB": 20
+      },
+      "levels": [
+        {
+          "bardLevel": 1,
+          "ordinaryCount": 4,
+          "newAllowance": 4,
+          "replacementAllowance": 0,
+          "added": [
+            {
+              "uid": "Healing Word|XPHB",
+              "rank": 1,
+              "selectionRule": "Spellcasting"
+            },
+            {
+              "uid": "Dissonant Whispers|XPHB",
+              "rank": 1,
+              "selectionRule": "Spellcasting"
+            },
+            {
+              "uid": "Faerie Fire|XPHB",
+              "rank": 1,
+              "selectionRule": "Spellcasting"
+            },
+            {
+              "uid": "Comprehend Languages|XPHB",
+              "rank": 1,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 2,
+          "ordinaryCount": 5,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Detect Magic|XPHB",
+              "rank": 1,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 3,
+          "ordinaryCount": 6,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Suggestion|XPHB",
+              "rank": 2,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB",
+            "Suggestion|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 4,
+          "ordinaryCount": 7,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Invisibility|XPHB",
+              "rank": 2,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB",
+            "Invisibility|XPHB",
+            "Suggestion|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 5,
+          "ordinaryCount": 9,
+          "newAllowance": 2,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Hypnotic Pattern|XPHB",
+              "rank": 3,
+              "selectionRule": "Spellcasting"
+            },
+            {
+              "uid": "Dispel Magic|XPHB",
+              "rank": 3,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dispel Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Suggestion|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 6,
+          "ordinaryCount": 10,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Mass Healing Word|XPHB",
+              "rank": 3,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dispel Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Mass Healing Word|XPHB",
+            "Suggestion|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 7,
+          "ordinaryCount": 11,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Dimension Door|XPHB",
+              "rank": 4,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Mass Healing Word|XPHB",
+            "Suggestion|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 8,
+          "ordinaryCount": 12,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Polymorph|XPHB",
+              "rank": 4,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Mass Healing Word|XPHB",
+            "Polymorph|XPHB",
+            "Suggestion|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 9,
+          "ordinaryCount": 14,
+          "newAllowance": 2,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Greater Restoration|XPHB",
+              "rank": 5,
+              "selectionRule": "Spellcasting"
+            },
+            {
+              "uid": "Synaptic Static|XPHB",
+              "rank": 5,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Mass Healing Word|XPHB",
+            "Polymorph|XPHB",
+            "Suggestion|XPHB",
+            "Synaptic Static|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 10,
+          "ordinaryCount": 15,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Prayer of Healing|XPHB",
+              "rank": 2,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "replaced": [
+            {
+              "removed": "Comprehend Languages|XPHB",
+              "chosen": "Shield|XPHB",
+              "rank": 1,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Mass Healing Word|XPHB",
+            "Polymorph|XPHB",
+            "Prayer of Healing|XPHB",
+            "Shield|XPHB",
+            "Suggestion|XPHB",
+            "Synaptic Static|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 11,
+          "ordinaryCount": 16,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Wall of Force|XPHB",
+              "rank": 5,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "replaced": [
+            {
+              "removed": "Dissonant Whispers|XPHB",
+              "chosen": "Revivify|XPHB",
+              "rank": 3,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Faerie Fire|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Mass Healing Word|XPHB",
+            "Polymorph|XPHB",
+            "Prayer of Healing|XPHB",
+            "Revivify|XPHB",
+            "Shield|XPHB",
+            "Suggestion|XPHB",
+            "Synaptic Static|XPHB",
+            "Wall of Force|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 12,
+          "ordinaryCount": 16,
+          "newAllowance": 0,
+          "replacementAllowance": 1,
+          "added": [],
+          "replaced": [
+            {
+              "removed": "Mass Healing Word|XPHB",
+              "chosen": "Aura of Vitality|XPHB",
+              "rank": 3,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Aura of Vitality|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Faerie Fire|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Polymorph|XPHB",
+            "Prayer of Healing|XPHB",
+            "Revivify|XPHB",
+            "Shield|XPHB",
+            "Suggestion|XPHB",
+            "Synaptic Static|XPHB",
+            "Wall of Force|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 13,
+          "ordinaryCount": 17,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Teleport|XPHB",
+              "rank": 7,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [
+            {
+              "removed": "Faerie Fire|XPHB",
+              "chosen": "Counterspell|XPHB",
+              "rank": 3,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Aura of Vitality|XPHB",
+            "Counterspell|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Polymorph|XPHB",
+            "Prayer of Healing|XPHB",
+            "Revivify|XPHB",
+            "Shield|XPHB",
+            "Suggestion|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB",
+            "Wall of Force|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 14,
+          "ordinaryCount": 17,
+          "newAllowance": 0,
+          "replacementAllowance": 1,
+          "added": [],
+          "replaced": [
+            {
+              "removed": "Invisibility|XPHB",
+              "chosen": "Misty Step|XPHB",
+              "rank": 2,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Aura of Vitality|XPHB",
+            "Counterspell|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Prayer of Healing|XPHB",
+            "Revivify|XPHB",
+            "Shield|XPHB",
+            "Suggestion|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB",
+            "Wall of Force|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 15,
+          "ordinaryCount": 18,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Mind Blank|XPHB",
+              "rank": 8,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [
+            {
+              "removed": "Suggestion|XPHB",
+              "chosen": "Heal|XPHB",
+              "rank": 6,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Aura of Vitality|XPHB",
+            "Counterspell|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Greater Restoration|XPHB",
+            "Heal|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Mind Blank|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Prayer of Healing|XPHB",
+            "Revivify|XPHB",
+            "Shield|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB",
+            "Wall of Force|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 16,
+          "ordinaryCount": 18,
+          "newAllowance": 0,
+          "replacementAllowance": 1,
+          "added": [],
+          "replaced": [
+            {
+              "removed": "Detect Magic|XPHB",
+              "chosen": "Mass Suggestion|XPHB",
+              "rank": 6,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Aura of Vitality|XPHB",
+            "Counterspell|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Greater Restoration|XPHB",
+            "Heal|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Mass Suggestion|XPHB",
+            "Mind Blank|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Prayer of Healing|XPHB",
+            "Revivify|XPHB",
+            "Shield|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB",
+            "Wall of Force|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 17,
+          "ordinaryCount": 19,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Wish|XPHB",
+              "rank": 9,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "replaced": [
+            {
+              "removed": "Hypnotic Pattern|XPHB",
+              "chosen": "Foresight|XPHB",
+              "rank": 9,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Aura of Vitality|XPHB",
+            "Counterspell|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Foresight|XPHB",
+            "Greater Restoration|XPHB",
+            "Heal|XPHB",
+            "Healing Word|XPHB",
+            "Mass Suggestion|XPHB",
+            "Mind Blank|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Prayer of Healing|XPHB",
+            "Revivify|XPHB",
+            "Shield|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB",
+            "Wall of Force|XPHB",
+            "Wish|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 18,
+          "ordinaryCount": 20,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "True Polymorph|XPHB",
+              "rank": 9,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [
+            {
+              "removed": "Greater Restoration|XPHB",
+              "chosen": "Contingency|XPHB",
+              "rank": 6,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Aura of Vitality|XPHB",
+            "Contingency|XPHB",
+            "Counterspell|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Foresight|XPHB",
+            "Heal|XPHB",
+            "Healing Word|XPHB",
+            "Mass Suggestion|XPHB",
+            "Mind Blank|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Prayer of Healing|XPHB",
+            "Revivify|XPHB",
+            "Shield|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB",
+            "True Polymorph|XPHB",
+            "Wall of Force|XPHB",
+            "Wish|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 19,
+          "ordinaryCount": 21,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Forcecage|XPHB",
+              "rank": 7,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Aura of Vitality|XPHB",
+            "Contingency|XPHB",
+            "Counterspell|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Forcecage|XPHB",
+            "Foresight|XPHB",
+            "Heal|XPHB",
+            "Healing Word|XPHB",
+            "Mass Suggestion|XPHB",
+            "Mind Blank|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Prayer of Healing|XPHB",
+            "Revivify|XPHB",
+            "Shield|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB",
+            "True Polymorph|XPHB",
+            "Wall of Force|XPHB",
+            "Wish|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 20,
+          "ordinaryCount": 22,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Power Word Stun|XPHB",
+              "rank": 8,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Aura of Vitality|XPHB",
+            "Contingency|XPHB",
+            "Counterspell|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Forcecage|XPHB",
+            "Foresight|XPHB",
+            "Heal|XPHB",
+            "Healing Word|XPHB",
+            "Mass Suggestion|XPHB",
+            "Mind Blank|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Power Word Stun|XPHB",
+            "Prayer of Healing|XPHB",
+            "Revivify|XPHB",
+            "Shield|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB",
+            "True Polymorph|XPHB",
+            "Wall of Force|XPHB",
+            "Wish|XPHB"
+          ]
+        }
+      ],
+      "level20FixedSourceTransaction": [
+        {
+          "resource": "Power Word Heal",
+          "sourceRef": {
+            "path": "5etools-src/data/class/class-bard.json",
+            "pointer": "/classFeature/45",
+            "sha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+            "sourceId": "5etools-src/data/class/class-bard.json#/classFeature/45",
+            "visibility": "public"
+          },
+          "alwaysPrepared": true,
+          "ordinaryPositionSpent": false,
+          "payment": "unbound",
+          "effect": "unbound"
+        },
+        {
+          "resource": "Power Word Kill",
+          "sourceRef": {
+            "path": "5etools-src/data/class/class-bard.json",
+            "pointer": "/classFeature/45",
+            "sha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+            "sourceId": "5etools-src/data/class/class-bard.json#/classFeature/45",
+            "visibility": "public"
+          },
+          "alwaysPrepared": true,
+          "ordinaryPositionSpent": false,
+          "payment": "unbound",
+          "effect": "unbound"
+        }
+      ]
+    },
+    {
+      "id": "control_shared_support",
+      "label": "已知队友承担恢复，保留控制与高环",
+      "condition": "在十级选择前已知一名队友已合法取得且愿意承担 Prayer of Healing 等恢复岗位；本文不因此授予本人法术或保证队友未来到场/资源。",
+      "conditionExecutionBound": false,
+      "pickAt20": "Bard:20:0:0:0:0",
+      "admittedBooks": [
+        "XPHB"
+      ],
+      "originalProfileSha256": "fd904d77a534eb4ebc40911a2489a8d4605990815ad8ed21bd16a9c3ac583ad4",
+      "sourcePacketSha256": "9d662ca7d46135efdca260f0d7fd6115faa841f3222665393ffa735ccaf3ef77",
+      "originalStatModifiers": [
+        -1,
+        2,
+        5,
+        0,
+        1,
+        5
+      ],
+      "originalFamilyWeightPreserved": 0.4725,
+      "populationWeightUsed": null,
+      "firstOrdinarySelection": {
+        "Comprehend Languages|XPHB": 1,
+        "Dissonant Whispers|XPHB": 1,
+        "Faerie Fire|XPHB": 1,
+        "Healing Word|XPHB": 1,
+        "Detect Magic|XPHB": 2,
+        "Suggestion|XPHB": 3,
+        "Invisibility|XPHB": 4,
+        "Dispel Magic|XPHB": 5,
+        "Hypnotic Pattern|XPHB": 5,
+        "Mass Healing Word|XPHB": 6,
+        "Dimension Door|XPHB": 7,
+        "Polymorph|XPHB": 8,
+        "Greater Restoration|XPHB": 9,
+        "Synaptic Static|XPHB": 9,
+        "Counterspell|XPHB": 10,
+        "Wall of Force|XPHB": 10,
+        "Mass Suggestion|XPHB": 11,
+        "Shield|XPHB": 11,
+        "Misty Step|XPHB": 12,
+        "Forcecage|XPHB": 13,
+        "Teleport|XPHB": 13,
+        "Contingency|XPHB": 14,
+        "Maze|XPHB": 15,
+        "Mind Blank|XPHB": 15,
+        "Foresight|XPHB": 17,
+        "Wish|XPHB": 17,
+        "True Polymorph|XPHB": 18,
+        "Mass Heal|XPHB": 19,
+        "Power Word Stun|XPHB": 20
+      },
+      "firstIndependentGrant": {
+        "Power Word Heal|XPHB": 20,
+        "Power Word Kill|XPHB": 20
+      },
+      "levels": [
+        {
+          "bardLevel": 1,
+          "ordinaryCount": 4,
+          "newAllowance": 4,
+          "replacementAllowance": 0,
+          "added": [
+            {
+              "uid": "Healing Word|XPHB",
+              "rank": 1,
+              "selectionRule": "Spellcasting"
+            },
+            {
+              "uid": "Dissonant Whispers|XPHB",
+              "rank": 1,
+              "selectionRule": "Spellcasting"
+            },
+            {
+              "uid": "Faerie Fire|XPHB",
+              "rank": 1,
+              "selectionRule": "Spellcasting"
+            },
+            {
+              "uid": "Comprehend Languages|XPHB",
+              "rank": 1,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 2,
+          "ordinaryCount": 5,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Detect Magic|XPHB",
+              "rank": 1,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 3,
+          "ordinaryCount": 6,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Suggestion|XPHB",
+              "rank": 2,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB",
+            "Suggestion|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 4,
+          "ordinaryCount": 7,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Invisibility|XPHB",
+              "rank": 2,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB",
+            "Invisibility|XPHB",
+            "Suggestion|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 5,
+          "ordinaryCount": 9,
+          "newAllowance": 2,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Hypnotic Pattern|XPHB",
+              "rank": 3,
+              "selectionRule": "Spellcasting"
+            },
+            {
+              "uid": "Dispel Magic|XPHB",
+              "rank": 3,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dispel Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Suggestion|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 6,
+          "ordinaryCount": 10,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Mass Healing Word|XPHB",
+              "rank": 3,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dispel Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Mass Healing Word|XPHB",
+            "Suggestion|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 7,
+          "ordinaryCount": 11,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Dimension Door|XPHB",
+              "rank": 4,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Mass Healing Word|XPHB",
+            "Suggestion|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 8,
+          "ordinaryCount": 12,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Polymorph|XPHB",
+              "rank": 4,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Mass Healing Word|XPHB",
+            "Polymorph|XPHB",
+            "Suggestion|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 9,
+          "ordinaryCount": 14,
+          "newAllowance": 2,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Greater Restoration|XPHB",
+              "rank": 5,
+              "selectionRule": "Spellcasting"
+            },
+            {
+              "uid": "Synaptic Static|XPHB",
+              "rank": 5,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Mass Healing Word|XPHB",
+            "Polymorph|XPHB",
+            "Suggestion|XPHB",
+            "Synaptic Static|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 10,
+          "ordinaryCount": 15,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Wall of Force|XPHB",
+              "rank": 5,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "replaced": [
+            {
+              "removed": "Mass Healing Word|XPHB",
+              "chosen": "Counterspell|XPHB",
+              "rank": 3,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Counterspell|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Polymorph|XPHB",
+            "Suggestion|XPHB",
+            "Synaptic Static|XPHB",
+            "Wall of Force|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 11,
+          "ordinaryCount": 16,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Mass Suggestion|XPHB",
+              "rank": 6,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [
+            {
+              "removed": "Comprehend Languages|XPHB",
+              "chosen": "Shield|XPHB",
+              "rank": 1,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Counterspell|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Mass Suggestion|XPHB",
+            "Polymorph|XPHB",
+            "Shield|XPHB",
+            "Suggestion|XPHB",
+            "Synaptic Static|XPHB",
+            "Wall of Force|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 12,
+          "ordinaryCount": 16,
+          "newAllowance": 0,
+          "replacementAllowance": 1,
+          "added": [],
+          "replaced": [
+            {
+              "removed": "Dissonant Whispers|XPHB",
+              "chosen": "Misty Step|XPHB",
+              "rank": 2,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Counterspell|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Faerie Fire|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Mass Suggestion|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Shield|XPHB",
+            "Suggestion|XPHB",
+            "Synaptic Static|XPHB",
+            "Wall of Force|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 13,
+          "ordinaryCount": 17,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Forcecage|XPHB",
+              "rank": 7,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [
+            {
+              "removed": "Faerie Fire|XPHB",
+              "chosen": "Teleport|XPHB",
+              "rank": 7,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Counterspell|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Forcecage|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Mass Suggestion|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Shield|XPHB",
+            "Suggestion|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB",
+            "Wall of Force|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 14,
+          "ordinaryCount": 17,
+          "newAllowance": 0,
+          "replacementAllowance": 1,
+          "added": [],
+          "replaced": [
+            {
+              "removed": "Invisibility|XPHB",
+              "chosen": "Contingency|XPHB",
+              "rank": 6,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Contingency|XPHB",
+            "Counterspell|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Forcecage|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Mass Suggestion|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Shield|XPHB",
+            "Suggestion|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB",
+            "Wall of Force|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 15,
+          "ordinaryCount": 18,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Mind Blank|XPHB",
+              "rank": 8,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [
+            {
+              "removed": "Suggestion|XPHB",
+              "chosen": "Maze|XPHB",
+              "rank": 8,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Contingency|XPHB",
+            "Counterspell|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Forcecage|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Mass Suggestion|XPHB",
+            "Maze|XPHB",
+            "Mind Blank|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Shield|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB",
+            "Wall of Force|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 16,
+          "ordinaryCount": 18,
+          "newAllowance": 0,
+          "replacementAllowance": 1,
+          "added": [],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Contingency|XPHB",
+            "Counterspell|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Forcecage|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Mass Suggestion|XPHB",
+            "Maze|XPHB",
+            "Mind Blank|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Shield|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB",
+            "Wall of Force|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 17,
+          "ordinaryCount": 19,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Wish|XPHB",
+              "rank": 9,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "replaced": [
+            {
+              "removed": "Hypnotic Pattern|XPHB",
+              "chosen": "Foresight|XPHB",
+              "rank": 9,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Contingency|XPHB",
+            "Counterspell|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Forcecage|XPHB",
+            "Foresight|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Mass Suggestion|XPHB",
+            "Maze|XPHB",
+            "Mind Blank|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Shield|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB",
+            "Wall of Force|XPHB",
+            "Wish|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 18,
+          "ordinaryCount": 20,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "True Polymorph|XPHB",
+              "rank": 9,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Contingency|XPHB",
+            "Counterspell|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Forcecage|XPHB",
+            "Foresight|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Mass Suggestion|XPHB",
+            "Maze|XPHB",
+            "Mind Blank|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Shield|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB",
+            "True Polymorph|XPHB",
+            "Wall of Force|XPHB",
+            "Wish|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 19,
+          "ordinaryCount": 21,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Mass Heal|XPHB",
+              "rank": 9,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Contingency|XPHB",
+            "Counterspell|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Forcecage|XPHB",
+            "Foresight|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Mass Heal|XPHB",
+            "Mass Suggestion|XPHB",
+            "Maze|XPHB",
+            "Mind Blank|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Shield|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB",
+            "True Polymorph|XPHB",
+            "Wall of Force|XPHB",
+            "Wish|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 20,
+          "ordinaryCount": 22,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Power Word Stun|XPHB",
+              "rank": 8,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Contingency|XPHB",
+            "Counterspell|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Forcecage|XPHB",
+            "Foresight|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Mass Heal|XPHB",
+            "Mass Suggestion|XPHB",
+            "Maze|XPHB",
+            "Mind Blank|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Power Word Stun|XPHB",
+            "Shield|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB",
+            "True Polymorph|XPHB",
+            "Wall of Force|XPHB",
+            "Wish|XPHB"
+          ]
+        }
+      ],
+      "level20FixedSourceTransaction": [
+        {
+          "resource": "Power Word Heal",
+          "sourceRef": {
+            "path": "5etools-src/data/class/class-bard.json",
+            "pointer": "/classFeature/45",
+            "sha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+            "sourceId": "5etools-src/data/class/class-bard.json#/classFeature/45",
+            "visibility": "public"
+          },
+          "alwaysPrepared": true,
+          "ordinaryPositionSpent": false,
+          "payment": "unbound",
+          "effect": "unbound"
+        },
+        {
+          "resource": "Power Word Kill",
+          "sourceRef": {
+            "path": "5etools-src/data/class/class-bard.json",
+            "pointer": "/classFeature/45",
+            "sha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+            "sourceId": "5etools-src/data/class/class-bard.json#/classFeature/45",
+            "visibility": "public"
+          },
+          "alwaysPrepared": true,
+          "ordinaryPositionSpent": false,
+          "payment": "unbound",
+          "effect": "unbound"
+        }
+      ]
+    },
+    {
+      "id": "adept_at8_coverage",
+      "label": "已付八级塑能专家，独立授予改变新增名额用途",
+      "condition": "允许且已取得 AU 的明确当前环境；使用原生成器 featAt=8 的付费分支。社区早期帖子不证明 AU 携带率。Wall of Force 已由独立授予准备，普通新位可用于 Prayer of Healing。",
+      "conditionExecutionBound": false,
+      "pickAt20": "Bard:20:0:0:2:0",
+      "admittedBooks": [
+        "XPHB",
+        "AU"
+      ],
+      "originalProfileSha256": "1db8459da9c6ded7ab6380d7f18ff4aa8b65a3ee9fd22b61559f792d75069339",
+      "sourcePacketSha256": "113d2485787f65c9b0cd62c676e1ed4bf29a470d0f76f3474675f108b1caa06e",
+      "originalStatModifiers": [
+        -1,
+        2,
+        5,
+        0,
+        1,
+        4
+      ],
+      "originalFamilyWeightPreserved": 0.0975,
+      "populationWeightUsed": null,
+      "firstOrdinarySelection": {
+        "Comprehend Languages|XPHB": 1,
+        "Dissonant Whispers|XPHB": 1,
+        "Faerie Fire|XPHB": 1,
+        "Healing Word|XPHB": 1,
+        "Detect Magic|XPHB": 2,
+        "Suggestion|XPHB": 3,
+        "Invisibility|XPHB": 4,
+        "Dispel Magic|XPHB": 5,
+        "Hypnotic Pattern|XPHB": 5,
+        "Mass Healing Word|XPHB": 6,
+        "Dimension Door|XPHB": 7,
+        "Polymorph|XPHB": 8,
+        "Greater Restoration|XPHB": 9,
+        "Synaptic Static|XPHB": 9,
+        "Prayer of Healing|XPHB": 10,
+        "Shield|XPHB": 10,
+        "Mass Suggestion|XPHB": 11,
+        "Revivify|XPHB": 11,
+        "Aura of Vitality|XPHB": 12,
+        "Counterspell|XPHB": 13,
+        "Teleport|XPHB": 13,
+        "Misty Step|XPHB": 14,
+        "Heal|XPHB": 15,
+        "Mind Blank|XPHB": 15,
+        "Contingency|XPHB": 16,
+        "Foresight|XPHB": 17,
+        "Wish|XPHB": 17,
+        "True Polymorph|XPHB": 18,
+        "Forcecage|XPHB": 19,
+        "Power Word Stun|XPHB": 20
+      },
+      "firstIndependentGrant": {
+        "Power Word Heal|XPHB": 20,
+        "Power Word Kill|XPHB": 20,
+        "Chromatic Orb|XPHB": 8,
+        "Fireball|XPHB": 8,
+        "Shatter|XPHB": 8,
+        "Vitriolic Sphere|XPHB": 8,
+        "Wall of Force|XPHB": 9
+      },
+      "levels": [
+        {
+          "bardLevel": 1,
+          "ordinaryCount": 4,
+          "newAllowance": 4,
+          "replacementAllowance": 0,
+          "added": [
+            {
+              "uid": "Healing Word|XPHB",
+              "rank": 1,
+              "selectionRule": "Spellcasting"
+            },
+            {
+              "uid": "Dissonant Whispers|XPHB",
+              "rank": 1,
+              "selectionRule": "Spellcasting"
+            },
+            {
+              "uid": "Faerie Fire|XPHB",
+              "rank": 1,
+              "selectionRule": "Spellcasting"
+            },
+            {
+              "uid": "Comprehend Languages|XPHB",
+              "rank": 1,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 2,
+          "ordinaryCount": 5,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Detect Magic|XPHB",
+              "rank": 1,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 3,
+          "ordinaryCount": 6,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Suggestion|XPHB",
+              "rank": 2,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB",
+            "Suggestion|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 4,
+          "ordinaryCount": 7,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Invisibility|XPHB",
+              "rank": 2,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB",
+            "Invisibility|XPHB",
+            "Suggestion|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 5,
+          "ordinaryCount": 9,
+          "newAllowance": 2,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Hypnotic Pattern|XPHB",
+              "rank": 3,
+              "selectionRule": "Spellcasting"
+            },
+            {
+              "uid": "Dispel Magic|XPHB",
+              "rank": 3,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dispel Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Suggestion|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 6,
+          "ordinaryCount": 10,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Mass Healing Word|XPHB",
+              "rank": 3,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dispel Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Mass Healing Word|XPHB",
+            "Suggestion|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 7,
+          "ordinaryCount": 11,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Dimension Door|XPHB",
+              "rank": 4,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Mass Healing Word|XPHB",
+            "Suggestion|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 8,
+          "ordinaryCount": 12,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Polymorph|XPHB",
+              "rank": 4,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Mass Healing Word|XPHB",
+            "Polymorph|XPHB",
+            "Suggestion|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 9,
+          "ordinaryCount": 14,
+          "newAllowance": 2,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Greater Restoration|XPHB",
+              "rank": 5,
+              "selectionRule": "Spellcasting"
+            },
+            {
+              "uid": "Synaptic Static|XPHB",
+              "rank": 5,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Comprehend Languages|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Mass Healing Word|XPHB",
+            "Polymorph|XPHB",
+            "Suggestion|XPHB",
+            "Synaptic Static|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 10,
+          "ordinaryCount": 15,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Prayer of Healing|XPHB",
+              "rank": 2,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "replaced": [
+            {
+              "removed": "Comprehend Languages|XPHB",
+              "chosen": "Shield|XPHB",
+              "rank": 1,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Dissonant Whispers|XPHB",
+            "Faerie Fire|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Mass Healing Word|XPHB",
+            "Polymorph|XPHB",
+            "Prayer of Healing|XPHB",
+            "Shield|XPHB",
+            "Suggestion|XPHB",
+            "Synaptic Static|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 11,
+          "ordinaryCount": 16,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Mass Suggestion|XPHB",
+              "rank": 6,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [
+            {
+              "removed": "Dissonant Whispers|XPHB",
+              "chosen": "Revivify|XPHB",
+              "rank": 3,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Faerie Fire|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Mass Healing Word|XPHB",
+            "Mass Suggestion|XPHB",
+            "Polymorph|XPHB",
+            "Prayer of Healing|XPHB",
+            "Revivify|XPHB",
+            "Shield|XPHB",
+            "Suggestion|XPHB",
+            "Synaptic Static|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 12,
+          "ordinaryCount": 16,
+          "newAllowance": 0,
+          "replacementAllowance": 1,
+          "added": [],
+          "replaced": [
+            {
+              "removed": "Mass Healing Word|XPHB",
+              "chosen": "Aura of Vitality|XPHB",
+              "rank": 3,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Aura of Vitality|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Faerie Fire|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Mass Suggestion|XPHB",
+            "Polymorph|XPHB",
+            "Prayer of Healing|XPHB",
+            "Revivify|XPHB",
+            "Shield|XPHB",
+            "Suggestion|XPHB",
+            "Synaptic Static|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 13,
+          "ordinaryCount": 17,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Teleport|XPHB",
+              "rank": 7,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [
+            {
+              "removed": "Faerie Fire|XPHB",
+              "chosen": "Counterspell|XPHB",
+              "rank": 3,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Aura of Vitality|XPHB",
+            "Counterspell|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Invisibility|XPHB",
+            "Mass Suggestion|XPHB",
+            "Polymorph|XPHB",
+            "Prayer of Healing|XPHB",
+            "Revivify|XPHB",
+            "Shield|XPHB",
+            "Suggestion|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 14,
+          "ordinaryCount": 17,
+          "newAllowance": 0,
+          "replacementAllowance": 1,
+          "added": [],
+          "replaced": [
+            {
+              "removed": "Invisibility|XPHB",
+              "chosen": "Misty Step|XPHB",
+              "rank": 2,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Aura of Vitality|XPHB",
+            "Counterspell|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Greater Restoration|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Mass Suggestion|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Prayer of Healing|XPHB",
+            "Revivify|XPHB",
+            "Shield|XPHB",
+            "Suggestion|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 15,
+          "ordinaryCount": 18,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Mind Blank|XPHB",
+              "rank": 8,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [
+            {
+              "removed": "Suggestion|XPHB",
+              "chosen": "Heal|XPHB",
+              "rank": 6,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Aura of Vitality|XPHB",
+            "Counterspell|XPHB",
+            "Detect Magic|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Greater Restoration|XPHB",
+            "Heal|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Mass Suggestion|XPHB",
+            "Mind Blank|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Prayer of Healing|XPHB",
+            "Revivify|XPHB",
+            "Shield|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 16,
+          "ordinaryCount": 18,
+          "newAllowance": 0,
+          "replacementAllowance": 1,
+          "added": [],
+          "replaced": [
+            {
+              "removed": "Detect Magic|XPHB",
+              "chosen": "Contingency|XPHB",
+              "rank": 6,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Aura of Vitality|XPHB",
+            "Contingency|XPHB",
+            "Counterspell|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Greater Restoration|XPHB",
+            "Heal|XPHB",
+            "Healing Word|XPHB",
+            "Hypnotic Pattern|XPHB",
+            "Mass Suggestion|XPHB",
+            "Mind Blank|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Prayer of Healing|XPHB",
+            "Revivify|XPHB",
+            "Shield|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 17,
+          "ordinaryCount": 19,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Wish|XPHB",
+              "rank": 9,
+              "selectionRule": "Magical Secrets"
+            }
+          ],
+          "replaced": [
+            {
+              "removed": "Hypnotic Pattern|XPHB",
+              "chosen": "Foresight|XPHB",
+              "rank": 9,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "ordinaryPrepared": [
+            "Aura of Vitality|XPHB",
+            "Contingency|XPHB",
+            "Counterspell|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Foresight|XPHB",
+            "Greater Restoration|XPHB",
+            "Heal|XPHB",
+            "Healing Word|XPHB",
+            "Mass Suggestion|XPHB",
+            "Mind Blank|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Prayer of Healing|XPHB",
+            "Revivify|XPHB",
+            "Shield|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB",
+            "Wish|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 18,
+          "ordinaryCount": 20,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "True Polymorph|XPHB",
+              "rank": 9,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Aura of Vitality|XPHB",
+            "Contingency|XPHB",
+            "Counterspell|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Foresight|XPHB",
+            "Greater Restoration|XPHB",
+            "Heal|XPHB",
+            "Healing Word|XPHB",
+            "Mass Suggestion|XPHB",
+            "Mind Blank|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Prayer of Healing|XPHB",
+            "Revivify|XPHB",
+            "Shield|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB",
+            "True Polymorph|XPHB",
+            "Wish|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 19,
+          "ordinaryCount": 21,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Forcecage|XPHB",
+              "rank": 7,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Aura of Vitality|XPHB",
+            "Contingency|XPHB",
+            "Counterspell|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Forcecage|XPHB",
+            "Foresight|XPHB",
+            "Greater Restoration|XPHB",
+            "Heal|XPHB",
+            "Healing Word|XPHB",
+            "Mass Suggestion|XPHB",
+            "Mind Blank|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Prayer of Healing|XPHB",
+            "Revivify|XPHB",
+            "Shield|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB",
+            "True Polymorph|XPHB",
+            "Wish|XPHB"
+          ]
+        },
+        {
+          "bardLevel": 20,
+          "ordinaryCount": 22,
+          "newAllowance": 1,
+          "replacementAllowance": 1,
+          "added": [
+            {
+              "uid": "Power Word Stun|XPHB",
+              "rank": 8,
+              "selectionRule": "Spellcasting"
+            }
+          ],
+          "replaced": [],
+          "ordinaryPrepared": [
+            "Aura of Vitality|XPHB",
+            "Contingency|XPHB",
+            "Counterspell|XPHB",
+            "Dimension Door|XPHB",
+            "Dispel Magic|XPHB",
+            "Forcecage|XPHB",
+            "Foresight|XPHB",
+            "Greater Restoration|XPHB",
+            "Heal|XPHB",
+            "Healing Word|XPHB",
+            "Mass Suggestion|XPHB",
+            "Mind Blank|XPHB",
+            "Misty Step|XPHB",
+            "Polymorph|XPHB",
+            "Power Word Stun|XPHB",
+            "Prayer of Healing|XPHB",
+            "Revivify|XPHB",
+            "Shield|XPHB",
+            "Synaptic Static|XPHB",
+            "Teleport|XPHB",
+            "True Polymorph|XPHB",
+            "Wish|XPHB"
+          ]
+        }
+      ],
+      "level20FixedSourceTransaction": [
+        {
+          "resource": "Power Word Heal",
+          "sourceRef": {
+            "path": "5etools-src/data/class/class-bard.json",
+            "pointer": "/classFeature/45",
+            "sha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+            "sourceId": "5etools-src/data/class/class-bard.json#/classFeature/45",
+            "visibility": "public"
+          },
+          "alwaysPrepared": true,
+          "ordinaryPositionSpent": false,
+          "payment": "unbound",
+          "effect": "unbound"
+        },
+        {
+          "resource": "Power Word Kill",
+          "sourceRef": {
+            "path": "5etools-src/data/class/class-bard.json",
+            "pointer": "/classFeature/45",
+            "sha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+            "sourceId": "5etools-src/data/class/class-bard.json#/classFeature/45",
+            "visibility": "public"
+          },
+          "alwaysPrepared": true,
+          "ordinaryPositionSpent": false,
+          "payment": "unbound",
+          "effect": "unbound"
+        }
+      ]
+    }
+  ],
+  "timingComparisons": {
+    "Prayer of Healing|XPHB": {
+      "low_coverage": {
+        "ordinary": 10,
+        "independent": null,
+        "firstAvailableByChoice": 10
+      },
+      "control_shared_support": {
+        "ordinary": null,
+        "independent": null,
+        "firstAvailableByChoice": null
+      },
+      "adept_at8_coverage": {
+        "ordinary": 10,
+        "independent": null,
+        "firstAvailableByChoice": 10
+      }
+    },
+    "Shield|XPHB": {
+      "low_coverage": {
+        "ordinary": 10,
+        "independent": null,
+        "firstAvailableByChoice": 10
+      },
+      "control_shared_support": {
+        "ordinary": 11,
+        "independent": null,
+        "firstAvailableByChoice": 11
+      },
+      "adept_at8_coverage": {
+        "ordinary": 10,
+        "independent": null,
+        "firstAvailableByChoice": 10
+      }
+    },
+    "Counterspell|XPHB": {
+      "low_coverage": {
+        "ordinary": 13,
+        "independent": null,
+        "firstAvailableByChoice": 13
+      },
+      "control_shared_support": {
+        "ordinary": 10,
+        "independent": null,
+        "firstAvailableByChoice": 10
+      },
+      "adept_at8_coverage": {
+        "ordinary": 13,
+        "independent": null,
+        "firstAvailableByChoice": 13
+      }
+    },
+    "Wall of Force|XPHB": {
+      "low_coverage": {
+        "ordinary": 11,
+        "independent": null,
+        "firstAvailableByChoice": 11
+      },
+      "control_shared_support": {
+        "ordinary": 10,
+        "independent": null,
+        "firstAvailableByChoice": 10
+      },
+      "adept_at8_coverage": {
+        "ordinary": null,
+        "independent": 9,
+        "firstAvailableByChoice": 9
+      }
+    },
+    "Mass Suggestion|XPHB": {
+      "low_coverage": {
+        "ordinary": 16,
+        "independent": null,
+        "firstAvailableByChoice": 16
+      },
+      "control_shared_support": {
+        "ordinary": 11,
+        "independent": null,
+        "firstAvailableByChoice": 11
+      },
+      "adept_at8_coverage": {
+        "ordinary": 11,
+        "independent": null,
+        "firstAvailableByChoice": 11
+      }
+    },
+    "Forcecage|XPHB": {
+      "low_coverage": {
+        "ordinary": 19,
+        "independent": null,
+        "firstAvailableByChoice": 19
+      },
+      "control_shared_support": {
+        "ordinary": 13,
+        "independent": null,
+        "firstAvailableByChoice": 13
+      },
+      "adept_at8_coverage": {
+        "ordinary": 19,
+        "independent": null,
+        "firstAvailableByChoice": 19
+      }
+    },
+    "Contingency|XPHB": {
+      "low_coverage": {
+        "ordinary": 18,
+        "independent": null,
+        "firstAvailableByChoice": 18
+      },
+      "control_shared_support": {
+        "ordinary": 14,
+        "independent": null,
+        "firstAvailableByChoice": 14
+      },
+      "adept_at8_coverage": {
+        "ordinary": 16,
+        "independent": null,
+        "firstAvailableByChoice": 16
+      }
+    },
+    "Revivify|XPHB": {
+      "low_coverage": {
+        "ordinary": 11,
+        "independent": null,
+        "firstAvailableByChoice": 11
+      },
+      "control_shared_support": {
+        "ordinary": null,
+        "independent": null,
+        "firstAvailableByChoice": null
+      },
+      "adept_at8_coverage": {
+        "ordinary": 11,
+        "independent": null,
+        "firstAvailableByChoice": 11
+      }
+    },
+    "Maze|XPHB": {
+      "low_coverage": {
+        "ordinary": null,
+        "independent": null,
+        "firstAvailableByChoice": null
+      },
+      "control_shared_support": {
+        "ordinary": 15,
+        "independent": null,
+        "firstAvailableByChoice": 15
+      },
+      "adept_at8_coverage": {
+        "ordinary": null,
+        "independent": null,
+        "firstAvailableByChoice": null
+      }
+    }
+  },
+  "unknown": [
+    "Teammate availability/cooperation is a declared planning condition, not an executed communication/party effect.",
+    "Unrecorded backgrounds, origins, subclass grants, actual live level-up and full spell effects remain outside this slice.",
+    "Words of Creation is independently prepared but its feature-specific payment/double-target effect remains a gap."
+  ]
+}

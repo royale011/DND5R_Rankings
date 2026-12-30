@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>哨兵看过来了吗？ · 冒险日 1A</title>
+<style>
+:root{--ink:#183734;--muted:#48625e;--pine:#116652;--rust:#93441c;--line:#cad7cd;--sand:#fbfaf3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sand);color:var(--ink);font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{margin:auto;width:min(94%,984px);padding:16px 0 46px}
+nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px;color:var(--muted);font-size:.92rem}
+nav{padding-bottom:12px;border-bottom:1px solid var(--line)}
+nav b{margin-right:auto}a{color:var(--pine);text-underline-offset:4px}
+h1,h2{font-family:serif;line-height:1.35;text-wrap:balance;margin:.42em 0}
+h1{font-size:clamp(1.86rem,5vw,2.52rem)}
+h2{font-size:1.4rem;margin-top:0}
+p{margin:.5em 0}
+.note,small,caption{font-size:.92rem;color:var(--muted);text-align:left}
+fieldset{border:none;margin:16px 0;padding:0;display:grid;gap:10px 16px;grid-template-columns:1fr 1fr;min-width:0}
+label{color:var(--pine);font-size:.94rem;font-weight:620;min-width:0}
+select{display:block;max-width:100%;background:white;color:var(--ink);width:100%;padding:9px;border:1px solid #8ca59b;border-radius:5px;font:inherit;font-weight:500;margin-top:3px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:4px}
+section{padding:18px 21px;border:1px solid var(--line);background:white;border-radius:9px;margin:16px 0}
+.hero{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.hero div{border-top:3px solid var(--pine);background:#eaf3ee;padding:11px 14px}
+.hero b{font:600 2rem/1.28 system-ui;display:block}
+.hero div:last-child{background:#faf0df;border-color:var(--rust)}
+small{display:block;font-size:.88rem}
+strong{font-weight:650;color:var(--pine)}
+table{width:100%;border-collapse:collapse}
+td,th{text-align:right;padding:8px 5px;border-bottom:1px solid #dae3dc}
+td:first-child,th:first-child{text-align:left}
+th{font-size:.94rem;font-weight:620}
+.row{text-align:right}
+.em{background:#eef6f0} .call{padding-left:12px;border-left:4px solid var(--pine)}
+.track{display:flex;height:13px;width:100%;border-radius:4px;overflow:hidden;margin:4px 0 10px;background:#e4ece6}
+.track span{flex-shrink:0}
+.dot{width:.7em;height:.7em;border-radius:2px;display:inline-block;margin-right:.5em}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.compare h2{font-size:1.2rem}
+@media(max-width:720px){fieldset,.compare{grid-template-columns:1fr}main{max-width:98%}section{padding:13px 10px}th,td{padding:7px 3px;font-size:.88rem}
+.hero{gap:6px}.hero div{padding:8px}.hero b{font-size:1.5rem}}
+@media(max-width:500px){nav b{flex:0 0 100%}.hero{grid-template-columns:1fr}.hero div{display:grid;grid-template-columns:1fr 1fr;align-items:baseline;gap:0 4px}.hero b{text-align:right}small{grid-column:span 2}body{font-size:15px}}
+</style>
+<main>
+<nav><b>冒险日 1A　凡达林的货车</b><a href="slots.html">法术位和救急</a><a href="town.html">回村整备</a><a href="returns.html">第一战与用槽</a></nav>
+<h1>哨兵看过来了吗？</h1>
+<p>树丛挡住西岸的视线。派一个人过溪，才能看见对岸的三名守军。侦察者想退回去等队友，去程和返程都有可能被发现。</p>
+<fieldset aria-label="选择对照条件">
+<label>队伍等级<select id="level"><option value="1">一级 · 原章</option><option value="2">二级 · 同阶对照</option></select></label>
+<label>量距<select id="grid"><option value="square">斜格固定五尺</option><option value="alternating">斜格五尺、十尺交替</option></select></label>
+<label>行动或裁定<select id="policy">
+<option value="standard">先派一人探路，再决定打不打</option>
+<option value="ready">三人状态好时，主动接敌</option>
+<option value="strict">看见哨兵就进入先攻</option>
+<option value="quiet">折返时免第二次检定</option>
+<option value="escape">被迫接敌时优先脱身</option>
+<option value="armor">潜行同分优先选无劣势的人</option>
+<option value="hold">没法照明就先不走小径</option>
+</select></label>
+<label>若货车被劫<select id="loss"><option value="empty">装备全失，没有赊账</option><option value="kept">留下部分装备，没有赊账</option><option value="small">装备全失，赊账上限 10 金币</option><option value="advance">装备全失，赊账上限 40 金币</option><option value="mixed">留下部分装备，可赊 40 金币</option><option value="sponsor">装备全失，赊账上限 120 金币</option></select></label>
+</fieldset>
+<div aria-live="polite" aria-atomic="true">
+<p class="call" id="why"></p>
+<div class="hero" id="hero"></div>
+<p id="bridge"></p>
+</div>
+<p class="note">每种条件都是同一批 512 对开局。法师或同级普通替补，另三人都是牧师、魔契师和游荡者。两队分别分工。原车签收占 75 分，希尔达活着回村占 25 分。这里显示已确认的交付，按触发后的增援骰概率折算次数。</p>
+<section>
+<h2>两队分别做到了什么</h2>
+<table><thead><tr><th scope="col">实际结果</th><th scope="col">法师队</th><th scope="col">替补队</th><th scope="col">相差</th></tr></thead><tbody id="facts"></tbody></table>
+<p class="note">每队 2,048 人次。本人和其余三人合计为确认脱险人数。死亡和安危未决分开记。这一栏不改变冒险日得分。</p>
+<p class="note" id="interval"></p>
+</section>
+<section>
+<h2>如果当时换个做法</h2>
+<table><thead><tr><th>同一物资条件</th><th>法师队均分</th><th>替补队均分</th><th>净增</th></tr></thead><tbody id="choices"></tbody></table>
+<p class="note">整队接敌沿用上次的处理。与先派一人探路相比，出发人数、潜行检定、初始站位和后续选择都可能变化。其余各行仅改变一条条件。各行不能相加，也不能按每次结果挑最高分。</p>
+</section>
+<section>
+<h2>初次侦察时发生了什么</h2>
+<p>沿用上面选择的物资条件。主动接敌、被迫接敌或顺利退回的队伍，起初的条件不同。</p>
+<div class="compare" id="first"></div>
+<p class="note">「退回」指第一次没有被发现。三人组会真的走回路口、会合再来。入洞按实际进入人质所在的 H6 计，救回按最终交付计。</p>
+</section>
+<section>
+<h2>先打再休息，还是等齐四个人？</h2>
+<p id="matched"></p>
+<table><thead><tr><th>法师队的选择</th><th>进囚室</th><th>余下一环位</th><th>救回</th><th>死亡</th></tr></thead><tbody id="timing"></tbody></table>
+<p class="note">「余下一环位」按确实抵达囚室的法师合计。分支按概率折算，死亡按人次计。「等齐再打」免除返程检定，以便单看两种时序。二级另试两种省法术位的办法。在岗哨或再加上西侧通道，最后一个一环位先留着，攻击改用戏法。仍然允许用护盾术。作战人数、阵位和休整先后一起改变，不能把全部差异算给某个法术。</p>
+</section>
+<section>
+<h2>最近的哨兵站远一格呢？</h2>
+<table><caption>另取原来的 64 对开局，仍固定为全失、无赊账。</caption><thead><tr><th>位置与行动</th><th>法师队</th><th>替补队</th><th>净增</th></tr></thead><tbody id="layout"></tbody></table>
+<p class="note">第一步只挪动哨位。第二步允许具备远攻、急救和照明的健康三人组在侦察未暴露且无人紧邻时主动接敌。这里只检查站位能否影响选择，样本少，不能用来确定常规战术。</p>
+</section>
+<footer>研究对照，正式榜单未更新。<a href="branches.html">怎样分段重复</a><a href="fork.html">谁来赶车</a></footer>
+</main>
+<script>
+const data=@@SCOUT@@;
+const $=s=>document.getElementById(s);
+const vals={prior:'整队接敌',standard:'先派一人',ready:'三人主动接敌',strict:'立即先攻',quiet:'折返免检',escape:'优先脱身',armor:'同分避开劣势',hold:'缺光暂缓'};
+const notes={
+ standard:'三人遭遇三名守军时，先试着返回。四人也要看伤势、远程支援、急救和照明。去程或折返一旦被发现，照常进入先攻。',
+ ready:'看清三名守军后，如果三人生命都过半、都能远攻，而且有急救资源和照明，可以马上打。已被发现仍计被迫交战。',
+ strict:'把原书的潜行检定只用于判定突袭。即使所有守卫都没能及时发觉，也直接进入先攻。',
+ quiet:'去程未被发现时，允许想撤回的人原路退回，不再检定。去程一旦被发现，仍照常接敌。',
+ escape:'如果本来打算退回，却在侦察中暴露，优先尝试撤出。遇到伤员仍可先急救，行动机会照常消耗。',
+ armor:'只在潜行加值相同时，先派不受鳞甲妨碍的人。仍然同分时，再按伤势和护甲等级选人。',
+ hold:'被劫后仍找不到照明手段，就在重返路口后先回村。其他队伍继续侦察。未模拟额外借款或援军。'
+};
+const keys={outbound:['去程暴露','#b85e32'],inbound:['折返暴露','#e7ad57'],chosen:['主动接敌','#1c7064'],unseen:['退回未暴露','#78b69d'],immediate:['立即先攻','#756699'],before:['未到岸边','#808984'],held:['暂缓','#bdc4bf']};
+const signed=(x,p=2)=>(x>0?'+':'')+x.toFixed(p);
+const num=x=>String(+x.toFixed(2));
+const rows=(names,get,active)=>Object.entries(names).map(([k,label])=>{
+ const d=get(k);
+ return '<tr'+(k===active?' class="em"':'')+'><th scope="row">'+label+'</th><td>'+d.full.toFixed(2)+'</td><td>'+d.ref.toFixed(2)+'</td><td>'+signed(d.net)+'</td></tr>';
+}).join('');
+$('grid').value=data.defaultGrid;
+function show(){
+ const mode=$('policy').value,base=$('level').value+'/'+$('grid').value+'/',loss=$('loss').value;
+ const get=k=>data.totals[base+loss+'/'+k],v=get(mode),anchor=mode==='standard'?'prior':'standard',past=get(anchor);
+ $('why').textContent=notes[mode];
+ $('hero').innerHTML=['full','ref','net'].map((k,i)=>'<div>'+['法师队均分','替补队均分','任务净增'][i]+'<b>'+(i===2?signed(v[k]):v[k].toFixed(2))+'</b><small>比「'+vals[anchor]+'」 '+signed(v[k]-past[k])+'</small></div>').join('');
+ $('bridge').textContent='原车交付贡献 '+signed(v.cargoPart)+' 分，送回希尔达贡献 '+signed(v.guidePart)+' 分。';
+ $('facts').innerHTML=Object.entries({cargo:'签收原车',hostage:'送回希尔达',village:'确认脱险',selfSafe:'其中本人',othersSafe:'其余三人',dead:'确认死亡',unknown:'安危未决'}).map(([k,label])=>{
+   const a=v['full_'+k],b=v['ref_'+k];return '<tr><th scope="row">'+label+'</th><td>'+num(a)+'</td><td>'+num(b)+'</td><td>'+(a>b?'+':'')+num(a-b)+'</td></tr>';
+ }).join('');
+ $('interval').textContent=(v.observedLow!=null?'仅看已确认的交付，95% 序贯区间为 '+signed(v.observedLow)+' 到 '+signed(v.observedHigh)+' 分。':'')+'把仍有可能完成的所有目标分别放在最不利和最有利的一端，样本内净增范围为 '+signed(v.low)+' 到 '+signed(v.high)+' 分。';
+ $('choices').innerHTML=rows(vals,get,mode);
+ const test=data.timing[base.slice(0,-1)];
+ $('matched').textContent='另外对齐 '+test.now.n+' 个法师队开局。只看打赢伏击、三人均能远攻且生命过半、有急救和照明、第一次过溪未被发现的小队。物资下拉框只影响被劫者。此表只跟随等级和量距。';
+ const actions={now:'先打再休息',later:'等齐再打',reserve:'只在岗哨留位',carry:'通道也留位'};
+ $('timing').innerHTML=Object.entries(actions).filter(([k])=>k in test).map(([k,l])=>'<tr><th scope="row">'+l+'</th>'+['arrived','denFirst','hostage','dead'].map(p=>'<td>'+num(test[k][p])+'</td>').join('')+'</tr>').join('');
+ $('layout').innerHTML=rows({near:'原站位',offset:'退后一格',space:'看站位决定'},k=>data.totals[base+'empty/'+k]);
+ $('first').innerHTML=['full','ref'].map((side,i)=>{
+  const e=data.events[base+loss+'/'+mode+'/'+side],groups=Object.keys(keys).filter(k=>k in e);
+  const strip=groups.map(k=>'<span style="width:'+100*e[k][0]/512+'%;background:'+keys[k][1]+'"></span>').join('');
+  const cells=groups.map(k=>'<tr><th scope="row"><span class="dot" style="background:'+keys[k][1]+'"></span>'+keys[k][0]+'</th>'+e[k].slice(0,3).map(v=>'<td>'+num(v)+'</td>').join('')+'</tr>').join('');
+  return '<div><strong>'+['法师队','替补队'][i]+'</strong><div aria-hidden="true" class="track">'+strip+'</div><table><thead><tr><th>首次侦察</th><th>开局</th><th>入洞</th><th>救回</th></tr></thead><tbody>'+cells+'</tbody></table></div>';
+ }).join('');
+}
+document.querySelectorAll('select').forEach(e=>e.addEventListener('change',show));
+show();
+</script>
+</html>

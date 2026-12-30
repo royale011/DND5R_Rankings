@@ -1,0 +1,13 @@
+﻿grid,seat,rider,side,plan,cases,seen,jump,returnedWithView,center,hit,hp
+square,Wizard,Bard,inbound,follow,25,10,25,10,0,20,1048
+square,Wizard,Bard,inbound,stay,25,10,25,10,0,0,1514
+square,Wizard,Bard,inbound,look,25,10,25,10,10,20,1048
+square,Ref,Bard,inbound,follow,25,10,25,10,0,20,1048
+square,Ref,Bard,inbound,stay,25,10,25,10,0,0,1514
+square,Ref,Bard,inbound,look,25,10,25,10,10,20,1048
+alternating,Wizard,Bard,inbound,follow,27,10,27,10,0,10,1382
+alternating,Wizard,Bard,inbound,stay,27,10,27,10,0,0,1631
+alternating,Wizard,Bard,inbound,look,27,10,27,10,10,10,1382
+alternating,Ref,Bard,inbound,follow,27,10,27,10,0,10,1382
+alternating,Ref,Bard,inbound,stay,27,10,27,10,0,0,1631
+alternating,Ref,Bard,inbound,look,27,10,27,10,10,10,1382

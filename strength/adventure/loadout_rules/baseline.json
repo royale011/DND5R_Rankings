@@ -1,0 +1,41 @@
+{
+  "commit": "903cfa97f8794854558681cb8186aaaf412944be",
+  "vendors": {
+    "5etools-cn": {
+      "commit": "d78937125d5e3b4983dbf5ea86986ac6b313723f",
+      "payload": "hardlinks to audited public archive; never edit",
+      "git": "independent metadata with read-only local object alternate"
+    },
+    "5etools-homebrew": {
+      "commit": "7af8199d26e986a7ba01c13ca212c06a6fa46e04",
+      "payload": "hardlinks to audited public archive; never edit",
+      "git": "independent metadata with read-only local object alternate"
+    },
+    "5etools-src": {
+      "commit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "payload": "hardlinks to audited public archive; never edit",
+      "git": "independent metadata with read-only local object alternate"
+    },
+    "5etools-unearthed-arcana": {
+      "commit": "7c93aee12ef49937c09aa9a6a76c2199d0f142f1",
+      "payload": "hardlinks to audited public archive; never edit",
+      "git": "independent metadata with read-only local object alternate"
+    },
+    "DND2014_legacy": {
+      "commit": "3a119510202d495a37606880ec47526e3a367d01",
+      "payload": "hardlinks to audited public archive; never edit",
+      "git": "independent metadata with read-only local object alternate"
+    },
+    "DND5e_chm": {
+      "commit": "aa85d1685dd0c226007c5e84e96cb1364a21b29b",
+      "payload": "hardlinks to audited public archive; never edit",
+      "git": "independent metadata with read-only local object alternate"
+    }
+  },
+  "cpus": [
+    13
+  ],
+  "root": "/tmp/native-spell-loadout-rules/repo",
+  "source_payloads_read_only": true,
+  "score_changes": false
+}
