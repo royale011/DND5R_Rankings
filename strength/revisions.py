@@ -13,14 +13,14 @@ from . import basis
 from .contracts import ENVIRONMENTS
 from .release import _name,_pack_file,_restore,declared_files,hydrate
 from .scoring import Scores
-from .storage import PUBLIC,atomic_bytes,checksum,read_only,write_json
+from .storage import PUBLIC,atomic_bytes,checksum,copy_snapshot,read_only,write_json
 
 
 def load(path):return json.loads(Path(path).read_bytes())
 
 
 def parent_stage(root,parent,out,*,donors=()):
-    """Read parent data only. Verified large files may be shared by link until atomically replaced."""
+    """Stage independent copies verified against the parent release, including SQLite shards."""
     root=Path(root).resolve();out=Path(out).resolve()
     original=root/'releases'/_name(parent)/'release.json';doc=load(original)
     if not doc['verification']['complete'] or out.is_relative_to(root) or (out/'release.json').exists():
@@ -30,13 +30,13 @@ def parent_stage(root,parent,out,*,donors=()):
     for name,rec in doc['files'].items():
         dest=out/_name(name)
         if dest.is_file():
-            if dest.stat().st_size==rec['bytes'] and checksum(dest)==rec['sha256']:continue
-            raise ValueError(('A modified file is already in this stage',name))
+            if dest.stat().st_size!=rec['bytes'] or checksum(dest)!=rec['sha256']:
+                raise ValueError(('A modified file is already in this stage',name))
+            if dest.stat().st_nlink==1:continue
         for donor in sources:
             candidate=donor/name
             if candidate.is_file() and candidate.stat().st_size==rec['bytes'] and checksum(candidate)==rec['sha256']:
-                try:os.link(candidate,dest)
-                except OSError:shutil.copyfile(candidate,dest)
+                copy_snapshot(candidate,dest,rec['sha256'])
                 break
         else:_restore(root,dest,rec)
     return {'parent':parent,'manifest_sha256':checksum(original),'files':len(doc['files'])}
