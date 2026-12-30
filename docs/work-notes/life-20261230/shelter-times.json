@@ -1,0 +1,107 @@
+{
+  "eligible": false,
+  "fields": [
+    "workers",
+    "elapsedSeconds",
+    "pauses",
+    "pausedSeconds"
+  ],
+  "runs": {
+    "coverRest": [
+      2,
+      2.0351,
+      0,
+      0.0
+    ],
+    "coverDirect": [
+      2,
+      1.9357,
+      0,
+      0.0
+    ],
+    "moveRest": [
+      2,
+      2.0412,
+      0,
+      0.0
+    ],
+    "moveFirst": [
+      2,
+      1.7433,
+      0,
+      0.0
+    ],
+    "newHillHold": [
+      4,
+      25.727,
+      2,
+      2.3488
+    ],
+    "newHillTreat": [
+      4,
+      40.6465,
+      12,
+      16.7559
+    ],
+    "newHillFront": [
+      4,
+      44.6837,
+      15,
+      20.9015
+    ],
+    "newHillKeep": [
+      4,
+      46.2098,
+      17,
+      22.4195
+    ],
+    "quietHill": [
+      4,
+      42.731,
+      14,
+      19.1518
+    ],
+    "quietHillNow": [
+      4,
+      46.2205,
+      15,
+      22.0329
+    ],
+    "recoverCheckB": [
+      1,
+      8.8001,
+      0,
+      0.0
+    ],
+    "lightShared": [
+      4,
+      27.5659,
+      4,
+      4.2929
+    ],
+    "lightSharedNow": [
+      4,
+      40.362,
+      13,
+      16.6875
+    ],
+    "coverCheckFirst": [
+      2,
+      2.0335,
+      0,
+      0.0
+    ],
+    "coverCheckRest": [
+      2,
+      1.9493,
+      0,
+      0.0
+    ],
+    "coverAuditFinal": [
+      1,
+      10.8714,
+      0,
+      0.0
+    ]
+  }
+}

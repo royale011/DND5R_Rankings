@@ -191,7 +191,7 @@ def arrival(z, raw, trio, new):
     return c
 
 
-def verify(a, x, old, new):
+def verify(a, x, old, new, *, resumed=None):
     q = {k: v for k, v in x.items() if k not in ("battle", "choosing")}
     require(q == old, "restarted the wrong journey")
     c = Counter()
@@ -208,7 +208,7 @@ def verify(a, x, old, new):
         == b["start"]
         + b["pace"]
         + 6 * sum(e[1] == "handover" for e in b["lamp"]["events"])
-        and seed == roll(initial, 1073741823, "1A-west", 1),
+        and seed == roll(initial, 1073741823, "1A-west", 2 if resumed else 1),
         "changed approach",
     )
     c[b["key"]] += 1
@@ -281,6 +281,18 @@ def verify(a, x, old, new):
     pending = None
     sent = 0
     fallen = False
+    if resumed:
+        require(
+            not resumed["water"]
+            and not resumed["snake"]
+            and (resumed["spent"] == 2 or not resumed["watch"])
+            and resumed["alarm"] == b["alarm"],
+            "unresolved hazard",
+        )
+        hitpoints["serpent"] = 0
+        hitpoints["bridge"] = resumed["watch"]
+        sent = resumed["spent"]
+        fallen = resumed["disrupted"]
     last = (0, 0)
     for rd, t, k, action, *items in b["moves"]:
         require(
@@ -505,7 +517,11 @@ def verify(a, x, old, new):
             and not b["snake"],
             "unsettled crossing",
         )
-    c["floods"] = sent
+    require(
+        hitpoints["serpent"] == b["snake"] and hitpoints["bridge"] == b["watch"],
+        "changed foe",
+    )
+    c["floods"] = sent - (resumed["spent"] if resumed else 0)
     c["dead"] = len(b["fallen"])
     return c
 

@@ -75,15 +75,55 @@ def inputs():
     )
 
 
+def supplies():
+    selected = [
+        i
+        for i in read("items.json", "/item")
+        if i.get("source") == "XPHB"
+        and (
+            i["name"].endswith("'s Pack")
+            or i["name"] in ("Lamp", "Oil", "Tinderbox", "Bullseye Lantern")
+        )
+    ]
+    require(
+        any(
+            q["name"] == "Entertainer's Pack" and "8 flasks" in str(q["entries"])
+            for q in selected
+        )
+        and any(
+            q["name"] == "Priest's Pack" and "Lamp" in str(q["entries"])
+            for q in selected
+        ),
+        "unknown equipment",
+    )
+    return digest(selected)
+
+
 def collect(label, script, first, last):
     require(
-        script in ("west_arrival", "western_crossing")
+        script in ("west_arrival", "western_crossing", "west_cover", "west_again")
         and os.environ.get("WEST_PAUSE", "none") in ("none", "actual"),
         "unsupported run",
+    )
+    pooling = os.environ.get("WEST_POOL", "off")
+    pickup = os.environ.get("WEST_PICKUP", "on")
+    require(
+        pooling in ("off", "on")
+        and pickup in ("off", "on")
+        and (
+            script != "west_cover" or (not label.startswith("move-") or pickup == "on")
+        ),
+        "unknown gear handling",
     )
     origin = Path(os.environ["LC"])
     cfgdir = Path(os.environ["RIDGE"]).resolve()
     policy = os.environ.get("WEST_LIGHT", "restore")
+    care = os.environ.get("WEST_TEND", "none")
+    require(
+        care in ("none", "before", "individual")
+        and (script != "west_again" or policy == "restore"),
+        "unrecognized treatment or light control",
+    )
     require(
         policy in ("restore", "hold")
         and label not in ("", ".", "..")
@@ -142,6 +182,8 @@ def collect(label, script, first, last):
         mark = dict(
             eligible=False,
             policy=policy,
+            treatment=care if script == "west_again" else None,
+            equipment=supplies() if pooling == "on" else None,
             pause=os.environ.get("WEST_PAUSE", "none"),
             first=first,
             last=last,

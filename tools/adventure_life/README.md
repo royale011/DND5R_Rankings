@@ -144,3 +144,25 @@ python -B "$here/west_negative.py"
 - `hold` 保留火源交接、放下和落水，只关掉失去照明后的重新点亮。`restore` 允许实际接手。两者始终检查点火者的资源、持灯者的手、物件位置和战斗时钟。西侧队列只表示已通过岩架，不提供人质位置、照亮整间囚室或带人回到村里的证明。
 - `lamp_check.py` 可从独立目录 `WEST_COMPARISON` 读同版 `held-*` 记录。复核过往错误时，才通过 `WEST_REJECTED` 读旧照明试算，追加 `earlierUpper`、`formerBow` 两项诊断。通常复算不需要这两列。`toss_check.py` 仅对已经隔离的旧副本使用，分别比较 `immediate` 与 `no-stop`、`protected` 与 `stopover`。不重建旧错误，不用这四份记录作为后续行动的输入。
 - `west_negative.py` 在下标 85 的完整回执副本上检查缺少付款、错人、漏判暴露、共享随机地址等二十个错误。证据的边界见[本轮工作笔记](../../docs/work-notes/2026-12-30-life-first.md)。
+
+## 从岩架撤回，再按实际状态重返
+
+继续使用原 `RIDGE` 和同一套出发记录。从仓库根运行，按以上相同的保护条件依次执行。第一次通过者不另作一次重返。只有确实带到遮蔽处并且醒来的四名原队员可以用下一段。即使选择同一条路，也要继承上一回已经发生的落石、守军的伤势、蛇、水池、人物状态、法术位和所持物品。未能带齐人员的其他路线保留后续。
+
+```bash
+export WEST_LIGHT=restore
+for stage in first rested
+do
+    if [ "$stage" = first ]; then export WEST_PAUSE=none; else export WEST_PAUSE=actual; fi
+    WEST_PICKUP=off python -B "$here/west_run.py" "carry-$stage" west_cover 0 572
+    WEST_PICKUP=on python -B "$here/west_run.py" "move-$stage" west_cover 0 572
+    WEST_TEND=none WEST_POOL=off python -B "$here/west_run.py" "retain-$stage" west_again 0 572
+    WEST_TEND=before WEST_POOL=off python -B "$here/west_run.py" "heal-$stage" west_again 0 572
+    WEST_TEND=individual WEST_POOL=off python -B "$here/west_run.py" "individual-$stage" west_again 0 572
+    WEST_TEND=individual WEST_POOL=on python -B "$here/west_run.py" "shared-$stage" west_again 0 572
+done
+python -B "$here/west_care_check.py"
+python -B "$here/west_care_negative.py"
+```
+
+`WEST_PICKUP` 只管撤回时捡起掉落的实物。后续一律读取 `move-*`。只允许在同一地点的照明交接，重返前有证据需要时才允许另一位队员提供燃料和火绒盒。没有补发装备。`west_care_check.py` 先检查原有分母和分组证明，再分开核对三种照护选择、共享物资和已经完成的交易。参数错误、缺席、时钟或身份不符都应中止。`shelter-pooled.json` 是本段总表，可按 [测试](../../tests/test_adventure_life_shelter.py) 把三个公开文件合回并校验摘要。新条件尚未成为正式排名输入。

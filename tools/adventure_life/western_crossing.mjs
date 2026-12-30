@@ -50,7 +50,15 @@ const bridge = [
 const rows = ["serpent", "bridge", "pool"];
 const plus = (arr) => arr.reduce((a, b) => a + b, 0);
 const live = (a) => a.hp > 0 && !a.dead;
-export function play(u, r, pass, seed, sources, continueWith = null) {
+export function play(
+  u,
+  r,
+  pass,
+  seed,
+  sources,
+  continueWith = null,
+  past = null,
+) {
   const { persons: p, clock } = u;
   const now = () => clock.now - r.arrival;
   const fromBill = u.receipts.length,
@@ -123,6 +131,15 @@ export function play(u, r, pass, seed, sources, continueWith = null) {
     spent = 0,
     alarm = null,
     lastWave = 0;
+  if (past) {
+    assert.ok(!past.snake && !past.water && (!past.watch || past.spent === 2));
+    snake.hp = 0;
+    watch.hp = past.watch;
+    disrupted = past.disrupted;
+    spent = past.spent;
+    alarm = past.alarm;
+    // Neither another flood nor a replacement snake comes with a new visit.
+  }
   const active = () => standing().filter((w) => !queue.includes(w.id));
   const emit = (what, ...args) => log.push([rd, now(), by, what, ...args]);
   const addresses = new Set();
@@ -149,7 +166,7 @@ export function play(u, r, pass, seed, sources, continueWith = null) {
   const canSee = (w, q) => live(w.a) && !reached(w) && lit(q) && !washed(w);
   for (const w of order) {
     by = w.id;
-    const surprised = notice(w) - Number(!bright(w.pos)) * 5 < 13;
+    const surprised = !past && notice(w) - Number(!bright(w.pos)) * 5 < 13;
     const a = roll(20, "initiative");
     const second = surprised ? roll(20, "initiative", "", 1) : a;
     initiative.push([

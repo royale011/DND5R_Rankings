@@ -20,7 +20,7 @@ function health(w) {
 }
 // Only when the caller has covered the actual H2 contact and the turnoff
 // remains safe. No one may decide from a future attack, die or destination.
-export function respite(u, r, at, proof) {
+export function respite(u, r, at, proof, inside = false) {
   const group = u.persons;
   assert.equal(group.length, 4);
   const need = group.filter(
@@ -28,14 +28,19 @@ export function respite(u, r, at, proof) {
   );
   if (!need.length) return null;
   assert.ok(
-    proof &&
-      proof.every((e) => !e[1]) &&
+    (inside
+      ? proof?.reason === "awake-at-cover" &&
+        proof.carry?.clear < proof.at &&
+        proof.at === at() &&
+        proof.status.length === 4 &&
+        proof.wait > 0
+      : proof && proof.every((e) => !e[1])) &&
       group.every((w) => w.a.hp > 0 && !w.a.dead),
   );
   const approach = group.map((w) => [
     w.id,
     w.a.p.speed,
-    6 * Math.ceil(120 / w.a.p.speed),
+    inside ? 0 : 6 * Math.ceil(120 / w.a.p.speed),
   ]);
   const seconds = Math.max(...approach.map((x) => x[2]));
   const start = at();
@@ -67,7 +72,13 @@ export function respite(u, r, at, proof) {
     let recovered;
     u.day.r.die = (n) => {
       assert.equal(n, a.p.hitDieFaces);
-      const score = face(r.seed, n, "H2-shelter", w.id, draws.length);
+      const score = face(
+        r.seed,
+        n,
+        inside ? "H4-shelter" : "H2-shelter",
+        w.id,
+        draws.length,
+      );
       draws.push(score);
       return score;
     };

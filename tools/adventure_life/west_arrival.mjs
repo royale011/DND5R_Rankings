@@ -54,7 +54,7 @@ const meta = JSON.parse(
 const packs = meta
   .filter((x) => x.source === "XPHB" && x.name.endsWith("'s Pack"))
   .map((q) => [q.name, q.entries.join(" ")]);
-export function lighting(u, ids, at) {
+export function lighting(u, ids, at, wet = null) {
   const options = [];
   for (const w of u.persons) {
     const { m, h, a, id } = w;
@@ -94,7 +94,8 @@ export function lighting(u, ids, at) {
           });
       }
     for (const [name, text] of packs) {
-      if (!h.held(name) || !text.includes("Tinderbox")) continue;
+      if (wet?.has(id) || !h.held(name) || !text.includes("Tinderbox"))
+        continue;
       if (text.includes("10 {@item Torch"))
         options.push({
           w,
