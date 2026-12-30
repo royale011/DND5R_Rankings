@@ -111,6 +111,10 @@ def collect(label, script, first, last):
             "den_clash",
             "den_aid",
             "den_terms",
+            "den_supply",
+            "den_pools",
+            "den_stairs",
+            "den_escort",
         )
         and os.environ.get("WEST_PAUSE", "none") in ("none", "actual"),
         "unsupported run",
@@ -160,7 +164,14 @@ def collect(label, script, first, last):
     )
     work.mkdir()
     data = inputs()
-    if script in ("den_aid", "den_terms"):
+    if script in (
+        "den_aid",
+        "den_terms",
+        "den_supply",
+        "den_pools",
+        "den_stairs",
+        "den_escort",
+    ):
         require(
             os.environ.get("H6_POLICY") in ("corners", "request"), "unsupported contact"
         )
@@ -173,6 +184,71 @@ def collect(label, script, first, last):
         from den_inputs import floor
 
         data["den"] = floor()
+        if script in ("den_pools", "den_stairs", "den_escort"):
+            from den_bridge import bridge
+
+            data["bridge"] = bridge()
+            case = os.environ.get("POOL_CONTROL", "standard")
+            require(case in ("standard", "far", "late", "both"), "unverified signal")
+            if case in ("far", "both"):
+                data["emissary"] = "pool-b"
+            if case in ("late", "both"):
+                data["awaitClash"] = True
+            prior = json.loads((cfgdir / "route-inventory.json").read_bytes())
+            if script in ("den_stairs", "den_escort"):
+                from den_lair import lair
+
+                require(
+                    (
+                        case == "standard"
+                        or case in ("late", "far")
+                        and os.environ.get("H6_POLICY") == "corners"
+                    )
+                    and os.environ.get("H6_POLICY") in ("corners", "request"),
+                    "unverified staircase",
+                )
+                data["lair"] = lair()
+                require(
+                    os.environ.get("POOL_WAIT", "off") in ("on", "off"), "unknown watch"
+                )
+                data["waitForPatients"] = os.environ.get("POOL_WAIT") == "on"
+                prior = json.loads(
+                    (
+                        cfgdir
+                        / (
+                            "pool-roles.json"
+                            if case in ("late", "far")
+                            else "pool-crossings.json"
+                        )
+                    ).read_bytes()
+                )
+                if script == "den_escort":
+                    name = os.environ["RETURN_SOURCE"]
+                    require(
+                        name.isidentifier() and case in ("standard", "far", "late"),
+                        "unsigned return",
+                    )
+                    prior = json.loads((cfgdir / (name + ".json")).read_bytes())
+                    require(
+                        prior["last"] == 572
+                        and prior["first"] == 0
+                        and prior["guarded"] == data["waitForPatients"]
+                        and prior["route"]
+                        == (
+                            "pools-talk"
+                            if os.environ["H6_POLICY"] == "request"
+                            else "pools-" + case
+                        )
+                        and json.loads((cfgdir / name / "sources.json").read_bytes())
+                        == data,
+                        "other expedition",
+                    )
+            require(
+                not prior["eligible"]
+                and prior["primary"] == "square"
+                and not prior["quarantined"],
+                "unverified assembly",
+            )
         upper = json.loads((cfgdir / "shelter-pooled.json").read_bytes())
         require(
             digest(inputs())
@@ -224,7 +300,16 @@ def collect(label, script, first, last):
             eligible=False,
             policy=policy,
             chamber=os.environ.get("H6_POLICY", "corners")
-            if script in ("den_clash", "den_aid", "den_terms")
+            if script
+            in (
+                "den_clash",
+                "den_aid",
+                "den_terms",
+                "den_supply",
+                "den_pools",
+                "den_stairs",
+                "den_escort",
+            )
             else None,
             treatment=care if script == "west_again" or chamber else None,
             equipment=supplies() if pooling == "on" else None,
@@ -235,7 +320,9 @@ def collect(label, script, first, last):
             variant=variant,
             printed=digest(data),
             source=address,
-            predecessor=digest(upper)
+            predecessor=digest(prior)
+            if script in ("den_pools", "den_stairs", "den_escort")
+            else digest(upper)
             if chamber
             else digest(json.loads((waves / "symmetric-report.json").read_bytes())),
         )

@@ -8,6 +8,8 @@ import { corners } from "./acid.mjs";
 import { assets } from "./west_arrival.mjs";
 import { link, data } from "./company.mjs";
 import { guardSpell } from "./road.mjs";
+import { caughtOffGuard, chiefTurns, kitFor, inCover } from "./lair_rules.mjs";
+import { poolTurns } from "./pool_tactics.mjs";
 const { face } = await link("outpost_gate");
 const { begin, register, receipt, labelled } = await link("well_dice");
 const { during, peer } = await link("field_picker");
@@ -19,7 +21,10 @@ function play(ctx, start, floor) {
     grid = r.ruler,
     ed = r.edition,
     modern = ed === "XMM";
-  const rule = process.env.H6_POLICY ?? "corners";
+  const chief = floor.area === "chief",
+    pool = floor.area === "pool" || chief;
+  const zone = chief ? "H8" : pool ? "H7" : "H6";
+  const rule = pool ? "corners" : (process.env.H6_POLICY ?? "corners");
   assert.ok(["center", "corners", "request"].includes(rule));
   const optics = room(floor, grid);
   const board =
@@ -28,9 +33,12 @@ function play(ctx, start, floor) {
     ...v,
     pos: v.point.slice(),
     boss: v.label === "Goblin Boss",
+    hiding: chief && start.foreseen,
     reaction: true,
   }));
-  const prisoner = { ...start.captive, pos: start.captive.point.slice() };
+  const prisoner = pool
+    ? null
+    : { ...start.captive, pos: start.captive.point.slice() };
   const light = { ...start.source };
   let lightAt = null;
   const fees = u.receipts.length;
@@ -42,7 +50,7 @@ function play(ctx, start, floor) {
   const onFoot = (x) => (enemy(x) ? x.hp > 0 : x.a.hp > 0 && !x.a.dead);
   const live = () => p.filter(onFoot);
   const dying = () => p.filter((w) => !w.a.hp && !w.a.stable && !w.a.dead);
-  const guards = () => enemies.filter(onFoot);
+  const guards = () => enemies.filter((x) => onFoot(x) && !x.left);
   const distance = (a, b) => feet(grid, a.pos, b.pos);
   const neighbors = (a, b) => board.adjacent(a.pos, b.pos);
   const party = (k) => p.find((w) => id(w) === k);
@@ -91,10 +99,15 @@ function play(ctx, start, floor) {
       token = JSON.stringify(key);
     assert.ok(!addresses.has(token), "repeated event " + token);
     addresses.add(token);
-    const result = face(start.seed, sides, "H6", ...key);
+    const result = face(start.seed, sides, zone, ...key);
     draws.push([...key, sides, result]);
     return result;
   };
+  let held = null;
+  function release(why) {
+    if (held) emit("release", held.id, why);
+    held = null;
+  }
   const dice = (n, sides, why, target) =>
     Array.from({ length: n }, (_, k) => roll(sides, why, target, k)).reduce(
       (x, y) => x + y,
@@ -116,10 +129,13 @@ function play(ctx, start, floor) {
     // The chapter places a cooking fire in the chamber, without a printed
     // radius. No light outside the room is attributed to this fire.
     if (
+      !pool &&
       q[0] <= 5 &&
       board.visible([3, 6, 0], q) &&
       feet(grid, [3, 6, 0], q) <= 20
     )
+      return true;
+    if (chief && feet(grid, floor.pit, q) <= 15 && board.visible(floor.pit, q))
       return true;
     if (!sourceActive()) return false;
     if (light.name === "Dancing Lights")
@@ -131,15 +147,29 @@ function play(ctx, start, floor) {
   }
   const seen = (w, g) =>
     board.visible(w.pos, g.pos) &&
-    (enemy(w) ? distance(w, g) <= 60 : lit(g.pos));
+    (enemy(w)
+      ? w.label !== "Wolf" || modern
+        ? distance(w, g) <= 60
+        : lit(g.pos)
+      : lit(g.pos) &&
+        (!g.hiding || !caughtOffGuard(start.foreseen, w)) &&
+        (!pool ||
+          g.id !== "bridge" ||
+          g.revealed ||
+          10 + w.a.p.mod.Perception >= 15));
   const cover = (w, g, tag) => {
     if (rule === "center") return 0;
-    const actors = [...live().filter((q) => !q.prone), ...guards(), prisoner];
-    const [rays, mod] = board.cover(
+    const actors = [
+      ...live().filter((q) => !q.prone),
+      ...guards(),
+      ...(prisoner ? [prisoner] : []),
+    ];
+    const [rays, base] = board.cover(
       w.pos,
       g.pos,
       actors.map((x) => x.pos),
     );
+    const mod = chief && inCover(w.pos, g.pos) ? Math.max(2, base) : base;
     emit("cover", tag, g.id, w.pos, g.pos, rays, mod, actors.map(id));
     return mod;
   };
@@ -169,6 +199,7 @@ function play(ctx, start, floor) {
     if (!hasBoth(w)) putDown(w);
   }
   function move(w, goal, dash = false) {
+    if (chief && (held === w || w.bound)) return false;
     const friendly = enemy(w) ? guards() : p;
     const opponents = enemy(w) ? p : guards();
     const capable = opponents.filter(onFoot);
@@ -179,7 +210,7 @@ function play(ctx, start, floor) {
       phase,
       allies: friendly.filter((a) => a !== w).map((a) => a.pos),
       enemy: opponents.map((a) => a.pos),
-      forbidden: [prisoner.pos],
+      forbidden: prisoner ? [prisoner.pos] : chief ? [floor.pit] : [],
       goal,
     });
     if (!leg || !leg.paid) return false;
@@ -205,7 +236,22 @@ function play(ctx, start, floor) {
     const result = [];
     for (const w of p) {
       who = id(w);
-      result.push([who, roll(20, "initiative") + w.a.p.stat[1], w.i]);
+      let init = roll(20, "initiative");
+      if (chief && caughtOffGuard(start.foreseen, w))
+        init = Math.min(init, roll(20, "initiative-surprised"));
+      result.push([who, init + w.a.p.stat[1], w.i]);
+    }
+    if (pool) {
+      for (const band of ["sentry", "guards", "pack", "chief"]) {
+        const group = enemies.filter((g) => g.band === band);
+        if (!group.length) continue;
+        who = band;
+        let n = roll(20, "initiative") + 2;
+        if (chief && start.foreseen && p.every((w) => caughtOffGuard(true, w)))
+          n = Math.max(n, roll(20, "initiative-hidden") + 2);
+        for (const g of group) result.push([g.id, n, 10 + enemies.indexOf(g)]);
+      }
+      return result.sort((a, b) => b[1] - a[1] || a[2] - b[2]);
     }
     for (const [k, key] of ["lower", "leaders"].entries()) {
       who = key;
@@ -220,38 +266,68 @@ function play(ctx, start, floor) {
     const pre = g.hp;
     g.hp = Math.max(0, g.hp - amount);
     emit("enemy-hp", g.id, pre, amount, g.hp, tech);
+    if (chief && g.id === "Klarg" && !g.hp) release("defeated");
   };
   function foeHit(g, j) {
-    const t = choose(
-      live().filter((w) => seen(g, w)),
-      "strike-" + j,
-      (w) =>
-        100 * Number(!neighbors(w, g)) +
-        distance(w, g) -
-        5 * Number(!!w.attackSeen),
-    );
+    const bear = chief && g.id === "Klarg";
+    const t =
+      bear && held && onFoot(held) && seen(g, held)
+        ? held
+        : choose(
+            live().filter((w) => seen(g, w)),
+            "strike-" + j,
+            (w) =>
+              100 * Number(!neighbors(w, g)) +
+              distance(w, g) -
+              5 * Number(!!w.attackSeen),
+          );
     if (!t) return false;
-    const melee = neighbors(g, t),
+    const melee = bear && modern ? distance(g, t) <= 10 : neighbors(g, t),
       bow = !melee && g.bow,
       reach = distance(g, t);
     if (!melee && g.budget === 0) return false;
-    const weapon = melee ? "Scimitar" : bow ? "Shortbow" : "Javelin";
+    const wolf = g.label === "Wolf";
+    if (wolf && !melee) return false;
+    const weapon = bear
+      ? kitFor(g, modern, reach, held === t, melee)
+      : wolf
+        ? "Bite"
+        : melee
+          ? "Scimitar"
+          : bow
+            ? "Shortbow"
+            : "Javelin";
+    if (!weapon) return false;
+    const surprise = chief && caughtOffGuard(start.foreseen, t);
+    const covered = g.hiding && surprise;
+    if (chief && g.hiding) {
+      g.hiding = false;
+      emit("spring", g.id, t.id, covered);
+    }
     const bad =
       g.mock ||
+      (chief && t.prone && reach > 5) ||
       t.dodge ||
       (!modern && j > 0) ||
       (!melee &&
         (t.prone ||
-          reach > (bow ? 80 : 30) ||
+          reach > (bow ? 80 : weapon === "Light Hammer" ? 20 : 30) ||
           live().some((z) => neighbors(g, z))));
-    const edge = Number(melee && t.prone) - Number(!!bad);
+    const pack = wolf && guards().some((o) => o !== g && neighbors(o, t));
+    const edge =
+      Number(
+        !!pack ||
+          covered ||
+          (bear && held === t && weapon === "Light Hammer") ||
+          (melee && t.prone && reach <= 5),
+      ) - Number(!!bad);
     g.mock = false;
     const tag = "guard-" + j;
     const rolls = [roll(20, tag, t.id)];
     if (edge) rolls.push(roll(20, tag, t.id, 1));
     const natural = edge > 0 ? Math.max(...rolls) : Math.min(...rolls);
     if (!melee && g.budget !== null) g.budget--;
-    const mod = weapon === "Javelin" ? 2 : 4;
+    const mod = weapon === "Javelin" && !bear ? 2 : 4;
     const bonus = melee ? 0 : cover(g, t, tag);
     const hit = () =>
       natural === 20 ||
@@ -261,9 +337,25 @@ function play(ctx, start, floor) {
     if (!full(t)) guardSpell(u, t, landed, natural);
     const crit = natural === 20 ? 2 : 1;
     const harm = hit()
-      ? dice(crit, 6, tag + "-weapon", t.id) +
-        (mod - 2) +
-        (modern && edge > 0 ? dice(crit, 4, tag + "-extra", t.id) : 0)
+      ? bear
+        ? (weapon === "Grab"
+            ? dice(2 * crit, 6, tag + "-weapon", t.id)
+            : weapon === "Light Hammer"
+              ? dice(3 * crit, 4, tag + "-weapon", t.id)
+              : weapon === "Morningstar"
+                ? dice(2 * crit, 8, tag + "-weapon", t.id)
+                : dice(crit, 6, tag + "-weapon", t.id)) +
+          2 +
+          (!modern && round === 1 && surprise
+            ? dice(2 * crit, 6, tag + "-ambush", t.id)
+            : 0)
+        : (wolf && !modern
+            ? dice(2 * crit, 4, tag + "-weapon", t.id)
+            : dice(crit, 6, tag + "-weapon", t.id)) +
+          (mod - 2) +
+          (modern && !wolf && edge > 0
+            ? dice(crit, 4, tag + "-extra", t.id)
+            : 0)
       : 0;
     const a = t.a,
       pre = a.hp,
@@ -273,7 +365,7 @@ function play(ctx, start, floor) {
     if (net) {
       const rng = labelled(
         u.day.rd[t.i],
-        "den",
+        chief ? "chief" : pool ? "pools" : "den",
         round,
         t.id,
         "injury",
@@ -307,6 +399,18 @@ function play(ctx, start, floor) {
       a.temp,
       a.dead,
     );
+    if (weapon === "Grab" && hit()) {
+      if (held && held !== t) release("switch");
+      held = t;
+      emit("grapple", t.id, 12);
+    }
+    if (wolf && hit()) {
+      const face = !modern && a.hp > 0 ? roll(20, "keep-feet", t.id) : null;
+      const add = face !== null ? extra(t, "grip", t.id) : 0;
+      const prone = face === null || face + add + a.p.save[0] < 11;
+      if (prone) t.prone = true;
+      emit("bite", t.id, pack, face, add, a.p.save[0], prone);
+    }
     if (ice) damage(g, 5, "Armor of Agathys");
     return melee;
   }
@@ -432,10 +536,14 @@ function play(ctx, start, floor) {
   function strike(w, v, spell, n, mod, bonus, ranged, tag, allowSneak = false) {
     const a = w.a,
       target = redirect(v, w);
-    const bad = ranged && guards().some((t) => neighbors(w, t));
+    const bad =
+      (ranged && guards().some((t) => neighbors(w, t))) ||
+      (held === w && target.id !== "Klarg") ||
+      w.prone;
+    const edge = Number(!!target.bound) - Number(!!bad);
     const d = [roll(20, tag, target.id)];
-    if (bad) d.push(roll(20, tag, target.id, 1));
-    const natural = Math.min(...d);
+    if (edge) d.push(roll(20, tag, target.id, 1));
+    const natural = edge > 0 ? Math.max(...d) : Math.min(...d);
     const plus = extra(w, tag, target.id);
     const armor = target.armor + (ranged ? cover(w, target, tag) : 0);
     const hit =
@@ -467,7 +575,20 @@ function play(ctx, start, floor) {
         }
       }
     }
-    emit("hit", v.id, target.id, spell, tag, d, mod, plus, armor, hit, harm);
+    emit(
+      "hit",
+      v.id,
+      target.id,
+      spell,
+      tag,
+      d,
+      mod,
+      plus,
+      armor,
+      hit,
+      harm,
+      ...(chief ? [edge] : []),
+    );
     if (hit) {
       damage(target, Math.max(0, harm), spell);
       if (spell === "Ray of Frost") {
@@ -475,6 +596,10 @@ function play(ctx, start, floor) {
         emit("slowed", target.id, w.id);
       }
     }
+  }
+  function dexSave(g) {
+    const die = roll(20, "save", g.id);
+    return g.bound ? Math.min(die, roll(20, "save", g.id, 1)) : die;
   }
   function cast(w, v) {
     const a = w.a;
@@ -509,7 +634,7 @@ function play(ctx, start, floor) {
         const area = corners({
           source: w,
           foes: known,
-          protectedActors: [...p, prisoner],
+          protectedActors: prisoner ? [...p, prisoner] : p,
           grid,
           initial: v.id,
           clear: (aim, group) => board.canAim(w.pos, aim),
@@ -521,7 +646,7 @@ function play(ctx, start, floor) {
         for (const g of guards().filter((q) =>
           area.footprint.some((s) => s.every((b, i) => b === q.pos[i])),
         )) {
-          const natural = roll(20, "save", g.id),
+          const natural = dexSave(g),
             ok = natural + 2 >= a.p.dc;
           emit("spell-save", g.id, name, natural, 2, a.p.dc, ok, n);
           if (!ok) damage(g, n, name);
@@ -548,8 +673,16 @@ function play(ctx, start, floor) {
           v.id,
         );
         for (const g of recipients) {
-          const check = roll(20, "save", g.id);
-          const bonus = name === "Vicious Mockery" ? -1 : 2;
+          const check =
+            name === "Sacred Flame" ? dexSave(g) : roll(20, "save", g.id);
+          const bonus =
+            name === "Vicious Mockery"
+              ? g.label === "Wolf"
+                ? 1
+                : g.label === "Bugbear"
+                  ? 0
+                  : -1
+              : 2;
           const ok = check + bonus >= a.p.dc;
           emit("spell-save", g.id, name, check, bonus, a.p.dc, ok, harm);
           if (!ok) {
@@ -719,11 +852,25 @@ function play(ctx, start, floor) {
       emit("agree");
       return;
     }
+    if (held === w && w.prone) {
+      const check = roll(20, "escape-grab");
+      const bonus = Math.max(
+        a.p.mod.Athletics ?? a.p.stat[0],
+        a.p.mod.Acrobatics ?? a.p.stat[1],
+      );
+      assert.ok(Number.isFinite(bonus));
+      const ok = check + bonus >= 12;
+      emit("struggle", check, bonus, ok);
+      u.clock.turn.main = true;
+      if (ok) release("escape");
+      else return;
+    }
     if (w.prone) {
       available -= Math.ceil(a.p.speed / 2);
       w.prone = false;
       emit("stand", available);
     }
+    if (u.clock.turn.main) return;
     if (!guards().length) {
       recover(w);
       return;
@@ -745,7 +892,7 @@ function play(ctx, start, floor) {
         emit("wind", start, a.hp, a.wind);
       }
     }
-    if (full(w)) putDown(w);
+    if (full(w) && (!pool || dying().some((z) => seen(w, z)))) putDown(w);
     if (dying().length || p.some((z) => z.a.stable)) recover(w);
     if (u.clock.turn.main) return;
     if (request(w)) return;
@@ -756,12 +903,73 @@ function play(ctx, start, floor) {
         (g) => Number(g.boss) * 100 + distance(w, g),
       );
     let v = pick("visible");
+    // A visible working lantern can change hands. Make a real pickup
+    // before moving out of its light, without an attack on the same turn.
+    if (
+      pool &&
+      lightAt &&
+      sourceActive() &&
+      !v &&
+      feet(grid, w.pos, lightAt) <= 5 &&
+      board.visible(w.pos, lightAt)
+    ) {
+      const from = light.keeper;
+      emit("picked", from, w.id, lightAt, w.pos);
+      light.keeper = w.id;
+      lightAt = null;
+      u.clock.turn.main = true;
+      move(w, (q) =>
+        feet(
+          grid,
+          q,
+          chief
+            ? [22, 13, 0]
+            : w.pos[0] < 13
+              ? [13, 3, 0]
+              : w.pos[0] < 18
+                ? [18, 7, 0]
+                : [22, 6, 0],
+        ),
+      );
+      return;
+    }
     if (!v) {
-      move(w, (q) => feet(grid, q, [5, 5, 0]));
+      const ahead = chief
+        ? [22, 13, 0]
+        : pool
+          ? w.pos[0] < 13
+            ? [13, 3, 0]
+            : w.pos[0] < 18
+              ? [18, 7, 0]
+              : [22, 6, 0]
+          : [5, 5, 0];
+      move(w, (q) => feet(grid, q, ahead));
       v = pick("after-step");
+    }
+    if (
+      pool &&
+      v &&
+      !hasBoth(w) &&
+      !neighbors(w, v) &&
+      w.pos[0] < 18 &&
+      (full(w) ||
+        w.h.held("Shortbow") ||
+        w.h.held("Longbow") ||
+        w.h.held("Greataxe"))
+    ) {
+      if (live().length > 1) {
+        move(w, (q) => feet(grid, q, [18, 7, 0]));
+        if (!neighbors(w, v)) {
+          w.dodge = true;
+          u.clock.turn.main = true;
+          emit("shield-light");
+          return;
+        }
+      }
     }
     if (v && (cast(w, v) || armed(w, v))) {
       w.attackSeen = true;
+      if (pool && !chief) relay.startFight(v, "attack");
       return;
     }
     if (!v) emit("unseen");
@@ -769,6 +977,48 @@ function play(ctx, start, floor) {
     u.clock.turn.main = true;
     emit("dodge");
   }
+  const relay = chief
+    ? chiefTurns({
+        guards,
+        live,
+        grid,
+        seen,
+        move,
+        hit: foeHit,
+        choose,
+        roll,
+        emit,
+        floor,
+        board,
+        release,
+        held: () => held,
+        left: () => available,
+        people: p,
+        modern,
+      })
+    : pool
+      ? poolTurns({
+          start,
+          emit,
+          dice,
+          roll,
+          guards,
+          live,
+          seen,
+          neighbors,
+          choose,
+          turn: { left: () => available },
+          move,
+          hit: foeHit,
+          now,
+          grid,
+          board,
+          damage,
+          modern,
+          clock,
+          people: p,
+        })
+      : null;
   const init = initiative();
   order = init.map((x) => x[0]);
   const actors = new Map([...p, ...enemies].map((x) => [x.id, x]));
@@ -790,6 +1040,11 @@ function play(ctx, start, floor) {
     firstSight,
     prisoner,
     lastLight: lightAt,
+    ...(chief
+      ? { exit: relay.exit, keeper: light.keeper, held: held?.id ?? null }
+      : pool
+        ? { relay: relay.alert, keeper: light.keeper }
+        : {}),
     final: p.map(assets),
     ranks: enemies.map((v) => [v.id, v.hp, v.pos, v.budget, v.reaction]),
   });
@@ -816,7 +1071,8 @@ function play(ctx, start, floor) {
         }
       }
       const x = actors.get(k);
-      if (!firstSight) {
+      if (pool && !chief) relay.update();
+      if (prisoner && !firstSight) {
         const witnesses = live()
           .filter((w) => seen(w, prisoner))
           .map(id);
@@ -826,9 +1082,14 @@ function play(ctx, start, floor) {
       if (!enemy(x))
         for (const g of enemies) if (g.slowBy === k) g.slowBy = null;
       phase = 0;
-      available = enemy(x) ? 30 - 10 * Number(!!x.slowBy) : x.a.p.speed;
+      available = enemy(x)
+        ? (x.label === "Wolf" ? 40 : 30) - 10 * Number(!!x.slowBy)
+        : x.a.p.speed;
       if (enemy(x)) {
-        if (x.hp && live().length) guard(x);
+        if (x.hp && !x.left && live().length) {
+          if (pool) relay.guard(x);
+          else guard(x);
+        }
         x.mock = false;
       } else pc(x);
       clock.turn = null;
@@ -849,7 +1110,11 @@ export function clash(ctx, record, floor) {
   const { u } = ctx;
   begin(record.seed, "event");
   register(u.day, u.ids);
-  const hit = during(record.seed, "H6", () => play(ctx, record, floor));
+  const hit = during(
+    record.seed,
+    floor.area === "chief" ? "H8" : floor.area === "pool" ? "H7" : "H6",
+    () => play(ctx, record, floor),
+  );
   return { ...hit.result, ties: hit.rolls };
 }
 if (import.meta.url === pathToFileURL(process.argv[1]).href) run(clash);

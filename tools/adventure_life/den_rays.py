@@ -4,9 +4,9 @@ from fractions import Fraction
 from functools import cache
 from itertools import product
 
-from den_inputs import floor
-
 from strength.adventure.grid_policy import consistent
+
+from den_inputs import floor
 
 
 def make():
@@ -15,8 +15,18 @@ def make():
 
 
 @cache
-def area():
-    return make()
+def area(zone="H6"):
+    if zone == "H6":
+        return make()
+    if zone == "H8":
+        from den_lair import lair
+
+        m = lair()
+        return {(x, y): z for x, y, z in m["floor"] + m["entry"]}
+    consistent(zone == "H7", "unmapped room")
+    from den_bridge import bridge
+
+    return {(x, y): z for x, y, z in bridge()["floor"]}
 
 
 corners = tuple(product((-49, 49), repeat=2))
@@ -38,13 +48,13 @@ def blocked(a, b, left, right):
     return True
 
 
-def through(p, q, u, v):
+def through(p, q, u, v, zone="H6"):
     a = (p[0] * 100 + u[0], p[1] * 100 + u[1], p[2] * 100 + 90)
     b = (q[0] * 100 + v[0], q[1] * 100 + v[1], q[2] * 100 + 90)
     blockers = set()
     for x in range(min(p[0], q[0]), max(p[0], q[0]) + 1):
         for y in range(min(p[1], q[1]), max(p[1], q[1]) + 1):
-            z = area().get((x, y))
+            z = area(zone).get((x, y))
             i, j = x * 100, y * 100
             if blocked(
                 a,
@@ -65,20 +75,22 @@ def through(p, q, u, v):
 
 
 @cache
-def paths(p, q):
-    consistent(area().get(p[:2]) == p[2] and area().get(q[:2]) == q[2], "out of map")
+def paths(p, q, zone="H6"):
+    consistent(
+        area(zone).get(p[:2]) == p[2] and area(zone).get(q[:2]) == q[2], "out of map"
+    )
     table = []
     for a in corners:
-        candidates = tuple(through(p, q, a, b) for b in corners)
+        candidates = tuple(through(p, q, a, b, zone) for b in corners)
         if any(k is not None for k in candidates) or any(
-            through(p, q, a, b) is not None for b in sample[4:]
+            through(p, q, a, b, zone) is not None for b in sample[4:]
         ):
             table.append(candidates)
     return tuple(table)
 
 
-def cover(p, q, figures):
-    table = paths(tuple(p), tuple(q))
+def cover(p, q, figures, zone="H6"):
+    table = paths(tuple(p), tuple(q), zone)
     consistent(table, "total cover")
     return min(
         sum(r is None or not r.isdisjoint(figures) for r in chunk) for chunk in table

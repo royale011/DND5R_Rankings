@@ -215,3 +215,46 @@ python -B "$here/den_terms_check.py"
 - `center` 仅作先前格心视线条件的对照，仍要真实移动人质。另两种使用角点射线和当时的掩护。让敌人先提出条件与队员主动请求对话覆盖同一批人。主动请求只允许一名看见人质或确实收到目击者提醒的在场成员尝试。一次尝试用掉动作，军官回应前仍须接着行动。愿意先听一下也没有交出人质。
 - `den-ledger.json` 记录到真实回应。`halt-aid.json` 只接停手时还有机会救人的人，时钟和人物资源连续。死亡或未处理结果不等同获救。`den-terms.json` 展示同一团队无需长时等待就能行动、进一步等待苏醒、获准额外休息各自的条件。赠送治疗药水是另一个裁定的局部数值对照，实走库存没有接受这瓶药。
 - 公开统计只含计数、版本与核验摘要。保留每个条件下相同的出发分母，不能把不同条件的成功路线合在一起。
+
+## 从囚室接到村口
+
+接上面的临时工作区，沿用同一批输入、原始编号、计时、人物和物品。每个运行目录必须新建。启动仍通过项目的物理核心、温控和内存保护。以下为保护程序内的命令，依次执行。中间分支未证明可继续时只记录至实际停点。
+
+```bash
+export WEST_LIGHT=restore WEST_PAUSE=actual WEST_TEND=individual WEST_POOL=on
+export H6_POLICY=corners POOL_CONTROL=standard POOL_WAIT=off
+python -B "$here/west_run.py" leave-den den_supply 0 572
+H6_POLICY=request python -B "$here/west_run.py" leave-negotiation den_supply 0 572
+python -B "$here/den_supply_check.py"
+python -B "$here/den_rations.py"
+python -B "$here/west_run.py" pools-standard den_pools 0 572
+H6_POLICY=request python -B "$here/west_run.py" pools-talk den_pools 0 572
+python -B "$here/den_pools_check.py"
+POOL_CONTROL=far python -B "$here/west_run.py" pools-far den_pools 0 572
+POOL_CONTROL=late python -B "$here/west_run.py" pools-late den_pools 0 572
+python -B "$here/den_pools_check.py" --contrast
+python -B "$here/west_run.py" stairSecure den_stairs 0 572
+python -B "$here/den_stair_check.py" stairSecure pools-standard no
+POOL_WAIT=on python -B "$here/west_run.py" stairWatch den_stairs 0 572
+python -B "$here/den_stair_check.py" stairWatch pools-standard yes
+H6_POLICY=request python -B "$here/west_run.py" stairTalk den_stairs 0 572
+python -B "$here/den_stair_check.py" stairTalk pools-talk no
+POOL_CONTROL=far python -B "$here/west_run.py" stairFar den_stairs 0 572
+python -B "$here/den_stair_check.py" stairFar pools-far no
+POOL_CONTROL=late POOL_WAIT=on python -B "$here/west_run.py" stairLater den_stairs 328 329
+python -B "$here/den_stair_check.py" stairLater pools-late yes 328 329
+RETURN_SOURCE=stairSecure python -B "$here/west_run.py" escortDirect den_escort 0 572
+RETURN_SOURCE=stairWatch POOL_WAIT=on python -B "$here/west_run.py" escortWatch den_escort 0 572
+RETURN_SOURCE=stairTalk H6_POLICY=request python -B "$here/west_run.py" escortTalk den_escort 0 572
+RETURN_SOURCE=stairFar POOL_CONTROL=far python -B "$here/west_run.py" escortFar den_escort 0 572
+python -B "$here/den_delivery.py" escortDirect stairSecure
+python -B "$here/den_delivery.py" escortWatch stairWatch
+python -B "$here/den_delivery.py" escortTalk stairTalk
+python -B "$here/den_delivery.py" escortFar stairFar
+python -B "$here/den_return_negative.py"
+```
+
+- `ranged` 和 `close` 从路口分工开始区分，两者均沿用 572 个开局。两批的所有组合逐一保留。每一个阶段的 SHA-256 都要能和先前结果对应，分组前先完成两套量距的回查。若固定五尺出现重大几何冲突，整组隔离，使用已经核实的交替量距。两者都有问题或交替未验收时先纠正，再重算。
+- `pools-standard` 保留原始分工，`pools-talk` 接另一套囚室回应。`far` 只换将要送信的地精，沿用这名地精的身份。`late` 等实际攻击，单独重放下标 328 以检查敌方消息没有送到的情形。没有把这一个开局拼入其他组。允许安全守望的条件恢复稳定伤员，不跳过时钟，额外休息另付。
+- `den_delivery.py` 从原始控制权重和人物的对应关系验玩家装备、所取物、治疗、交涉、离开洞穴、守夜、到村和伤亡。以玉蛙支付的路线才查到原终点。还价概率的对照只检查这一笔能否成交。沿用之前箱内零散物品 40 磅、凭证 12 磅的试算载重，在实际职业装备外留七磅取工具的位置。角色无法载走钱袋时，不把这笔钱用于赎金。受损记录、缺席者、未走完的其他入口和未处理的接应均不能直接填成正式评测分。
+- `summary` 中的 `all` 是两批合计。`pairs` 按牧师队、普通替补队顺序记录两位标记。标记 `0` 表示没有在这条实走路径确认对应事件。别据此断言任务失败。为避免把版本、策略和现场不同的记录当作同一开局的多名队友，文件只在[工作笔记](../../docs/work-notes/2026-12-30-life-first.md#一级从囚室接到凡达林)中列独立结果。

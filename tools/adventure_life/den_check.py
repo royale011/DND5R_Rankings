@@ -5,10 +5,10 @@ import json
 from collections import Counter, defaultdict
 from functools import cache
 
+from strength.adventure.grid_policy import MODES, choose, consistent
+
 from acid_check import assess
 from den_inputs import floor
-
-from strength.adventure.grid_policy import MODES, choose, consistent
 
 POLICIES = {"den-ledge": "center", "den-view": "corners", "den-talk": "request"}
 from west_care_check import people
@@ -222,17 +222,20 @@ def sight(p, q, area):
 
 
 def stage(raw, door, item, mode):
+    chief = mode == "chief"
+    pool = mode == "pools" or chief
+    zone = "H8" if chief else "H7" if pool else "H6"
     # Inputs must be identical even when a printed condition changes.
     stripped = {k: v for k, v in item.items() if k != "fight"}
     require(
-        stripped == door and ("fight" in item) == (door["reason"] == "at-door"),
+        stripped == door and ("fight" in item) == (pool or door["reason"] == "at-door"),
         "unmatched appointment",
     )
     c = Counter(starts=1)
     if "fight" not in item:
         return c
     b = item["fight"]
-    require(POLICIES[mode] == b["rule"], "mixed policies")
+    require(("corners" if pool else POLICIES[mode]) == b["rule"], "mixed policies")
     seed = door["seed"]
     grid = raw["ruler"]
     mod = raw["edition"] == "XMM"
@@ -244,8 +247,30 @@ def stage(raw, door, item, mode):
     players = {f["id"]: f for f in door["line"]}
     sheet = people(raw)
     pts = {k: v["point"] for k, v in (players | guards).items()}
-    pts["Sildar"] = door["captive"]["point"]
-    positions = {tuple(v[:2]): v[2] for v in chapter()["floor"] + chapter()["entry"]}
+    if not pool:
+        pts["Sildar"] = door["captive"]["point"]
+    from den_rays import area as map_area
+
+    positions = map_area(zone)
+    departed = set()
+    held = None
+    retries = 0
+    restrained = False
+    ambushed = {
+        k
+        for k in players
+        if chief and door["foreseen"] and sheet[k]["profile"]["skills"][5] < 4
+    }
+    ammunition = {g: v["budget"] for g, v in guards.items()}
+    if chief:
+        c["surprised"] = len(ambushed)
+    ground = None
+    source_id = door["source"]["keeper"]
+    relay_time = None
+    messenger = None
+    herald = door.get("emissary", "courier")
+    arrival = None
+    trigger = None
     health = {k: v["hp"] for k, v in (players | guards).items()}
     laying = {k: v["lay"] for k, v in players.items()}
     ammo = {k: v["ammo"] for k, v in players.items()}
@@ -278,17 +303,19 @@ def stage(raw, door, item, mode):
     d = {}
     for rd, k, tag, v, i, n, observed in b["draws"]:
         key = (rd, k, tag, v, i)
-        require(key not in d and roll(seed, n, "H6", *key) == observed, "changed throw")
+        require(key not in d and roll(seed, n, zone, *key) == observed, "changed throw")
         d[key] = observed
     for stream, serial, old, after, original, value, *e in b["tape"]:
         require(
-            e[0] == "den" and e[1] > 0 and value == roll(seed, e[-2], "one-a", *e),
+            e[0] == ("chief" if chief else "pools" if pool else "den")
+            and e[1] > 0
+            and value == roll(seed, e[-2], "one-a", *e),
             "unfunded damage event",
         )
     for choice in b["ties"]:
         face = roll(seed, len(choice["candidates"]), "target-tie", *choice["address"])
         require(
-            choice["address"][0] == "H6"
+            choice["address"][0] == zone
             and face == choice["die"]
             and choice["target"] == choice["candidates"][face - 1],
             "invalid peer selection",
@@ -296,12 +323,26 @@ def stage(raw, door, item, mode):
     order = {k: i for i, (k, *_) in enumerate(b["init"])}
     expected = []
     for i, k in enumerate(players):
-        expected.append(
-            [k, d[0, k, "initiative", "", 0] + sheet[k]["profile"]["stat"][1], i]
+        base = d[0, k, "initiative", "", 0]
+        require(
+            ((0, k, "initiative-surprised", "", 0) in d) == (k in ambushed),
+            "false surprise",
         )
+        if k in ambushed:
+            base = min(base, d[0, k, "initiative-surprised", "", 0])
+        expected.append([k, base + sheet[k]["profile"]["stat"][1], i])
     for i, (k, g) in enumerate(guards.items()):
         role = "leaders" if g["label"] == "Goblin Boss" else "lower"
-        expected.append([k, d[0, role, "initiative", "", 0] + 2, 10 + i])
+        if pool:
+            role = g["band"]
+        base = d[0, role, "initiative", "", 0]
+        require(
+            ((0, role, "initiative-hidden", "", 0) in d) == (len(ambushed) == 4),
+            "unearned advantage",
+        )
+        if len(ambushed) == 4:
+            base = max(base, d[0, role, "initiative-hidden", "", 0])
+        expected.append([k, base + 2, 10 + i])
     require(
         sorted(expected, key=lambda x: (-x[1], x[2])) == b["init"],
         "initiative mismatch",
@@ -326,7 +367,7 @@ def stage(raw, door, item, mode):
         if mode != "den-ledge":
             from den_rays import paths
 
-            return bool(paths(tuple(p), tuple(q)))
+            return bool(paths(tuple(p), tuple(q), zone))
         return sight(p, q, positions)
 
     shielded = {}
@@ -339,30 +380,251 @@ def stage(raw, door, item, mode):
         )
         if prev != (rd, order[k]):
             phase = 0
-            if k in players:
-                chilled = {
-                    name: expiry
-                    for name, expiry in chilled.items()
-                    if (rd, order[k]) < expiry
-                }
+            # A caster's turn still starts when it emits no logged action.
+            chilled = {
+                name: expiry
+                for name, expiry in chilled.items()
+                if (rd, order[k]) < expiry
+            }
             limit = (
-                (30 - 10 * int(k in chilled))
+                ((40 if guards[k]["label"] == "Wolf" else 30) - 10 * int(k in chilled))
                 if k in guards
                 else sheet[k]["profile"]["speed"]
             )
             shielded.pop(k, None)
         prev = rd, order[k]
-        if t == "stand":
-            limit -= (sheet[k]["profile"]["speed"] + 1) // 2
-            prone.discard(k)
-            require(a[0] == limit, "free rise")
-        elif t == "walk":
-            path, paid, order_phase, left, dash = a
+        if t == "placed":
+            require(k in players or k in guards, "unknown hand")
+            require(
+                door["source"]["object"]
+                and ground is None
+                and a[0] == source_id
+                and a[1] == pts[source_id],
+                "incorrect lamp",
+            )
+            ground = a[1]
+        elif t == "picked":
+            require(
+                pool
+                and ground is not None
+                and a[:3] == [source_id, k, ground]
+                and a[3] == pts[k]
+                and span(pts[k], ground, grid) <= 5,
+                "light out of reach",
+            )
+            ground = None
+            source_id = k
+            c["recoveredLight"] += 1
+        elif t == "run":
+            who, path, paid, remaining, witnesses = a
+            require(
+                pool
+                and k in ("bridge", herald)
+                and who == ("watch" if k == "bridge" else "courier")
+                and (k == "bridge" or trigger is not None)
+                and k not in departed
+                and health[k] > 0
+                and remaining == limit,
+                "lost messenger",
+            )
             consistent(
                 path[0] == pts[k]
                 and path[-1]
                 not in [
-                    v for key, v in pts.items() if key != k and health.get(key, 1) > 0
+                    point
+                    for name, point in pts.items()
+                    if name != k and health[name] > 0 and name not in departed
+                ],
+                "run overlap",
+            )
+            travel = 0
+            steps = 0
+            for start, end in zip(path, path[1:]):
+                consistent(
+                    span(start, end, "square") == 5
+                    and positions.get(tuple(end[:2])) == end[2],
+                    "unpaid retreat",
+                )
+                travel += span(start, end, grid, steps)
+                steps += int(sum(x != y for x, y in zip(start, end, strict=True)) > 1)
+            consistent(travel == paid <= limit, "run budget")
+            pts[k] = path[-1]
+            limit -= travel
+        elif t == "alert-pools":
+            require(
+                pool
+                and k == "bridge"
+                and relay_time is None
+                and health[k] > 0
+                and a[:1] == [k]
+                and a[2] == pts[k] == [19, 7, 0]
+                and a[3] == time,
+                "teleported report",
+            )
+            relay_time = time
+            c["fromBridge"] += 1
+        elif t == "pools-contact":
+            require(
+                pool and not trigger and a[0] in guards and a[0] != "bridge",
+                "invented combat",
+            )
+            require(
+                not door.get("awaitClash") or a[1] in ("attack", "hostile"),
+                "early signal",
+            )
+            trigger = time
+        elif t == "on-stairs":
+            require(
+                pool
+                and k == herald
+                and not departed
+                and trigger is not None
+                and time >= trigger
+                and pts[k] == a[1] == [22, 9, 0]
+                and a[2]["hp"] == health[k] > 0
+                and a[2]["by"] == k
+                and a[2]["depart"] == time
+                and a[2]["due"] == time + 6,
+                "teleported warning",
+            )
+            departed.add(k)
+            messenger = a[2]
+            c["sent"] += 1
+        elif t == "alert-chief":
+            require(
+                messenger
+                and time >= messenger["due"] == a[1]
+                and a[0] == herald
+                and not arrival,
+                "early warning",
+            )
+            arrival = a[1]
+            c["told"] += 1
+        elif t == "bite":
+            pc, pack, face, extra, save, prone_now = a
+            require(
+                guards[k]["label"] == "Wolf"
+                and (
+                    face is None
+                    if mod or not health[pc]
+                    else face == d[rd, k, "keep-feet", pc, 0]
+                )
+                and prone_now == (face is None or face + extra + save < 11),
+                "bad trip",
+            )
+            if prone_now:
+                prone.add(pc)
+                c["trip"] += 1
+        elif t == "spring":
+            require(
+                chief
+                and k in guards
+                and a[0] == k
+                and a[1] in players
+                and door["foreseen"]
+                and a[2] == (a[1] in ambushed),
+                "invented ambush",
+            )
+            c["concealed"] += int(a[2])
+        elif t == "grapple":
+            target, dc = a
+            prior = b["events"][idx - 1]
+            if prior[3] == "release" and prior[-1] == "switch":
+                prior = b["events"][idx - 2]
+            require(
+                prior[:3] == [rd, time, k]
+                and chief
+                and mod
+                and k == "Klarg"
+                and held is None
+                and dc == 12
+                and prior[3] == "foe-attack"
+                and prior[5:7] == [target, "Grab"]
+                and prior[14],
+                "invalid grapple",
+            )
+            held = target
+            c["grabs"] += 1
+        elif t == "struggle":
+            prof = sheet[k]["profile"]
+            require(
+                "Acrobatics" not in prof["trained"]
+                and k == held
+                and k in prone
+                and a[0] == d[rd, k, "escape-grab", "", 0]
+                and a[1] == max(prof["skills"][0], prof["stat"][1])
+                and a[2] == (a[0] + a[1] >= 12),
+                "impossible struggle",
+            )
+            c["struggles"] += 1
+            c["freed"] += int(a[2])
+        elif t == "release":
+            require(
+                held == a[0]
+                and held is not None
+                and (
+                    a[1] == "escape"
+                    and b["events"][idx - 1][3] == "struggle"
+                    and b["events"][idx - 1][-1]
+                    or a[1] == "defeated"
+                    and not health["Klarg"]
+                    or a[1] in ("move", "withdraw", "switch")
+                    and k == "Klarg"
+                ),
+                "unpaid release",
+            )
+            held = None
+        elif t == "break-away":
+            require(
+                chief
+                and k == "Klarg"
+                and not restrained
+                and not held
+                and all(health[g] == 0 for g in guards if g != k),
+                "early departure",
+            )
+            require(a[2] == limit, "stair budget")
+            c["departure"] += 1
+        elif t == "squeeze":
+            require(
+                k == a[0] == "Klarg"
+                and all(health[g] == 0 for g in guards if g != k)
+                and pts[k] == [19, 11, 0]
+                and a[1] == d[rd, k, "chimney", "", 0]
+                and a[2] == 2
+                and a[3] == restrained
+                and a[4] == (a[1] + 2 >= 10),
+                "incorrect withdrawal",
+            )
+            retries += 1
+            restrained = not a[4]
+            if not restrained:
+                departed.add(k)
+            c["checks"] += 1
+        elif t == "stand":
+            require(k != held, "grappled rise")
+            limit -= (sheet[k]["profile"]["speed"] + 1) // 2
+            prone.discard(k)
+            require(a[0] == limit, "free rise")
+        if t in ("walk", "break-away"):
+            require(k != held, "grappled movement")
+            if t == "walk":
+                path, paid, order_phase, left, dash = a
+            else:
+                path, paid, budget = a
+                dash = False
+                left = budget - paid
+                order_phase = sum(
+                    sum(p != q for p, q in zip(x, y, strict=True)) > 1
+                    for x, y in zip(path, path[1:])
+                )
+            consistent(
+                path[0] == pts[k]
+                and path[-1]
+                not in [
+                    v
+                    for key, v in pts.items()
+                    if key != k and key not in departed and health.get(key, 1) > 0
                 ],
                 "overlap",
             )
@@ -372,7 +634,8 @@ def stage(raw, door, item, mode):
                 consistent(
                     positions.get(tuple(j[:2])) == j[2]
                     and max(offsets) == 1
-                    and (i[2] == j[2] or i[0] == j[0] == 3),
+                    and (i[2] == j[2] or i[0] == j[0] == 3)
+                    and (not chief or j != [23, 13, 0]),
                     "crossed cliff",
                 )
                 total += span(i, j, grid, phase)
@@ -389,9 +652,11 @@ def stage(raw, door, item, mode):
             from den_rays import cover
 
             kind, target, start, end, rays, bonus, peopleHere = a
-            figures = [q for q, h in health.items() if h > 0 and q not in prone] + [
-                "Sildar"
-            ]
+            figures = [
+                q
+                for q, h in health.items()
+                if h > 0 and q not in prone and q not in departed
+            ] + ([] if pool else ["Sildar"])
             consistent(
                 mode != "den-ledge"
                 and start == pts[k]
@@ -400,9 +665,16 @@ def stage(raw, door, item, mode):
                 and len(figures) == len(peopleHere),
                 "phantom cover",
             )
-            blocked = cover(start, end, {tuple(pts[f]) for f in figures})
+            blocked = cover(start, end, {tuple(pts[f]) for f in figures}, zone)
+            supplies = (
+                chief
+                and end[0] >= 24
+                and end[1] >= 13
+                and (start[0] < 24 or start[1] < 13)
+            )
             consistent(
-                rays == blocked and bonus == (5 if rays >= 3 else 2 if rays else 0),
+                rays == blocked
+                and bonus == (5 if rays >= 3 else 2 if rays or supplies else 0),
                 "rays mismatch",
             )
             screens[rd, k, kind, target] = bonus
@@ -449,12 +721,48 @@ def stage(raw, door, item, mode):
                 reach == span(pts[k], pts[pc], grid) and visible(pts[k], pts[pc]),
                 "bad line",
             )
-            require(
-                (name == "Scimitar" and reach <= 5)
-                or (name == "Shortbow" and guards[k]["bow"])
-                or (name == "Javelin" and not guards[k]["bow"]),
-                "wrong weapon",
-            )
+            bear = chief and k == "Klarg"
+            if bear:
+                require(
+                    (
+                        mod
+                        and (
+                            name == "Grab"
+                            and reach <= 10
+                            or name == "Light Hammer"
+                            and reach <= 60
+                            and ammunition[k] > 0
+                        )
+                    )
+                    or (
+                        not mod
+                        and (
+                            name == "Morningstar"
+                            and reach <= 5
+                            or name == "Javelin"
+                            and 5 <= reach <= 120
+                        )
+                    ),
+                    "wrong chief weapon",
+                )
+                if name == "Light Hammer" and held == pc:
+                    c["hammerHeld"] += 1
+            else:
+                require(
+                    (name == "Bite" and guards[k]["label"] == "Wolf" and reach <= 5)
+                    or (
+                        name == "Scimitar"
+                        and reach <= 5
+                        and guards[k]["label"].startswith("Goblin")
+                    )
+                    or (name == "Shortbow" and guards[k]["bow"] and 5 <= reach <= 320)
+                    or (name == "Javelin" and not guards[k]["bow"] and reach <= 120),
+                    "wrong weapon",
+                )
+            if name in ("Shortbow", "Javelin") or name == "Light Hammer" and reach > 10:
+                if ammunition[k] is not None:
+                    ammunition[k] -= 1
+                    require(ammunition[k] >= 0, "overdraft")
             require(
                 not part
                 or guards[k]["label"] == "Goblin Boss"
@@ -464,7 +772,7 @@ def stage(raw, door, item, mode):
             tag = "guard-" + str(part)
             require(
                 rollset == [d[rd, k, tag, pc, j] for j in range(1 + abs(adv))]
-                and bonus == (2 if name == "Javelin" else 4),
+                and bonus == (2 if name == "Javelin" and not bear else 4),
                 "incorrect to hit",
             )
             defense = screens.pop((rd, k, tag, pc), 0)
@@ -489,10 +797,36 @@ def stage(raw, door, item, mode):
                     - 2
                     + sum(
                         d[rd, k, tag + "-weapon", pc, j]
-                        for j in range(1 + int(high == 20))
+                        for j in range(
+                            (1 + int(high == 20))
+                            * (2 if name == "Bite" and not mod else 1)
+                        )
                     )
                 )
-                if mod and adv > 0:
+                if bear:
+                    crit = 1 + int(high == 20)
+                    size, faces = {
+                        "Grab": (2, 6),
+                        "Light Hammer": (3, 4),
+                        "Morningstar": (2, 8),
+                        "Javelin": (1, 6),
+                    }[name]
+                    amount = 2 + sum(
+                        d[rd, k, tag + "-weapon", pc, s] for s in range(size * crit)
+                    )
+                    require(
+                        all(
+                            1 <= d[rd, k, tag + "-weapon", pc, s] <= faces
+                            for s in range(size * crit)
+                        ),
+                        "incorrect weapon die",
+                    )
+                    if not mod and pc in ambushed and rd == 1:
+                        amount += sum(
+                            d[rd, k, tag + "-ambush", pc, s] for s in range(2 * crit)
+                        )
+                        c["ambushDamage"] += 1
+                elif mod and adv > 0 and name != "Bite":
                     amount += sum(
                         d[rd, k, tag + "-extra", pc, j]
                         for j in range(1 + int(high == 20))
@@ -526,14 +860,35 @@ def stage(raw, door, item, mode):
             name, target, before, after = a
             cash[time, k, target, name] -= 1
         elif t == "hit":
-            aimed, target, weapon, role, rollset, bonus, plus, ac, hit, harm = a
+            (
+                aimed,
+                target,
+                weapon,
+                role,
+                rollset,
+                bonus,
+                plus,
+                ac,
+                hit,
+                harm,
+                *extra_edge,
+            ) = a
+            require(
+                bool(extra_edge) == chief
+                and (
+                    not chief
+                    or len(rollset) == 1 + abs(extra_edge[0])
+                    and (extra_edge[0] <= 0 or restrained and target == "Klarg")
+                ),
+                "unjustified edge",
+            )
             defense = screens.pop((rd, k, role, target), 0)
             require(
                 ac == guards[target]["armor"] + defense
                 and rollset == [d[rd, k, role, target, j] for j in range(len(rollset))],
                 "unseen attack",
             )
-            high = min(rollset)
+            high = max(rollset) if extra_edge == [1] else min(rollset)
             require(
                 hit == (high == 20 or high != 1 and high + bonus + plus >= ac)
                 and (hit or not harm),
@@ -605,11 +960,14 @@ def stage(raw, door, item, mode):
                     pts[key] == square
                     for key, square in area["enemies"] + area["avoid"]
                 )
-                and set(q for q, _ in area["avoid"]) == set(players) | {"Sildar"},
+                and set(q for q, _ in area["avoid"])
+                == set(players) | (set() if pool else {"Sildar"}),
                 "bad protected actors",
             )
             expected = {
-                f for f in guards if health[f] > 0 and pts[f] in area["footprint"]
+                f
+                for f in guards
+                if f not in departed and health[f] > 0 and pts[f] in area["footprint"]
             }
             require(
                 set(victims) <= expected
@@ -627,11 +985,11 @@ def stage(raw, door, item, mode):
             c["acidAffected"] += len(expected)
         elif t == "spell-save":
             target, name, die, modif, dc, passed, harm = a
+            natural = d[rd, k, "save", target, 0]
+            if restrained and target == "Klarg" and name != "Vicious Mockery":
+                natural = min(natural, d[rd, k, "save", target, 1])
             require(
-                die == d[rd, k, "save", target, 0] and die + modif >= dc
-                if passed
-                else die == d[rd, k, "save", target, 0] and die + modif < dc,
-                "bad save outcome",
+                die == natural and passed == (die + modif >= dc), "bad save outcome"
             )
             if name == "Acid Splash":
                 require(
@@ -762,12 +1120,63 @@ def stage(raw, door, item, mode):
         and (b["reason"] == "parley") == bool(reply),
         "unpaid or unpaired",
     )
-    require(
-        b["prisoner"]["bound"]
-        and b["prisoner"]["hp"] == 1
-        and b["prisoner"]["pos"] == pts["Sildar"],
-        "wrong custody",
-    )
+    if chief:
+        require(
+            b["exit"]
+            == dict(attempts=retries, bound=restrained, escaped="Klarg" in departed)
+            and b["held"] == held
+            and b["prisoner"] is None
+            and not warning
+            and ground == b["lastLight"]
+            and b["keeper"] == source_id
+            and all(ammunition[g] == n for g, _, _, n, _ in b["ranks"]),
+            "unverified chamber",
+        )
+        require(
+            b["reason"] != "cleared"
+            or all(not health[g] or g in departed for g in guards),
+            "enemy standing",
+        )
+        c["expiredChief"] = int(not health["Klarg"])
+        c["fled"] = int("Klarg" in departed)
+        c["proofPossible"] = int(
+            not health["Klarg"]
+            and b["reason"] == "cleared"
+            and any(health[w] for w in players)
+        )
+        c["mobileGroup"] = int(c["proofPossible"] and all(health[w] for w in players))
+        c["originalAlive"] = int(c["proofPossible"] and not fallen)
+    elif pool:
+        route = b["relay"]
+        require(
+            b["prisoner"] is None
+            and relay_time == route["bridge"]
+            and arrival == route["reported"]
+            and messenger == route["run"]
+            and source_id == b["keeper"]
+            and ground == b["lastLight"]
+            and (trigger is not None) == route["opposition"],
+            "incorrect relay",
+        )
+        require(
+            (
+                b["reason"] != "cleared"
+                or not any(health[n] for n in guards if n not in departed)
+            )
+            and not warning,
+            "uncleared",
+        )
+        c["allReady"] = int(
+            b["reason"] == "cleared" and all(health[k] > 0 for k in players)
+        )
+        c["allAlive"] = int(b["reason"] == "cleared" and not fallen)
+    else:
+        require(
+            b["prisoner"]["bound"]
+            and b["prisoner"]["hp"] == 1
+            and b["prisoner"]["pos"] == pts["Sildar"],
+            "wrong custody",
+        )
     for v in b["final"]:
         k = v["id"]
         require(

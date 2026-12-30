@@ -23,7 +23,7 @@ export function room(den, rule) {
     if (feet("square", p, q) !== 5) return false;
     if (p[2] !== q[2] && (p[0] !== 3 || q[0] !== 3)) return false;
     if (p[0] !== q[0] && p[1] !== q[1]) {
-      if (p[0] >= 6 || q[0] >= 6) return false;
+      if (!den.area && (p[0] >= 6 || q[0] >= 6)) return false;
       if (!grid.has(tag([p[0], q[1]])) || !grid.has(tag([q[0], p[1]])))
         return false;
     }
