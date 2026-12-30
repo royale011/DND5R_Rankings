@@ -30,18 +30,45 @@ export function delivery(
   u,
   obs,
   proposal,
-  { accept = true, whole = true, receiver = c } = {},
+  { accept = true, whole = true, receiver = c, recovered = null } = {},
 ) {
-  assert.ok(obs.won && ["deliver", "split"].includes(proposal.mode));
+  assert.ok(obs.won);
+  if (recovered) {
+    assert.ok(["pursue", "regroup"].includes(proposal.mode));
+    assert.equal(recovered.at, u.clock.now - recovered.origin);
+    assert.equal(recovered.where, "junction");
+    assert.ok(
+      recovered.walked + 4 * H <= 8 * H &&
+        recovered.oxen === 2 &&
+        recovered.tethered,
+    );
+    assert.ok(
+      recovered.travellers.length > 0 &&
+        new Set(recovered.travellers).size === recovered.travellers.length,
+    );
+    assert.deepEqual(
+      u.persons.filter((w) => !w.a.dead).map((w) => w.id),
+      recovered.travellers,
+    );
+  } else assert.ok(["deliver", "split"].includes(proposal.mode));
   const split = proposal.mode === "split";
-  const crew = u.persons.filter((m) => !split || m.id === proposal.driver);
-  assert.equal(crew.length, split ? 1 : 4);
+  const crew = u.persons.filter((m) =>
+    recovered
+      ? recovered.travellers.includes(m.id)
+      : !split || m.id === proposal.driver,
+  );
+  assert.equal(
+    crew.length,
+    recovered ? recovered.travellers.length : split ? 1 : 4,
+  );
+  if (recovered)
+    assert.ok(crew.every((w) => w.a.hp > 0 && !w.a.incapacitated && !w.ko));
   const driver = crew[0];
   assert.ok(
     driver.a.hp && !driver.a.dead && !driver.ko && !driver.a.incapacitated,
   );
-  const depart = obs.end;
-  assert.ok(depart < H * 2);
+  const depart = recovered?.at ?? obs.end;
+  if (!recovered) assert.ok(depart < H * 2);
   const carried = weigh(2000);
   assert.ok(carried.legal);
   const team = crew.map((w) => w.id);
@@ -70,7 +97,7 @@ export function delivery(
   const actors = u.party.actors.map((m) => ({
     id: m.id,
     identity: m.identity,
-    zone: a,
+    zone: recovered && !team.includes(m.id) ? "outside" : a,
     io: m.io,
   }));
   const entities = [
@@ -161,7 +188,7 @@ export function delivery(
   s = new AdventureSession({
     actors,
     entities,
-    zones: [a, b, c].map(named),
+    zones: (recovered ? [a, b, c, "outside"] : [a, b, c]).map(named),
     adapters,
     edges: [
       [a, b],
@@ -193,7 +220,10 @@ export function delivery(
   assert.equal(s.position(cart).holder === shopkeeper, !!signatures);
   assert.equal(s.position("provisions").holder, cart);
   for (const w of u.persons)
-    assert.equal(s.position(w.id).at, team.includes(w.id) ? c : a);
+    assert.equal(
+      s.position(w.id).at,
+      team.includes(w.id) ? c : recovered ? "outside" : a,
+    );
   return {
     signatures,
     driver: driver.id,

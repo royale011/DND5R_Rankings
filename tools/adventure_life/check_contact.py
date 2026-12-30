@@ -254,7 +254,13 @@ def audit_post(x, t, look, shot):
     cleared = 0
     first = None
     second = None
+    # Six seconds are divided among up to seven turns. Initiative order
+    # distinguishes a trigger before the owner's turn from one after it.
+    guarded = set()
+    past = -1
     for s, who, k, r in actions:
+        require(positions[who] >= past, "reversed initiative")
+        past = positions[who]
         require(
             s == look["at"] + 6 * positions[who] // len(positions),
             "out-of-order effect",
@@ -288,8 +294,20 @@ def audit_post(x, t, look, shot):
                 and all(1 <= v <= 20 for v in faces),
                 "different attack die",
             )
+            phase = (person, positions[who] > positions[person])
+            require(ac == m[person]["ac"], "base AC changed")
+
+            def hits(shield, natural=natural, number=number, ac=ac):
+                return natural == 20 or (
+                    natural != 1 and number >= ac + 5 * int(shield)
+                )
+
+            require(firstHit == hits(phase in guarded), "stale or missing Shield")
             if firstHit and natural < 20 and reactions[person, s]:
+                require(phase not in guarded, "second reaction before next turn")
                 reactions[person, s] -= 1
+                guarded.add(phase)
+            require(landed == hits(phase in guarded), "reaction changed wrong attack")
             hp[person] = new
             if person == lead and not new and first is None:
                 first = positions[who]

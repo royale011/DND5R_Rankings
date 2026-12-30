@@ -94,3 +94,28 @@ python -B "$here/bell_controls.py" check-i chapter-plan
 ## 一级路口的另一种分工
 
 先保留原先四人官道、分队及洞口的实走回执。用 `python -B "$here/fork_replay.py" near-travel` 从路口重新起算，`python -B "$here/fork_pairs.py"` 按同一批人核对到洞口首轮。分支只读取角色当前可用的治疗来源。真正到达后再查伤员位置、出手顺序、移动、视线、付款与生效。已选择先探路仍然可能交货，不判定送货失败。
+
+## 一级岗哨、再会合和一次折返
+
+继续使用上节生成的两套前段。默认的 `shots-2` 已按当前开始回合的时点清除护盾。若要复核修正前的 34 份旧记录，可在隔离副本用提交 `c69c47b5` 的程序先生成两套旧首轮。修正后独算的首轮和自身比较应无差异。后续只能接修正后的 `expiry`。旧首轮绝不作为修正后的人员状态载入。
+
+以下每一行都是一次受保护运行的命令。继承前述环境变量，从同一仓库根调用。保留完整的 572 个开局、两种分工、两套格距和两版敌人。每次重建都需要全新的外部目录。中断时保留旧目录作诊断，缺项不得跳过。每个 `*-report.json` 只记录对应节点，不产生整日签收。
+
+```bash
+export WATCH_WORK="$LC/watch-results"
+python -B "$here/watch_run.py" expiry contact 0 572
+python -B "$here/watch_check.py"
+python -B "$here/watch_run.py" travel after_post 0 572
+python -B "$here/post_verify.py" travel
+python -B "$here/watch_run.py" return-one meet_at_fork 0 572
+python -B "$here/meet_check.py" return-one
+python -B "$here/watch_run.py" revisit reenter 0 572
+python -B "$here/again_check.py" revisit
+python -B "$here/watch_run.py" symmetric revisit_all 0 572
+python -B "$here/equal_check.py" symmetric
+python -B "$here/watch_negative.py"
+```
+
+`ranged` 沿用坚持远程接应的分工，`close` 也允许先按近行计划分工。重放前段逐个检查原始凭据，守卫使用原来在场者的状态。回头报信的守卫去和回分别付时。另一次访问有自己的骰序，已掌握的位置和发生过的代价继续有效。到过现场却无法确认后续的记录保持自己的状态，不能改成重新开局。
+
+主体、本职和替补在一级没有第三条领域轨迹。交货台账和接应实况分开。名单、射角、武器、移动、护盾、按回合支付、出图位置、长休轮值、物品归属、再出发条件以及同一台账的拒绝例均按真实场次检查。适用范围和不能从中推出的结论见[本轮笔记](../../docs/work-notes/2026-12-30-life-first.md)。

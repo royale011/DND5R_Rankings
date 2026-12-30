@@ -27,7 +27,7 @@ const vitals = (p) =>
     !!w.dodge,
     !!w.prone,
   ]);
-export function opening(u, x, s) {
+export function opening(u, x, s, handoff = null, watch = null) {
   if (s.earlier || s.origin === "unseen")
     return { stop: s.earlier ?? "back-with-report" };
   const { seed, ruler: grid, edition } = x;
@@ -53,8 +53,12 @@ export function opening(u, x, s) {
   const group = u.persons.filter((w) => points.has(w.id));
   const checks = s.origin === "inbound" ? s.incoming : s.outgoing;
   const ids = ["watch-a", "watch-b", "watch-chief"];
-  const enemies = s.report.map(({ at, weapon }, i) => {
+  const enemies = s.report.map(({ id: key, at, weapon }, offset) => {
+    const i = watch ? ids.indexOf(key) : offset;
     const boss = i === 2;
+    const previous = watch?.find((r) => r[0] === ids[i]);
+    if (watch) assert.ok(previous && previous[1] > 0);
+    assert.ok(i >= 0);
     const table = data.enemies[boss ? "Goblin Boss" : "Goblin"][edition];
     const id = ids[i],
       look = checks.watch.find((w) => w.id === id);
@@ -67,6 +71,7 @@ export function opening(u, x, s) {
       pos: at,
       weapon,
       stat: table,
+      previous,
       penalty: !look.alert,
     };
   });
@@ -78,6 +83,13 @@ export function opening(u, x, s) {
   const selected = new Map();
   for (const w of group) {
     w.pos = points.get(w.id);
+    if (watch) {
+      w.out = false;
+      w.runner = null;
+      w.dodge = false;
+      w.prone = false;
+      w.attacked = false;
+    }
     w.shield = false;
     w.a.react = true;
   }
@@ -119,6 +131,7 @@ export function opening(u, x, s) {
     const range = distance(g, a);
     const close = range <= 5;
     const bow = g.weapon === "bow";
+    if (!close && g.previous && g.previous[3] === 0) return;
     const weapon = close ? "Scimitar" : bow ? "Shortbow" : "Javelin";
     assert.ok(g.stat.attacks.includes(weapon));
     assert.ok(range <= (bow ? 320 : 120));
@@ -172,6 +185,8 @@ export function opening(u, x, s) {
     ]);
   }
   function aid(w) {
+    // Shield ends at the start of this actor's next turn, even on a death save.
+    w.shield = false;
     const a = w.a;
     if (!a.hp) {
       if (!a.dead && !a.stable) {
@@ -346,6 +361,7 @@ export function opening(u, x, s) {
     } else aid(w);
   }
   clock.now = when + 6;
+  if (handoff) handoff({ group, enemies, sequence });
   return {
     stop: "turn-two",
     at: s.at + 6,

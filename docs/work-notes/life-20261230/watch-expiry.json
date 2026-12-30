@@ -1,0 +1,789 @@
+{
+  "compare": "9e2200e77cc89fc77ec5bee06bd35cff53165ce5189b604ad1f768aa85fc64d4",
+  "eligible": false,
+  "first": {
+    "close": {
+      "after": [
+        92429,
+        "watch-b",
+        "attack",
+        [
+          "seat3",
+          "Shortbow",
+          10,
+          [
+            11,
+            11
+          ],
+          15,
+          15,
+          true,
+          true,
+          3,
+          2,
+          0,
+          false
+        ]
+      ],
+      "before": [
+        92429,
+        "watch-b",
+        "attack",
+        [
+          "seat3",
+          "Shortbow",
+          10,
+          [
+            11,
+            11
+          ],
+          15,
+          15,
+          false,
+          false,
+          0,
+          2,
+          2,
+          false
+        ]
+      ],
+      "index": 104,
+      "initiative": [
+        [
+          "seat1",
+          [
+            17
+          ],
+          19
+        ],
+        [
+          "watch-chief",
+          [
+            9,
+            10
+          ],
+          11
+        ],
+        [
+          "seat0",
+          [
+            5
+          ],
+          7
+        ],
+        [
+          "seat2",
+          [
+            5
+          ],
+          7
+        ],
+        [
+          "seat3",
+          [
+            5
+          ],
+          7
+        ],
+        [
+          "watch-a",
+          [
+            4,
+            2
+          ],
+          4
+        ],
+        [
+          "watch-b",
+          [
+            4,
+            2
+          ],
+          4
+        ]
+      ],
+      "item": 0
+    },
+    "ranged": {
+      "after": [
+        92429,
+        "watch-b",
+        "attack",
+        [
+          "seat3",
+          "Shortbow",
+          10,
+          [
+            11,
+            11
+          ],
+          15,
+          15,
+          true,
+          true,
+          3,
+          2,
+          0,
+          false
+        ]
+      ],
+      "before": [
+        92429,
+        "watch-b",
+        "attack",
+        [
+          "seat3",
+          "Shortbow",
+          10,
+          [
+            11,
+            11
+          ],
+          15,
+          15,
+          false,
+          false,
+          0,
+          2,
+          2,
+          false
+        ]
+      ],
+      "index": 104,
+      "initiative": [
+        [
+          "seat1",
+          [
+            17
+          ],
+          19
+        ],
+        [
+          "watch-chief",
+          [
+            9,
+            10
+          ],
+          11
+        ],
+        [
+          "seat0",
+          [
+            5
+          ],
+          7
+        ],
+        [
+          "seat2",
+          [
+            5
+          ],
+          7
+        ],
+        [
+          "seat3",
+          [
+            5
+          ],
+          7
+        ],
+        [
+          "watch-a",
+          [
+            4,
+            2
+          ],
+          4
+        ],
+        [
+          "watch-b",
+          [
+            4,
+            2
+          ],
+          4
+        ]
+      ],
+      "item": 0
+    }
+  },
+  "methods": {
+    "close": "4ee6981c5cfb70d33875fdf759b3d5aef5ac1a8878d4d677cb26e8f22b2d288c",
+    "ranged": "ae1a7443ac253f5ae7d8a63659359e67636f12040016629a9f4a8a4473a2d044"
+  },
+  "oldRejected": {
+    "stale or missing Shield": 34
+  },
+  "summary": [
+    [
+      "ranged",
+      "XMM",
+      "square",
+      "Cleric",
+      {
+        "changed": 3,
+        "down": 2,
+        "fatal": 0,
+        "health": 2,
+        "newShield": 29,
+        "paymentOnly": 1,
+        "prevShield": 28,
+        "slots": 2,
+        "starts": 572,
+        "twice": 1
+      },
+      {
+        "actedBeforeHit": 1,
+        "afterLostTurn": 1,
+        "away": 123,
+        "beforeEntry": 7,
+        "beforeOwn": 1,
+        "changedPlan": 0,
+        "contact": 442,
+        "drop": 4,
+        "extraContact": 15,
+        "leadRaised": 65,
+        "moreOptions": 18,
+        "rescuersActed": 1,
+        "restored": 3,
+        "starts": 572,
+        "steppedAside": 25,
+        "stoodForOwnTurn": 1,
+        "uprightAtRoundEnd": 2
+      }
+    ],
+    [
+      "ranged",
+      "XMM",
+      "square",
+      "Ref",
+      {
+        "changed": 2,
+        "down": 1,
+        "fatal": 0,
+        "health": 1,
+        "newShield": 34,
+        "paymentOnly": 1,
+        "prevShield": 33,
+        "slots": 1,
+        "starts": 572,
+        "twice": 1
+      },
+      {
+        "actedBeforeHit": 8,
+        "afterLostTurn": 7,
+        "away": 104,
+        "beforeEntry": 6,
+        "beforeOwn": 9,
+        "changedPlan": 127,
+        "contact": 462,
+        "drop": 63,
+        "extraContact": 157,
+        "leadRaised": 58,
+        "lostAgain": 1,
+        "moreOptions": 169,
+        "rescuersActed": 39,
+        "restored": 24,
+        "starts": 572,
+        "steppedAside": 30,
+        "stoodForOwnTurn": 8,
+        "uprightAtRoundEnd": 20
+      }
+    ],
+    [
+      "ranged",
+      "XMM",
+      "alternating",
+      "Cleric",
+      {
+        "changed": 1,
+        "down": 1,
+        "fatal": 0,
+        "health": 1,
+        "newShield": 32,
+        "prevShield": 32,
+        "slots": 0,
+        "starts": 572,
+        "twice": 0
+      },
+      {
+        "away": 129,
+        "beforeEntry": 3,
+        "beforeOwn": 1,
+        "changedPlan": 1,
+        "contact": 440,
+        "drop": 2,
+        "extraContact": 10,
+        "leadRaised": 57,
+        "moreOptions": 15,
+        "rescuersActed": 1,
+        "restored": 1,
+        "starts": 572,
+        "steppedAside": 24,
+        "stoodForOwnTurn": 1,
+        "uprightAtRoundEnd": 0
+      }
+    ],
+    [
+      "ranged",
+      "XMM",
+      "alternating",
+      "Ref",
+      {
+        "changed": 3,
+        "down": 1,
+        "fatal": 0,
+        "health": 2,
+        "newShield": 35,
+        "prevShield": 34,
+        "slots": 1,
+        "starts": 572,
+        "twice": 1
+      },
+      {
+        "actedBeforeHit": 8,
+        "afterLostTurn": 7,
+        "away": 98,
+        "beforeEntry": 8,
+        "beforeOwn": 8,
+        "changedPlan": 134,
+        "contact": 466,
+        "drop": 57,
+        "extraContact": 154,
+        "leadRaised": 54,
+        "moreOptions": 164,
+        "rescuersActed": 34,
+        "restored": 23,
+        "starts": 572,
+        "steppedAside": 34,
+        "stoodForOwnTurn": 8,
+        "uprightAtRoundEnd": 20
+      }
+    ],
+    [
+      "ranged",
+      "MM",
+      "square",
+      "Cleric",
+      {
+        "changed": 3,
+        "down": 2,
+        "fatal": 0,
+        "health": 2,
+        "newShield": 26,
+        "prevShield": 25,
+        "slots": 1,
+        "starts": 572,
+        "twice": 1
+      },
+      {
+        "away": 142,
+        "beforeEntry": 3,
+        "beforeOwn": 1,
+        "changedPlan": 0,
+        "contact": 427,
+        "drop": 1,
+        "extraContact": 13,
+        "leadRaised": 34,
+        "moreOptions": 16,
+        "restored": 1,
+        "starts": 572,
+        "steppedAside": 7,
+        "stoodForOwnTurn": 1,
+        "uprightAtRoundEnd": 1
+      }
+    ],
+    [
+      "ranged",
+      "MM",
+      "square",
+      "Ref",
+      {
+        "changed": 2,
+        "down": 1,
+        "fatal": 0,
+        "health": 1,
+        "newShield": 29,
+        "prevShield": 28,
+        "slots": 1,
+        "starts": 572,
+        "twice": 1
+      },
+      {
+        "actedBeforeHit": 1,
+        "afterLostTurn": 5,
+        "away": 104,
+        "beforeEntry": 4,
+        "beforeOwn": 4,
+        "changedPlan": 144,
+        "contact": 464,
+        "drop": 31,
+        "extraContact": 165,
+        "leadRaised": 24,
+        "moreOptions": 176,
+        "rescuersActed": 21,
+        "restored": 10,
+        "starts": 572,
+        "steppedAside": 15,
+        "stoodForOwnTurn": 4,
+        "uprightAtRoundEnd": 10
+      }
+    ],
+    [
+      "ranged",
+      "MM",
+      "alternating",
+      "Cleric",
+      {
+        "changed": 2,
+        "down": 1,
+        "fatal": 0,
+        "health": 2,
+        "newShield": 26,
+        "prevShield": 26,
+        "slots": 1,
+        "starts": 572,
+        "twice": 0
+      },
+      {
+        "away": 136,
+        "beforeEntry": 1,
+        "beforeOwn": 1,
+        "changedPlan": 0,
+        "contact": 435,
+        "drop": 1,
+        "extraContact": 10,
+        "leadRaised": 26,
+        "moreOptions": 13,
+        "restored": 1,
+        "starts": 572,
+        "steppedAside": 8,
+        "stoodForOwnTurn": 1,
+        "uprightAtRoundEnd": 1
+      }
+    ],
+    [
+      "ranged",
+      "MM",
+      "alternating",
+      "Ref",
+      {
+        "changed": 2,
+        "down": 2,
+        "fatal": 0,
+        "health": 2,
+        "newShield": 32,
+        "prevShield": 32,
+        "slots": 0,
+        "starts": 572,
+        "twice": 0
+      },
+      {
+        "actedBeforeHit": 1,
+        "afterLostTurn": 3,
+        "away": 99,
+        "beforeEntry": 3,
+        "beforeOwn": 5,
+        "changedPlan": 146,
+        "contact": 470,
+        "drop": 31,
+        "extraContact": 163,
+        "leadRaised": 22,
+        "moreOptions": 172,
+        "rescuersActed": 22,
+        "restored": 9,
+        "starts": 572,
+        "steppedAside": 15,
+        "stoodForOwnTurn": 5,
+        "uprightAtRoundEnd": 9
+      }
+    ],
+    [
+      "close",
+      "XMM",
+      "square",
+      "Cleric",
+      {
+        "changed": 3,
+        "down": 2,
+        "fatal": 0,
+        "health": 2,
+        "newShield": 29,
+        "paymentOnly": 1,
+        "prevShield": 28,
+        "slots": 2,
+        "starts": 572,
+        "twice": 1
+      },
+      {
+        "actedBeforeHit": 3,
+        "afterLostTurn": 4,
+        "away": 137,
+        "beforeEntry": 7,
+        "beforeOwn": 6,
+        "changedPlan": 2,
+        "contact": 428,
+        "drop": 19,
+        "extraContact": 42,
+        "leadRaised": 66,
+        "moreOptions": 54,
+        "rescuersActed": 6,
+        "restored": 13,
+        "starts": 572,
+        "steppedAside": 24,
+        "stoodForOwnTurn": 6,
+        "uprightAtRoundEnd": 12
+      }
+    ],
+    [
+      "close",
+      "XMM",
+      "square",
+      "Ref",
+      {
+        "changed": 2,
+        "down": 1,
+        "fatal": 0,
+        "health": 1,
+        "newShield": 32,
+        "paymentOnly": 1,
+        "prevShield": 31,
+        "slots": 1,
+        "starts": 572,
+        "twice": 1
+      },
+      {
+        "actedBeforeHit": 7,
+        "afterLostTurn": 7,
+        "away": 136,
+        "beforeEntry": 6,
+        "beforeOwn": 8,
+        "changedPlan": 37,
+        "contact": 430,
+        "drop": 53,
+        "extraContact": 137,
+        "leadRaised": 52,
+        "lostAgain": 1,
+        "moreOptions": 175,
+        "rescuersActed": 31,
+        "restored": 22,
+        "starts": 572,
+        "steppedAside": 21,
+        "stoodForOwnTurn": 7,
+        "uprightAtRoundEnd": 18
+      }
+    ],
+    [
+      "close",
+      "XMM",
+      "alternating",
+      "Cleric",
+      {
+        "changed": 1,
+        "down": 1,
+        "fatal": 0,
+        "health": 1,
+        "newShield": 33,
+        "prevShield": 33,
+        "slots": 0,
+        "starts": 572,
+        "twice": 0
+      },
+      {
+        "actedBeforeHit": 2,
+        "away": 141,
+        "beforeEntry": 3,
+        "beforeOwn": 3,
+        "changedPlan": 3,
+        "contact": 428,
+        "drop": 14,
+        "extraContact": 36,
+        "leadRaised": 50,
+        "moreOptions": 47,
+        "rescuersActed": 9,
+        "restored": 5,
+        "starts": 572,
+        "steppedAside": 26,
+        "stoodForOwnTurn": 3,
+        "uprightAtRoundEnd": 4
+      }
+    ],
+    [
+      "close",
+      "XMM",
+      "alternating",
+      "Ref",
+      {
+        "changed": 2,
+        "down": 1,
+        "fatal": 0,
+        "health": 1,
+        "newShield": 33,
+        "prevShield": 32,
+        "slots": 1,
+        "starts": 572,
+        "twice": 1
+      },
+      {
+        "actedBeforeHit": 6,
+        "afterLostTurn": 6,
+        "away": 138,
+        "beforeEntry": 8,
+        "beforeOwn": 8,
+        "changedPlan": 34,
+        "contact": 426,
+        "drop": 42,
+        "extraContact": 128,
+        "leadRaised": 45,
+        "moreOptions": 167,
+        "rescuersActed": 22,
+        "restored": 20,
+        "starts": 572,
+        "steppedAside": 22,
+        "stoodForOwnTurn": 8,
+        "uprightAtRoundEnd": 16
+      }
+    ],
+    [
+      "close",
+      "MM",
+      "square",
+      "Cleric",
+      {
+        "changed": 3,
+        "down": 2,
+        "fatal": 0,
+        "health": 2,
+        "newShield": 26,
+        "prevShield": 25,
+        "slots": 1,
+        "starts": 572,
+        "twice": 1
+      },
+      {
+        "actedBeforeHit": 1,
+        "afterLostTurn": 1,
+        "away": 152,
+        "beforeEntry": 3,
+        "beforeOwn": 1,
+        "changedPlan": 1,
+        "contact": 417,
+        "drop": 6,
+        "extraContact": 32,
+        "leadRaised": 34,
+        "moreOptions": 42,
+        "rescuersActed": 3,
+        "restored": 3,
+        "starts": 572,
+        "steppedAside": 6,
+        "stoodForOwnTurn": 1,
+        "uprightAtRoundEnd": 3
+      }
+    ],
+    [
+      "close",
+      "MM",
+      "square",
+      "Ref",
+      {
+        "changed": 2,
+        "down": 1,
+        "fatal": 0,
+        "health": 1,
+        "newShield": 26,
+        "prevShield": 25,
+        "slots": 1,
+        "starts": 572,
+        "twice": 1
+      },
+      {
+        "actedBeforeHit": 2,
+        "afterLostTurn": 4,
+        "away": 141,
+        "beforeEntry": 4,
+        "beforeOwn": 4,
+        "changedPlan": 33,
+        "contact": 427,
+        "drop": 24,
+        "extraContact": 135,
+        "leadRaised": 22,
+        "moreOptions": 177,
+        "rescuersActed": 14,
+        "restored": 10,
+        "starts": 572,
+        "steppedAside": 9,
+        "stoodForOwnTurn": 4,
+        "uprightAtRoundEnd": 9
+      }
+    ],
+    [
+      "close",
+      "MM",
+      "alternating",
+      "Cleric",
+      {
+        "changed": 1,
+        "down": 0,
+        "fatal": 0,
+        "health": 1,
+        "newShield": 24,
+        "prevShield": 24,
+        "slots": 1,
+        "starts": 572,
+        "twice": 0
+      },
+      {
+        "away": 145,
+        "beforeEntry": 1,
+        "beforeOwn": 2,
+        "changedPlan": 2,
+        "contact": 426,
+        "drop": 2,
+        "extraContact": 24,
+        "leadRaised": 25,
+        "moreOptions": 33,
+        "restored": 2,
+        "starts": 572,
+        "steppedAside": 7,
+        "stoodForOwnTurn": 2,
+        "uprightAtRoundEnd": 2
+      }
+    ],
+    [
+      "close",
+      "MM",
+      "alternating",
+      "Ref",
+      {
+        "changed": 2,
+        "down": 1,
+        "fatal": 0,
+        "health": 2,
+        "newShield": 30,
+        "prevShield": 30,
+        "slots": 0,
+        "starts": 572,
+        "twice": 0
+      },
+      {
+        "actedBeforeHit": 3,
+        "afterLostTurn": 3,
+        "away": 140,
+        "beforeEntry": 3,
+        "beforeOwn": 4,
+        "changedPlan": 33,
+        "contact": 429,
+        "drop": 24,
+        "extraContact": 133,
+        "leadRaised": 20,
+        "moreOptions": 173,
+        "rescuersActed": 14,
+        "restored": 10,
+        "starts": 572,
+        "steppedAside": 11,
+        "stoodForOwnTurn": 4,
+        "uprightAtRoundEnd": 9
+      }
+    ]
+  ]
+}

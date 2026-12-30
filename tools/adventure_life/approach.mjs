@@ -75,7 +75,7 @@ const readyLamp = (w, u) => {
   if (cantrip(w.m, "Produce Flame")) return "Produce Flame";
   return null;
 };
-export function scoutAt(u, x, t) {
+export function scoutAt(u, x, t, watch = null) {
   if (t.stop !== "mouth") return { earlier: t.stop };
   board.reset();
   const team = t.crew.map((id) => u.persons.find((w) => w.id === id));
@@ -154,6 +154,7 @@ export function scoutAt(u, x, t) {
     ["watch-chief", "Goblin Boss", [16, 16]],
   ];
   const guards = units
+    .filter(([id]) => !watch || watch.some((r) => r[0] === id && r[1] > 0))
     .filter(([id, n, pos]) => board.line(scout.corner, pos, false, sun))
     .map(([id, n, pos]) => {
       const stat = data.enemies[n][x.edition];
@@ -164,10 +165,13 @@ export function scoutAt(u, x, t) {
         mod: Math.floor((stat.wis - 10) / 2),
       };
     });
-  assert.equal(guards.length, 3);
+  assert.equal(guards.length, watch ? watch.filter((r) => r[1] > 0).length : 3);
+  assert.ok(guards.length > 0);
   const shot = (s, ...args) => face(x.seed, s, "post-entry", ...args);
   const outgoing = scout.chance(guards, front, "out", shot);
-  const report = guards.map(({ at, weapon }) => ({ at, weapon }));
+  const report = guards.map(({ id, at, weapon }) =>
+    watch ? { id, at, weapon } : { at, weapon },
+  );
   const light = members.some((m) => m.light);
   // Only a second, still present rescuer can answer if the scout goes down.
   const support = members
