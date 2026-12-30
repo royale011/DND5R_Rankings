@@ -513,6 +513,8 @@
 
 - [评审 skill 兼容性试用](2026-12-08-review-skill-compatibility.md)记录旧约束的取舍、自动展开与验证；[社区评级与战斗建模调查](2026-12-08-combat-model-research.md)保留果园邻帖、英文项目、公开设计资料及待议方案。
 
+- [社区后续反馈与综合评价目标](2026-12-08-community-feedback-followup.md)核对果园 31–32 楼、Gemini 建议与 Nat 1 Gaming 原帖，区分保留理由、可采纳意见和待验证假设；未修改计分。
+
 - [四阶冒险日](2026-11-30-tier-adventure-days.md)将等级阶段、出版遭遇和相应的五种冒险日关联起来，含多元宇宙挑战。团风和设定改变时应保留原对照。
 - [功能分项与条件突破](2026-11-29-functional-bands.md)分别核对可以直接完成任务、提高成功率及由队友或桌面裁定支持的情形。
 - [DPR 档线的分布校准](2026-11-29-dpr-rank-density.md)与[按职业归档的规则证据](dpr-class-matrix/official/review-evidence/README.md)说明阶段门槛的来源。当前数值以正式发布为准。
