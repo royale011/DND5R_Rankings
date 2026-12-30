@@ -94,9 +94,9 @@ export function lamp(p, fuel, now) {
     if (active() || attempted.has(w.id) || (!extinct && !points)) return false;
     if (!w.a.hp || w.a.dead) return false;
     const dry = !knownWet.has(w.id);
-    const pack = ["Explorer's Pack", "Dungeoneer's Pack"].find((q) =>
-      w.h.held(q),
-    );
+    const pack =
+      ["Explorer's Pack", "Dungeoneer's Pack"].find((q) => w.h.held(q)) ??
+      (w.h.have.get("Torch") === 10 && w.h.held("Tinderbox") ? "Torch" : null);
     const offer = (spell, concentration = false) => {
       if (concentration && w.a.con) return null;
       return u.offer(w, spell);

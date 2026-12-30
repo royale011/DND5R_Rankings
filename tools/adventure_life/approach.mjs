@@ -62,6 +62,7 @@ const cantrip = (m, name) => {
   return false;
 };
 const readyLamp = (w, u) => {
+  if (w.h.held("Torch") && w.h.held("Tinderbox")) return "equipment";
   for (const [n, s] of packs)
     if (
       w.h.held(n) &&
@@ -119,7 +120,7 @@ export function scoutAt(u, x, t, watch = null) {
   });
   u.clock.turn = null;
   const front = scout.leader(members);
-  if (t.mode === "robbed") {
+  if (t.mode === "robbed" && !t.town) {
     assert.ok(
       members.every(
         (m) => !m.mail && m.light !== "equipment" && m.light !== "Light",

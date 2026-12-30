@@ -138,7 +138,14 @@ def verify(raw, entry, old, prior, event, *, offered=None):
             supply, pre, post = light["fuel"]
             donor = light.get("help", {}).get("donor", leader)
             bundle = light.get("help", {}).get("pack", light["carried"])
-            text = kits()[bundle]
+            text = (
+                "Tinderbox"
+                if bundle == "Torch"
+                and dict(roster[donor]["gear"]).get("Torch") == 10
+                and dict(roster[donor]["gear"]).get("Tinderbox")
+                and supply == "Torch"
+                else kits()[bundle]
+            )
             n = (
                 int(re.search(r"(\d+) flasks of \{@item Oil", text)[1])
                 if supply == "Oil"

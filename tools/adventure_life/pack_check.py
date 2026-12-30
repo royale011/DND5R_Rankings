@@ -57,7 +57,9 @@ def touch(x, y):
     return grid.extended(x, y)
 
 
-def witness(r, idx, first, trail, look, prior, z, actors, shipment=None):
+def witness(
+    r, idx, first, trail, look, prior, z, actors, shipment=None, *, current_load=None
+):
     require(
         prior["stop"] == "wolf-released"
         and z["key"] == prior["key"]
@@ -447,6 +449,7 @@ def witness(r, idx, first, trail, look, prior, z, actors, shipment=None):
                             beyond["result"],
                             poolsGone=pool,
                             chiefGone=high,
+                            current_load=current_load,
                             offered=attempt["who"]
                             if attempt and attempt["food"]
                             else None,

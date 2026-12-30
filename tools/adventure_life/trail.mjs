@@ -8,6 +8,7 @@ import assert from "node:assert/strict";
 import { link, root } from "./company.mjs";
 import { continueAt } from "./crossing.mjs";
 import { delivery } from "./dispatch.mjs";
+import { loss, borrow } from "./town_load.mjs";
 const { face } = await link("outpost_gate");
 const { receipt, labelled } = await link("well_dice");
 const objects = JSON.parse(
@@ -46,7 +47,7 @@ function ledger(w) {
     stock: [a.wind, a.rages, a.lay, a.inspire],
   };
 }
-export function journey(u, x, obs, prior) {
+export function journey(u, x, obs, prior, market = null) {
   const { persons, clock, day, seed } = u;
   const { q, actual } = prior;
   const at = () => clock.now - x.arrival;
@@ -147,7 +148,7 @@ export function journey(u, x, obs, prior) {
       w.shield = false;
       w.agathys = false;
       w.h.armorUntil = 0;
-      if (!robbed) w.h.ac = w.kit.baseAC;
+      if (!robbed || market) w.h.ac = w.kit.baseAC;
       else if (w.cls === "Wizard") w.h.ac = 10 + w.a.p.stat[1];
     }
     assert.deepEqual(
@@ -172,24 +173,32 @@ export function journey(u, x, obs, prior) {
   }
   if (robbed) {
     assert.equal(obs.immobile.length, 4);
-    for (const w of crew) {
-      w.h.symbol = null;
-      w.h.have.clear();
-      w.h.revision++;
-      w.h.ammo = 0;
-      w.h.inHand = null;
-      w.h.ac =
-        10 +
-        w.a.p.stat[1] +
-        (w.cls === "Monk"
-          ? w.a.p.stat[4]
-          : w.cls === "Barbarian"
-            ? w.a.p.stat[2]
-            : 0);
-      if (w.h.armorUntil > clock.now)
-        w.h.ac = Math.max(w.h.ac, 13 + w.a.p.stat[1]);
-      w.prone = false;
-    }
+    if (market) {
+      out.town = loss(crew, market);
+      for (const w of crew) {
+        w.prone = false;
+        if (w.h.armorUntil > clock.now)
+          w.h.ac = Math.max(w.h.ac, 13 + w.a.p.stat[1]);
+      }
+    } else
+      for (const w of crew) {
+        w.h.symbol = null;
+        w.h.have.clear();
+        w.h.revision++;
+        w.h.ammo = 0;
+        w.h.inHand = null;
+        w.h.ac =
+          10 +
+          w.a.p.stat[1] +
+          (w.cls === "Monk"
+            ? w.a.p.stat[4]
+            : w.cls === "Barbarian"
+              ? w.a.p.stat[2]
+              : 0);
+        if (w.h.armorUntil > clock.now)
+          w.h.ac = Math.max(w.h.ac, 13 + w.a.p.stat[1]);
+        w.prone = false;
+      }
     tick(
       3,
       "stand",
@@ -238,6 +247,15 @@ export function journey(u, x, obs, prior) {
       // Lower inventory condition only. Do not issue a cash reward for lost goods.
       tick(shop(at()) - at(), "store", null);
       tick(60, "news", null);
+      if (market)
+        borrow(
+          crew,
+          lead,
+          out.town,
+          { ...market, arrival: x.arrival },
+          at,
+          tick,
+        );
     }
     sleep();
     move("junction", 4 * H);

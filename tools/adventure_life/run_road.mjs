@@ -75,6 +75,17 @@ function verify(x, index, role, ruler, versionId) {
   );
   assert.ok(x.rolls.length >= 9);
   assert.equal(x.result === "road-clear", !x.after.every((x) => x[3]));
+  assert.ok(
+    x.foes.every(([, hp, how]) =>
+      hp === 0
+        ? how === "dead"
+        : hp > 0 && ["standing", "unconscious", "escaped"].includes(how),
+    ),
+  );
+  assert.equal(
+    x.result === "robbed",
+    x.foes.some((f) => f[2] === "standing"),
+  );
   assert.ok(x.foes.filter((v) => v[2] === "unconscious").length <= 1);
   assert.ok(x.after.every((r) => r[1] > 0 && r[5] === 1));
 }

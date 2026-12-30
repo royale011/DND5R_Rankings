@@ -25,7 +25,9 @@ from west_geometry import scene
 
 
 # Event order is checked even for journeys with no credited outcomes.
-def audit(r, earlier, f, v, *, poolsGone=(), chiefGone=(), offered=None):
+def audit(
+    r, earlier, f, v, *, poolsGone=(), chiefGone=(), offered=None, current_load=None
+):
     keys = set(["west", "move", "upper"])
     status = Counter(starts=1)
 
@@ -109,7 +111,7 @@ def audit(r, earlier, f, v, *, poolsGone=(), chiefGone=(), offered=None):
         return done("H8/" + ("escaped" if passage["fled"] else high["reason"]))
     keys.add("home")
     end = v["home"]
-    y = account(r, high, gate, pact, stock, end)
+    y = account(r, high, gate, pact, stock, end, current_load=current_load)
     status["released"] = y["freed"]
     status["delivered"] = y["escorted"]
     status["living"] = y["allOriginal"]

@@ -164,7 +164,17 @@ function presence(r, meet, result, opening) {
   }
   return log;
 }
-export function travel(expected, meet, u, r, t, s, openingProof, result) {
+export function travel(
+  expected,
+  meet,
+  u,
+  r,
+  t,
+  s,
+  openingProof,
+  result,
+  kennel = null,
+) {
   assert.equal(stamp(meet), stamp(expected));
   const key = meet.key;
   const entry = { key, prior: stamp(meet), from: meet.post, eligible: false };
@@ -239,7 +249,7 @@ export function travel(expected, meet, u, r, t, s, openingProof, result) {
   );
   if (!captured) return { ...entry, view, contact, stop: contact.result.stop };
   const episode = during(seed, "second-H2", () =>
-    exchange(u, second, view, captured, contact.result),
+    exchange(u, second, view, captured, contact.result, kennel),
   );
   return {
     ...entry,

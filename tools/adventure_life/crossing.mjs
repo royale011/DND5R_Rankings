@@ -13,7 +13,7 @@ const { reach, plan } = await link("well_floor"),
   { ask } = await link("captive_rules");
 const { face } = await link("outpost_gate"),
   { labelled, receipt } = await link("well_dice");
-const closeSupport = process.env.LIFE_FORK === 'close';
+const closeSupport = process.env.LIFE_FORK === "close";
 const visible = (w) => !w.ko && !w.a.incapacitated && w.a.hp > 0 && !w.a.dead;
 const best = (options, skill) =>
   options.slice().sort((x, y) => y.a.p.mod[skill] - x.a.p.mod[skill])[0];
@@ -356,9 +356,14 @@ function after(u, first) {
   }
   function travel(v) {
     const old = decide(v, "unknown", "regular");
-    if (!closeSupport || v.members.some(m => m.word) || !v.members.some(m => m.support)) return old;
+    if (
+      !closeSupport ||
+      v.members.some((m) => m.word) ||
+      !v.members.some((m) => m.support)
+    )
+      return old;
     if (v.phase === "road") return "short";
-    return v.members.some(m => m.hp * 2 <= m.max) ? "regroup" : "pursue";
+    return v.members.some((m) => m.hp * 2 <= m.max) ? "regroup" : "pursue";
   }
   const view = (phase) => ({
     phase,
@@ -405,8 +410,22 @@ function after(u, first) {
 }
 export function continueAt(x) {
   const { u, state } = play(x.index, x.role, x.ruler, x.edition);
-  // The branch is only allowed with a byte-for-byte match of the road record.
-  assert.equal(JSON.stringify(x), JSON.stringify(state));
+  // Early records wrote "dead" for *every* actor without an exit marker.
+  // Only accept the full old rendering of this freshly replayed victory
+  // by the robbers. No other column or combat result may differ.
+  let compared = state;
+  if (
+    state.result === "robbed" &&
+    x.foes.some((f) => f[2] === "dead" && f[1] > 0)
+  ) {
+    compared = {
+      ...state,
+      foes: state.foes.map((f) =>
+        f[2] === "standing" ? f.with(2, "dead") : f,
+      ),
+    };
+  }
+  assert.equal(JSON.stringify(x), JSON.stringify(compared));
   return { u, after: after(u, state) };
 }
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {

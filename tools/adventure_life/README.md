@@ -329,3 +329,20 @@ python -B "$here/pack_evidence.py" "$AID/west-next" next "$LC" "$HOUNDS/kennel-n
 - `defend` 保留原有的防守、保护伤员和撤回判断。`calm` 首次有行动、没有更紧迫的未稳定伤员且看见解链的狼时，可以尝试一次安抚。按敌对劣势。给狼食物的对照只用本人持有的口粮，预先留足此前五天至观察日的个人份额。试用一份时正常扣掉。安抚成功不取消先前已触发的调查。没有从文章热度猜测玩家采用率。
 - 备用组保留两种量距、两版普通怪物和两种路口分工。旧驻守者真实调离后不在同一时刻驻守原地。交接必须从仍可移动的队伍重新行动。新程序只继续已确认能接上的部分，遇到尚未还原的去向保留对应停点。
 - 回执的 `witnesses` 只包含确实有人解链的开局。`pack_evidence.py` 将这些事件与之前的 572 个出发位置一一对齐。只把原先没有的签收和真正护送到村的记录计入累计数，不把调查者到场或敌人倒下折为得分。每项试算独立保留分母，无人行动仍与全部死亡分开。
+
+## 被劫后回村添置装备
+
+沿用战中急救组的原始官道回执。逐一核对原车未签收且四人均被击昏的开局。两种分工已在这批记录上得到相同的路口结果，因此每个条件只运行一份。不要把已从路口分成两队的开局也算进来。
+
+```bash
+export LC="$AID/next" LIFE_ROAD_AID=next LIFE_FORK=ranged
+export WATCH_WORK="$LC/watch-results" RIDGE="$LC/west-results"
+export market="$(mktemp -d)/robbery"
+python -B "$here/town_source.py" "$market"
+python -B "$here/town_check.py" "$market"
+python -B "$here/town_negative.py" "$market"
+```
+
+- 核对前两章的委托、商店、货物和 XPHB 价目后产生 `sites.json`。执行时按物理核分配独立开局。每份 `proof.json` 绑定这批输入和原始结果。读回后得到 `result.json`，再次核对会检查与原文件一致。
+- `empty` 用旧的空库存路径，`worn` 留穿戴物，`bulky` 再留行囊和列明的笨重物件。`small` 和 `advance` 从无装备开始，团队分别最多可赊 10 和 40 金币。`mixed` 按 `bulky` 再给 40 金币上限。所有组均失去零钱。按铜币记实际债务，商店交付才获得用品。不要合并不同裁定的成绩。
+- `dead` 是第一次岗哨原观察点的死亡人次。`packDead` 是发生解链那次继续观察到的死亡人次，含当时已有伤亡，不能相加。`inside` 与 `packInside` 对应未在首次解链处停下的路线与接续新增。整批从官道出发的分母和其中确实被劫的分母另列。见[整备对照](../../docs/work-notes/2026-12-30-life-first.md#一级被劫之后还能做什么)。

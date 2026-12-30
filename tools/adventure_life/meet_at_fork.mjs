@@ -246,7 +246,7 @@ export function resume(
           assert.ok(w.a.hp === w.a.p.hp && w.a.hd === 1);
           assert.equal(w.h.ammo, before[5]);
           assert.deepEqual([...w.h.have], before[6]);
-          if (t.mode !== "robbed") w.h.ac = w.kit.baseAC;
+          if (t.mode !== "robbed" || t.town) w.h.ac = w.kit.baseAC;
           w.h.armorUntil = 0;
           advance(t0, "completed", w.id, before, state(w), done.event.id);
         }

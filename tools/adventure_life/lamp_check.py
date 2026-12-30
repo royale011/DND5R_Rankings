@@ -103,7 +103,14 @@ def examine(row):
             if physical:
                 bundle, was, left = cost
                 require(
-                    bundle in ("Dungeoneer's Pack", "Explorer's Pack")
+                    (
+                        bundle in ("Dungeoneer's Pack", "Explorer's Pack")
+                        or (
+                            bundle == "Torch"
+                            and dict(byId[by]["gear"]).get("Torch") == 10
+                            and dict(byId[by]["gear"]).get("Tinderbox")
+                        )
+                    )
                     and dict(byId[by]["gear"])[bundle] > 0
                     and was == 10 - reserved[by, "Torch"] == left + 1
                     and left >= 0

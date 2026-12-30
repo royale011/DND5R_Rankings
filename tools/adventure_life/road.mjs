@@ -667,7 +667,7 @@ function frame(index, role, ruler, edition) {
     foes: foes.map((x) => [
       x.id,
       x.hp,
-      x.out || "dead",
+      x.out || (x.hp > 0 ? "standing" : "dead"),
       x.eta ?? x.wake ?? null,
       x.pos,
     ]),

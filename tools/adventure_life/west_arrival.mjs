@@ -81,7 +81,8 @@ export function lighting(u, ids, at, wet = null) {
         if (!quote) continue;
         const equip =
           holders.find((e) => e[0] === "Amulet") ??
-          holders.find((e) => e[0].endsWith(" Pack"));
+          holders.find((e) => e[0].endsWith(" Pack")) ??
+          (w.h.town ? holders[0] : undefined);
         if (equip)
           options.push({
             w,
@@ -93,6 +94,22 @@ export function lighting(u, ids, at, wet = null) {
             cast: { req, state, quote },
           });
       }
+    if (
+      w.h.town &&
+      w.h.held("Torch") &&
+      w.h.held("Tinderbox") &&
+      !wet?.has(id) &&
+      (w.spentLight?.get("Torch") ?? 0) < w.h.have.get("Torch")
+    )
+      options.push({
+        w,
+        method: "Torch",
+        carried: "Torch",
+        stock: w.h.have.get("Torch"),
+        seconds: 3600,
+        bright: 20,
+        dim: 40,
+      });
     for (const [name, text] of packs) {
       if (wet?.has(id) || !h.held(name) || !text.includes("Tinderbox"))
         continue;
@@ -223,7 +240,13 @@ export function continueAt(
   };
   const end = (stop) => ({ ...report, stop, at: now() });
   let fork = meeting;
-  if (meeting.status !== "four-returned") assert.deepEqual(old, meeting);
+  const looted = cleared === "after-robbery";
+  if (looted)
+    assert.ok(
+      meeting.mode === "robbed" && !meeting.priorReceipt && !meeting.wagon,
+    );
+  if (meeting.status !== "four-returned" || looted)
+    assert.deepEqual(old, meeting);
   else assert.equal(old.status, "team-at-post");
   // This route first completes the chosen freight journey. Do not also
   // keep the earlier time, untouched tent or a second copy of the wagon.
@@ -237,7 +260,10 @@ export function continueAt(
     ["whole-reunion", "four-returned", "village-return"].includes(fork.status)
   ) {
     const visit = travel(fork, fork, u, r, t, eye, opening, result);
-    if (cleared && fork.status === "whole-reunion") {
+    if (looted) {
+      assert.equal(fork.status, "four-returned");
+      report.retried = visit;
+    } else if (cleared && fork.status === "whole-reunion") {
       assert.ok(
         clear.has(result.stop) &&
           visit.stop === "cleared-return" &&

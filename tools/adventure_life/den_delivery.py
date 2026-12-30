@@ -73,7 +73,7 @@ def check_path(walk, where, grid):
     return walk["p"]
 
 
-def account(raw, opening, entry, terms, exit, row):
+def account(raw, opening, entry, terms, exit, row, *, current_load=None):
     out = Counter(starts=1)
     require(
         not row["eligible"]
@@ -120,6 +120,9 @@ def account(raw, opening, entry, terms, exit, row):
     budget = {}
     for w in living:
         m, n = carry(w["job"])
+        if current_load is not None:
+            m = current_load[w["id"]]
+            require(type(m) is int and 0 <= m <= n, "unverified load")
         budget[w["id"]] = n - m - 700
         burden.append([w["id"], m, n, n - m - 700])
     require(burden == row["carry"], "incorrect load")
@@ -237,7 +240,14 @@ def account(raw, opening, entry, terms, exit, row):
                 require(
                     gear[k].get(v["carried"])
                     and gear[donor].get(pack)
-                    and tag in kits()[pack]
+                    and (
+                        pack == "Torch"
+                        and tag == "Torch"
+                        and gear[donor].get("Tinderbox")
+                        and gear[donor].get(pack) == 10
+                        or pack in kits()
+                        and tag in kits()[pack]
+                    )
                     and donor not in exit["wet"]
                     and pre == post + 1
                     and post >= 0
