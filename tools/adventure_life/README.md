@@ -367,3 +367,19 @@ python -B "$here/support_report.py" "$source13" "$LC" "$traces" "$trial/referenc
 `same` 只抽九个固定位置复查原打法的可重建性。完整旧结果另从既有整批原始记录读取，并对照此前登记的摘要。`linked` 和 `care` 均按两批 572 个开局、两种量距、两题、各八份牧师和生命领域配法以及一份替补实际执行。完整保留三方的角色来源、相同的同伴和逐角色资源。
 
 `triage.json` 采用整数保存每套配法的份额，单位见 `unit`。每个条件的 `starts` 已含分母，`earned12` 除以 12 和该分母得到本题已确认份额。民团以救出一名民兵计一份，完成结盟交付计九份。巨像实际交付计十二份。`triage-pairs.json` 中每组两位标记依次为参评方、普通替补。具体事件只在有观测的地方解释，不能用停止点推定人物死亡或正式成绩。
+
+## 巨像，核实取件前后的交接
+
+从上节 `care` 导出的 572 份完整开局开始。每个开局只取巨像两种量距的 34 条轨迹。工作区仍在同步目录外，主程序与上节共用同一 `PYTHONPATH`、十三级来源和温控入口。
+
+```bash
+python -B "$here/shaft13.py" "$source13" "$LC" "$trial/treated" "$trial/exits"
+python -B "$here/shaft_check.py" "$trial/treated" "$trial/exits" "$trial/verified"
+python -B "$here/retry13.py" "$source13" "$LC" "$trial/treated" "$trial/exits" "$trial/again"
+python -B "$here/retry_check.py" "$trial/treated" "$trial/exits" "$trial/again" "$trial/shaft-retry.json"
+python -B "$here/shaft_negative.py" "$trial/exits" "$trial/verified" "$trial/again"
+```
+
+- 原先的 `triage.json` 在巨像取自 `volunteer_trios`，其中 `safe` 与 `confirmed` 只记录过门。`shaft-return.json` 和 `shaft-retry.json` 单独核了爆炸范围外的存活者、实际过门者和原队缺席者。后两份的 `safe` 为脱险，`crossed` 为过门。同伴数在各自的同一时点扣本人。
+- 取件前遇阻时，`retry13.py` 只对含相应停点的开局重新建立现场。逐份比对原来的行动记录和角色，再允许原队实际救人、支付和重试。每套配法仍占原份额。另一次三环解除魔法在已承诺支付后枚举 20 面，只有这颗骰取精确条件期望，不能把各面当成 20 个开局。`scale` 已包含这一层分母。
+- `sensitivity` 每行依次为量距、批次、对照、分母、确认差、仅让上层未决变化时的两端、再让其余未定后续变化时的两端。后三项各除以该行分母后乘 100 得百分点。只用于理解停点，不是正式区间或统计置信区间。
