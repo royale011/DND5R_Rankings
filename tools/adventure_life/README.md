@@ -383,3 +383,32 @@ python -B "$here/shaft_negative.py" "$trial/exits" "$trial/verified" "$trial/aga
 - 原先的 `triage.json` 在巨像取自 `volunteer_trios`，其中 `safe` 与 `confirmed` 只记录过门。`shaft-return.json` 和 `shaft-retry.json` 单独核了爆炸范围外的存活者、实际过门者和原队缺席者。后两份的 `safe` 为脱险，`crossed` 为过门。同伴数在各自的同一时点扣本人。
 - 取件前遇阻时，`retry13.py` 只对含相应停点的开局重新建立现场。逐份比对原来的行动记录和角色，再允许原队实际救人、支付和重试。每套配法仍占原份额。另一次三环解除魔法在已承诺支付后枚举 20 面，只有这颗骰取精确条件期望，不能把各面当成 20 个开局。`scale` 已包含这一层分母。
 - `sensitivity` 每行依次为量距、批次、对照、分母、确认差、仅让上层未决变化时的两端、再让其余未定后续变化时的两端。后三项各除以该行分母后乘 100 得百分点。只用于理解停点，不是正式区间或统计置信区间。
+
+## 生命领域的余量、返回凭据和长休入口
+
+[核对结果](../../docs/work-notes/2026-12-30-life-repair.md) · [本地单题更正的统计表](../../docs/work-notes/life-repair-20261230/triage.json) · [原始对照](../../docs/work-notes/life-20261230/triage.json)
+
+使用规则已定的十三级两题和同一批人物。首次记录来自 `27de55ee` 的 `care`，下层接续来自 `cacb5b5b`。重建历史对照时按相应提交原样运行。本次重放读取原始签收目录，不使用后来重新生成的同名结果冒充旧证据。当前 `support13.shares` 默认补回可以用掉的余量，`initial_shares` 保留第一次分配。全新试跑应重新生成控制摘要。
+
+下列命令接续本文件十三级的原角色库、同伴和开局。先核对 `source13` 和三份原始记录的指纹。按项目要求使用受监控的物理核，输出放在同步目录外。最后一组不需要重演冒险。
+
+```bash
+export PYTHONPATH="$here:$W/tools/adventure_increment:$W"
+out=$(mktemp -d)
+python -B "$here/shaft_check.py" "$trial/treated" "$trial/exits" "$out/exits"
+python -B "$here/retry_check.py" "$trial/treated" "$trial/exits" "$trial/again" "$out/exits/shaft-retry.json"
+python -B "$here/shaft_negative.py" "$trial/exits" "$out/exits" "$trial/again"
+python -B "$here/shaft_cards.py" "$source13" "$LC" "$trial/treated" "$trial/exits" "$trial/again" "$out/cards.json"
+
+python -B "$here/care_revision.py" "$source13" "$LC" "$trial/treated" "$out/revision"
+python -B "$here/care_summary.py" "$trial/treated" "$trial/aligned" "$out/revision" "$out/summary"
+python -B "$here/care_example.py" "$source13" "$LC" "$trial/treated" "$out/revision" "$out/example.json"
+
+python -B "$here/intervention_compare.py" "$out/opening-history.json"
+python -B -m unittest discover -s tests -p 'test_adventure_life_*.py'
+```
+
+- `shaft_check.outcome` 保留原先的费用、移动和搜索检查。额外按实际行动重建下层名单。独立的 `shaft_cards.py` 用签收卡查移动上限、医药保底、调整值和死亡豁免的光环来源。旧小样单看回执只能看见骰面与总值。两层核对不能互相代替。
+- `care_revision.py` 先查全部已选对象的可用空间，意外发现其他任务受影响时终止，不按预设下标忽略新增问题。改动只触及分配动作，不改变准备和是否发起引导。回放包含该开局的其他配法和量距。先让旧方法在新代码中得到逐项相同的旧证据。新方法用单独的版本标记，记录原版与新版共同的出发条件、第一处分歧和后续整条结果。若程序、类型、装备或策略入口改变，应重新判断复用范围。
+- `care_summary.py` 读取原版与对齐队友的全部开局，分别按配法原份额合回。先重建受影响的原组并核对旧表，随后只替换通过检查的记录。新两表沿用旧列名，`revision` 标明旧表、增量和既有组队分析中受影响的输入。没有改动旧表的版本或摘要。`care_example.py` 在首个确认交付变化的同一原局旁观受伤，确保角色、行动和结果与两份回放逐项一致。
+- 神圣干预历史不明时，直接传入已经过的长休与从交接点逐步推进使用同一入口。已知上次使用而只缺冷却骰时仍按 16 种组合保留原骰面。

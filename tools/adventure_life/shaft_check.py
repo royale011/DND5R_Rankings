@@ -10,6 +10,7 @@ from linked13 import ROLES
 from power_grants import check
 from strength.adventure import blast_corridor, blast_review, choice_giant, exit_masks
 from strength.adventure.chain_catalog import require
+from strength.adventure.rescue_targets import Casualty
 from strength.adventure.validation import digest, encode
 from support_check import MASS, read, table
 from support_report import ordered, profile_trace
@@ -53,6 +54,263 @@ def tally(mask, slot, delivered):
         heroDead=int(bool(dead & hero)),
         allyDead=(dead & ~hero).bit_count(),
         delivered=int(delivered),
+    )
+
+
+def injured(row, maximum):
+    """Reconstruct recorded condition before the first local action, including earlier saves."""
+    hp, stable, dead, passed, failed = row[2], row[4], row[5], row[8], row[9]
+    require(
+        type(hp) is int
+        and 0 <= hp <= maximum
+        and type(stable) is type(dead) is bool
+        and int(hp > 0) + stable + dead <= 1
+        and type(passed) is type(failed) is int
+        and 0 <= passed <= 2
+        and 0 <= failed <= 2
+        and (not (hp or stable or dead) or not (passed or failed)),
+        "injury at entry",
+    )
+    life = Casualty(maximum, max(1, hp), True, character=True)
+    life.hp, life.stable, life.dead = hp, stable, dead
+    life.passed, life.failed = passed, failed
+    return life
+
+
+def audit_ground(leg, post):
+    """Replay only the signed lower-corridor events. No dice, search policy or second turn."""
+    (
+        start,
+        recovered,
+        stop,
+        helper,
+        waited,
+        owner,
+        holder,
+        manifest,
+        bill,
+        mask,
+        events,
+        before,
+        after,
+    ) = post
+    tick, second, third, loose, party = leg
+    require(
+        tick == start and len(before) == len(after) == len(party) == 4, "initial party"
+    )
+    here = {r[0] for r in party if r[1] == "inside" and r[6][2] == 0}
+    outside = {r[0] for r in party if r[1] == "outside"}
+    absent = {r[0] for r in party if r[1] == "absent"}
+    pos = [r[6][0] for r in party]
+    hp = [injured(r, b[1]) for r, b in zip(party, before, strict=True)]
+    require(
+        all(party[i][6] == [-30, 0, 0] and hp[i].hp for i in outside)
+        and all(party[i][6][1:] == [0, 0] and -30 < pos[i] <= 5 for i in here)
+        and not (here & outside)
+        and (helper == -1 or helper in outside),
+        "wrong ground approach",
+    )
+    # The helper is activated for care at the threshold. After returning, a
+    # search can take that SAME person back inside. Both exits need witnesses.
+    if helper >= 0:
+        outside.remove(helper)
+    walkers = sorted(here)
+    local = here | ({helper} if helper >= 0 else set())
+    saved = set()
+    since = {}
+    used = set()
+    hours = 0
+    earlier = start
+    searching = False
+    looked = None
+    steps = set()
+    for at, k, action, *args in events:
+        require(type(k) is int and k in local and type(at) is int, "unavailable person")
+        if action == "look" and not searching:
+            require(k == helper and k in outside and pos[k] == -30, "search departure")
+            outside.remove(k)
+            searching = True
+        require(k not in outside, "already outside")
+        person = hp[k]
+        if at != earlier:
+            if hours:
+                require(at == earlier + hours * 600 + 1, "wait time")
+                hours = 0
+            else:
+                require(at == earlier + 1, "missing round")
+            if earlier > start:
+                require(
+                    all(not hp[i].dying or (earlier, i) in saved for i in here),
+                    "missing death save",
+                )
+            earlier = at
+        if action not in ("wait", "death"):
+            require(person.hp > 0 and not person.dead, "incapacitated")
+        if action == "move":
+            a, b, _, _ = args
+            require(pos[k] == a and (at, k) not in steps, "movement order")
+            steps.add((at, k))
+            require(
+                not any(
+                    i != k
+                    and i not in outside
+                    and not hp[i].dead
+                    and min(a, b) <= pos[i] <= max(a, b)
+                    and pos[i] != a
+                    for i in local
+                ),
+                "blocked passage",
+            )
+            if b < a:
+                require(
+                    not any(hp[i].dying or hp[i].stable for i in here),
+                    "unfinished care",
+                )
+                since.setdefault(k, at - 1)
+            else:
+                require(k == helper and k not in since, "wrong direction")
+                if searching:
+                    require(b == a + 5 and looked == (at, a), "skipped search square")
+            pos[k] = b
+        elif action == "outside":
+            require(
+                pos[k] == -30
+                and args == [since.pop(k, at)]
+                and ((at, k) in steps or (k == helper and not searching)),
+                "exit without movement",
+            )
+            outside.add(k)
+        elif action == "death":
+            face, bonus, new, stable, dead = args
+            require(
+                k in here and (at, k) not in saved and type(bonus) is int,
+                "duplicate death save",
+            )
+            saved.add((at, k))
+            person.death_save(face, bonus)
+            require(
+                [person.hp, person.stable, person.dead] == [new, stable, dead],
+                "death result",
+            )
+        elif action in ("heal", "medicine"):
+            require(
+                k == helper and at not in used and not searching and k not in since,
+                "aid action",
+            )
+            used.add(at)
+            if action == "medicine":
+                patient, face, score = args
+                require(
+                    patient in here
+                    and hp[patient].dying
+                    and type(score) is int
+                    and type(face) is int
+                    and 1 <= face <= 20
+                    and abs(pos[k] - pos[patient]) <= 5,
+                    "medical care",
+                )
+                if score >= 10:
+                    hp[patient].stabilize()
+            else:
+                old, new = args
+                require(
+                    old == [hp[x].hp for x in walkers] and len(new) == len(old),
+                    "changed injury",
+                )
+                for i, u, v in zip(walkers, old, new, strict=True):
+                    if u == v:
+                        continue
+                    require(
+                        hp[i].dying and hp[i].heal(v - u) and hp[i].hp == v,
+                        "unearned healing",
+                    )
+        elif action == "wait":
+            (n,) = args
+            require(
+                k in here
+                and person.stable
+                and not person.dead
+                and not person.hp
+                and not any(hp[i].dying for i in here)
+                and type(n) is int
+                and 1 <= n <= 4,
+                "not stable for wait",
+            )
+            hours = max(hours, n)
+            person.heal(1)
+        elif action in ("look", "second", "third"):
+            require(
+                searching and k == helper and pos[k] == args[0] and k not in since,
+                "search route",
+            )
+            if action == "look":
+                looked = (at, args[0])
+            if action == "second":
+                require(
+                    hp[second].dead
+                    and second in here
+                    and args[1] == second
+                    and pos[second] == pos[k],
+                    "unavailable second",
+                )
+                second = k
+            if action == "third":
+                require(loose == [pos[k], 0, 0], "unavailable third")
+                loose = []
+                third = k
+        else:
+            raise ValueError("unknown corridor action")
+    require(
+        not hours
+        and waited == max((e[3] for e in events if e[2] == "wait"), default=0)
+        and not since
+        and earlier == recovered
+        and events[-1][2] == "outside",
+        "return clock",
+    )
+    require(
+        sorted(outside) == manifest
+        and not loose
+        and (second, third) == (owner, holder)
+        and {second, third} <= outside
+        and all(pos[i] == -30 and hp[i].hp for i in outside)
+        and all(hp[i].dead or i in outside for i in here),
+        "unproven exit",
+    )
+    for life, old, now in zip(hp, before, after, strict=True):
+        require(
+            now[:6] == [life.hp, life.maximum, life.dead, life.stable, *old[4:6]]
+            and old[8:] == now[8:],
+            "ending injury",
+        )
+    # Travel costs and elapsed time for a completed walk were checked by
+    # blast_review.follow. Without supplies there is no trip or crossing.
+    crossed = not bill["missingStores"]
+    require(
+        (
+            crossed
+            or (
+                recovered == stop
+                and not any(bill[k] for k in ("hours", "water", "food"))
+            )
+        )
+        and bill["delivered"] == crossed
+        and bill["pieceOut"] == 1
+        and bill["dead"] == sum(h.dead for h in hp),
+        "unproven delivery",
+    )
+    bits = exit_masks.bits
+    require(
+        mask
+        == [
+            bits(outside),
+            bits(i for i, h in enumerate(hp) if h.hp),
+            bits(i for i, h in enumerate(hp) if h.stable),
+            bits(i for i, h in enumerate(hp) if h.dead),
+            bits(outside) if crossed else 0,
+            bits(absent),
+        ],
+        "return roster",
     )
 
 
@@ -191,6 +449,7 @@ def settle(leg, post, actions, payments):
         ),
         "slot ledger",
     )
+    audit_ground(leg, post)
     return receipts
 
 
@@ -264,6 +523,8 @@ def outcome(key, slot, v):
         and orig[0] == exit_masks.bits(q[0] for q in people if q[1] == "outside")
         and orig[3] == exit_masks.bits(q[0] for q in people if q[5])
         and orig[1] == exit_masks.bits(q[0] for q in people if q[2])
+        and orig[2] == exit_masks.bits(q[0] for q in people if q[4])
+        and orig[5] == exit_masks.bits(q[0] for q in people if q[1] == "absent")
         and (sum(q[7] for q in people) == (0 if loose else 1))
         and (loose or people[b][7]),
         "origin custody",
@@ -289,7 +550,10 @@ def outcome(key, slot, v):
             and new[6] == [old[6][0], 0, 0]
             and old[0:5] == new[0:5]
             and new[5] == notice[7]
-            and new[9] == notice[6],
+            and new[7] == old[7]
+            and new[8] == (0 if new[5] else old[8])
+            and new[9] == notice[6]
+            and new[10:] == old[10:],
             "unpaid fall",
         )
         if new[5]:
@@ -311,7 +575,18 @@ def outcome(key, slot, v):
         require(not orig[0] and (("alone" in v) ^ ("mobileBelow" in v)), "no rescuer")
         extra["noRescuer"] = 1
         if "alone" in v:
+            grounded = [x[0] for x in after[4] if x[1] == "inside" and x[6][2] == 0]
+            require([a[0] for a in v["alone"]] == grounded, "incomplete unaided record")
             for i, rolls, hp, stable, dead in v["alone"]:
+                # With no treatment and zero initial HP the only possible recovery is 1 HP.
+                life = injured(after[4][i], 1)
+                require(life.hp == 0, "mobile at entry")
+                for face in rolls:
+                    life.death_save(face)
+                require(
+                    (life.hp, life.stable, life.dead) == (hp, stable, dead),
+                    "unaided outcome",
+                )
                 require(
                     after[4][i][6][2] == 0
                     and len(rolls) <= 5

@@ -101,11 +101,17 @@ class Opening:
         )
 
     def advance(self, long_rests):
+        advanced = tuple(z.rest(completed_long_rests=long_rests) for z in self.branches)
+        if self.basis in ("mid-20", "mid-20-after-rest", "upgrade", "mid-ordinary"):
+            # Unknown histories describe possible balances, not probability mass.
+            if all(not row.left for row in advanced):
+                return Opening("recovered", (Branch(0, F(1)),))
+            advanced = tuple(dict.fromkeys(advanced))
         return Opening(
             "mid-20-after-rest"
             if self.basis == "mid-20" and long_rests
             else self.basis,
-            tuple(z.rest(completed_long_rests=long_rests) for z in self.branches),
+            advanced,
         )
 
     @property
@@ -213,12 +219,12 @@ def opening(
         )
     if independent and not first_twenty:
         return sure("independent", 0)
-    if elapsed >= cap:
-        return sure("recovered", 0)
     reason = "mid-20" if cap == 8 else "upgrade" if first_twenty else "mid-ordinary"
     # Nearby history narrows the uncertainty at this first observation.
     # Subsequent advance() calls must never reapply a cross-section.
-    return Opening(reason, tuple(Branch(n, None) for n in range(cap - elapsed + 1)))
+    return Opening(reason, tuple(Branch(n, None) for n in range(cap + 1))).advance(
+        elapsed
+    )
 
 
 def reference():

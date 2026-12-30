@@ -91,8 +91,9 @@ def word(p):
     )
 
 
-def shares(people, pool=65):
+def initial_shares(people, pool=65):
     """Treat the unconscious first. The other group receives only the unused remainder."""
+    require(type(pool) is int and 0 <= pool <= 65, "invalid healing pool")
     result = []
     require(len({q.i for q in people}) == len(people), "duplicate patient")
     for down in (True, False):
@@ -110,6 +111,19 @@ def shares(people, pool=65):
             if amount:
                 result.append((q, amount))
                 pool -= amount
+    return result
+
+
+def shares(people, pool=65):
+    """Keep the first pass, its recipients and order. This is still one action."""
+    result = initial_shares(people, pool)
+    remaining = pool - sum(n for _, n in result)
+    for i, (q, assigned) in enumerate(result):
+        if not remaining:
+            break
+        extra = min(remaining, q.life.maximum // 2 - q.hp - assigned)
+        result[i] = (q, assigned + extra)
+        remaining -= extra
     return result
 
 

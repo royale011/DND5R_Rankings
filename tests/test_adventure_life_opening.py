@@ -98,6 +98,28 @@ class InterventionOpening(unittest.TestCase):
         self.assertEqual(reference()["legacyReady"], "3/5")
         self.assertEqual(reference()["conditionalResidual"], [16, 15, 13, 10, 6, 3, 1])
 
+    def test_elapsed_is_a_rest_not_a_new_observation(self):
+        initial = opening(level=20)
+        for n in range(9):
+            direct = opening(level=20, elapsed=n)
+            split = initial.advance(n)
+            with self.subTest(rests=n):
+                self.assertEqual(direct, split)
+                self.assertEqual(direct, initial.advance(n // 2).advance(n - n // 2))
+                for value in (direct, split):
+                    self.assertEqual(value.dues, tuple(range(9 - n)))
+                    self.assertEqual(value.readiness(), F(1) if n == 8 else None)
+                    self.assertEqual(
+                        sum(bool(z.options(20)) for z in value.branches), 1
+                    )
+                    if n:
+                        with self.assertRaises(ValueError):
+                            value.sensitivity(1, 0, later_rests=0)
+                    else:
+                        self.assertEqual(
+                            value.sensitivity(1, 0, later_rests=0), F(3, 5)
+                        )
+
     def test_no_uncertified_use(self):
         wish = dict(uses="grand", usedAt=20, key="w1", rests=1)
         for bad in (
