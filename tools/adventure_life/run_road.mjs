@@ -9,7 +9,7 @@ const out = process.argv[2],
   start = +process.argv[3],
   stop = +process.argv[4];
 const proof = createHash("sha256").update(edition);
-for (const src of ["road", "company", "run_road"])
+for (const src of ["road", "company", "run_road", "acid"])
   proof.update(readFileSync(new URL("./" + src + ".mjs", import.meta.url)));
 const version = proof.digest("hex");
 const departures = JSON.parse(readFileSync(root + "/departure.json"));

@@ -1,6 +1,7 @@
 // 1A road. Scope: from the morning departure until the wagon is out of immediate danger
 // or the Cragmaws win. No inference about the subsequent disposition of the hostage.
 import assert from "node:assert/strict";
+import { corners } from "./acid.mjs";
 import { company, link, data } from "./company.mjs";
 const { reach, plan, validatePosition } = await link("well_floor");
 const { peer, during } = await link("field_picker");
@@ -375,17 +376,22 @@ function frame(index, role, ruler, edition) {
     if (!name || (name === "Produce Flame" && !w.flame && !w.a.bonus))
       return false;
     if (name === "Acid Splash") {
-      // No speculative acid splash on a square with an ally.
-      if (
-        p.some((z) => range(v, z) <= 5) ||
-        (prisoner && range(v, prisoner) <= 5)
-      )
-        return false;
-      assert.ok(u.act(w, name, v.id));
-      for (const b of targets().filter((x) => range(v, x) <= 5)) {
+      const area = corners({
+        source: w,
+        foes: targets(),
+        protectedActors: prisoner ? [...p, prisoner] : p,
+        grid: ruler,
+        unit: 5,
+        initial: v.id,
+      });
+      if (!area || !u.act(w, name, area.targets[0])) return false;
+      const shared = die(w, 6, name, "pool");
+      record(w, "area", [area, shared]);
+      for (const key of area.targets) {
+        const b = foes.find((z) => z.id === key);
         const save = die(b, 20, "acid-save", w.id) + 2;
         record(w, "save", [name, b.id, save, a.p.dc]);
-        if (save < a.p.dc) trim(b, w, die(w, 6, name, b.id), name);
+        if (save < a.p.dc) trim(b, w, shared, name);
       }
       return true;
     }

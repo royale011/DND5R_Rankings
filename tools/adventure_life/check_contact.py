@@ -444,7 +444,7 @@ def original_examples(rows):
                 "stoodForOwnTurn",
             )
         ]
-        == [169, 127, 63, 24, 39, 8],
+        == [168, 126, 63, 24, 39, 8],
         "revisit field comparison",
     )
     item = read("shots-2", 209)[1]["result"]

@@ -357,6 +357,49 @@ export function journey(u, x, obs, prior) {
     // Two companions keep tension while the cutter works. The escort is not a porter.
     const assistants = crew.filter((w) => w !== lead && w.id !== edged.who);
     const lower = assistants.length >= 2;
+    // The height, the injury, and who is still on the path are all known
+    // before anyone cuts. Restrained is not Incapacitated. Keep the spell
+    // if someone else could still pick the lead up on the ground.
+    if (
+      !lower &&
+      lead.a.hp <= 6 &&
+      !crew.some(
+        (q) =>
+          q !== lead &&
+          q.a.hp &&
+          (q.a.lay > 0 ||
+            u.offer(q, "Healing Word") ||
+            u.offer(q, "Cure Wounds")),
+      )
+    ) {
+      u.next(lead);
+      for (const name of ["Cure Wounds", "Healing Word"]) {
+        const slots = lead.a.slots.slice(),
+          before = lead.a.hp;
+        if (!u.act(lead, name, lead.id)) continue;
+        const n = name === "Cure Wounds" ? 8 : 4;
+        const dice = [0, 1].map((i) =>
+          road(n, "snare", "prevent", lead.id, name, i),
+        );
+        const payment = u.receipts.at(-1);
+        const raw = dice[0] + dice[1] + lead.a.p.prime;
+        lead.a.hp = Math.min(lead.a.p.hp, before + raw);
+        tick(6, "before-cut", [
+          lead.id,
+          name,
+          before,
+          slots,
+          dice,
+          lead.a.p.prime,
+          raw,
+          lead.a.hp,
+          lead.a.slots.slice(),
+          payment[8],
+        ]);
+        break;
+      }
+      clock.turn = null;
+    }
     let freed = false;
     for (let i = 1; i <= 10 && !freed; i++) {
       const d = road(20, "snare", "slash", i);

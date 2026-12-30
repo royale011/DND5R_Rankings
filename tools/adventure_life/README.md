@@ -175,3 +175,19 @@ python -B "$here/west_care_negative.py"
 ```
 
 `WEST_PICKUP` 只管撤回时捡起掉落的实物。后续一律读取 `move-*`。只允许在同一地点的照明交接，重返前有证据需要时才允许另一位队员提供燃料和火绒盒。没有补发装备。`west_care_check.py` 先检查原有分母和分组证明，再分开核对三种照护选择、共享物资和已经完成的交易。参数错误、缺席、时钟或身份不符都应中止。`shelter-pooled.json` 是本段总表，可按 [测试](../../tests/test_adventure_life_shelter.py) 把三个公开文件合回并校验摘要。新条件尚未成为正式排名输入。
+
+## 同一版本重建一级的范围效果
+
+上文为早先各步的条件记录。当前分支从官道开始，使用 [范围交点](acid.mjs) 和单一伤害池。旧回执不可直接送入后续。重放顺序仍按本页各节。用新的外部 `LC`，从 `replay.py` 开始到 `shared-first` 以及 `shared-rested` 都要跑，不能只换新程序重做最后一场。对照旧差异时可另设只读的 `BEFORE_AREA`，指向早期 `6c7ab706` 官道批次的工作区。不设仍可复核当前开局，旧差异字段留空。
+
+```bash
+python -B "$here/acid_check.py"
+python -B "$here/area_negative.py"
+python -B "$here/area_legs.py"
+python -B "$here/area_slope.py"
+python -B "$here/area_release.py"
+```
+
+四张格子从同层格线交点展开。法术的射程从施法者量到交点，范围另算。为避免伤及自己人和俘虏，先找安全交点，再按能影响的目标数、原本优先的目标、距离决定。并列时的几何次序只在已有条件相同后使用。射程内的各目标分别豁免，一次施法只掷一份共同伤害。记录是谁施法、谁接受豁免、谁受伤，同行不同身份不能互借资源。同一卷首控制组要用同一批初始身份和种子。历史材料的保留路径见[工作笔记](../../docs/work-notes/2026-12-30-life-first.md)。
+
+`area_release.py` 只向未占用的外部 `area-public` 写出对应统计和指纹。任一量距出现几何冲突，先看全套位置复核。两边共享的错误须两边重建，旧成绩不移用。当前读回器只接收已验证的默认量距。需要真的切换时会中止写出，按[整批选择](../../strength/adventure/grid.md)处理后再单列切换依据。

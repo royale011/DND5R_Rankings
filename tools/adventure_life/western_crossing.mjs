@@ -9,6 +9,7 @@ import { gzipSync, gunzipSync } from "node:zlib";
 import { data, link } from "./company.mjs";
 import { guardSpell } from "./road.mjs";
 import { lamp } from "./lantern.mjs";
+import { corners } from "./acid.mjs";
 import { prepare, assets } from "./west_arrival.mjs";
 const { face } = await link("outpost_gate");
 const { peer } = await link("field_picker");
@@ -531,11 +532,9 @@ export function play(
       "Acid Splash",
     ];
     for (const name of spells) {
-      if (
-        name === "Acid Splash" &&
-        active().some((o) => distance(o.pos, v.point) <= 5)
-      )
-        continue;
+      const acid=name==="Acid Splash";
+      const area=acid&&u.offer(w,name)?corners({source:w,foes:[{id:v.id,pos:v.point}],protectedActors:standing(),grid,initial:v.id}):null;
+      if(acid&&!area)continue;
       if (
         reach >
         (["Eldritch Blast", "Sorcerous Burst"].includes(name) ? 120 : 60)
@@ -555,6 +554,7 @@ export function play(
       )
         continue;
       if (!previous) spend(w, name, v.id);
+      if(acid)emit("area",area);
       if (name === "Produce Flame") {
         u.clock.turn.main = true;
         w.flame = true;

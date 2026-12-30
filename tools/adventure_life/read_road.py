@@ -215,7 +215,10 @@ for j in range(572):
             ]
         )
         if j == 0 and index == 0:
-            basecase = [r["picks"], r["slot"], r["bills"], t["rested"], v["actual"]]
+            # An example at a fixed index can leave immediately or lose the
+            # wagon. Never require, reconstruct or award a rest in that case.
+            require(bool(t.get("rested"))==bool(t["restData"]),"missing or phantom rest")
+            basecase = [r["picks"], r["slot"], r["bills"], t.get("rested"), v["actual"]]
 report = [
     dict(version=k[0], grid=k[1], role=k[2], batch=k[3], **dict(v))
     for k, v in totals.items()

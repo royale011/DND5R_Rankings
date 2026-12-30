@@ -6,6 +6,7 @@ import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { createHash } from "node:crypto";
 import { board } from "./approach.mjs";
+import { corners } from "./acid.mjs";
 import { link } from "./company.mjs";
 import { guardSpell } from "./road.mjs";
 const { peer } = await link("field_picker");
@@ -791,8 +792,20 @@ export function exchange(u, x, s, site, initial) {
         !listed(w, name)
       )
         continue;
-      if (name === "Acid Splash" && living().some((q) => reach(q, v) <= 5))
-        continue;
+      if (name === "Acid Splash") {
+        const area=corners({source:w,foes:present().filter(g=>visible(w,g)),protectedActors:living(),grid,initial:v.id});
+        if(!area)continue;
+        use(name,area.targets[0]);
+        const n=roll(6,name+'-damage','pool');
+        log("area",area,n);
+        for(const g of present().filter(g=>area.footprint.some(t=>t[0]===g.pos[0]&&t[1]===g.pos[1]))){
+           const face=roll(20,name+"-save",g.id);
+           const ok=face+2>=a.p.dc;
+           log("enemy-save",g.id,name,face,2,a.p.dc,n,ok);
+           if(!ok)fall(g,n,name);
+        }
+        return true;
+      }
       if (name === "Produce Flame" && !a.bonus && !w.flame) continue;
       if (name === "Produce Flame" && w.flame) used();
       else {
@@ -802,11 +815,8 @@ export function exchange(u, x, s, site, initial) {
           used();
         }
       }
-      if (["Sacred Flame", "Vicious Mockery", "Acid Splash"].includes(name)) {
-        const recipients =
-          name === "Acid Splash"
-            ? present().filter((q) => reach(q, v) <= 5)
-            : [v];
+      if (["Sacred Flame", "Vicious Mockery"].includes(name)) {
+        const recipients = [v];
         const psychic = name === "Vicious Mockery";
         const n = roll(name === "Sacred Flame" ? 8 : 6, name + "-damage", v.id);
         for (const g of recipients) {
