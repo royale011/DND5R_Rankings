@@ -120,6 +120,53 @@ class Transfer(unittest.TestCase):
         self.assertEqual(len(summary), 56)
         self.assertEqual(len({(*group(x), x["model"]) for x in summary}), 56)
 
+    def test_fit_population_and_scoring_population(self):
+        samples = rows("pair.csv.gz")
+        results = []
+        for original in load("holdout.json")["controls"]:
+            expected = None
+            values = []
+            for group in ("all", "noBard"):
+                pairs = {
+                    q["party"]: q
+                    for q in samples
+                    if q["scope"] == group
+                    and q["task"] == "colossus"
+                    and q["grid"] == original["grid"]
+                    and q["from"] == original["fromPair"]
+                    and "Bard" not in q["party"].split("/")
+                }
+                self.assertEqual(len(pairs), 220)
+                answers = {k: (v["out1"], v["out2"]) for k, v in pairs.items()}
+                if expected is not None:
+                    self.assertEqual(answers, expected)
+                expected = answers
+
+                def pick(label, records=pairs, base=original["fixed"][1]):
+                    return base + sum(
+                        (float(r["out1"]) + float(r["out2"]))
+                        * (
+                            1
+                            if float(r[label]) > 0
+                            else 0
+                            if float(r[label]) < 0
+                            else 0.5
+                        )
+                        for r in records.values()
+                    )
+
+                values.extend([pick("both"), pick("plus")])
+            results.append([*values, pick("total")])
+        self.assertEqual(
+            results,
+            [
+                [327, 323, 322, 325, 322],
+                [327, 320, 324, 326, 330],
+                [326, 325, 321, 326, 339],
+                [317, 317, 319, 320, 320],
+            ],
+        )
+
     def test_separate_archives(self):
         second = load("supplement.json")
         panel = load("life-cells.json")
