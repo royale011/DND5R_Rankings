@@ -3,7 +3,6 @@
 import csv
 import gzip
 import json
-import resource
 import sys
 from collections import Counter, defaultdict
 from fractions import Fraction as F
@@ -20,6 +19,15 @@ from strength.adventure.validation import digest, encode
 
 MODES = ("plain", "mean", "flash", "spent", "far", "hidden")
 COLUMNS = "accept wind uses gain providers self conditional offers".split()
+
+
+def peak_rss():
+    """Optional process diagnostic. Never substitute zero for an unavailable reading."""
+    if sys.platform == "win32":
+        return None
+    import resource
+
+    return resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
 
 
 def archive(positions):
@@ -184,7 +192,7 @@ def rebuild(path, output):
         checks,
         signature,
         tick() - begin,
-        resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
+        peak_rss(),
     )
 
 

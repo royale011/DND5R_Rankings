@@ -1,7 +1,9 @@
 """Check persistent staging without using the live measurement archive."""
 import os
+import shutil
 import tempfile
 import unittest
+from uuid import uuid4
 from pathlib import Path
 from unittest.mock import patch
 
@@ -11,9 +13,16 @@ from strength.storage import checksum, copy_snapshot, write_json
 
 class IndependentSnapshots(unittest.TestCase):
     def setUp(self):
-        work = tempfile.TemporaryDirectory()
-        self.addCleanup(work.cleanup)
-        self.root = Path(work.name)
+        if os.name == 'nt':
+            # In a restricted Windows process the owner-only ACL imposed by
+            # mkdtemp can block the process itself. Inherit this user's temp ACL.
+            self.root = Path(tempfile.gettempdir()) / ('5r-snapshot-' + uuid4().hex)
+            self.root.mkdir()
+            self.addCleanup(shutil.rmtree, self.root)
+        else:
+            work = tempfile.TemporaryDirectory()
+            self.addCleanup(work.cleanup)
+            self.root = Path(work.name)
         self.source = self.root / 'public/local/old/damage.sqlite3'
         self.source.parent.mkdir(parents=True)
         self.source.write_bytes(b'original')
