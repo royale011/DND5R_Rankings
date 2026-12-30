@@ -1,0 +1,96 @@
+# 生命领域的组队、支付和任务接续
+
+这是隔离的复核程序。它能检查能否取得和支付，能推进到一部分实际交付，不能凭此生成新版强度分。读[本轮范围和复核结果](../../docs/work-notes/2026-12-30-life-first.md)。保留原始来源、每个分支的身份、前后余额和同一批同伴。没有将重放次数算成样本量。
+
+## 输入与运行
+
+使用项目 Python 3.12 和 Node 26。下列顺序从仓库根运行。只向同步目录外的全新工作区写入大文件。需本机提供下列三个经核对的依赖，缺少时先按各自原程序重建，不能用空文件代替。
+
+- `ACCOUNT` 指向签收的 `v2.41.4-strength-1d3c266b34a63cca` 的公开资源索引目录。原文按该版读取。
+- `LIFE_V3` 指向[三级同条件组队](../adventure_increment/door_jobs.py)当时生成的 `all.json`。检查摘要及每个独立开局的队友、席位和配法。
+- `MTH` 是[官道与井口运行包](../../strength/adventure/mouth.md)中 `929139e5…` 的已验收目录。只沿用指纹相符的格图、骰流、目标与道路规则，不直接继承四个固定职业、旧装备或他们的进度。
+
+先按现有项目保护程序确认目标卷、整机可用量、进程限制、亲和性、物理核组、温度与占用锁。命令表示被监控的负载。不要在同步目录里创建临时库。Linux 下 `LIFE_CPUS` 是监控程序允许的物理核心列表，用逗号分隔。单进程准备步骤只用一个物理核心。运行时不要启用 Python 的 `-O`。
+
+```bash
+set -eu
+export W="$PWD" PYTHONPATH="$PWD" PYTHONDONTWRITEBYTECODE=1
+export LKEY='Cleric/Life Domain/XPHB' DND5R_SOURCE_ONLY_ROSTER=1
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 UV_THREADPOOL_SIZE=1
+export NODE_OPTIONS=--v8-pool-size=1
+: "${ACCOUNT:?}" "${MTH:?}" "${LIFE_V3:?}" "${LIFE_CPUS:?}"
+export LC="$(mktemp -d)"
+export TMPDIR="$LC"
+here="$W/tools/adventure_life"
+for stage in roster rights edition join_grants schedule companions bind checkseats march
+do
+  python -B "$here/$stage.py"
+done
+node "$here/grants.mjs"
+node "$here/grants_item.mjs"
+node "$here/divine.mjs"
+python -B "$here/divine_history.py"
+python -B "$here/replay.py" "$LIFE_CPUS"
+python -B "$here/negative.py"
+```
+
+## 可以核对什么
+
+1. `roster.py` 逐份查卡、容量、常备和缺口。原投影指纹保留生成时的键顺序，外部清单用规范序列化。两种摘要不能互换。`rights.py` 验证专长投入。`join_grants.py` 只补有依据的法术和准入。材料、机会、效果仍由现场处理。
+2. `schedule.py` 只登记同书、准备窗口 0、库存 0 的起点。`companions.py` 查 13 个本职。每个同伴各按原份额与逐席骰序选择。主角必须遍历全部本级代表份额。一级、二级按牧师本职执行，没有提前取得生命领域。实际接续不重抽。
+3. `bind.py` 和 `verify_lineup.mjs` 核对各级角色和普通替补，依输入逐张检查出场。20 级无历史的全新出发只用于授权检查，不能传到战役。`divine.mjs` 检查已有冷却、付款、共用次数、长短休和非法重放。`divine_history.py` 保留旧份额与分支，区分已确认使用与未知状态。
+4. `march.py` 按本人初始装备生成 1A。保留旧题中已约定的三种施法职业戏法。诗人、术士取印本建议。奇械师与德鲁伊为已有技能选项保留神导术，余下名额各带一个伤害戏法。普通替补用项目核过的装备包和 d8 生命骰。法师护甲实际支付。圣徽不代替钻石。
+5. `replay.py` 逐个开局运行官道、接续和交付。四人同场。两种量距、两个怪物版本、两个参评身份共用每个开局。只在分队交车和全队先交车的分支将行动接到 [AdventureSession](../../strength/adventure/session.mjs) 的货物验收，按货物所有权、地点、实际接收和时间验收。未验收支路不能按失败填入。每个续跑必须匹配此前的完整记录。输出 `road.json` 和 `receipt-1a.csv`。用新目录独立复核时分别比较这两份结果。
+6. 运行覆盖有明确边界。当前只核实已接通的武器、施法、伤害、急救、俘虏、追踪、资源和分工。未完整接通其余战术、武器精通、其他敌人及接续的所有恢复机会。临时程序不能用来声称职业只有这些做法。被劫后缺少物品归属时，不把装备和法术书凭空补回。
+7. 继续到官道后续时，`trail.mjs` 读取同一批次的照料、出发和交付记录，核对本人装备、照明、货款、休息和行军。只有实际到达才由 `approach.mjs` 核查过溪、观察和探路时的可选应援。首次交锋用 `contact.mjs` 延续本人及原队的状态，`check_contact.py` 从另一侧核先攻、每一步斜格价、占格、支付、治疗和本轮结果。`contact.json` 与 `contact-inputs.json.gz` 分别为汇总与逐项凭据指纹。首轮结束不能替代最终任务结果。
+8. `negative.py` 在内存中复制两条实际交战记录，核查错误付款、错误环位、跨人施法、错误来源、超额移动、错误治疗量和反应时点。故障样本不写入任何回执。
+
+## 二十级干预与接应
+
+先按上文核对人物。一个工作目录只放一版程序的输出。以下步骤按上文同一用户、资源限制、目录和物理核执行，机器繁忙或温度超限时由外层守护暂停。不要把环境变量指向发布库的写入目录。大批量运行需要使用现有的[资源保护入口](../adventure_increment/guard.py)或同等的本机保护。
+
+1. `history_forms.py` 按逐级表与既有历史验证六套实质配法。旧就绪字段只用来对照旧表，不是行动频率。只有同一段内确定没有长休，才可以让所有正的剩余长休数共用当段的动作选择。接下来的恢复仍须按个人实际余数。设 `PHASE=$LC/history-first`，新建空目录，运行 `python -B "$here/history_forms.py"`、`node "$here/history_funds.mjs"` 和 `node "$here/check_decision.mjs"`。
+2. 4D 的第 7 室用 `python -B "$here/riddle_run.py" riddle-main` 和 `python -B "$here/riddle_check.py" riddle-main`。先看是否已知、是否有契主能答，再看能否支付。明确与含糊答复是互斥的外部条件。核验时只认实际开启和逐人穿越。已经拒绝的错误拼写文件不需要重建。
+3. 在 `$PHASE` 先建空的 `guarded` 子目录。王座运行 `python -B "$here/crown_replay.py" guarded 0 572` 和 `python -B "$here/crown_check.py" guarded`。原始引擎版本和角色表都由 [crown.py](../adventure_exact/crown.py) 给出。它保留最初任务的原始控制组。另一个对照只改变反制后的用招，见下文。
+4. 重建 4E 的原始场景，三种伤员应对方式和接续条件。表中 Bard 是固定席位的旧编号。实际身份、施法与付款按每次真正创建的人物。普通替补没有牧师或诗人的授权。此处使用同一套法师、圣武士、游荡者队友和原先的 144 个开局，只适用于固定队对照。
+
+```bash
+python -B "$here/bell_source.py"
+python -B "$here/bell_stage.py" check-e report-only
+python -B "$here/bell_stage.py" check-f
+python -B "$here/history_controls.py" check-d
+python -B "$here/after_balcony.py" check-g
+python -B "$here/contact_owner.py" check-h
+python -B "$here/bell_decision.py" check-i
+mkdir "$PHASE/check-d/throne/terminal"
+node "$PHASE/check-d/throne/king.mjs" terminal 0 572
+mv "$PHASE/check-d/throne/terminal" "$PHASE/terminal"
+python -B "$here/crown_check.py" terminal
+for pair in chapter-proof/check-d chapter-react/check-e chapter-window/check-f chapter-care/check-g chapter-self/check-h chapter-plan/check-i
+do
+  sample="${pair%/*}"
+  program="${pair#*/}"
+  python -B "$here/bell_batch.py" "$sample" "$program" updated chapter release 0 144
+  python -B "$here/bell_check.py" "$sample" "$program" chapter 144
+done
+python -B "$here/history_verify.py"
+python -B "$here/episode_pairs.py"
+python -B "$here/bell_compare.py"
+python -B "$here/bell_evidence.py"
+python -B "$here/episode_preference.py"
+node "$here/ritual_tail.mjs"
+python -B "$here/bell_controls.py" check-e chapter-react
+python -B "$here/bell_controls.py" check-f chapter-window
+python -B "$here/bell_controls.py" check-h chapter-self
+python -B "$here/bell_controls.py" check-i chapter-plan
+```
+
+- `check-d` 延续原来反复尝试的处理。`check-e` 只凭亲眼看见疗效或清醒伤者的报告恢复判断。`check-f` 也允许倒地者已经过了自己下一回合时，旁人再考虑一次救人。三个条件都要实际支付。在新机会出现之前，连续查询不会重新开放同一动作。`control-patches.json` 只恢复两份旧程序的已知差异，应用前后都检查源码摘要，不能用来改正式程序。
+- `check-g` 允许阳台战后由同伴接手，按伤势决定如何安排既有的短休机会。`check-h` 另核接触者同时付费。没有拆除的半位面不算通过。亲手付款时能否自己或带人继续行动还要单独核实。
+- `check-i` 保留同样的合法选项。法师开场就打算用预警术时，依据之前亲见的伤害、伤员状态、敌方额外攻击和同伴接手窗口决定是否先动用九环位。角色提出的优先顺序仍要通过合法性与实际付款核验。`episode_preference.py` 核对第一次执行差异有没有提前读入后续行动。
+- `bell_controls.py` 只在确定已到达并已消耗唯一钟琴次数时，更换传奇抗性裁定。保持原来实际观察到的豁免，不推断改用其他压力打法的效果。先在逐次距离计算中对照两种斜格成本，再重跑存在不同读数的整个开局及两组不变开局。任何实质几何冲突需要先隔离整批，复验后按约定统一切换。不能从有利结果反选量距。
+- `bell_batch.py` 的首尾是开局下标，含首不含尾。一次完整读回要覆盖 0 到 143，包括未进入内室者。崩溃后只接收已验身份、来源、种子和 25 份人物状态的完整记录，暂存半包要隔离后重试。开局数、配法份额和真实行动不因恢复而增加。
+
+## 一级路口的另一种分工
+
+先保留原先四人官道、分队及洞口的实走回执。用 `python -B "$here/fork_replay.py" near-travel` 从路口重新起算，`python -B "$here/fork_pairs.py"` 按同一批人核对到洞口首轮。分支只读取角色当前可用的治疗来源。真正到达后再查伤员位置、出手顺序、移动、视线、付款与生效。已选择先探路仍然可能交货，不判定送货失败。
