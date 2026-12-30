@@ -509,6 +509,8 @@
 - [现行官方同阶参照](score-interpretation.md#综合档位与临界)说明 143 个官方子职的权重、最高同分组与越界处理。[初版参照](2026-12-04-overall-percentiles.md)保留历史读数。
 - [如何重建和调整计算](../../strength/README.md)分别说明已有任务调权、资源变化、场景重放和新增规则。[DPR 冷建验收](damage-source-rebuild/README.md)提供真实动作与费用的逐值对照。[功能冷建验收](function-source-rebuild/README.md)记录从空目录还原的冒险日、岗位、独立受控题及对应队友。
 
+- [评测回到 5R 主目录](2026-12-30-working-directory.md)记录评测分支接续、换机核对及历史 DPR 校准表的来源。
+
 - [Nextcloud 下的计算副本](2026-12-06-nextcloud-snapshots.md)记录需要独立复制的输入、校验方法和硬链接修复。
 
 ## 为什么采用这些标准
