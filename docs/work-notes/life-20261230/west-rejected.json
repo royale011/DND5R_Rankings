@@ -1,0 +1,662 @@
+{
+  "affectedOpenings": 475,
+  "eligible": false,
+  "rows": [
+    [
+      "no-stop",
+      "ranged",
+      "XMM",
+      "square",
+      "Cleric",
+      {
+        "attempts": 335,
+        "automatic": 3,
+        "changedSave": 145,
+        "collision": 241,
+        "correctedOnly": 8,
+        "deathsChanged": 8,
+        "otherSaved": 106,
+        "outcomeChanged": 17,
+        "priorOnly": 6,
+        "skipped": 237,
+        "subjects": 335
+      }
+    ],
+    [
+      "no-stop",
+      "ranged",
+      "XMM",
+      "square",
+      "Ref",
+      {
+        "attempts": 268,
+        "automatic": 4,
+        "changedSave": 74,
+        "collision": 141,
+        "correctedOnly": 4,
+        "deathsChanged": 7,
+        "otherSaved": 59,
+        "outcomeChanged": 10,
+        "priorOnly": 3,
+        "skipped": 304,
+        "subjects": 200
+      }
+    ],
+    [
+      "no-stop",
+      "ranged",
+      "XMM",
+      "alternating",
+      "Cleric",
+      {
+        "attempts": 328,
+        "automatic": 4,
+        "changedSave": 123,
+        "collision": 232,
+        "correctedOnly": 5,
+        "deathsChanged": 8,
+        "otherSaved": 87,
+        "outcomeChanged": 13,
+        "priorOnly": 7,
+        "skipped": 244,
+        "subjects": 324
+      }
+    ],
+    [
+      "no-stop",
+      "ranged",
+      "XMM",
+      "alternating",
+      "Ref",
+      {
+        "attempts": 279,
+        "automatic": 4,
+        "changedSave": 85,
+        "collision": 165,
+        "correctedOnly": 3,
+        "deathsChanged": 6,
+        "otherSaved": 65,
+        "outcomeChanged": 8,
+        "priorOnly": 4,
+        "skipped": 293,
+        "subjects": 226
+      }
+    ],
+    [
+      "no-stop",
+      "ranged",
+      "MM",
+      "square",
+      "Cleric",
+      {
+        "attempts": 473,
+        "automatic": 7,
+        "changedSave": 190,
+        "collision": 331,
+        "correctedOnly": 9,
+        "deathsChanged": 5,
+        "otherSaved": 135,
+        "outcomeChanged": 22,
+        "priorOnly": 12,
+        "skipped": 99,
+        "subjects": 464
+      }
+    ],
+    [
+      "no-stop",
+      "ranged",
+      "MM",
+      "square",
+      "Ref",
+      {
+        "attempts": 426,
+        "automatic": 3,
+        "changedSave": 153,
+        "collision": 253,
+        "correctedOnly": 5,
+        "deathsChanged": 10,
+        "otherSaved": 106,
+        "outcomeChanged": 12,
+        "priorOnly": 5,
+        "skipped": 146,
+        "subjects": 362
+      }
+    ],
+    [
+      "no-stop",
+      "ranged",
+      "MM",
+      "alternating",
+      "Cleric",
+      {
+        "attempts": 460,
+        "automatic": 5,
+        "changedSave": 183,
+        "collision": 320,
+        "correctedOnly": 7,
+        "deathsChanged": 6,
+        "otherSaved": 130,
+        "outcomeChanged": 17,
+        "priorOnly": 9,
+        "skipped": 112,
+        "subjects": 447
+      }
+    ],
+    [
+      "no-stop",
+      "ranged",
+      "MM",
+      "alternating",
+      "Ref",
+      {
+        "attempts": 422,
+        "automatic": 2,
+        "changedSave": 134,
+        "collision": 257,
+        "correctedOnly": 8,
+        "deathsChanged": 6,
+        "otherSaved": 96,
+        "outcomeChanged": 14,
+        "priorOnly": 5,
+        "skipped": 150,
+        "subjects": 347
+      }
+    ],
+    [
+      "no-stop",
+      "close",
+      "XMM",
+      "square",
+      "Cleric",
+      {
+        "attempts": 326,
+        "automatic": 3,
+        "changedSave": 138,
+        "collision": 233,
+        "correctedOnly": 7,
+        "deathsChanged": 7,
+        "otherSaved": 101,
+        "outcomeChanged": 14,
+        "priorOnly": 5,
+        "skipped": 246,
+        "subjects": 323
+      }
+    ],
+    [
+      "no-stop",
+      "close",
+      "XMM",
+      "square",
+      "Ref",
+      {
+        "attempts": 233,
+        "automatic": 4,
+        "changedSave": 73,
+        "collision": 129,
+        "correctedOnly": 6,
+        "deathsChanged": 3,
+        "otherSaved": 55,
+        "outcomeChanged": 9,
+        "priorOnly": 2,
+        "skipped": 339,
+        "subjects": 186
+      }
+    ],
+    [
+      "no-stop",
+      "close",
+      "XMM",
+      "alternating",
+      "Cleric",
+      {
+        "attempts": 316,
+        "automatic": 5,
+        "changedSave": 121,
+        "collision": 226,
+        "correctedOnly": 6,
+        "deathsChanged": 7,
+        "otherSaved": 86,
+        "outcomeChanged": 14,
+        "priorOnly": 7,
+        "skipped": 256,
+        "subjects": 316
+      }
+    ],
+    [
+      "no-stop",
+      "close",
+      "XMM",
+      "alternating",
+      "Ref",
+      {
+        "attempts": 238,
+        "automatic": 4,
+        "changedSave": 83,
+        "collision": 150,
+        "correctedOnly": 5,
+        "deathsChanged": 6,
+        "otherSaved": 60,
+        "outcomeChanged": 9,
+        "priorOnly": 3,
+        "skipped": 334,
+        "subjects": 209
+      }
+    ],
+    [
+      "no-stop",
+      "close",
+      "MM",
+      "square",
+      "Cleric",
+      {
+        "attempts": 464,
+        "automatic": 7,
+        "changedSave": 191,
+        "collision": 326,
+        "correctedOnly": 8,
+        "deathsChanged": 4,
+        "otherSaved": 134,
+        "outcomeChanged": 20,
+        "priorOnly": 12,
+        "skipped": 108,
+        "subjects": 459
+      }
+    ],
+    [
+      "no-stop",
+      "close",
+      "MM",
+      "square",
+      "Ref",
+      {
+        "attempts": 398,
+        "automatic": 2,
+        "changedSave": 139,
+        "collision": 239,
+        "correctedOnly": 3,
+        "deathsChanged": 4,
+        "otherSaved": 95,
+        "outcomeChanged": 9,
+        "priorOnly": 5,
+        "skipped": 174,
+        "subjects": 342
+      }
+    ],
+    [
+      "no-stop",
+      "close",
+      "MM",
+      "alternating",
+      "Cleric",
+      {
+        "attempts": 456,
+        "automatic": 5,
+        "changedSave": 183,
+        "collision": 319,
+        "correctedOnly": 8,
+        "deathsChanged": 5,
+        "otherSaved": 128,
+        "outcomeChanged": 18,
+        "priorOnly": 9,
+        "skipped": 116,
+        "subjects": 447
+      }
+    ],
+    [
+      "no-stop",
+      "close",
+      "MM",
+      "alternating",
+      "Ref",
+      {
+        "attempts": 393,
+        "automatic": 0,
+        "changedSave": 124,
+        "collision": 241,
+        "correctedOnly": 7,
+        "deathsChanged": 5,
+        "otherSaved": 88,
+        "outcomeChanged": 11,
+        "priorOnly": 3,
+        "skipped": 179,
+        "subjects": 325
+      }
+    ],
+    [
+      "stopover",
+      "ranged",
+      "XMM",
+      "square",
+      "Cleric",
+      {
+        "attempts": 335,
+        "automatic": 5,
+        "changedSave": 152,
+        "collision": 243,
+        "correctedOnly": 8,
+        "deathsChanged": 7,
+        "otherSaved": 108,
+        "outcomeChanged": 19,
+        "priorOnly": 8,
+        "skipped": 237,
+        "subjects": 338
+      }
+    ],
+    [
+      "stopover",
+      "ranged",
+      "XMM",
+      "square",
+      "Ref",
+      {
+        "attempts": 268,
+        "automatic": 6,
+        "changedSave": 78,
+        "collision": 149,
+        "correctedOnly": 5,
+        "deathsChanged": 3,
+        "otherSaved": 61,
+        "outcomeChanged": 13,
+        "priorOnly": 7,
+        "skipped": 304,
+        "subjects": 216
+      }
+    ],
+    [
+      "stopover",
+      "ranged",
+      "XMM",
+      "alternating",
+      "Cleric",
+      {
+        "attempts": 328,
+        "automatic": 5,
+        "changedSave": 127,
+        "collision": 236,
+        "correctedOnly": 6,
+        "deathsChanged": 6,
+        "otherSaved": 88,
+        "outcomeChanged": 13,
+        "priorOnly": 6,
+        "skipped": 244,
+        "subjects": 327
+      }
+    ],
+    [
+      "stopover",
+      "ranged",
+      "XMM",
+      "alternating",
+      "Ref",
+      {
+        "attempts": 279,
+        "automatic": 5,
+        "changedSave": 82,
+        "collision": 158,
+        "correctedOnly": 6,
+        "deathsChanged": 3,
+        "otherSaved": 59,
+        "outcomeChanged": 8,
+        "priorOnly": 2,
+        "skipped": 293,
+        "subjects": 224
+      }
+    ],
+    [
+      "stopover",
+      "ranged",
+      "MM",
+      "square",
+      "Cleric",
+      {
+        "attempts": 473,
+        "automatic": 7,
+        "changedSave": 195,
+        "collision": 329,
+        "correctedOnly": 10,
+        "deathsChanged": 5,
+        "otherSaved": 138,
+        "outcomeChanged": 22,
+        "priorOnly": 11,
+        "skipped": 99,
+        "subjects": 462
+      }
+    ],
+    [
+      "stopover",
+      "ranged",
+      "MM",
+      "square",
+      "Ref",
+      {
+        "attempts": 426,
+        "automatic": 5,
+        "changedSave": 148,
+        "collision": 246,
+        "correctedOnly": 7,
+        "deathsChanged": 6,
+        "otherSaved": 101,
+        "outcomeChanged": 17,
+        "priorOnly": 8,
+        "skipped": 146,
+        "subjects": 360
+      }
+    ],
+    [
+      "stopover",
+      "ranged",
+      "MM",
+      "alternating",
+      "Cleric",
+      {
+        "attempts": 460,
+        "automatic": 5,
+        "changedSave": 186,
+        "collision": 320,
+        "correctedOnly": 8,
+        "deathsChanged": 5,
+        "otherSaved": 131,
+        "outcomeChanged": 17,
+        "priorOnly": 8,
+        "skipped": 112,
+        "subjects": 445
+      }
+    ],
+    [
+      "stopover",
+      "ranged",
+      "MM",
+      "alternating",
+      "Ref",
+      {
+        "attempts": 422,
+        "automatic": 3,
+        "changedSave": 126,
+        "collision": 248,
+        "correctedOnly": 8,
+        "deathsChanged": 3,
+        "otherSaved": 88,
+        "outcomeChanged": 14,
+        "priorOnly": 5,
+        "skipped": 150,
+        "subjects": 346
+      }
+    ],
+    [
+      "stopover",
+      "close",
+      "XMM",
+      "square",
+      "Cleric",
+      {
+        "attempts": 326,
+        "automatic": 5,
+        "changedSave": 144,
+        "collision": 235,
+        "correctedOnly": 7,
+        "deathsChanged": 6,
+        "otherSaved": 101,
+        "outcomeChanged": 17,
+        "priorOnly": 8,
+        "skipped": 246,
+        "subjects": 327
+      }
+    ],
+    [
+      "stopover",
+      "close",
+      "XMM",
+      "square",
+      "Ref",
+      {
+        "attempts": 233,
+        "automatic": 5,
+        "changedSave": 71,
+        "collision": 133,
+        "correctedOnly": 5,
+        "deathsChanged": 0,
+        "otherSaved": 52,
+        "outcomeChanged": 7,
+        "priorOnly": 2,
+        "skipped": 339,
+        "subjects": 196
+      }
+    ],
+    [
+      "stopover",
+      "close",
+      "XMM",
+      "alternating",
+      "Cleric",
+      {
+        "attempts": 316,
+        "automatic": 6,
+        "changedSave": 124,
+        "collision": 232,
+        "correctedOnly": 6,
+        "deathsChanged": 6,
+        "otherSaved": 86,
+        "outcomeChanged": 13,
+        "priorOnly": 6,
+        "skipped": 256,
+        "subjects": 321
+      }
+    ],
+    [
+      "stopover",
+      "close",
+      "XMM",
+      "alternating",
+      "Ref",
+      {
+        "attempts": 238,
+        "automatic": 5,
+        "changedSave": 82,
+        "collision": 146,
+        "correctedOnly": 7,
+        "deathsChanged": 3,
+        "otherSaved": 57,
+        "outcomeChanged": 11,
+        "priorOnly": 4,
+        "skipped": 334,
+        "subjects": 210
+      }
+    ],
+    [
+      "stopover",
+      "close",
+      "MM",
+      "square",
+      "Cleric",
+      {
+        "attempts": 464,
+        "automatic": 7,
+        "changedSave": 196,
+        "collision": 326,
+        "correctedOnly": 9,
+        "deathsChanged": 4,
+        "otherSaved": 137,
+        "outcomeChanged": 20,
+        "priorOnly": 11,
+        "skipped": 108,
+        "subjects": 460
+      }
+    ],
+    [
+      "stopover",
+      "close",
+      "MM",
+      "square",
+      "Ref",
+      {
+        "attempts": 398,
+        "automatic": 3,
+        "changedSave": 136,
+        "collision": 232,
+        "correctedOnly": 5,
+        "deathsChanged": 3,
+        "otherSaved": 92,
+        "outcomeChanged": 13,
+        "priorOnly": 7,
+        "skipped": 174,
+        "subjects": 338
+      }
+    ],
+    [
+      "stopover",
+      "close",
+      "MM",
+      "alternating",
+      "Cleric",
+      {
+        "attempts": 456,
+        "automatic": 5,
+        "changedSave": 187,
+        "collision": 320,
+        "correctedOnly": 8,
+        "deathsChanged": 5,
+        "otherSaved": 130,
+        "outcomeChanged": 17,
+        "priorOnly": 8,
+        "skipped": 116,
+        "subjects": 447
+      }
+    ],
+    [
+      "stopover",
+      "close",
+      "MM",
+      "alternating",
+      "Ref",
+      {
+        "attempts": 393,
+        "automatic": 0,
+        "changedSave": 120,
+        "collision": 234,
+        "correctedOnly": 7,
+        "deathsChanged": 2,
+        "otherSaved": 84,
+        "outcomeChanged": 14,
+        "priorOnly": 6,
+        "skipped": 179,
+        "subjects": 326
+      }
+    ]
+  ],
+  "witness": {
+    "no-stop": [
+      "ranged",
+      4,
+      1,
+      "964924b21c57f0b286b06ef9a7243b1d2150d721bde9ceb0590e700ed7a7d94a",
+      "eb6ddd0e3f6c21aaaf19d53e501dc9ec0eafaaee32bc0befc9d8914f25deca99"
+    ],
+    "stopover": [
+      "ranged",
+      5,
+      1,
+      "7957ad587c31ec285715c04b2266b102d39a1060b8ba7d622614462e3e749665",
+      "7e7f30f06b3e3421f30d7d9cf191ec4dfefcd6e07425d343889df722b9ec03d0"
+    ]
+  }
+}

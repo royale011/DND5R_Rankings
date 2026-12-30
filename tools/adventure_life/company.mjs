@@ -17,6 +17,10 @@ const { Dice } = await link("native");
 export const data = read("supplies"),
   roster = read("lineup");
 const channels = ["slot", "cantrip"];
+const dancing = {
+  level: 0,
+  rule: "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/87",
+};
 export function pricedSymbol(holder, item, component) {
   const priced = data.spells.Bless.components.m;
   return (
@@ -150,7 +154,12 @@ export function company(j, role) {
     });
   function offer(who, name) {
     const { m, id, a } = who;
-    const rule = name === "Guidance" ? { level: 0 } : data.spells[name];
+    const rule =
+      name === "Dancing Lights"
+        ? dancing
+        : name === "Guidance"
+          ? { level: 0 }
+          : data.spells[name];
     assert.ok(rule);
     if (who.ko || a.dead || a.hp <= 0) return null;
     const lane = rule.level === 0 ? "cantrip" : "slot";
@@ -201,7 +210,11 @@ export function company(j, role) {
         cost.printRef.sourceId,
         "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/171",
       );
-    else assert.equal(cost.printRef.sourceId, data.spells[name].rule);
+    else
+      assert.equal(
+        cost.printRef.sourceId,
+        name === "Dancing Lights" ? dancing.rule : data.spells[name].rule,
+      );
     assert.ok(!clock.turn[cost.channel]);
     assert.ok(cost.route !== "slot" || !a.slotTurn);
     assert.ok(m.io.commit(request, token));

@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "alternating": {
+      "alarms": 8098,
+      "balances": 9964,
+      "replayed": 5784,
+      "steps": 103810
+    },
+    "square": {
+      "alarms": 7483,
+      "balances": 10079,
+      "replayed": 5846,
+      "steps": 103027
+    }
+  },
+  "eligible": false,
+  "primary": "square",
+  "quarantined": {}
+}

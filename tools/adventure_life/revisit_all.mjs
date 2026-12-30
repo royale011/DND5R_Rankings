@@ -29,7 +29,7 @@ const state = (w) => [
   w.a.inspire,
   w.a.temp,
 ];
-function afterTown(meet, u, r) {
+export function afterTown(meet, u, r) {
   const actual = structuredClone(meet);
   const crew = u.persons;
   const h = u.party.rests;

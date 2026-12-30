@@ -119,3 +119,28 @@ python -B "$here/watch_negative.py"
 `ranged` 沿用坚持远程接应的分工，`close` 也允许先按近行计划分工。重放前段逐个检查原始凭据，守卫使用原来在场者的状态。回头报信的守卫去和回分别付时。另一次访问有自己的骰序，已掌握的位置和发生过的代价继续有效。到过现场却无法确认后续的记录保持自己的状态，不能改成重新开局。
 
 主体、本职和替补在一级没有第三条领域轨迹。交货台账和接应实况分开。名单、射角、武器、移动、护盾、按回合支付、出图位置、长休轮值、物品归属、再出发条件以及同一台账的拒绝例均按真实场次检查。适用范围和不能从中推出的结论见[本轮笔记](../../docs/work-notes/2026-12-30-life-first.md)。
+
+## 西路岩架和照明
+
+沿用签收后的两种分工、真实抵达与会合。新建外部目录，按上文的进程保护要求逐条执行。每次只改变一个可见条件。先生成不休整及有理由停留休整的完整入口，再独立从路口验证资源到位后接战。四个交锋条件共用原始开局，不能按四批相加。
+
+```bash
+export RIDGE="$LC/west-results"
+mkdir "$RIDGE"
+export WEST_LIGHT=restore
+WEST_PAUSE=none python -B "$here/west_run.py" first west_arrival 0 572
+WEST_PAUSE=actual python -B "$here/west_run.py" rested west_arrival 0 572
+WEST_PAUSE=none python -B "$here/west_run.py" torches-first western_crossing 0 572
+WEST_PAUSE=actual python -B "$here/west_run.py" torches-rested western_crossing 0 572
+WEST_LIGHT=hold WEST_PAUSE=none python -B "$here/west_run.py" held-first western_crossing 0 572
+WEST_LIGHT=hold WEST_PAUSE=actual python -B "$here/west_run.py" held-rested western_crossing 0 572
+python -B "$here/west_check.py"
+python -B "$here/west_geometry.py"
+python -B "$here/lamp_check.py"
+python -B "$here/west_negative.py"
+```
+
+- `west_check.py` 核对来源、两批分母、伤后整备、实际照明、骰序、顺序、支付和同行状态。`west_geometry.py` 从实际轨迹重建位置、受波及者、移动和施救距离。只在固定五尺有实质几何矛盾且另一套完整覆盖并通过时，整批退回交替量距。不能靠切换量距跳过记录错误。
+- `hold` 保留火源交接、放下和落水，只关掉失去照明后的重新点亮。`restore` 允许实际接手。两者始终检查点火者的资源、持灯者的手、物件位置和战斗时钟。西侧队列只表示已通过岩架，不提供人质位置、照亮整间囚室或带人回到村里的证明。
+- `lamp_check.py` 可从独立目录 `WEST_COMPARISON` 读同版 `held-*` 记录。复核过往错误时，才通过 `WEST_REJECTED` 读旧照明试算，追加 `earlierUpper`、`formerBow` 两项诊断。通常复算不需要这两列。`toss_check.py` 仅对已经隔离的旧副本使用，分别比较 `immediate` 与 `no-stop`、`protected` 与 `stopover`。不重建旧错误，不用这四份记录作为后续行动的输入。
+- `west_negative.py` 在下标 85 的完整回执副本上检查缺少付款、错人、漏判暴露、共享随机地址等二十个错误。证据的边界见[本轮工作笔记](../../docs/work-notes/2026-12-30-life-first.md)。
