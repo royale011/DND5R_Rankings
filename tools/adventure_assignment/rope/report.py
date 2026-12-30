@@ -118,6 +118,8 @@ def readback(package, source, phase, out, observations, flightref):
     require(
         phase == manifest["phase"]
         and not manifest["eligible"]
+        and manifest["shared"]
+        == sha256((Path(__file__).parent.parent / "flash.py").read_bytes()).hexdigest()
         and all(
             sha256(Path(__file__).with_name(k).read_bytes()).hexdigest() == sig
             for k, sig in manifest["program"].items()

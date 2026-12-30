@@ -1,0 +1,232 @@
+{
+  "eligible": false,
+  "pairs": [
+    {
+      "wallNS": 1078382845,
+      "pair": 0,
+      "mode": "mean",
+      "importNS": 974603401,
+      "readNS": 35120705,
+      "executeNS": 18446192,
+      "writeCheckNS": 2065510,
+      "peakKiB": 68144,
+      "jobs": 1684,
+      "sha": "a83d72aabcca8c6573df198de016f3f3a7225e9a452c24c9d00ac69c56a3073b"
+    },
+    {
+      "wallNS": 929909254,
+      "pair": 0,
+      "mode": "flash",
+      "importNS": 810960499,
+      "readNS": 34352339,
+      "executeNS": 34451311,
+      "writeCheckNS": 2300655,
+      "peakKiB": 68152,
+      "jobs": 1684,
+      "sha": "aa1ec0f2e65cd2809a003c9710ca7792c899ade12391ba7b9d4427f36caea7d0"
+    },
+    {
+      "wallNS": 926008594,
+      "pair": 1,
+      "mode": "flash",
+      "importNS": 808128147,
+      "readNS": 34955993,
+      "executeNS": 34568228,
+      "writeCheckNS": 2304672,
+      "peakKiB": 68036,
+      "jobs": 1684,
+      "sha": "aa1ec0f2e65cd2809a003c9710ca7792c899ade12391ba7b9d4427f36caea7d0"
+    },
+    {
+      "wallNS": 920812904,
+      "pair": 1,
+      "mode": "mean",
+      "importNS": 808450694,
+      "readNS": 39765248,
+      "executeNS": 18243920,
+      "writeCheckNS": 2243209,
+      "peakKiB": 68120,
+      "jobs": 1684,
+      "sha": "a83d72aabcca8c6573df198de016f3f3a7225e9a452c24c9d00ac69c56a3073b"
+    },
+    {
+      "wallNS": 943066359,
+      "pair": 2,
+      "mode": "mean",
+      "importNS": 822297705,
+      "readNS": 52409678,
+      "executeNS": 19075315,
+      "writeCheckNS": 2081490,
+      "peakKiB": 68132,
+      "jobs": 1684,
+      "sha": "a83d72aabcca8c6573df198de016f3f3a7225e9a452c24c9d00ac69c56a3073b"
+    },
+    {
+      "wallNS": 927636596,
+      "pair": 2,
+      "mode": "flash",
+      "importNS": 808904287,
+      "readNS": 36676130,
+      "executeNS": 34533016,
+      "writeCheckNS": 2322425,
+      "peakKiB": 68112,
+      "jobs": 1684,
+      "sha": "aa1ec0f2e65cd2809a003c9710ca7792c899ade12391ba7b9d4427f36caea7d0"
+    },
+    {
+      "wallNS": 926074590,
+      "pair": 3,
+      "mode": "flash",
+      "importNS": 807848411,
+      "readNS": 35850979,
+      "executeNS": 34450414,
+      "writeCheckNS": 2329659,
+      "peakKiB": 67940,
+      "jobs": 1684,
+      "sha": "aa1ec0f2e65cd2809a003c9710ca7792c899ade12391ba7b9d4427f36caea7d0"
+    },
+    {
+      "wallNS": 906433425,
+      "pair": 3,
+      "mode": "mean",
+      "importNS": 806896906,
+      "readNS": 34392940,
+      "executeNS": 17884189,
+      "writeCheckNS": 2072193,
+      "peakKiB": 67996,
+      "jobs": 1684,
+      "sha": "a83d72aabcca8c6573df198de016f3f3a7225e9a452c24c9d00ac69c56a3073b"
+    },
+    {
+      "wallNS": 912722564,
+      "pair": 4,
+      "mode": "mean",
+      "importNS": 812165389,
+      "readNS": 35020058,
+      "executeNS": 17975097,
+      "writeCheckNS": 2007995,
+      "peakKiB": 68176,
+      "jobs": 1684,
+      "sha": "a83d72aabcca8c6573df198de016f3f3a7225e9a452c24c9d00ac69c56a3073b"
+    },
+    {
+      "wallNS": 927535060,
+      "pair": 4,
+      "mode": "flash",
+      "importNS": 806642320,
+      "readNS": 35104795,
+      "executeNS": 34694558,
+      "writeCheckNS": 2336451,
+      "peakKiB": 67892,
+      "jobs": 1684,
+      "sha": "aa1ec0f2e65cd2809a003c9710ca7792c899ade12391ba7b9d4427f36caea7d0"
+    },
+    {
+      "wallNS": 939787313,
+      "pair": 5,
+      "mode": "flash",
+      "importNS": 817928199,
+      "readNS": 35205952,
+      "executeNS": 34619339,
+      "writeCheckNS": 2330470,
+      "peakKiB": 68096,
+      "jobs": 1684,
+      "sha": "aa1ec0f2e65cd2809a003c9710ca7792c899ade12391ba7b9d4427f36caea7d0"
+    },
+    {
+      "wallNS": 913586184,
+      "pair": 5,
+      "mode": "mean",
+      "importNS": 811666418,
+      "readNS": 34275306,
+      "executeNS": 19367016,
+      "writeCheckNS": 2001553,
+      "peakKiB": 68040,
+      "jobs": 1684,
+      "sha": "a83d72aabcca8c6573df198de016f3f3a7225e9a452c24c9d00ac69c56a3073b"
+    }
+  ],
+  "shared": {
+    "attempts": 1309,
+    "distinct": 1684,
+    "eligible": false,
+    "medianNS": 1771091.5,
+    "processPeakKiB": 68060,
+    "transactions": 876,
+    "wallNS": [
+      1765361,
+      1777574,
+      1756114,
+      1775280,
+      1772895,
+      1827326,
+      9300800,
+      1755803,
+      1761424,
+      1754441,
+      3107581,
+      1769288
+    ]
+  },
+  "guard": {
+    "termsExtract1": {
+      "peak": 77.625,
+      "wall": 4267175457,
+      "status": 0,
+      "intervals": [],
+      "wait": 264421088
+    },
+    "termsReadback2": {
+      "peak": 69.125,
+      "wall": 1421941940,
+      "status": 0,
+      "intervals": [],
+      "wait": 266606777
+    },
+    "termsBenchmark2": {
+      "peak": 80.875,
+      "wall": 11348120125,
+      "status": 0,
+      "intervals": [],
+      "wait": 264435445
+    },
+    "termsLocal2": {
+      "peak": 64.875,
+      "wall": 1218989697,
+      "status": 0,
+      "intervals": [],
+      "wait": 268158123
+    },
+    "coreTests": {
+      "peak": 67.25,
+      "wall": 1423221266,
+      "status": 0,
+      "intervals": [],
+      "wait": 2528289885
+    },
+    "climbRole3rope": {
+      "peak": 83.625,
+      "wall": 11679241546,
+      "status": 0,
+      "intervals": [],
+      "wait": 265170542
+    },
+    "climbRole3support": {
+      "peak": 82.75,
+      "wall": 12885768463,
+      "status": 0,
+      "intervals": [],
+      "wait": 4790230467
+    },
+    "climbRole3flight": {
+      "peak": 82.75,
+      "wall": 10983158772,
+      "status": 0,
+      "intervals": [],
+      "wait": 266180283
+    }
+  },
+  "sourceReadNS": 2977753016,
+  "fixtureExportNS": 43215149,
+  "readbackCheckNS": 254022876
+}

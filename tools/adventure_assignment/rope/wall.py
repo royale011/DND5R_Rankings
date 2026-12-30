@@ -9,6 +9,7 @@ from recipient import Profile, decide
 
 from strength.adventure import choice_passage
 from strength.adventure.chain_catalog import require
+from tools.adventure_assignment.flash import Window, options, pay, settle
 
 ATTEMPTS = {
     "none": "",
@@ -179,29 +180,38 @@ class Exit(Flight):
                 total += value
                 spent.append(["bard", source, n, value, expires])
             if option == "F":
-                ready = [
-                    row
-                    for row in helpers
-                    if row[1] and row[2] and row[3] > 0 and row[6]
-                ]
-                if not ready:
-                    continue
-                row = min(ready, key=lambda z: (-z[3], -z[4], z[5], z[0]))
-                h = self.party[row[0]]
-                require(
-                    h.level("Artificer") >= 7
-                    and h.awake
-                    and h.react
-                    and h.stock["flash"] > 0
-                    and (h is p or self.sight(h, p, 30)),
-                    "unfunded Flash",
+                offers = options(
+                    i,
+                    (
+                        Window(
+                            h,
+                            self.party[h].level("Artificer"),
+                            active,
+                            reaction,
+                            charges,
+                            bonus,
+                            distance,
+                            seen,
+                        )
+                        for h, active, reaction, charges, bonus, distance, seen, _ in helpers
+                    ),
+                    failed=True,
                 )
-                h.debit("flash")
-                h.react = False
-                total += h.aid.flash
-                spent.append(
-                    ["flash", h.i, row[3], h.stock["flash"], h.aid.flash, row[5]]
-                )
+                payment = pay(i, offers)
+                if payment is not None:
+                    source, after = payment
+                    settle(self.party[source.actor], source, after)
+                    total += source.bonus
+                    spent.append(
+                        [
+                            "flash",
+                            source.actor,
+                            source.charges,
+                            after.charges,
+                            source.bonus,
+                            source.distance,
+                        ]
+                    )
             if option == "T" and p.level("Fighter") >= 2 and p.stock["wind"]:
                 value = self.roll(key + "/mind", 10)
                 total += value

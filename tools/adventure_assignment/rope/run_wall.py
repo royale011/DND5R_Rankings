@@ -246,6 +246,9 @@ def run(roles, archive, phase, out):
         eligible=False,
         phase=phase,
         records=manifest,
+        shared=sha256(
+            (Path(__file__).parent.parent / "flash.py").read_bytes()
+        ).hexdigest(),
         program={
             k: sha256(Path(__file__).with_name(k).read_bytes()).hexdigest()
             for k in ("run_wall.py", "recipient.py", "wall.py", "plan.md")
