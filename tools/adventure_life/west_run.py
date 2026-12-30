@@ -101,7 +101,17 @@ def supplies():
 
 def collect(label, script, first, last):
     require(
-        script in ("west_arrival", "western_crossing", "west_cover", "west_again")
+        script
+        in (
+            "west_arrival",
+            "western_crossing",
+            "west_cover",
+            "west_again",
+            "den_entry",
+            "den_clash",
+            "den_aid",
+            "den_terms",
+        )
         and os.environ.get("WEST_PAUSE", "none") in ("none", "actual"),
         "unsupported run",
     )
@@ -131,6 +141,15 @@ def collect(label, script, first, last):
         "mixed light policies or unknown job",
     )
     waves = Path(os.environ["WATCH_WORK"])
+    chamber = script.startswith("den_")
+    if chamber:
+        require(
+            pooling == "on"
+            and policy == "restore"
+            and care == "individual"
+            and os.environ.get("WEST_PAUSE") == "actual",
+            "must bind complete trial",
+        )
     work = cfgdir / label
     require(
         0 <= first < last <= 572
@@ -141,6 +160,28 @@ def collect(label, script, first, last):
     )
     work.mkdir()
     data = inputs()
+    if script in ("den_aid", "den_terms"):
+        require(
+            os.environ.get("H6_POLICY") in ("corners", "request"), "unsupported contact"
+        )
+    if script == "den_clash":
+        require(
+            os.environ.get("H6_POLICY", "corners") in ("center", "corners", "request"),
+            "unreviewed chamber control",
+        )
+    if chamber:
+        from den_inputs import floor
+
+        data["den"] = floor()
+        upper = json.loads((cfgdir / "shelter-pooled.json").read_bytes())
+        require(
+            digest(inputs())
+            == json.loads((cfgdir / "lantern-report.json").read_bytes())["printed"]
+            and supplies() == upper["extra"]
+            and upper["primary"] == "square"
+            and not upper["quarantined"],
+            "earlier route",
+        )
     (work / "sources.json").write_bytes(encode(data))
     cpu = physical_cpus()
     require(cpu and len(cpu) <= min(16, last - first), "physical lanes")
@@ -182,7 +223,10 @@ def collect(label, script, first, last):
         mark = dict(
             eligible=False,
             policy=policy,
-            treatment=care if script == "west_again" else None,
+            chamber=os.environ.get("H6_POLICY", "corners")
+            if script in ("den_clash", "den_aid", "den_terms")
+            else None,
+            treatment=care if script == "west_again" or chamber else None,
             equipment=supplies() if pooling == "on" else None,
             pause=os.environ.get("WEST_PAUSE", "none"),
             first=first,
@@ -191,9 +235,9 @@ def collect(label, script, first, last):
             variant=variant,
             printed=digest(data),
             source=address,
-            predecessor=digest(
-                json.loads((waves / "symmetric-report.json").read_bytes())
-            ),
+            predecessor=digest(upper)
+            if chamber
+            else digest(json.loads((waves / "symmetric-report.json").read_bytes())),
         )
         (path / "ready.json").write_bytes(encode(mark))
         print(variant, first, last, mark["proof"], flush=True)

@@ -21,6 +21,7 @@ function health(w) {
 // Only when the caller has covered the actual H2 contact and the turnoff
 // remains safe. No one may decide from a future attack, die or destination.
 export function respite(u, r, at, proof, inside = false) {
+  const den = inside === "den";
   const group = u.persons;
   assert.equal(group.length, 4);
   const need = group.filter(
@@ -28,13 +29,18 @@ export function respite(u, r, at, proof, inside = false) {
   );
   if (!need.length) return null;
   assert.ok(
-    (inside
-      ? proof?.reason === "awake-at-cover" &&
-        proof.carry?.clear < proof.at &&
+    (den
+      ? proof?.accepted === true &&
+        proof.captive === "bound" &&
         proof.at === at() &&
-        proof.status.length === 4 &&
-        proof.wait > 0
-      : proof && proof.every((e) => !e[1])) &&
+        proof.supported === true
+      : inside
+        ? proof?.reason === "awake-at-cover" &&
+          proof.carry?.clear < proof.at &&
+          proof.at === at() &&
+          proof.status.length === 4 &&
+          proof.wait > 0
+        : proof && proof.every((e) => !e[1])) &&
       group.every((w) => w.a.hp > 0 && !w.a.dead),
   );
   const approach = group.map((w) => [
@@ -75,7 +81,7 @@ export function respite(u, r, at, proof, inside = false) {
       const score = face(
         r.seed,
         n,
-        inside ? "H4-shelter" : "H2-shelter",
+        den ? "H6-shelter" : inside ? "H4-shelter" : "H2-shelter",
         w.id,
         draws.length,
       );

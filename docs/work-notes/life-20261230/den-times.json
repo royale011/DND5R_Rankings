@@ -1,0 +1,77 @@
+{
+  "eligible": false,
+  "columns": [
+    "workers",
+    "wallSeconds",
+    "pauseCount",
+    "pausedSeconds"
+  ],
+  "runs": {
+    "chamberMeet": [
+      4,
+      125.0341,
+      36,
+      74.7266
+    ],
+    "chamberAngles": [
+      4,
+      144.3228,
+      40,
+      88.1369
+    ],
+    "chamberTalk": [
+      4,
+      115.0663,
+      39,
+      59.3798
+    ],
+    "chamberControl": [
+      4,
+      129.9955,
+      42,
+      74.4086
+    ],
+    "chamberAudit": [
+      1,
+      14.7975,
+      0,
+      0.0
+    ],
+    "calmDefence": [
+      4,
+      115.2458,
+      37,
+      63.5179
+    ],
+    "calmEarly": [
+      4,
+      111.3853,
+      35,
+      61.3796
+    ],
+    "calmVerify": [
+      1,
+      7.305,
+      0,
+      0.0
+    ],
+    "denTerms": [
+      4,
+      81.5328,
+      20,
+      28.9014
+    ],
+    "denTermsTalk": [
+      4,
+      105.2049,
+      34,
+      54.8145
+    ],
+    "denTermsFinal": [
+      1,
+      7.3157,
+      0,
+      0.0
+    ]
+  }
+}

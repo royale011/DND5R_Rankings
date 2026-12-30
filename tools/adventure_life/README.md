@@ -191,3 +191,27 @@ python -B "$here/area_release.py"
 四张格子从同层格线交点展开。法术的射程从施法者量到交点，范围另算。为避免伤及自己人和俘虏，先找安全交点，再按能影响的目标数、原本优先的目标、距离决定。并列时的几何次序只在已有条件相同后使用。射程内的各目标分别豁免，一次施法只掷一份共同伤害。记录是谁施法、谁接受豁免、谁受伤，同行不同身份不能互借资源。同一卷首控制组要用同一批初始身份和种子。历史材料的保留路径见[工作笔记](../../docs/work-notes/2026-12-30-life-first.md)。
 
 `area_release.py` 只向未占用的外部 `area-public` 写出对应统计和指纹。任一量距出现几何冲突，先看全套位置复核。两边共享的错误须两边重建，旧成绩不移用。当前读回器只接收已验证的默认量距。需要真的切换时会中止写出，按[整批选择](../../strength/adventure/grid.md)处理后再单列切换依据。
+
+## H6 囚室，照明、接战、交涉与伤员
+
+沿用 `RIDGE` 中重新核过的 `shared-rested`。还原原队、已用物品、照明、先攻、人数、伏击逃兵和警报。按照上文的保护和温度限制单独运行下列命令。以下试算没有给出带回希尔达的结果。
+
+```bash
+export WEST_LIGHT=restore WEST_PAUSE=actual WEST_TEND=individual WEST_POOL=on
+python -B "$here/west_run.py" den-ready den_entry 0 572
+H6_POLICY=center python -B "$here/west_run.py" den-ledge den_clash 0 572
+H6_POLICY=corners python -B "$here/west_run.py" den-view den_clash 0 572
+H6_POLICY=request python -B "$here/west_run.py" den-talk den_clash 0 572
+python -B "$here/den_check.py"
+H6_POLICY=corners python -B "$here/west_run.py" den-rescue den_aid 0 572
+H6_POLICY=request python -B "$here/west_run.py" den-rescue-talk den_aid 0 572
+python -B "$here/den_care_check.py"
+python -B "$here/den_negative.py"
+H6_POLICY=corners python -B "$here/west_run.py" terms-after den_terms 0 572
+H6_POLICY=request python -B "$here/west_run.py" terms-early den_terms 0 572
+python -B "$here/den_terms_check.py"
+```
+
+- `center` 仅作先前格心视线条件的对照，仍要真实移动人质。另两种使用角点射线和当时的掩护。让敌人先提出条件与队员主动请求对话覆盖同一批人。主动请求只允许一名看见人质或确实收到目击者提醒的在场成员尝试。一次尝试用掉动作，军官回应前仍须接着行动。愿意先听一下也没有交出人质。
+- `den-ledger.json` 记录到真实回应。`halt-aid.json` 只接停手时还有机会救人的人，时钟和人物资源连续。死亡或未处理结果不等同获救。`den-terms.json` 展示同一团队无需长时等待就能行动、进一步等待苏醒、获准额外休息各自的条件。赠送治疗药水是另一个裁定的局部数值对照，实走库存没有接受这瓶药。
+- 公开统计只含计数、版本与核验摘要。保留每个条件下相同的出发分母，不能把不同条件的成功路线合在一起。
