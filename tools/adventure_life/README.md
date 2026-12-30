@@ -346,3 +346,24 @@ python -B "$here/town_negative.py" "$market"
 - 核对前两章的委托、商店、货物和 XPHB 价目后产生 `sites.json`。执行时按物理核分配独立开局。每份 `proof.json` 绑定这批输入和原始结果。读回后得到 `result.json`，再次核对会检查与原文件一致。
 - `empty` 用旧的空库存路径，`worn` 留穿戴物，`bulky` 再留行囊和列明的笨重物件。`small` 和 `advance` 从无装备开始，团队分别最多可赊 10 和 40 金币。`mixed` 按 `bulky` 再给 40 金币上限。所有组均失去零钱。按铜币记实际债务，商店交付才获得用品。不要合并不同裁定的成绩。
 - `dead` 是第一次岗哨原观察点的死亡人次。`packDead` 是发生解链那次继续观察到的死亡人次，含当时已有伤亡，不能相加。`inside` 与 `packInside` 对应未在首次解链处停下的路线与接续新增。整批从官道出发的分母和其中确实被劫的分母另列。见[整备对照](../../docs/work-notes/2026-12-30-life-first.md#一级被劫之后还能做什么)。
+
+## 十三级两题，把队友配法和救援选项分别接回
+
+以下运行参数接续本文件已有的 `bound.json`、逐级实体卡和两批开局。`source13` 是[先前复算的十三级签收目录](../adventure_increment/README.md)，`traces` 下要有同一次基线的 `fieldBase-data` 和 `fieldC-data`。缺档时应从同版本重建，不采用未签收的中间工作目录。每次使用空目录，以下命令均为受保护的物理核负载。
+
+```bash
+export PYTHONPATH="$here:$W/tools/adventure_increment:$W"
+export LC="$ORIGINAL_LIFE_ROOT"
+trial="$(mktemp -d)"
+python -B "$here/support_trial.py" "$source13" "$LC" "$trial/reference" same --sample
+python -B "$here/support_trial.py" "$source13" "$LC" "$trial/aligned" linked
+python -B "$here/support_trial.py" "$source13" "$LC" "$trial/treated" care
+python -B "$here/support_check.py" "$trial/aligned"
+python -B "$here/support_check.py" "$trial/treated"
+python -B "$here/support_negative.py" "$trial/treated"
+python -B "$here/support_report.py" "$source13" "$LC" "$traces" "$trial/reference" "$trial/aligned" "$trial/treated" "$trial/summary"
+```
+
+`same` 只抽九个固定位置复查原打法的可重建性。完整旧结果另从既有整批原始记录读取，并对照此前登记的摘要。`linked` 和 `care` 均按两批 572 个开局、两种量距、两题、各八份牧师和生命领域配法以及一份替补实际执行。完整保留三方的角色来源、相同的同伴和逐角色资源。
+
+`triage.json` 采用整数保存每套配法的份额，单位见 `unit`。每个条件的 `starts` 已含分母，`earned12` 除以 12 和该分母得到本题已确认份额。民团以救出一名民兵计一份，完成结盟交付计九份。巨像实际交付计十二份。`triage-pairs.json` 中每组两位标记依次为参评方、普通替补。具体事件只在有观测的地方解释，不能用停止点推定人物死亡或正式成绩。
