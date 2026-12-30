@@ -29,7 +29,7 @@ function guard(name, point, ed, hp = null) {
     band: look ? "sentry" : wolf ? "pack" : "guards",
   };
 }
-function east(input, past, boardData, next) {
+export function east(input, past, boardData, next) {
   const { ctx, witness } = input;
   const { r, u, clock, now } = ctx;
   const party = u.persons,

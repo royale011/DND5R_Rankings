@@ -22,7 +22,7 @@ const read = (dir, j) =>
 const mode = process.env.WEST_PAUSE === "actual" ? "rested" : "first";
 const day = 72 * 3600;
 
-function walkBack(row, evac, state, sources, next) {
+export function walkBack(row, evac, state, sources, next) {
   const { u, r, clock, now } = state;
   const b = row.battle,
     p = u.persons;

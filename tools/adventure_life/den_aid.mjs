@@ -269,6 +269,9 @@ function drive(ctx, gate, den, b) {
 export function aid(ctx, record, den, all, after = null) {
   const foot = clash(ctx, record, den);
   assert.equal(stamp(foot), stamp(all[record.key[1]].fight));
+  return afterClash(ctx, record, den, foot, after);
+}
+export function afterClash(ctx, record, den, foot, after = null) {
   if (!["parley", "hearing"].includes(foot.reason))
     return { reason: "not-halted", prior: stamp(foot), eligible: false };
   const f = during(record.seed, "H6-help", () => drive(ctx, record, den, foot));

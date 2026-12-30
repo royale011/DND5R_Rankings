@@ -2,12 +2,16 @@
 // or the Cragmaws win. No inference about the subsequent disposition of the hostage.
 import assert from "node:assert/strict";
 import { corners } from "./acid.mjs";
+import { eligible, priority } from "./road_medicine.mjs";
 import { company, link, data } from "./company.mjs";
 const { reach, plan, validatePosition } = await link("well_floor");
 const { peer, during } = await link("field_picker");
 const { register, labelled, begin, receipt } = await link("well_dice");
 const { healingWordTarget } = await link("ambush_policy");
 const { weigh } = await link("wagon_rules");
+const { earlyEnd } = await link("knockout_period");
+export const firstAid = process.env.LIFE_ROAD_AID ?? "historical";
+assert.ok(["historical", "next", "nearby", "reach"].includes(firstAid));
 const plain = (w) => !w.enemy;
 const alive = (w) =>
   w.enemy ? w.hp > 0 && !w.out : !w.a.dead && w.a.hp > 0 && !w.ko;
@@ -60,7 +64,7 @@ function frame(index, role, ruler, edition) {
     labelled(w.enemy ? day.r : day.rd[w.i], "road", round, w.id, why, who);
   const die = (w, sides, name, target) => rng(w, name, target).die(sides);
   const order = [...p, ...foes];
-  function approach(w, other, budget, flee = false) {
+  function approach(w, other, budget, flee = false, preview = false) {
     const point = flee ? [60, 0, 0] : other.pos;
     const units = order
       .filter((b) => b !== w && (plain(b) || alive(b) || b === prisoner))
@@ -87,7 +91,7 @@ function frame(index, role, ruler, edition) {
       next.feet <= budget &&
         next.feet === next.steps.reduce((v, z) => v + z, 0),
     );
-    if (next.feet) {
+    if (next.feet && !preview) {
       record(w, "move", [next.path, next.feet, budget, flee]);
       w.pos = next.point;
     }
@@ -169,6 +173,10 @@ function frame(index, role, ruler, edition) {
     a.temp = Math.max(a.temp - n, 0);
     if (real >= a.hp) {
       // Printed consequence of the road encounter: the goblins subdue the party.
+      if (awaiting.has(w.id)) {
+        awaiting.get(w.id).hitAgain = [round, clock.now, g.id];
+        awaiting.delete(w.id);
+      }
       w.ko = clock.now + 3600;
       w.prone = true;
       a.hp = 1;
@@ -274,6 +282,95 @@ function frame(index, role, ruler, edition) {
       }
     }
     return false;
+  }
+  const aidLog = [];
+  const awaiting = new Map();
+  function firstAidTurn(w, steps, priorMoves) {
+    if (firstAid === "historical" || clock.turn.main || !w.h.freeHand)
+      return false;
+    const plans = [];
+    for (const k of p.filter(eligible)) {
+      const adjacent = range(w, k) <= 5;
+      // Never restart the diagonal clock after a partial approach for a
+      // previous bonus action. Already-adjacent patients can still qualify.
+      if (
+        !adjacent &&
+        (priorMoves ||
+          firstAid === "nearby" ||
+          range(w, k) > steps.left + (ruler === "alternating" ? 10 : 5))
+      )
+        continue;
+      const leg = adjacent ? null : approach(w, k, steps.left, false, true);
+      if (leg && reach(ruler, leg.point, k.pos) > 5) continue;
+      plans.push({
+        id: k.id,
+        cost: leg?.feet ?? 0,
+        dist: range(w, k),
+        point: k.pos.slice(),
+      });
+    }
+    if (!plans.length) return false;
+    const actors = order.map((t) => t.id),
+      opponents = targets().map((t) => t.id);
+    const choices = priority({
+      actors,
+      who: w.id,
+      opponents,
+      patients: plans,
+      policy: firstAid,
+    });
+    const [option] = choices;
+    const from = w.pos.slice();
+    const tag = {
+      rd: round,
+      at: clock.now,
+      by: w.id,
+      actors,
+      opponents,
+      from,
+      plans,
+      budget: steps.left,
+      chosen: option?.id ?? null,
+    };
+    aidLog.push(tag);
+    if (!option) return false;
+    const v = p.find((t) => t.id === option.id);
+    if (option.cost) {
+      const leg = approach(w, v, steps.left);
+      assert.equal(leg.feet, option.cost);
+      steps.left -= leg.feet;
+    }
+    assert.ok(eligible(v) && range(w, v) <= 5 && !clock.turn.main);
+    clock.turn.main = true;
+    const mod = w.a.p.mod.Medicine;
+    assert.ok(Number.isSafeInteger(mod));
+    const roll = die(w, 20, "road-first-aid", v.id);
+    const ok =
+      earlyEnd({
+        hp: v.a.hp,
+        dead: v.a.dead,
+        medicine: { paid: clock.turn.main, reached: true, total: roll + mod },
+      }) === "first-aid";
+    if (ok) {
+      v.ko = 0;
+      v.a.incapacitated = false;
+      awaiting.set(v.id, tag);
+    }
+    tag.roll = roll;
+    tag.mod = mod;
+    tag.success = ok;
+    tag.readyBeforeFoe = option.first;
+    record(w, "combat-first-aid", [
+      v.id,
+      w.pos.slice(),
+      v.pos.slice(),
+      roll,
+      mod,
+      ok,
+      v.a.hp,
+      v.prone,
+    ]);
+    return true;
   }
   const physical = {
     Barbarian: ["Greataxe", 12, 0],
@@ -450,7 +547,9 @@ function frame(index, role, ruler, edition) {
       w.prone = false;
       steps.left -= Math.floor(a.p.speed / 2);
     }
+    const startPosition = w.pos;
     if (help(w, steps)) return;
+    if (firstAidTurn(w, steps, w.pos !== startPosition)) return;
     if (a.rages > 0 && a.bonus && !a.rageOn && w.cls === "Barbarian") {
       a.rages--;
       a.bonus = false;
@@ -534,6 +633,11 @@ function frame(index, role, ruler, edition) {
         w.shield = false;
         for (const b of foes) b.slowed.delete(w.id);
       }
+      if (plain(w) && awaiting.has(w.id)) {
+        const slot = awaiting.get(w.id);
+        slot.next = [round, clock.now, alive(w), w.a.hp];
+        awaiting.delete(w.id);
+      }
       if (!alive(w)) continue;
       if (!plain(w)) {
         enemy(w);
@@ -570,6 +674,7 @@ function frame(index, role, ruler, edition) {
     tape,
     bills: u.receipts,
     rolls: receipt(),
+    ...(firstAid === "historical" ? {} : { firstAid, aidLog }),
   };
   return { u, state };
 }

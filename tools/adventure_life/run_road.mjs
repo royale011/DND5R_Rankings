@@ -1,6 +1,6 @@
 // Only independent starts are divided among workers. A resume must have the same code and edition.
 import { root, roster, edition } from "./company.mjs";
-import { play } from "./road.mjs";
+import { play, firstAid } from "./road.mjs";
 import assert from "node:assert/strict";
 import { readFileSync, writeFileSync, renameSync, existsSync } from "node:fs";
 import { gzipSync, gunzipSync } from "node:zlib";
@@ -9,7 +9,8 @@ const out = process.argv[2],
   start = +process.argv[3],
   stop = +process.argv[4];
 const proof = createHash("sha256").update(edition);
-for (const src of ["road", "company", "run_road", "acid"])
+proof.update(firstAid);
+for (const src of ["road", "company", "run_road", "acid", "road_medicine"])
   proof.update(readFileSync(new URL("./" + src + ".mjs", import.meta.url)));
 const version = proof.digest("hex");
 const departures = JSON.parse(readFileSync(root + "/departure.json"));

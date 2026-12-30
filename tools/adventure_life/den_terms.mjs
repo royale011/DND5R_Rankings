@@ -30,7 +30,7 @@ function stabilizations(b, a) {
   }
   return last;
 }
-function restOfParty(ctx, record, den, b, earlier, next) {
+export function restOfParty(ctx, record, den, b, earlier, next) {
   const { u, r, now, clock } = ctx,
     p = u.persons;
   const before = exact(p),

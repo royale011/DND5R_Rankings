@@ -426,11 +426,45 @@ def run():
             fingerprints.append((j, n, digest(r), digest(t), digest(s), digest(shot)))
     public = [[a, b, c, w, q] for (a, b, c, w), q in rows.items()]
     if os.environ.get("LIFE_FORK") != "close":
-        original_examples(rows)
+        trial = os.environ.get("LIFE_ROAD_AID", "historical")
+        if trial == "historical":
+            original_examples(rows)
+        else:
+            require(trial in ("next", "nearby", "reach"), "unknown first aid policy")
+            # Historical regression cases are an assertion about a particular
+            # road result, not a target to reproduce after changing that result.
+            require(
+                all(q.get("firstAid") == trial for q in read("road-2", 209)["rows"]),
+                "unmatched policy",
+            )
+            previous = json.loads(
+                (root.parent / ("road-care-" + trial + ".json")).read_bytes()
+            )
+            old = Path(os.environ["LIFE_ROAD_BASE"])
+            archive = json.loads((old / "contact.json").read_bytes())
+            require(
+                previous["primary"] == "square"
+                and not previous["quarantined"]
+                and previous["case"] == trial
+                and not previous["eligible"]
+                and previous["observed"]
+                == json.loads((root / "road.json").read_bytes())["receipts"]
+                and previous["old"]
+                == json.loads((old / "road.json").read_bytes())["receipts"]
+                and archive["proof"]
+                == digest(
+                    json.loads(
+                        gzip.decompress((old / "contact-inputs.json.gz").read_bytes())
+                    )
+                ),
+                "unregistered previous result",
+            )
+            prior = {(e, g, r, w): Counter(v) for e, g, r, w, v in archive["summary"]}
+            original_examples(prior, old)
     finish(fingerprints, public)
 
 
-def original_examples(rows):
+def original_examples(rows, prior=root):
     compare = rows["XMM", "square", "Ref", "all"]
     require(
         [
@@ -447,7 +481,9 @@ def original_examples(rows):
         == [168, 126, 63, 24, 39, 8],
         "revisit field comparison",
     )
-    item = read("shots-2", 209)[1]["result"]
+    item = json.loads(gzip.decompress((prior / "shots-2/209.gz").read_bytes()))[1][
+        "result"
+    ]
     require(
         [x[1] for x in item["logs"] if x[2] == "vacate"] == ["seat3", "seat0"]
         and item["after"][1][1] == 10

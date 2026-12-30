@@ -53,7 +53,7 @@ function patrol(den, r, at) {
   return [...guards, ...leaders];
 }
 const stocked = (w) => [w.id, [...(w.spentLight ?? [])]];
-function crossing(next, seen, ctx, earlier, row, sources) {
+export function crossing(next, seen, ctx, earlier, row, sources) {
   const { u, r, clock, now, pass, outcome } = ctx;
   const entered = now(),
     party = u.persons;

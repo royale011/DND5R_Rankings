@@ -35,7 +35,7 @@ const passage = [
   [11, 11],
   [10, 12],
 ];
-function escort(input, previous, cfg) {
+export function escort(input, previous, cfg) {
   const { ctx, record, lair, b, result } = input;
   const { u, r, clock, now, outcome } = ctx;
   const p = u.persons;

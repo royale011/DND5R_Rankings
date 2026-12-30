@@ -51,7 +51,7 @@ function garrison(ed, site, relay) {
   }
   return out;
 }
-function go(input, past, cfg, next) {
+export function go(input, past, cfg, next) {
   const { path, ctx, witness } = input;
   const { u, r, clock, now } = ctx;
   const p = u.persons,

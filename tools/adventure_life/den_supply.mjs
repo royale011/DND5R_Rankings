@@ -45,7 +45,7 @@ function supplies(p, t) {
   });
   return { held, total, previous };
 }
-function inspect(state, prior, initial, keep, cfg) {
+export function inspect(state, prior, initial, keep, cfg) {
   const { ctx, record, b, result } = state;
   const { u, r, now, clock } = ctx;
   assert.equal(stamp(result), stamp(prior));

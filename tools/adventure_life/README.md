@@ -258,3 +258,46 @@ python -B "$here/den_return_negative.py"
 - `pools-standard` 保留原始分工，`pools-talk` 接另一套囚室回应。`far` 只换将要送信的地精，沿用这名地精的身份。`late` 等实际攻击，单独重放下标 328 以检查敌方消息没有送到的情形。没有把这一个开局拼入其他组。允许安全守望的条件恢复稳定伤员，不跳过时钟，额外休息另付。
 - `den_delivery.py` 从原始控制权重和人物的对应关系验玩家装备、所取物、治疗、交涉、离开洞穴、守夜、到村和伤亡。以玉蛙支付的路线才查到原终点。还价概率的对照只检查这一笔能否成交。沿用之前箱内零散物品 40 磅、凭证 12 磅的试算载重，在实际职业装备外留七磅取工具的位置。角色无法载走钱袋时，不把这笔钱用于赎金。受损记录、缺席者、未走完的其他入口和未处理的接应均不能直接填成正式评测分。
 - `summary` 中的 `all` 是两批合计。`pairs` 按牧师队、普通替补队顺序记录两位标记。标记 `0` 表示没有在这条实走路径确认对应事件。别据此断言任务失败。为避免把版本、策略和现场不同的记录当作同一开局的多名队友，文件只在[工作笔记](../../docs/work-notes/2026-12-30-life-first.md#一级从囚室接到凡达林)中列独立结果。
+
+## 官道战斗中的医药急救
+
+先保留完整旧流程的目录和凭据。未设置 `LIFE_ROAD_AID` 时，官道路线维持原状。可选项只针对近战击昏到 1 HP 的人。与倒地至 0 HP 的稳定伤势不同。生命、昏迷状态、倒地、重新取得行动、再次受击、退出和后来同伴的施法要分开核对。策略仅读取公开可见的相对顺序，先前已支付的治疗照实保留。药水、法术位和圣疗次数并不会因为医药成功而补回来。
+
+- `historical` 保留原先的施法和圣疗，战后已有的医药检查不动。`nearby` 只接触已经靠近的伤员。`reach` 允许走到能触及的位置。`next` 还要求醒来者能够先于下一名已知对手行动。先后未公开且尚无法判断时，不能照搬最后一条决策。近身与可达也不按未来伤害选人。
+- 各组均在全新目录运行，前段不共享事后结果。`road_care_check.py` 从原有开局核对合法伤员、可见顺序、移动、付款、前后结果、重复行动和骰序。原版独立执行要求重现原有战斗记录、路口安排与首次签收。旧洞口的固定数字只验原条件，新策略用实际队伍重跑。没有用历史数字筛新结果。
+- 以下在前文环境中运行，沿用温控、占用、内存与物理核限制。保留完整的两批、两套量距及两版敌人。下文 `AID` 为同步目录外的新工作目录。先生成四种官道结果，再接选择实际时点的试算。只运行前半部时不能发布整日分。
+
+```bash
+export LIFE_ROAD_BASE="$LC"
+export AID="$(mktemp -d)"
+for choice in historical next nearby reach; do
+  python -B "$here/aid_replay.py" "$choice" "$AID/$choice"
+  python -B "$here/road_care_check.py" "$AID" "$choice"
+done
+python -B "$here/road_care_negative.py" "$AID"
+export LC="$AID/next" LIFE_ROAD_AID=next LIFE_FORK=ranged
+export PHASE="$LC/history-first" WATCH_WORK="$LC/watch-results"
+mkdir "$PHASE"
+python -B "$here/aid_continue.py"
+python -B "$here/acid_check.py"
+python -B "$here/fork_replay.py" near-travel
+python -B "$here/fork_pairs.py"
+```
+
+在新位置按上面从 `watch_run.py expiry` 至 `equal_check.py symmetric` 的命令顺序运行，再运行以下各项。西路取已经核实的原分工和近行两组，经过真实休整、个人自救、共用照明、等叶米克回应、桥哨和水池。克拉格房间只尝试之前的楼梯路线，按玉蛙能够换回人质的条件继续到村。旧组和新组都要经过全部复核。
+
+```bash
+python -B "$here/area_legs.py"
+python -B "$here/road_to_post.py" "$AID/aid-arrival.json"
+export LC="$LIFE_ROAD_BASE" LIFE_ROAD_AID=historical
+export WATCH_WORK="$LC/watch-results"
+python -B "$here/village_facts.py" "$AID/west-old" 0 572
+python -B "$here/road_village_check.py" "$AID/west-old" historical "$LIFE_ROAD_BASE"
+export LC="$AID/next" LIFE_ROAD_AID=next
+export WATCH_WORK="$LC/watch-results"
+python -B "$here/village_facts.py" "$AID/west-next" 0 572
+python -B "$here/road_village_check.py" "$AID/west-next" next
+python -B "$here/road_evidence.py" "$AID"
+```
+
+`road_to_village.mjs` 让同一支真实队伍带着剩余资源行动。保留每一处已到达的入口、战斗、救援和停止原因。历史组的各个已执行阶段还要和独立分段留存的回执逐一比对。没有接通的分支不会因为输出中缺了一条记录就自动得到零分。

@@ -13,7 +13,7 @@ from strength.adventure.validation import verify_bundle
 from strength.storage import ROOT
 
 
-def run(root, cores, *, inherit=False):
+def run(root, cores, *, inherit=False, road_only=False, after_payment=False):
     here = Path(__file__).resolve().parent
     require(
         root.is_dir() and not root.resolve().is_relative_to(ROOT),
@@ -49,6 +49,15 @@ def run(root, cores, *, inherit=False):
         ("scouting-2", "approach.mjs"),
         ("shots-2", "contact.mjs"),
     ]
+    if after_payment:
+        require(
+            not inherit and not road_only and (root / "road.json").is_file(),
+            "existing payment required",
+        )
+        batches = batches[3:]
+    if road_only:
+        require(not inherit, "cannot reuse a decision that changed")
+        batches = batches[:3]
     if inherit:
         # Only road combat predates the observed fork. Output remains isolated.
         require((root / "road-2").is_dir(), "missing opening")
@@ -57,7 +66,7 @@ def run(root, cores, *, inherit=False):
         all(not (root / folder).exists() for folder, _ in batches),
         "use a new output folder",
     )
-    for f in () if inherit else ("symbols", "open1"):
+    for f in () if inherit or road_only or after_payment else ("symbols", "open1"):
         subprocess.run(["node", str(here / (f + ".mjs"))], check=True)
     for folder, script in batches:
         tmp = root / folder
@@ -90,8 +99,10 @@ def run(root, cores, *, inherit=False):
         print(folder, 572, flush=True)
         if folder == "crossing-2":
             subprocess.run([sys.executable, "-B", here / "split.py"], check=True)
-    subprocess.run([sys.executable, "-B", here / "read_road.py"], check=True)
-    subprocess.run([sys.executable, "-B", here / "check_contact.py"], check=True)
+    if not after_payment:
+        subprocess.run([sys.executable, "-B", here / "read_road.py"], check=True)
+    if not road_only:
+        subprocess.run([sys.executable, "-B", here / "check_contact.py"], check=True)
 
 
 if __name__ == "__main__":
