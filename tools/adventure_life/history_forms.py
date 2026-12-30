@@ -13,6 +13,11 @@ from strength.adventure.local_mix import published
 from strength.adventure.mission_registry import current
 from strength.adventure.validation import digest, encode, verify_bundle
 
+if __package__:
+    from .intervention_opening import opening
+else:
+    from intervention_opening import opening
+
 LIFE = "Cleric/Life Domain/XPHB"
 BASE = "Cleric"
 SEATS = (LIFE, BASE, "Ref")
@@ -49,20 +54,15 @@ def status(profile):
     }[profile["readyDI"], profile["greater"]]
 
 
-def conditions(*, known=None, first_twenty=False, elapsed=0):
-    """Only the caller with a validated prior receipt may supply 'known'.
-    'elapsed' includes only real completed long rests since that handoff."""
-    require(
-        type(first_twenty) is bool and type(elapsed) is int and elapsed >= 0,
-        "unverified rest count",
-    )
-    if known is not None:
-        require(
-            type(known) is int and 0 <= known <= (1 if first_twenty else 8),
-            "unearned prior Wish or invalid cooldown",
-        )
-        return (max(0, known - elapsed),)
-    return tuple(range(max(0, (1 if first_twenty else 8) - elapsed) + 1))
+def conditions(*, known=None, first_twenty=False, elapsed=0, independent=False):
+    """Enumerate effective balances. No branch represents a preferred spell."""
+    return opening(
+        level=20,
+        known=known,
+        first_twenty=first_twenty,
+        independent=independent,
+        elapsed=elapsed,
+    ).dues
 
 
 def scenario(due, rests):
@@ -174,20 +174,28 @@ def build(root):
         == prior["abilities"],
         "changed recovery",
     )
-    # Schedules are alternatives, never probabilities. A partner's cooldown
-    # is a separate axis. The same partner has the same state in all 3 arms.
+    # Keep the partner's own history aligned in all three arms. Only a
+    # fresh independent start defaults to ready. The room19 and milestone
+    # rows describe continuous visits, not a default inventory.
     reg = []
     for day in SITES:
         for scope, fresh, rested in (
-            [("room19", False, 1)]
+            [("room19", False, 1), ("independent", False, 0)]
             if day == "4D"
             else [
                 ("milestone", True, 0),
                 ("milestone-rested", True, 1),
                 ("independent", False, 0),
+                ("mid-20", False, 0),
             ]
         ):
-            states = conditions(first_twenty=fresh, elapsed=rested)
+            entry = opening(
+                level=20,
+                first_twenty=fresh,
+                independent=scope == "independent",
+                elapsed=rested,
+            )
+            states = entry.dues
             reg.append(
                 dict(
                     day=day,
@@ -195,6 +203,10 @@ def build(root):
                     entry=scope,
                     openingChoices=states,
                     unweighted=True,
+                    evidence=entry.basis,
+                    sensitivityAtEntry=["3/5", "2/5"]
+                    if entry.basis == "mid-20"
+                    else None,
                     firstHour=["ready", "cooling"] if len(states) > 1 else ["ready"],
                 )
             )
@@ -212,7 +224,7 @@ def build(root):
         )
     return dict(
         edition=addr,
-        protocol="life-use-history-v1",
+        protocol="life-use-history-v2",
         groups=grouped,
         companions=opportunities,
         regimes=reg,

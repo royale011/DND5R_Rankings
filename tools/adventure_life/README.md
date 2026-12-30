@@ -91,6 +91,15 @@ python -B "$here/bell_controls.py" check-i chapter-plan
 - `bell_controls.py` 只在确定已到达并已消耗唯一钟琴次数时，更换传奇抗性裁定。保持原来实际观察到的豁免，不推断改用其他压力打法的效果。先在逐次距离计算中对照两种斜格成本，再重跑存在不同读数的整个开局及两组不变开局。任何实质几何冲突需要先隔离整批，复验后按约定统一切换。不能从有利结果反选量距。
 - `bell_batch.py` 的首尾是开局下标，含首不含尾。一次完整读回要覆盖 0 到 143，包括未进入内室者。崩溃后只接收已验身份、来源、种子和 25 份人物状态的完整记录，暂存半包要隔离后重试。开局数、配法份额和真实行动不因恢复而增加。
 
+### 开局与使用记录
+
+用 [intervention_opening.py](intervention_opening.py) 将上一次有凭据的使用、实际完成的长休和开局分开。直接余额 `known` 与上次消费记录 `history` 只能给一种。前者已经扣过此前的长休，后者的 `rests` 从消费后算到当前交接。新增的 `elapsed` 只数交接后完成的长休。有真实余额或明确跨级交接时，以它们为准。
+
+- 独立模组全新开场才用 `independent=True`。已知刚从十九级升到二十级用 `first_twenty=True`，上一段至多剩一次普通干预的长休。单独给一条相同人物卡不构成新开场。
+- 上次明确用过祈愿、后来没再使用、只缺两个骰面时，`uses="grand"`、`usedAt=20`、`proof="only-faces-missing"`、`noLaterUse=True` 并提供 `key` 和实际长休数。保留原 16 个等可能分支。向后推进只递减各自的 `left`。已知骰面时直接给 `faces`。普通干预使用后还须长休一次。可用资格由 `options` 读取，试拟和没有出手都不消耗，提交时才 `spend`。
+- 缺二十级中途使用史时，保留各个可能的余数，分别算就绪与冷却。只在下次长休前的匹配结算上调用 `sensitivity` 取六四对照。它不产生分支概率。两位牧师不能共用使用史。未演算的后续不能假定 40% 会同时恢复。
+- 从仓库根运行 `python -B "$here/intervention_compare.py" "$PHASE/opening-history.json"`。输出路径需要未占用。它只读已核对的三题条件结果，用分数计算本职和领域、各批次及合并值。按 [版本与条件表](../../docs/work-notes/life-20261230/opening-entries.json) 与 [核验](../../tests/test_adventure_life_opening.py) 检查，不能据此改写旧榜。
+
 ## 一级路口的另一种分工
 
 先保留原先四人官道、分队及洞口的实走回执。用 `python -B "$here/fork_replay.py" near-travel` 从路口重新起算，`python -B "$here/fork_pairs.py"` 按同一批人核对到洞口首轮。分支只读取角色当前可用的治疗来源。真正到达后再查伤员位置、出手顺序、移动、视线、付款与生效。已选择先探路仍然可能交货，不判定送货失败。

@@ -1,0 +1,190 @@
+{
+  "after": "89f0033029e1771c32caabe8ebb06694f231f64ddfafbc8c03cbdf11af01b03c",
+  "before": "845325332134698f6b4c3d3a9fb98e743fd89c2cda5770595c768b03c2d6dd64",
+  "eligible": false,
+  "entries": [
+    {
+      "day": "4D",
+      "entry": "room19",
+      "evidence": "mid-20",
+      "firstHour": [
+        "ready",
+        "cooling"
+      ],
+      "goal": "d8e326089cf9f52f9b1ab354ec2658269a4610a49ad03404ccfc1b570bbec272",
+      "openingChoices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sensitivityAtEntry": [
+        "3/5",
+        "2/5"
+      ],
+      "unweighted": true
+    },
+    {
+      "day": "4D",
+      "entry": "independent",
+      "evidence": "independent",
+      "firstHour": [
+        "ready"
+      ],
+      "goal": "d8e326089cf9f52f9b1ab354ec2658269a4610a49ad03404ccfc1b570bbec272",
+      "openingChoices": [
+        0
+      ],
+      "sensitivityAtEntry": null,
+      "unweighted": true
+    },
+    {
+      "day": "4E",
+      "entry": "milestone",
+      "evidence": "upgrade",
+      "firstHour": [
+        "ready",
+        "cooling"
+      ],
+      "goal": "34fc133366804fab1de0b5a69553fa995591e3f5b9e5d9ecdd9a8a631eff6301",
+      "openingChoices": [
+        0,
+        1
+      ],
+      "sensitivityAtEntry": null,
+      "unweighted": true
+    },
+    {
+      "day": "4E",
+      "entry": "milestone-rested",
+      "evidence": "recovered",
+      "firstHour": [
+        "ready"
+      ],
+      "goal": "34fc133366804fab1de0b5a69553fa995591e3f5b9e5d9ecdd9a8a631eff6301",
+      "openingChoices": [
+        0
+      ],
+      "sensitivityAtEntry": null,
+      "unweighted": true
+    },
+    {
+      "day": "4E",
+      "entry": "independent",
+      "evidence": "independent",
+      "firstHour": [
+        "ready"
+      ],
+      "goal": "34fc133366804fab1de0b5a69553fa995591e3f5b9e5d9ecdd9a8a631eff6301",
+      "openingChoices": [
+        0
+      ],
+      "sensitivityAtEntry": null,
+      "unweighted": true
+    },
+    {
+      "day": "4E",
+      "entry": "mid-20",
+      "evidence": "mid-20",
+      "firstHour": [
+        "ready",
+        "cooling"
+      ],
+      "goal": "34fc133366804fab1de0b5a69553fa995591e3f5b9e5d9ecdd9a8a631eff6301",
+      "openingChoices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sensitivityAtEntry": [
+        "3/5",
+        "2/5"
+      ],
+      "unweighted": true
+    },
+    {
+      "day": "throne",
+      "entry": "milestone",
+      "evidence": "upgrade",
+      "firstHour": [
+        "ready",
+        "cooling"
+      ],
+      "goal": "d930faa752b0bf340328ef47125f7306e8c97dc5c1dedd9465e90ec90050e3e4",
+      "openingChoices": [
+        0,
+        1
+      ],
+      "sensitivityAtEntry": null,
+      "unweighted": true
+    },
+    {
+      "day": "throne",
+      "entry": "milestone-rested",
+      "evidence": "recovered",
+      "firstHour": [
+        "ready"
+      ],
+      "goal": "d930faa752b0bf340328ef47125f7306e8c97dc5c1dedd9465e90ec90050e3e4",
+      "openingChoices": [
+        0
+      ],
+      "sensitivityAtEntry": null,
+      "unweighted": true
+    },
+    {
+      "day": "throne",
+      "entry": "independent",
+      "evidence": "independent",
+      "firstHour": [
+        "ready"
+      ],
+      "goal": "d930faa752b0bf340328ef47125f7306e8c97dc5c1dedd9465e90ec90050e3e4",
+      "openingChoices": [
+        0
+      ],
+      "sensitivityAtEntry": null,
+      "unweighted": true
+    },
+    {
+      "day": "throne",
+      "entry": "mid-20",
+      "evidence": "mid-20",
+      "firstHour": [
+        "ready",
+        "cooling"
+      ],
+      "goal": "d930faa752b0bf340328ef47125f7306e8c97dc5c1dedd9465e90ec90050e3e4",
+      "openingChoices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sensitivityAtEntry": [
+        "3/5",
+        "2/5"
+      ],
+      "unweighted": true
+    }
+  ],
+  "input": "84fbfd565fe7e189e299040ae89858694bd44c054357b8b74055240a579d11c4",
+  "permission": "25bd97a467b786abc0cb59590da7b0c74ff2b123ac55570d45433f7591c002d5",
+  "profiles": "0a2ed3bbf6e60148e2f4d537f903a378318a028eb4507c83af055fe639ef39d4",
+  "roster": "99eaf1afccc4d939d69ab955f78e7639b8edd127416548cbd77bd04bf6df5955"
+}

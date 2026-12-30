@@ -12,6 +12,11 @@ from strength.adventure.local_mix import published
 from strength.adventure.mission_registry import current
 from strength.adventure.validation import digest, encode
 
+if __package__:
+    from .intervention_opening import opening
+else:
+    from intervention_opening import opening
+
 root = Path(os.environ["LC"])
 bound = root / "bound"
 pin = json.loads((bound / "20.json").read_bytes())["version"]
@@ -104,45 +109,25 @@ def group(name):
     return ledger
 
 
-def gate(*, level, history, scenario, archive=False):
+def gate(
+    *, level, history, scenario, archive=False, independent=False, first_twenty=False
+):
     require(level in (19, 20) and scenario in ("4D", "4E", "throne"), "different case")
     if archive:
         return "restore-signed-observation"
-    if history is None:
-        # The two cases are tests without a mixing probability. A scenario with
-        # later long rests enumerates compatible remaining counts via conditions().
-        return ("grand-or-ordinary" if level == 20 else "ordinary", "cooling")
-    require(
-        type(history) == dict
-        and type(history.get("rests")) is int
-        and history["rests"] >= 0
-        and history.get("key")
-        and history.get("uses") in ("none", "ordinary", "grand"),
-        "no history",
+    branch = opening(
+        level=level, history=history, independent=independent, first_twenty=first_twenty
     )
-    if history["uses"] == "none":
-        require(
-            history.get("proof") == "first-at-20"
-            and level == 20
-            and history.get("priorDailyReady") is True,
-            "old activation or unverified cooldown",
-        )
-        return "grand-or-ordinary"
-    if history["uses"] == "grand":
-        require(
-            history.get("usedAt") == 20 == level
-            and history.get("faces")
-            and len(history["faces"]) == 2
-            and all(type(i) is int and 1 <= i <= 4 for i in history["faces"]),
-            "invalid use",
-        )
-        need = sum(history["faces"])
-    else:
-        require(10 <= history.get("usedAt", 0) <= level, "not acquired")
-        need = 1
-    if history["rests"] < need:
+    ready = "grand-or-ordinary" if level == 20 else "ordinary"
+    if branch.dues == (0,):
+        return ready
+    if 0 not in branch.dues:
         return "cooling"
-    return "grand-or-ordinary" if level == 20 else "ordinary"
+    # A weighted branch needs its own remaining count on the next rest.
+    # This legacy gate only describes availability, never sampled behavior.
+    if branch.readiness() is not None:
+        return branch
+    return ready, "cooling"
 
 
 def check():
@@ -224,6 +209,22 @@ def check():
                     result == ("cooling" if rest < u + v else "grand-or-ordinary"),
                     "long-rest accounting",
                 )
+    for scene in ("4D", "4E", "throne"):
+        require(
+            gate(level=20, scenario=scene, history=None, independent=True)
+            == "grand-or-ordinary",
+            "fresh start",
+        )
+        require(
+            gate(
+                level=20,
+                scenario=scene,
+                history=dict(key="spent-before", uses="ordinary", usedAt=19, rests=0),
+                independent=True,
+            )
+            == "cooling",
+            "ignored receipt",
+        )
     proof = primary()
     proof.update(
         readings=digest(source),

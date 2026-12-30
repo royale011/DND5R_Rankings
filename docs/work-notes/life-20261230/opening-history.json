@@ -1,0 +1,2224 @@
+{
+  "coldAndReady": "subject only, partner held fixed",
+  "fields": [
+    "confirmed",
+    "wish",
+    "ordinary"
+  ],
+  "legacy": {
+    "conditionalResidual": [
+      16,
+      15,
+      13,
+      10,
+      6,
+      3,
+      1
+    ],
+    "cycleMean": "5",
+    "legacyReady": "3/5"
+  },
+  "missingFaces": [
+    {
+      "cases": 16,
+      "completed": 0,
+      "counts": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        3,
+        2,
+        1
+      ],
+      "ready": "0"
+    },
+    {
+      "cases": 16,
+      "completed": 1,
+      "counts": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "ready": "0"
+    },
+    {
+      "cases": 16,
+      "completed": 2,
+      "counts": [
+        1,
+        2,
+        3,
+        4,
+        3,
+        2,
+        1,
+        0,
+        0
+      ],
+      "ready": "1/16"
+    },
+    {
+      "cases": 16,
+      "completed": 3,
+      "counts": [
+        3,
+        3,
+        4,
+        3,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "ready": "3/16"
+    },
+    {
+      "cases": 16,
+      "completed": 4,
+      "counts": [
+        6,
+        4,
+        3,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ready": "3/8"
+    },
+    {
+      "cases": 16,
+      "completed": 5,
+      "counts": [
+        10,
+        3,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ready": "5/8"
+    },
+    {
+      "cases": 16,
+      "completed": 6,
+      "counts": [
+        13,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ready": "13/16"
+    },
+    {
+      "cases": 16,
+      "completed": 7,
+      "counts": [
+        15,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ready": "15/16"
+    },
+    {
+      "cases": 16,
+      "completed": 8,
+      "counts": [
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ready": "1"
+    }
+  ],
+  "onlyForUnknownMid20": true,
+  "protocol": "opening-comparison-1",
+  "rankEligible": false,
+  "referenceRole": "Ref",
+  "rows": [
+    [
+      "4D",
+      "memory",
+      0,
+      "Cleric/Life Domain/XPHB",
+      "all",
+      {
+        "cooling": [
+          "572",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 572,
+        "ready": [
+          "572",
+          "0",
+          "0"
+        ],
+        "reference": "572",
+        "sensitivity": [
+          "572",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "informed-patron",
+      0,
+      "Cleric/Life Domain/XPHB",
+      "all",
+      {
+        "cooling": [
+          "460",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "2800/143",
+          "0",
+          "1680/143"
+        ],
+        "n": 572,
+        "ready": [
+          "572",
+          "0",
+          "387"
+        ],
+        "reference": "460",
+        "sensitivity": [
+          "2636/5",
+          "0",
+          "1161/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "unclear-patron",
+      0,
+      "Cleric/Life Domain/XPHB",
+      "all",
+      {
+        "cooling": [
+          "404",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "4200/143",
+          "0",
+          "2520/143"
+        ],
+        "n": 572,
+        "ready": [
+          "572",
+          "0",
+          "508"
+        ],
+        "reference": "404",
+        "sensitivity": [
+          "2524/5",
+          "0",
+          "1524/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "obscure-reply",
+      0,
+      "Cleric/Life Domain/XPHB",
+      "all",
+      {
+        "cooling": [
+          "0",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 572,
+        "ready": [
+          "0",
+          "0",
+          "508"
+        ],
+        "reference": "0",
+        "sensitivity": [
+          "0",
+          "0",
+          "1524/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "memory",
+      1,
+      "Cleric/Life Domain/XPHB",
+      "all",
+      {
+        "cooling": [
+          "572",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 572,
+        "ready": [
+          "572",
+          "0",
+          "0"
+        ],
+        "reference": "572",
+        "sensitivity": [
+          "572",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "informed-patron",
+      1,
+      "Cleric/Life Domain/XPHB",
+      "all",
+      {
+        "cooling": [
+          "404",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "4200/143",
+          "0",
+          "2520/143"
+        ],
+        "n": 572,
+        "ready": [
+          "572",
+          "0",
+          "440"
+        ],
+        "reference": "404",
+        "sensitivity": [
+          "2524/5",
+          "0",
+          "264"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "unclear-patron",
+      1,
+      "Cleric/Life Domain/XPHB",
+      "all",
+      {
+        "cooling": [
+          "332",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "6000/143",
+          "0",
+          "3600/143"
+        ],
+        "n": 572,
+        "ready": [
+          "572",
+          "0",
+          "572"
+        ],
+        "reference": "332",
+        "sensitivity": [
+          "476",
+          "0",
+          "1716/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "obscure-reply",
+      1,
+      "Cleric/Life Domain/XPHB",
+      "all",
+      {
+        "cooling": [
+          "0",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 572,
+        "ready": [
+          "0",
+          "0",
+          "572"
+        ],
+        "reference": "0",
+        "sensitivity": [
+          "0",
+          "0",
+          "1716/5"
+        ]
+      }
+    ],
+    [
+      "throne",
+      "square",
+      null,
+      "Cleric/Life Domain/XPHB",
+      "all",
+      {
+        "cooling": [
+          "14133/25",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "2133/143",
+          "2133/143",
+          "2133/143"
+        ],
+        "n": 572,
+        "ready": [
+          "14133/25",
+          "1",
+          "0"
+        ],
+        "reference": "480",
+        "sensitivity": [
+          "14133/25",
+          "3/5",
+          "0"
+        ]
+      }
+    ],
+    [
+      "throne",
+      "alternating",
+      null,
+      "Cleric/Life Domain/XPHB",
+      "all",
+      {
+        "cooling": [
+          "14133/25",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "2133/143",
+          "2133/143",
+          "2133/143"
+        ],
+        "n": 572,
+        "ready": [
+          "14133/25",
+          "1",
+          "0"
+        ],
+        "reference": "480",
+        "sensitivity": [
+          "14133/25",
+          "3/5",
+          "0"
+        ]
+      }
+    ],
+    [
+      "4E",
+      "square",
+      null,
+      "Cleric/Life Domain/XPHB",
+      "all",
+      {
+        "cooling": [
+          "2358/25",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "625/12",
+          "979/18",
+          "9541/180"
+        ],
+        "n": 144,
+        "ready": [
+          "91",
+          "1347/50",
+          "0"
+        ],
+        "reference": "16",
+        "sensitivity": [
+          "11541/125",
+          "4041/250",
+          "0"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "memory",
+      0,
+      "Cleric/Life Domain/XPHB",
+      "a",
+      {
+        "cooling": [
+          "286",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "0"
+        ],
+        "reference": "286",
+        "sensitivity": [
+          "286",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "informed-patron",
+      0,
+      "Cleric/Life Domain/XPHB",
+      "a",
+      {
+        "cooling": [
+          "230",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "2800/143",
+          "0",
+          "1680/143"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "191"
+        ],
+        "reference": "230",
+        "sensitivity": [
+          "1318/5",
+          "0",
+          "573/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "unclear-patron",
+      0,
+      "Cleric/Life Domain/XPHB",
+      "a",
+      {
+        "cooling": [
+          "202",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "4200/143",
+          "0",
+          "2520/143"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "251"
+        ],
+        "reference": "202",
+        "sensitivity": [
+          "1262/5",
+          "0",
+          "753/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "obscure-reply",
+      0,
+      "Cleric/Life Domain/XPHB",
+      "a",
+      {
+        "cooling": [
+          "0",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 286,
+        "ready": [
+          "0",
+          "0",
+          "251"
+        ],
+        "reference": "0",
+        "sensitivity": [
+          "0",
+          "0",
+          "753/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "memory",
+      1,
+      "Cleric/Life Domain/XPHB",
+      "a",
+      {
+        "cooling": [
+          "286",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "0"
+        ],
+        "reference": "286",
+        "sensitivity": [
+          "286",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "informed-patron",
+      1,
+      "Cleric/Life Domain/XPHB",
+      "a",
+      {
+        "cooling": [
+          "202",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "4200/143",
+          "0",
+          "2520/143"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "220"
+        ],
+        "reference": "202",
+        "sensitivity": [
+          "1262/5",
+          "0",
+          "132"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "unclear-patron",
+      1,
+      "Cleric/Life Domain/XPHB",
+      "a",
+      {
+        "cooling": [
+          "166",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "6000/143",
+          "0",
+          "3600/143"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "286"
+        ],
+        "reference": "166",
+        "sensitivity": [
+          "238",
+          "0",
+          "858/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "obscure-reply",
+      1,
+      "Cleric/Life Domain/XPHB",
+      "a",
+      {
+        "cooling": [
+          "0",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 286,
+        "ready": [
+          "0",
+          "0",
+          "286"
+        ],
+        "reference": "0",
+        "sensitivity": [
+          "0",
+          "0",
+          "858/5"
+        ]
+      }
+    ],
+    [
+      "throne",
+      "square",
+      null,
+      "Cleric/Life Domain/XPHB",
+      "a",
+      {
+        "cooling": [
+          "7058/25",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "2166/143",
+          "2166/143",
+          "2166/143"
+        ],
+        "n": 286,
+        "ready": [
+          "7058/25",
+          "1",
+          "0"
+        ],
+        "reference": "239",
+        "sensitivity": [
+          "7058/25",
+          "3/5",
+          "0"
+        ]
+      }
+    ],
+    [
+      "throne",
+      "alternating",
+      null,
+      "Cleric/Life Domain/XPHB",
+      "a",
+      {
+        "cooling": [
+          "7058/25",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "2166/143",
+          "2166/143",
+          "2166/143"
+        ],
+        "n": 286,
+        "ready": [
+          "7058/25",
+          "1",
+          "0"
+        ],
+        "reference": "239",
+        "sensitivity": [
+          "7058/25",
+          "3/5",
+          "0"
+        ]
+      }
+    ],
+    [
+      "4E",
+      "square",
+      null,
+      "Cleric/Life Domain/XPHB",
+      "a",
+      {
+        "cooling": [
+          "51",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "500/9",
+          "1025/18",
+          "505/9"
+        ],
+        "n": 72,
+        "ready": [
+          "50",
+          "599/50",
+          "0"
+        ],
+        "reference": "10",
+        "sensitivity": [
+          "252/5",
+          "1797/250",
+          "0"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "memory",
+      0,
+      "Cleric/Life Domain/XPHB",
+      "b",
+      {
+        "cooling": [
+          "286",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "0"
+        ],
+        "reference": "286",
+        "sensitivity": [
+          "286",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "informed-patron",
+      0,
+      "Cleric/Life Domain/XPHB",
+      "b",
+      {
+        "cooling": [
+          "230",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "2800/143",
+          "0",
+          "1680/143"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "196"
+        ],
+        "reference": "230",
+        "sensitivity": [
+          "1318/5",
+          "0",
+          "588/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "unclear-patron",
+      0,
+      "Cleric/Life Domain/XPHB",
+      "b",
+      {
+        "cooling": [
+          "202",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "4200/143",
+          "0",
+          "2520/143"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "257"
+        ],
+        "reference": "202",
+        "sensitivity": [
+          "1262/5",
+          "0",
+          "771/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "obscure-reply",
+      0,
+      "Cleric/Life Domain/XPHB",
+      "b",
+      {
+        "cooling": [
+          "0",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 286,
+        "ready": [
+          "0",
+          "0",
+          "257"
+        ],
+        "reference": "0",
+        "sensitivity": [
+          "0",
+          "0",
+          "771/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "memory",
+      1,
+      "Cleric/Life Domain/XPHB",
+      "b",
+      {
+        "cooling": [
+          "286",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "0"
+        ],
+        "reference": "286",
+        "sensitivity": [
+          "286",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "informed-patron",
+      1,
+      "Cleric/Life Domain/XPHB",
+      "b",
+      {
+        "cooling": [
+          "202",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "4200/143",
+          "0",
+          "2520/143"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "220"
+        ],
+        "reference": "202",
+        "sensitivity": [
+          "1262/5",
+          "0",
+          "132"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "unclear-patron",
+      1,
+      "Cleric/Life Domain/XPHB",
+      "b",
+      {
+        "cooling": [
+          "166",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "6000/143",
+          "0",
+          "3600/143"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "286"
+        ],
+        "reference": "166",
+        "sensitivity": [
+          "238",
+          "0",
+          "858/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "obscure-reply",
+      1,
+      "Cleric/Life Domain/XPHB",
+      "b",
+      {
+        "cooling": [
+          "0",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 286,
+        "ready": [
+          "0",
+          "0",
+          "286"
+        ],
+        "reference": "0",
+        "sensitivity": [
+          "0",
+          "0",
+          "858/5"
+        ]
+      }
+    ],
+    [
+      "throne",
+      "square",
+      null,
+      "Cleric/Life Domain/XPHB",
+      "b",
+      {
+        "cooling": [
+          "283",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "2100/143",
+          "2100/143",
+          "2100/143"
+        ],
+        "n": 286,
+        "ready": [
+          "283",
+          "0",
+          "0"
+        ],
+        "reference": "241",
+        "sensitivity": [
+          "283",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    [
+      "throne",
+      "alternating",
+      null,
+      "Cleric/Life Domain/XPHB",
+      "b",
+      {
+        "cooling": [
+          "283",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "2100/143",
+          "2100/143",
+          "2100/143"
+        ],
+        "n": 286,
+        "ready": [
+          "283",
+          "0",
+          "0"
+        ],
+        "reference": "241",
+        "sensitivity": [
+          "283",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    [
+      "4E",
+      "square",
+      null,
+      "Cleric/Life Domain/XPHB",
+      "b",
+      {
+        "cooling": [
+          "1083/25",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "875/18",
+          "311/6",
+          "499/10"
+        ],
+        "n": 72,
+        "ready": [
+          "41",
+          "374/25",
+          "0"
+        ],
+        "reference": "6",
+        "sensitivity": [
+          "5241/125",
+          "1122/125",
+          "0"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "memory",
+      0,
+      "Cleric",
+      "all",
+      {
+        "cooling": [
+          "572",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 572,
+        "ready": [
+          "572",
+          "0",
+          "0"
+        ],
+        "reference": "572",
+        "sensitivity": [
+          "572",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "informed-patron",
+      0,
+      "Cleric",
+      "all",
+      {
+        "cooling": [
+          "460",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "2800/143",
+          "0",
+          "1680/143"
+        ],
+        "n": 572,
+        "ready": [
+          "572",
+          "0",
+          "387"
+        ],
+        "reference": "460",
+        "sensitivity": [
+          "2636/5",
+          "0",
+          "1161/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "unclear-patron",
+      0,
+      "Cleric",
+      "all",
+      {
+        "cooling": [
+          "404",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "4200/143",
+          "0",
+          "2520/143"
+        ],
+        "n": 572,
+        "ready": [
+          "572",
+          "0",
+          "508"
+        ],
+        "reference": "404",
+        "sensitivity": [
+          "2524/5",
+          "0",
+          "1524/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "obscure-reply",
+      0,
+      "Cleric",
+      "all",
+      {
+        "cooling": [
+          "0",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 572,
+        "ready": [
+          "0",
+          "0",
+          "508"
+        ],
+        "reference": "0",
+        "sensitivity": [
+          "0",
+          "0",
+          "1524/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "memory",
+      1,
+      "Cleric",
+      "all",
+      {
+        "cooling": [
+          "572",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 572,
+        "ready": [
+          "572",
+          "0",
+          "0"
+        ],
+        "reference": "572",
+        "sensitivity": [
+          "572",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "informed-patron",
+      1,
+      "Cleric",
+      "all",
+      {
+        "cooling": [
+          "404",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "4200/143",
+          "0",
+          "2520/143"
+        ],
+        "n": 572,
+        "ready": [
+          "572",
+          "0",
+          "440"
+        ],
+        "reference": "404",
+        "sensitivity": [
+          "2524/5",
+          "0",
+          "264"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "unclear-patron",
+      1,
+      "Cleric",
+      "all",
+      {
+        "cooling": [
+          "332",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "6000/143",
+          "0",
+          "3600/143"
+        ],
+        "n": 572,
+        "ready": [
+          "572",
+          "0",
+          "572"
+        ],
+        "reference": "332",
+        "sensitivity": [
+          "476",
+          "0",
+          "1716/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "obscure-reply",
+      1,
+      "Cleric",
+      "all",
+      {
+        "cooling": [
+          "0",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 572,
+        "ready": [
+          "0",
+          "0",
+          "572"
+        ],
+        "reference": "0",
+        "sensitivity": [
+          "0",
+          "0",
+          "1716/5"
+        ]
+      }
+    ],
+    [
+      "throne",
+      "square",
+      null,
+      "Cleric",
+      "all",
+      {
+        "cooling": [
+          "50421/100",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "2487/572",
+          "2421/572",
+          "12303/2860"
+        ],
+        "n": 572,
+        "ready": [
+          "50487/100",
+          "1",
+          "12833/50"
+        ],
+        "reference": "480",
+        "sensitivity": [
+          "252303/500",
+          "3/5",
+          "38499/250"
+        ]
+      }
+    ],
+    [
+      "throne",
+      "alternating",
+      null,
+      "Cleric",
+      "all",
+      {
+        "cooling": [
+          "50421/100",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "2487/572",
+          "2421/572",
+          "12303/2860"
+        ],
+        "n": 572,
+        "ready": [
+          "50487/100",
+          "1",
+          "12833/50"
+        ],
+        "reference": "480",
+        "sensitivity": [
+          "252303/500",
+          "3/5",
+          "38499/250"
+        ]
+      }
+    ],
+    [
+      "4E",
+      "square",
+      null,
+      "Cleric",
+      "all",
+      {
+        "cooling": [
+          "903/10",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "293/6",
+          "3715/72",
+          "8989/180"
+        ],
+        "n": 144,
+        "ready": [
+          "2158/25",
+          "1347/50",
+          "527/5"
+        ],
+        "reference": "16",
+        "sensitivity": [
+          "10989/125",
+          "4041/250",
+          "1581/25"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "memory",
+      0,
+      "Cleric",
+      "a",
+      {
+        "cooling": [
+          "286",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "0"
+        ],
+        "reference": "286",
+        "sensitivity": [
+          "286",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "informed-patron",
+      0,
+      "Cleric",
+      "a",
+      {
+        "cooling": [
+          "230",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "2800/143",
+          "0",
+          "1680/143"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "191"
+        ],
+        "reference": "230",
+        "sensitivity": [
+          "1318/5",
+          "0",
+          "573/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "unclear-patron",
+      0,
+      "Cleric",
+      "a",
+      {
+        "cooling": [
+          "202",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "4200/143",
+          "0",
+          "2520/143"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "251"
+        ],
+        "reference": "202",
+        "sensitivity": [
+          "1262/5",
+          "0",
+          "753/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "obscure-reply",
+      0,
+      "Cleric",
+      "a",
+      {
+        "cooling": [
+          "0",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 286,
+        "ready": [
+          "0",
+          "0",
+          "251"
+        ],
+        "reference": "0",
+        "sensitivity": [
+          "0",
+          "0",
+          "753/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "memory",
+      1,
+      "Cleric",
+      "a",
+      {
+        "cooling": [
+          "286",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "0"
+        ],
+        "reference": "286",
+        "sensitivity": [
+          "286",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "informed-patron",
+      1,
+      "Cleric",
+      "a",
+      {
+        "cooling": [
+          "202",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "4200/143",
+          "0",
+          "2520/143"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "220"
+        ],
+        "reference": "202",
+        "sensitivity": [
+          "1262/5",
+          "0",
+          "132"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "unclear-patron",
+      1,
+      "Cleric",
+      "a",
+      {
+        "cooling": [
+          "166",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "6000/143",
+          "0",
+          "3600/143"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "286"
+        ],
+        "reference": "166",
+        "sensitivity": [
+          "238",
+          "0",
+          "858/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "obscure-reply",
+      1,
+      "Cleric",
+      "a",
+      {
+        "cooling": [
+          "0",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 286,
+        "ready": [
+          "0",
+          "0",
+          "286"
+        ],
+        "reference": "0",
+        "sensitivity": [
+          "0",
+          "0",
+          "858/5"
+        ]
+      }
+    ],
+    [
+      "throne",
+      "square",
+      null,
+      "Cleric",
+      "a",
+      {
+        "cooling": [
+          "6329/25",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "57/11",
+          "708/143",
+          "3639/715"
+        ],
+        "n": 286,
+        "ready": [
+          "12691/50",
+          "1",
+          "132"
+        ],
+        "reference": "239",
+        "sensitivity": [
+          "63389/250",
+          "3/5",
+          "396/5"
+        ]
+      }
+    ],
+    [
+      "throne",
+      "alternating",
+      null,
+      "Cleric",
+      "a",
+      {
+        "cooling": [
+          "6329/25",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "57/11",
+          "708/143",
+          "3639/715"
+        ],
+        "n": 286,
+        "ready": [
+          "12691/50",
+          "1",
+          "132"
+        ],
+        "reference": "239",
+        "sensitivity": [
+          "63389/250",
+          "3/5",
+          "396/5"
+        ]
+      }
+    ],
+    [
+      "4E",
+      "square",
+      null,
+      "Cleric",
+      "a",
+      {
+        "cooling": [
+          "1258/25",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "479/9",
+          "56",
+          "163/3"
+        ],
+        "n": 72,
+        "ready": [
+          "1208/25",
+          "599/50",
+          "517/10"
+        ],
+        "reference": "10",
+        "sensitivity": [
+          "1228/25",
+          "1797/250",
+          "1551/50"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "memory",
+      0,
+      "Cleric",
+      "b",
+      {
+        "cooling": [
+          "286",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "0"
+        ],
+        "reference": "286",
+        "sensitivity": [
+          "286",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "informed-patron",
+      0,
+      "Cleric",
+      "b",
+      {
+        "cooling": [
+          "230",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "2800/143",
+          "0",
+          "1680/143"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "196"
+        ],
+        "reference": "230",
+        "sensitivity": [
+          "1318/5",
+          "0",
+          "588/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "unclear-patron",
+      0,
+      "Cleric",
+      "b",
+      {
+        "cooling": [
+          "202",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "4200/143",
+          "0",
+          "2520/143"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "257"
+        ],
+        "reference": "202",
+        "sensitivity": [
+          "1262/5",
+          "0",
+          "771/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "obscure-reply",
+      0,
+      "Cleric",
+      "b",
+      {
+        "cooling": [
+          "0",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 286,
+        "ready": [
+          "0",
+          "0",
+          "257"
+        ],
+        "reference": "0",
+        "sensitivity": [
+          "0",
+          "0",
+          "771/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "memory",
+      1,
+      "Cleric",
+      "b",
+      {
+        "cooling": [
+          "286",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "0"
+        ],
+        "reference": "286",
+        "sensitivity": [
+          "286",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "informed-patron",
+      1,
+      "Cleric",
+      "b",
+      {
+        "cooling": [
+          "202",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "4200/143",
+          "0",
+          "2520/143"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "220"
+        ],
+        "reference": "202",
+        "sensitivity": [
+          "1262/5",
+          "0",
+          "132"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "unclear-patron",
+      1,
+      "Cleric",
+      "b",
+      {
+        "cooling": [
+          "166",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "6000/143",
+          "0",
+          "3600/143"
+        ],
+        "n": 286,
+        "ready": [
+          "286",
+          "0",
+          "286"
+        ],
+        "reference": "166",
+        "sensitivity": [
+          "238",
+          "0",
+          "858/5"
+        ]
+      }
+    ],
+    [
+      "4D",
+      "obscure-reply",
+      1,
+      "Cleric",
+      "b",
+      {
+        "cooling": [
+          "0",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 286,
+        "ready": [
+          "0",
+          "0",
+          "286"
+        ],
+        "reference": "0",
+        "sensitivity": [
+          "0",
+          "0",
+          "858/5"
+        ]
+      }
+    ],
+    [
+      "throne",
+      "square",
+      null,
+      "Cleric",
+      "b",
+      {
+        "cooling": [
+          "5021/20",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "1005/286",
+          "1005/286",
+          "1005/286"
+        ],
+        "n": 286,
+        "ready": [
+          "5021/20",
+          "0",
+          "6233/50"
+        ],
+        "reference": "241",
+        "sensitivity": [
+          "5021/20",
+          "0",
+          "18699/250"
+        ]
+      }
+    ],
+    [
+      "throne",
+      "alternating",
+      null,
+      "Cleric",
+      "b",
+      {
+        "cooling": [
+          "5021/20",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "1005/286",
+          "1005/286",
+          "1005/286"
+        ],
+        "n": 286,
+        "ready": [
+          "5021/20",
+          "0",
+          "6233/50"
+        ],
+        "reference": "241",
+        "sensitivity": [
+          "5021/20",
+          "0",
+          "18699/250"
+        ]
+      }
+    ],
+    [
+      "4E",
+      "square",
+      null,
+      "Cleric",
+      "b",
+      {
+        "cooling": [
+          "1999/50",
+          "0",
+          "0"
+        ],
+        "minusReference": [
+          "400/9",
+          "1699/36",
+          "4099/90"
+        ],
+        "n": 72,
+        "ready": [
+          "38",
+          "374/25",
+          "537/10"
+        ],
+        "reference": "6",
+        "sensitivity": [
+          "4849/125",
+          "1122/125",
+          "1611/50"
+        ]
+      }
+    ]
+  ],
+  "source": {
+    "ending": "5257412e7c1e3f326129466643600b8b804f4b67e925d2d17de02c6714b3bee3",
+    "riddle": "8cbdb5af760ab15184cb1af3ea7f9d51f7d5809010ca0ba1f2d38ede20d144a9",
+    "throne": "db88c1828d43d335765a7052572bc8620f23ff4af98f76d934eb22827c5bb665"
+  }
+}
