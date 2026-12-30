@@ -1,0 +1,131 @@
+{
+  "eligible": false,
+  "programs": {
+    "before.py": "98fd6f1478ec09d9dc3f1c5cd8b9584b01feb2d96575ff59bceb515878537c39",
+    "choice.py": "c6ee7c83155f11dbc25f85716547eb8dfa25ed3eb2bad77e5545f769b18977cc",
+    "time_choice.py": "42d0c88ceb38b17292a4e2f9a396787b8b64367459734a5033009bd2eae202dd",
+    "verify_policy.py": "67c4e81db71e775ad5a7346050e030b73e7bfb1fda2ebee8c98ab61d83932c2b"
+  },
+  "archive": {
+    "choice": "f59fcd7bbc8cbf7f3332bfeabfc08d054444dbef04d7d322258b2b30c85908f3",
+    "discovery": "061268e6e72830fbb71efc69076d58d0e1e7c02fef67f855c075dbb8b79b1b30"
+  },
+  "first": {
+    "rows": 156,
+    "selection": "e6eda3c006d05fe23f1f335dda63d62f4bfb35ecf24f570aafbdf4bc85a4d2c1",
+    "readNS": 1533066,
+    "parseNS": 1785920,
+    "chooseNS": 2029136,
+    "totalNS": 6254041
+  },
+  "verified": {
+    "rows": 156,
+    "selection": "e6eda3c006d05fe23f1f335dda63d62f4bfb35ecf24f570aafbdf4bc85a4d2c1",
+    "readNS": 1531071,
+    "parseNS": 1774396,
+    "chooseNS": 2058078,
+    "totalNS": 6265956
+  },
+  "monitor": {
+    "beforeRoles3": {
+      "wall": 4065566165,
+      "intervals": [],
+      "peak": 68.75,
+      "wait": 2531237655,
+      "status": 0
+    },
+    "pickRoles3": {
+      "wall": 103072168,
+      "intervals": [],
+      "peak": 52.125,
+      "wait": 265797080,
+      "status": 0
+    },
+    "verifyDecision3": {
+      "wall": 2635606248,
+      "intervals": [],
+      "peak": 71.25,
+      "wait": 267778725,
+      "status": 0
+    },
+    "decisionTime3": {
+      "wall": 1116637513,
+      "intervals": [],
+      "peak": 53.5,
+      "wait": 2531492057,
+      "status": 0
+    }
+  },
+  "matched": {
+    "eligible": false,
+    "extraNS": 1270667.0,
+    "medianNS": {
+      "choice": 1360826.0,
+      "convert": 2535809.0,
+      "fast": 91020.5
+    },
+    "roundsNS": [
+      {
+        "choice": 1389295,
+        "convert": 2540312,
+        "fast": 97954
+      },
+      {
+        "choice": 1360531,
+        "convert": 2537317,
+        "fast": 108744
+      },
+      {
+        "choice": 2163375,
+        "convert": 2584005,
+        "fast": 91452
+      },
+      {
+        "choice": 1360791,
+        "convert": 2547255,
+        "fast": 93616
+      },
+      {
+        "choice": 1363606,
+        "convert": 2532908,
+        "fast": 89017
+      },
+      {
+        "choice": 1362184,
+        "convert": 2530935,
+        "fast": 90860
+      },
+      {
+        "choice": 1360811,
+        "convert": 2534050,
+        "fast": 89548
+      },
+      {
+        "choice": 1360000,
+        "convert": 2534301,
+        "fast": 91311
+      },
+      {
+        "choice": 1363256,
+        "convert": 2539821,
+        "fast": 88937
+      },
+      {
+        "choice": 1359929,
+        "convert": 2539170,
+        "fast": 91181
+      },
+      {
+        "choice": 1356893,
+        "convert": 2528770,
+        "fast": 89528
+      },
+      {
+        "choice": 1360841,
+        "convert": 2531936,
+        "fast": 90770
+      }
+    ],
+    "rows": 156
+  }
+}
