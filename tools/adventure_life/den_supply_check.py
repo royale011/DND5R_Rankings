@@ -13,7 +13,7 @@ from west_care_check import kits, people
 from west_check import digest, encode, home, packet, read, require, source, stamp
 
 
-def verify(raw, entry, old, prior, event):
+def verify(raw, entry, old, prior, event, *, offered=None):
     require(
         event["key"] == entry["key"] == old["key"] == prior["key"]
         and event["from"] == stamp(prior)
@@ -221,7 +221,11 @@ def verify(raw, entry, old, prior, event):
                 n = re.search(r"(\d+) days of \{@item Rations", kits()[name])
                 if n:
                     carried.append([k, name, int(n[1])])
-    total = sum(q[2] for q in carried)
+    require(
+        meal.get("offered", []) == ([[offered, 1]] if offered is not None else []),
+        "missing food payment",
+    )
+    total = sum(q[2] for q in carried) - int(offered is not None)
     require(
         sorted(carried) == sorted(meal["held"])
         and total == meal["total"]

@@ -72,7 +72,7 @@ function post(g) {
   return [g.id, g.hp, g.pos, g.left, g.running, g.reaction, g.shots];
 }
 
-export function exchange(u, x, s, site, initial) {
+export function exchange(u, x, s, site, initial, investigate = null) {
   const { group, enemies, sequence } = site;
   const { seed, ruler: grid, edition } = x;
   const { clock } = u;
@@ -88,12 +88,15 @@ export function exchange(u, x, s, site, initial) {
   const reach = (w, v) => dist(w.pos, v.pos);
   const living = () => group.filter((w) => !w.out && !w.a.dead);
   const active = () => living().filter((w) => w.a.hp > 0);
-  const present = () => enemies.filter((g) => g.hp > 0);
+  let dogs = null,
+    previous = null;
+  const present = () => (dogs ? dogs.crew() : enemies.filter((g) => g.hp > 0));
   const down = () => living().filter((w) => !w.a.hp);
   const low = (w) => 2 * w.a.hp <= w.a.p.hp;
   const visible = (w, g) => board.line(w.pos, g.pos, false, true);
   const adjacent = (w, g) => reach(w, g) <= 5 && board.touch(w.pos, g.pos);
-  const seen = (id) => enemies.find((g) => g.id === id);
+  const seen = (id) =>
+    enemies.find((g) => g.id === id) ?? dogs?.dogs.find((q) => q.id === id);
   const history = [],
     dice = [],
     places = [],
@@ -182,6 +185,14 @@ export function exchange(u, x, s, site, initial) {
     );
     return {
       stop: reason,
+      ...(dogs?.rescue ? { reinforcements: dogs.rescue.close() } : {}),
+      ...(dogs
+        ? {
+            earlier: previous,
+            pack: dogs.ledger,
+            animals: dogs.dogs.map((w) => [w.id, w.hp, w.freed, w.pos]),
+          }
+        : {}),
       initial: actorStart,
       firstGuards: fromEnemies,
       final: group.map(snapshot),
@@ -221,11 +232,19 @@ export function exchange(u, x, s, site, initial) {
     return board.walk({
       grid,
       start: w.pos,
-      allowed,
+      allowed: dogs
+        ? (q) => allowed(q) && !(q[0] === 15 && q[1] === 10)
+        : allowed,
       budget,
       phase,
       goal,
-      occupied: all.map((k) => k.pos),
+      occupied: all
+        .map((k) => k.pos)
+        .concat(
+          dogs?.dogs
+            .filter((w) => w.hp > 0 && (!w.freed || dogs.ledger.calm))
+            .map((k) => k.pos) ?? [],
+        ),
       blocked: hard.map((k) => k.pos),
       fallen,
     });
@@ -424,9 +443,21 @@ export function exchange(u, x, s, site, initial) {
     const d = reach(g, target);
     const melee = adjacent(g, target),
       bow = g.weapon === "bow";
-    const kind = melee ? "Scimitar" : bow ? "Shortbow" : "Javelin";
+    const kind = g.wolf
+      ? "Bite"
+      : melee
+        ? "Scimitar"
+        : bow
+          ? "Shortbow"
+          : "Javelin";
+    if (g.wolf) {
+      assert.ok(melee);
+      dogs.fight(g.id, target.id);
+    }
     if (!melee && (g.left === 0 || d > (bow ? 320 : 120))) return;
-    const want = Number(melee && target.prone);
+    const pack =
+      g.wolf && present().some((z) => z !== g && adjacent(z, target));
+    const want = Number(!!pack || (melee && target.prone));
     const penalty = !!(
       target.dodge ||
       g.mock ||
@@ -456,11 +487,18 @@ export function exchange(u, x, s, site, initial) {
     const landed = hit(),
       n = natural === 20 ? 2 : 1;
     const raw = landed
-      ? diceSum(n, 6, part + "-damage", target.id) +
-        (kind === "Javelin" ? 0 : 2) +
-        (edition === "XMM" && edge > 0
-          ? diceSum(n, 4, part + "-goblin", target.id)
-          : 0)
+      ? g.wolf
+        ? diceSum(
+            edition === "XMM" ? n : 2 * n,
+            edition === "XMM" ? 6 : 4,
+            part + "-damage",
+            target.id,
+          ) + 2
+        : diceSum(n, 6, part + "-damage", target.id) +
+          (kind === "Javelin" ? 0 : 2) +
+          (edition === "XMM" && edge > 0
+            ? diceSum(n, 4, part + "-goblin", target.id)
+            : 0)
       : 0;
     const frost = target.agathys && melee && landed && a.temp;
     if (raw) {
@@ -506,6 +544,17 @@ export function exchange(u, x, s, site, initial) {
       a.temp,
       !!a.dead,
     );
+    if (g.wolf && landed) {
+      const check =
+        edition === "MM" && a.hp > 0 ? roll(20, "bite-save", target.id) : null;
+      const extra =
+        check !== null && blessed(target)
+          ? roll(4, "bite-bless", target.id)
+          : 0;
+      const prone = check === null || check + a.p.save[0] + extra < 11;
+      if (prone) target.prone = true;
+      log("wolf-trip", target.id, pack, check, extra, a.p.save[0], prone);
+    }
     if (frost) fall(g, 5, "Armor of Agathys");
     g.mock = false;
     return kind;
@@ -517,7 +566,11 @@ export function exchange(u, x, s, site, initial) {
     g.guard = false;
     const normal = g.stat.speed - (g.slow.size ? 10 : 0);
     turn.left = normal;
-    if (!g.boss && leaderGone) {
+    if (
+      !g.boss &&
+      leaderGone &&
+      (!dogs || (dogs.locked().length && !dogs.ledger.calm))
+    ) {
       const gate = [15, 10];
       const stand = (p) => board.inside(p) === "kennel" && board.touch(p, gate);
       const walk = route(
@@ -554,9 +607,12 @@ export function exchange(u, x, s, site, initial) {
           travel(walk, "break");
         }
         if (!turn.main && stand(g.pos)) {
-          release = { who: g.id, at: at(), pos: g.pos };
-          log("release", g.pos);
-          stop = "wolf-released";
+          if (dogs) dogs.release(g);
+          else {
+            release = { who: g.id, at: at(), pos: g.pos };
+            log("release", g.pos);
+            stop = "wolf-released";
+          }
         }
         return;
       }
@@ -710,6 +766,7 @@ export function exchange(u, x, s, site, initial) {
   function strike(w, target, label, kind, base, mod, faces, tag, more = 0) {
     const g = redirected(target),
       a = w.a;
+    if (g.wolf) dogs.fight(w.id, g.id);
     const isRange = kind === "ranged";
     const cover = isRange ? board.cover(w.pos, g.pos) : 0;
     const armor = g.armor + cover;
@@ -771,6 +828,7 @@ export function exchange(u, x, s, site, initial) {
     const range = reach(w, v);
     const multi = present().filter((g) => visible(w, g)).length >= 2;
     if (multi && !a.slotTurn && range <= 120 && listed(w, "Magic Missile")) {
+      if (v.wolf) dogs.fight(w.id, v.id);
       use("Magic Missile", v.id);
       fall(v, 3 + diceSum(3, 4, "darts", v.id), "Magic Missile");
       return true;
@@ -793,16 +851,25 @@ export function exchange(u, x, s, site, initial) {
       )
         continue;
       if (name === "Acid Splash") {
-        const area=corners({source:w,foes:present().filter(g=>visible(w,g)),protectedActors:living(),grid,initial:v.id});
-        if(!area)continue;
-        use(name,area.targets[0]);
-        const n=roll(6,name+'-damage','pool');
-        log("area",area,n);
-        for(const g of present().filter(g=>area.footprint.some(t=>t[0]===g.pos[0]&&t[1]===g.pos[1]))){
-           const face=roll(20,name+"-save",g.id);
-           const ok=face+2>=a.p.dc;
-           log("enemy-save",g.id,name,face,2,a.p.dc,n,ok);
-           if(!ok)fall(g,n,name);
+        const area = corners({
+          source: w,
+          foes: present().filter((g) => visible(w, g)),
+          protectedActors: living(),
+          grid,
+          initial: v.id,
+        });
+        if (!area) continue;
+        use(name, area.targets[0]);
+        const n = roll(6, name + "-damage", "pool");
+        log("area", area, n);
+        for (const g of present().filter((g) =>
+          area.footprint.some((t) => t[0] === g.pos[0] && t[1] === g.pos[1]),
+        )) {
+          if (g.wolf) dogs.fight(w.id, g.id);
+          const face = roll(20, name + "-save", g.id);
+          const ok = face + 2 >= a.p.dc;
+          log("enemy-save", g.id, name, face, 2, a.p.dc, n, ok);
+          if (!ok) fall(g, n, name);
         }
         return true;
       }
@@ -820,9 +887,12 @@ export function exchange(u, x, s, site, initial) {
         const psychic = name === "Vicious Mockery";
         const n = roll(name === "Sacred Flame" ? 8 : 6, name + "-damage", v.id);
         for (const g of recipients) {
+          if (g.wolf) dogs.fight(w.id, g.id);
           const face = roll(20, name + "-save", g.id);
           const bonus = psychic
-            ? -1
+            ? g.wolf
+              ? 1
+              : -1
             : 2 + (name === "Sacred Flame" ? 0 : board.cover(w.pos, g.pos));
           const score = face + bonus;
           log(
@@ -1065,6 +1135,9 @@ export function exchange(u, x, s, site, initial) {
     w.dodge = false;
     w.attacked = false;
     for (const g of enemies) g.slow.delete(w.id);
+    if (dogs)
+      for (const g of [...dogs.dogs, ...(dogs.rescue?.field() ?? [])])
+        g.slow.delete(w.id);
     if (a.dead || w.out) return;
     if (!a.hp && !a.stable) {
       const old = [a.successes, a.failures];
@@ -1101,6 +1174,8 @@ export function exchange(u, x, s, site, initial) {
       for (const id of w.runner)
         if (!seen(id).hp && visible(w, seen(id))) w.runner.delete(id);
     const contacts = present().filter((g) => visible(w, g));
+    if (dogs && !exit && down().every((v) => v.a.stable) && dogs.soothe(w))
+      return;
     const runners = contacts.filter((g) => w.runner?.has(g.id));
     const steady = active().filter((z) => !low(z));
     const input = {
@@ -1335,28 +1410,112 @@ export function exchange(u, x, s, site, initial) {
     }
     return null;
   };
-  for (rd = 2; rd <= 36; rd++) {
-    for (const [i, w] of order.entries()) {
+  const clockBand = investigate
+    ? investigate.kennelClock(seed, sequence)
+    : null;
+  const agenda = order.slice();
+  if (clockBand) agenda.splice(clockBand.index, 0, 0, 1, 2);
+  const relayBand = investigate?.march
+    ? investigate.clockSeat(seed, sequence, "support")
+    : null;
+  if (relayBand) {
+    const after = relayBand.face <= clockBand.face;
+    agenda.splice(
+      relayBand.index + (after ? 3 : 0),
+      0,
+      "relief-0",
+      "relief-1",
+      "relief-2",
+      "relief-3",
+    );
+  }
+  for (rd = 2; rd <= Math.max(36, (previous?.round ?? 0) + 12); rd++) {
+    for (const candidate of agenda) {
+      const animal = Number.isInteger(candidate);
+      if (animal && !dogs) continue;
+      const added = typeof candidate === "string";
+      if (added && !dogs?.rescue?.plan[+candidate.at(-1)]) continue;
+      const w = added
+        ? dogs.rescue.plan[+candidate.at(-1)]
+        : animal
+          ? dogs.dogs[candidate]
+          : candidate;
+      const i = order.indexOf(w);
       who = w;
       clock.now =
-        x.arrival + start + 6 * (rd - 2) + Math.floor((6 * i) / order.length);
+        x.arrival +
+        start +
+        6 * (rd - 2) +
+        (added
+          ? relayBand.second
+          : animal
+            ? clockBand.second
+            : Math.floor((6 * i) / order.length));
+      if (dogs?.due()) {
+        if (!dogs.rescue) return status("responders-due");
+        dogs.rescue.enter();
+      }
       for (const y of group) {
         if (y.a.con === "Bless" && at() >= y.blessUntil) y.a.con = "";
         if (y.a.rageOn && at() >= y.rageUntil) y.a.rageOn = false;
       }
       turn = { main: false, bonus: false, phase: 0, left: 0 };
-      if (w.enemy) {
+      if (added) {
+        dogs.rescue.act(w);
+      } else if (animal) {
+        if (candidate === 0) dogs.trouble();
+        dogs.bite(w);
+        w.mock = false;
+      } else if (w.enemy) {
         guard(w);
         w.mock = false;
       } else step(w);
       u.clock.turn = null;
+      if (stop === "wolf-released" && investigate && !dogs) {
+        previous = structuredClone(status(stop));
+        dogs = investigate.packScene({
+          seed,
+          edition,
+          rule: investigate.rule,
+          group,
+          enemies,
+          actor: () => who,
+          time: at,
+          round: () => rd,
+          log,
+          roll,
+          travel,
+          route,
+          active,
+          visible,
+          adjacent,
+          turn: () => turn,
+          used,
+          enemyAttack,
+          near,
+          initiative: clockBand,
+          grid,
+          relayBand,
+          arrival: x.arrival,
+          exposedToLocked: () => dogs.locked().some((v) => visible(v, who)),
+        });
+        stop = null;
+        dogs.release(w);
+      }
       stop ??= tier();
+      if (
+        dogs?.rescue &&
+        dogs.ledger.fight &&
+        !dogs.ledger.respond &&
+        ["post-held", "tending"].includes(stop)
+      )
+        stop = null;
       if (stop) return status(stop);
     }
     priorSuccess = active().some((z) =>
       present().some((g) => g.hp * 2 <= g.stat.hp && visible(z, g)),
     );
   }
-  rd = 36;
+  rd--;
   return status("open-at-limit");
 }

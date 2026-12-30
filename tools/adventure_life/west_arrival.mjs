@@ -194,7 +194,7 @@ export function lighting(u, ids, at, wet = null) {
   return light;
 }
 
-function continueAt(
+export function continueAt(
   j,
   prior,
   limited,
@@ -207,6 +207,7 @@ function continueAt(
   eye,
   opening,
   result,
+  cleared = false,
 ) {
   const idx = meeting.key[1],
     old = prior[idx],
@@ -236,7 +237,14 @@ function continueAt(
     ["whole-reunion", "four-returned", "village-return"].includes(fork.status)
   ) {
     const visit = travel(fork, fork, u, r, t, eye, opening, result);
-    if (!chosen.same) assert.equal(hash(visit), hash(chosen.visit));
+    if (cleared && fork.status === "whole-reunion") {
+      assert.ok(
+        clear.has(result.stop) &&
+          visit.stop === "cleared-return" &&
+          !visit.watch.roster.length,
+      );
+      report.regrouped = visit;
+    } else if (!chosen.same) assert.equal(hash(visit), hash(chosen.visit));
     else if (fork.status !== "village-return")
       assert.equal(hash(visit), hash(original));
     else {

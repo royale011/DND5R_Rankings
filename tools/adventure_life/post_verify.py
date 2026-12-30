@@ -150,7 +150,7 @@ def movement(e, by, rd, t, positions, flags, data, alt):
     positions[by] = loc
 
 
-def examine(r, idx, old, leg, look, o, inputs):
+def examine(r, idx, old, leg, look, o, inputs, *, wolves=None):
     seat = "seat" + str(r["slot"])
     require(
         o["key"]
@@ -179,7 +179,7 @@ def examine(r, idx, old, leg, look, o, inputs):
     )
     require(
         initial["at"] == o["start"] <= o["at"]
-        and o["round"] <= 36
+        and o["round"] <= (36 if wolves is None else max(36, wolves["round"] + 12))
         and o["order"] == [q[0] for q in initial["entry"]],
         "bad clock",
     )
@@ -190,8 +190,50 @@ def examine(r, idx, old, leg, look, o, inputs):
     c["robbed"] = int(leg["mode"] == "robbed")
     positions = {k: i for i, k in enumerate(o["order"])}
 
+    width = len(positions)
+    animals = {}
+    entrants = set()
+    relayed = {}
+    if wolves is not None:
+        from strength.adventure.kennel_audit import DOGS
+
+        animals = {k: list(v) for k, v in DOGS.items()}
+        face = roll(r["seed"], 20, "post-kennel", "order")
+        insert = sum(t[2] >= face + 2 for t in initial["entry"])
+        when = max(0, 6 * (insert - 1) // width)
+        require(
+            o["pack"]["initiative"] == dict(face=face, index=insert, second=when),
+            "wrong animal initiative",
+        )
+        for n, k in enumerate(sorted(animals)):
+            positions[k] = insert - 0.75 + n * 0.25
+
+    if o.get("reinforcements"):
+        info = o["reinforcements"]
+        aide = roll(r["seed"], 20, "post-kennel", "support")
+        point = sum(t[2] >= aide + 2 for t in initial["entry"])
+        stampAt = max(0, 6 * (point - 1) // width)
+        require(
+            info["band"] == dict(face=aide, index=point, second=stampAt),
+            "wrong reserve initiative",
+        )
+        for i, (k, _, _, _, _) in enumerate(info["diverted"]):
+            require(k not in positions, "duplicate guard")
+            positions[k] = point + (-0.99 if aide > face else -0.2) + i * 0.04
+            relayed[k] = stampAt
+
     def sec(rd, w):
-        return o["start"] + 6 * (rd - 2) + 6 * positions[w] // len(positions)
+        return (
+            o["start"]
+            + 6 * (rd - 2)
+            + (
+                relayed[w]
+                if w in relayed
+                else when
+                if w in animals
+                else 6 * positions[w] // width
+            )
+        )
 
     actors = {}
     for q in initial["after"]:
@@ -238,6 +280,8 @@ def examine(r, idx, old, leg, look, o, inputs):
     rage = {k: 0 for k in team}
     foes = {g[0]: g[1] for g in o["firstGuards"]}
     coords.update({g[0]: g[2] for g in o["firstGuards"]})
+    coords.update(animals)
+    foes.update({k: 11 for k in animals})
     shots = {g[0]: g[-1] for g in o["firstGuards"]}
     supply = {g[0]: g[3] for g in o["firstGuards"]}
     transfers = iter(o["places"])
@@ -256,7 +300,19 @@ def examine(r, idx, old, leg, look, o, inputs):
             "turn sequence",
         )
         last = rd, positions[w]
-        if kind == "move":
+        if w in relayed:
+            require(w in entrants and foes[w] > 0, "absent guard")
+        if kind == "on-scene":
+            who, point, n, prone = v
+            require(
+                who not in entrants and who in relayed and n > 0, "wrong reinforcement"
+            )
+            entrants.add(who)
+            coords[who] = point
+            foes[who] = n
+            supply[who] = None if r["edition"] == "XMM" else 20
+            shots[who] = 0
+        elif kind == "move":
             step = next(transfers)
             movement(step, w, rd, t, coords, absent, v, r["ruler"] == "alternating")
             if step[-1] and coords[step[-1]][1] >= 24:
@@ -354,7 +410,11 @@ def examine(r, idx, old, leg, look, o, inputs):
             require(
                 active == (expiry[k] >= phase) and landed == hits(active), "bad guard"
             )
-            if weapon != "Scimitar":
+            if w in animals:
+                require(weapon == "Bite" and gap == 5, "distant bite")
+            else:
+                require(weapon != "Bite", "not a wolf")
+            if weapon not in ("Scimitar", "Bite"):
                 shots[w] += 1
                 if supply[w] is not None:
                     supply[w] -= 1
@@ -429,6 +489,29 @@ def examine(r, idx, old, leg, look, o, inputs):
         ),
         "lost guard",
     )
+    if relayed:
+        for name, life, point, ammoLeft, used, delay, here, prone in info["remaining"]:
+            require(
+                here == (name in entrants)
+                and (
+                    not here
+                    or (life, point, ammoLeft, used)
+                    == (foes[name], coords[name], supply[name], shots[name])
+                ),
+                "reserve changed",
+            )
+    if wolves is not None:
+        require(
+            len(o["animals"]) == 3
+            and all(
+                foes[k] == hp and coords[k] == point
+                for k, hp, free, point in o["animals"]
+            ),
+            "lost wolf",
+        )
+        for k, hp, free, point in o["animals"]:
+            if not free or o["pack"]["calm"] is not None:
+                foes.pop(k)
     if o["stop"] == "post-held":
         require(
             not any(foes.values())

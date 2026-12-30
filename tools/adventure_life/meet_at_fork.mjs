@@ -71,7 +71,7 @@ function proofFor(dayStart, logs, opening, id) {
   assert.ok(last !== null && last <= dayStart);
   return last;
 }
-function resume(
+export function resume(
   u,
   r,
   t,

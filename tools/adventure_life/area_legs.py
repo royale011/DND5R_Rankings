@@ -6,14 +6,14 @@ import os
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from acid_check import assess, references
-from post_verify import movement, roster
-from west_check import packet
-
 from strength.adventure.chain_catalog import require
 from strength.adventure.cordon_grants import roll
 from strength.adventure.grid_policy import MODES, choose
 from strength.adventure.validation import digest, encode
+
+from acid_check import assess, references
+from post_verify import movement, roster
+from west_check import packet
 
 home = Path(os.environ["LC"])
 watch = Path(os.environ["WATCH_WORK"])
@@ -108,6 +108,10 @@ def post(z, rule, seed):
         return c
     crew = {g["id"]: g["point"] for g in z["initial"]}
     foes = {q[0]: q[2] for q in z["firstGuards"]}
+    if "animals" in z:
+        from strength.adventure.kennel_audit import DOGS
+
+        foes.update({k: list(v) for k, v in DOGS.items()})
     coords = crew | foes
     gone = set()
     travel = iter(z["places"])
@@ -115,7 +119,9 @@ def post(z, rule, seed):
     expected = {}
     damaged = {}
     for rd, time, k, act, *v in log:
-        if act == "move":
+        if act == "on-scene":
+            coords[v[0]] = v[1]
+        elif act == "move":
             movement(next(travel), k, rd, time, coords, gone, v, rule == "alternating")
         elif act == "over-edge":
             gone.add(v[0])

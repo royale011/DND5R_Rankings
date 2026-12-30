@@ -25,7 +25,7 @@ assert.equal(
   JSON.parse(readFileSync(resolve(prior, "complete.json"))).signature,
   proof.methods[mode],
 );
-export function series(i, continuation = null) {
+export function series(i, continuation = null, investigate = null) {
   const [x, c, ship, trail, eyes] = [
     "road-2",
     "crossing-2",
@@ -80,7 +80,7 @@ export function series(i, continuation = null) {
       const initial = ledger();
       assert.ok(!driver || !captured.group.includes(driver));
       const result = during(r.seed, "H2", () =>
-        exchange(u, r, view, captured, source.result),
+        exchange(u, r, view, captured, source.result, investigate),
       );
       assert.deepEqual(ledger(), initial);
       const episode = { key, ...result.result, peers: result.rolls };

@@ -301,3 +301,31 @@ python -B "$here/road_evidence.py" "$AID"
 ```
 
 `road_to_village.mjs` 让同一支真实队伍带着剩余资源行动。保留每一处已到达的入口、战斗、救援和停止原因。历史组的各个已执行阶段还要和独立分段留存的回执逐一比对。没有接通的分支不会因为输出中缺了一条记录就自动得到零分。
+
+## 岗哨有人实际放狼时的接续
+
+本节从上文已验过的 `travel` 继续。勘查、第一轮和当时的防守记录全部相同。每个开局仍只有一个身份和分工，只重放在该处发生第一次解链的队伍。先验原先的行动和随机流，再接犬舍、实际来路、结局与交接。两轮从首次实际交锋算，警报、赶到、发现、出手和救回各自核对。作为局部对照，不改动默认已发布评分。
+
+```bash
+export HOUNDS="$(mktemp -d)"
+export PACK_ADVANCE=on
+export LC="$LIFE_ROAD_BASE" LIFE_ROAD_AID=historical
+export WATCH_WORK="$LC/watch-results"
+for rule in defend calm food;do
+  python -B "$here/pack_run.py" "$HOUNDS/original-$rule" "$rule"
+  python -B "$here/pack_check.py" "$HOUNDS/original-$rule"
+done
+python -B "$here/pack_evidence.py" "$AID/west-old" historical "$LC" "$HOUNDS/kennel-historical.json" "$HOUNDS/original-defend" "$HOUNDS/original-calm" "$HOUNDS/original-food"
+export LC="$AID/next" LIFE_ROAD_AID=next
+export WATCH_WORK="$LC/watch-results"
+python -B "$here/pack_run.py" "$HOUNDS/throughstandNew" defend
+python -B "$here/pack_run.py" "$HOUNDS/throughhandleNew" calm
+python -B "$here/pack_run.py" "$HOUNDS/throughrationsNew" food
+python -B "$here/pack_check.py" "$HOUNDS/throughstandNew" "$HOUNDS/throughhandleNew" "$HOUNDS/throughrationsNew"
+python -B "$here/pack_negative.py" "$HOUNDS"
+python -B "$here/pack_evidence.py" "$AID/west-next" next "$LC" "$HOUNDS/kennel-next.json" "$HOUNDS/throughstandNew" "$HOUNDS/throughhandleNew" "$HOUNDS/throughrationsNew"
+```
+
+- `defend` 保留原有的防守、保护伤员和撤回判断。`calm` 首次有行动、没有更紧迫的未稳定伤员且看见解链的狼时，可以尝试一次安抚。按敌对劣势。给狼食物的对照只用本人持有的口粮，预先留足此前五天至观察日的个人份额。试用一份时正常扣掉。安抚成功不取消先前已触发的调查。没有从文章热度猜测玩家采用率。
+- 备用组保留两种量距、两版普通怪物和两种路口分工。旧驻守者真实调离后不在同一时刻驻守原地。交接必须从仍可移动的队伍重新行动。新程序只继续已确认能接上的部分，遇到尚未还原的去向保留对应停点。
+- 回执的 `witnesses` 只包含确实有人解链的开局。`pack_evidence.py` 将这些事件与之前的 572 个出发位置一一对齐。只把原先没有的签收和真正护送到村的记录计入累计数，不把调查者到场或敌人倒下折为得分。每项试算独立保留分母，无人行动仍与全部死亡分开。

@@ -29,7 +29,16 @@ function supplies(p, t) {
   for (const w of p)
     for (const [name, quantity] of packs)
       if (quantity && w.h.held(name)) held.push([w.id, name, quantity]);
-  const total = held.reduce((n, q) => n + q[2], 0);
+  const offered = p
+    .filter((w) => w.rationsOffered)
+    .map((w) => [w.id, w.rationsOffered]);
+  assert.ok(
+    offered.length <= 1 &&
+      offered.every(
+        ([k, v]) => v === 1 && held.some((q) => q[0] === k && q[2] >= v),
+      ),
+  );
+  const total = held.reduce((n, q) => n + q[2], 0) - offered.length;
   const days = Math.ceil(t / 86400);
   const previous = faceCount(4).map((n) => {
     const keep = (days + n) * p.length;
@@ -43,7 +52,7 @@ function supplies(p, t) {
       three: left >= 3,
     };
   });
-  return { held, total, previous };
+  return { held, total, previous, ...(offered.length ? { offered } : {}) };
 }
 export function inspect(state, prior, initial, keep, cfg) {
   const { ctx, record, b, result } = state;

@@ -63,7 +63,7 @@ def stabilization(e):
     return last
 
 
-def check(raw, prev, event, waiting):
+def check(raw, prev, event, waiting, absent=()):
     c = Counter(starts=1)
     require(
         event["key"] == prev["key"]
@@ -308,9 +308,10 @@ def check(raw, prev, event, waiting):
     crew = {g["id"]: g for g in s["roster"]}
     messenger = run["by"] if run else None
     require(
-        len(crew) == len(s["roster"]) == 4 + int(bool(run))
+        len(crew) == len(s["roster"]) == 4 - len(absent) + int(bool(run))
         and set(crew)
-        == {"Klarg", "Ripper", "panelA", "panelB"} | ({messenger} if run else set()),
+        == ({"Klarg", "Ripper", "panelA", "panelB"} - set(absent))
+        | ({messenger} if run else set()),
         "phantom man",
     )
     for k, g in crew.items():

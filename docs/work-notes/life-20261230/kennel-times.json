@@ -1,0 +1,289 @@
+{
+ "eligible": false,
+ "columns": [
+  "cores",
+  "wallSeconds",
+  "pauses",
+  "pausedSeconds"
+ ],
+ "runs": {
+  "final": {
+   "througharriveStand": [
+    4,
+    8.13983,
+    0,
+    0.0
+   ],
+   "througharriveHandle": [
+    4,
+    8.027,
+    0,
+    0.0
+   ],
+   "througharriveRations": [
+    4,
+    8.95252,
+    1,
+    1.02421
+   ],
+   "throughstandNew": [
+    4,
+    10.89195,
+    2,
+    2.45068
+   ],
+   "throughhandleNew": [
+    4,
+    10.99262,
+    2,
+    2.6568
+   ],
+   "throughrationsNew": [
+    4,
+    12.53031,
+    2,
+    3.9802
+   ],
+   "arrivalDogVillage": [
+    1,
+    14.53807,
+    0,
+    0.0
+   ],
+   "arrivalAltVillage": [
+    1,
+    14.94297,
+    0,
+    0.0
+   ],
+   "kennelHandoff0": [
+    1,
+    21.97616,
+    0,
+    0.0
+   ],
+   "kennelHandoff1": [
+    1,
+    22.07855,
+    0,
+    0.0
+   ]
+  },
+  "early": {
+   "houndOriginal": [
+    4,
+    7.5233,
+    0,
+    0.0
+   ],
+   "houndCalm": [
+    4,
+    7.52619,
+    0,
+    0.0
+   ],
+   "houndProvision": [
+    4,
+    7.62183,
+    0,
+    0.0
+   ],
+   "houndNext": [
+    4,
+    7.82666,
+    0,
+    0.0
+   ],
+   "houndGentle": [
+    4,
+    8.75193,
+    1,
+    1.02589
+   ],
+   "houndFood": [
+    4,
+    9.3648,
+    1,
+    1.4313
+   ],
+   "houndLook": [
+    1,
+    4.47542,
+    0,
+    0.0
+   ],
+   "houndAudit": [
+    1,
+    12.18718,
+    0,
+    0.0
+   ],
+   "houndAction": [
+    1,
+    12.49021,
+    0,
+    0.0
+   ]
+  },
+  "superseded": {
+   "arriveStand": [
+    4,
+    7.72399,
+    0,
+    0.0
+   ],
+   "arriveHandle": [
+    4,
+    7.72511,
+    0,
+    0.0
+   ],
+   "arriveRations": [
+    4,
+    7.82876,
+    0,
+    0.0
+   ],
+   "standNew": [
+    4,
+    9.05754,
+    1,
+    1.024
+   ],
+   "handleNew": [
+    4,
+    9.26456,
+    1,
+    1.12744
+   ],
+   "rationsNew": [
+    4,
+    10.17875,
+    2,
+    2.24918
+   ],
+   "h3firstRelay": [
+    1,
+    4.47998,
+    0,
+    0.0
+   ],
+   "arrivalDog": [
+    1,
+    12.6979,
+    0,
+    0.0
+   ],
+   "arrivalAlt": [
+    1,
+    12.89649,
+    0,
+    0.0
+   ],
+   "safearriveStand": [
+    4,
+    7.8362,
+    0,
+    0.0
+   ],
+   "safearriveHandle": [
+    4,
+    7.9281,
+    0,
+    0.0
+   ],
+   "safearriveRations": [
+    4,
+    8.03326,
+    0,
+    0.0
+   ],
+   "safestandNew": [
+    4,
+    9.75744,
+    1,
+    1.52238
+   ],
+   "safehandleNew": [
+    4,
+    13.0331,
+    2,
+    4.89466
+   ],
+   "saferationsNew": [
+    4,
+    11.40632,
+    2,
+    3.05962
+   ],
+   "arrivalDogReturn": [
+    1,
+    12.69111,
+    0,
+    0.0
+   ],
+   "arrivalAltReturn": [
+    1,
+    13.09957,
+    0,
+    0.0
+   ]
+  },
+  "sealed": {
+   "signedarriveStand": [
+    4,
+    8.23277,
+    0,
+    0.0
+   ],
+   "signedarriveHandle": [
+    4,
+    8.13153,
+    0,
+    0.0
+   ],
+   "signedarriveRations": [
+    4,
+    8.13098,
+    0,
+    0.0
+   ],
+   "signedstandNew": [
+    4,
+    10.59332,
+    2,
+    2.15553
+   ],
+   "signedhandleNew": [
+    4,
+    9.56405,
+    1,
+    1.12478
+   ],
+   "signedrationsNew": [
+    4,
+    10.68723,
+    2,
+    2.25268
+   ],
+   "arrivalDogCertified": [
+    1,
+    14.65069,
+    0,
+    0.0
+   ],
+   "arrivalAltCertified": [
+    1,
+    14.83433,
+    0,
+    0.0
+   ],
+   "dogChecks": [
+    1,
+    1.62562,
+    0,
+    0.0
+   ]
+  }
+ }
+}

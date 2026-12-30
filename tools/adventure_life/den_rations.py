@@ -85,6 +85,7 @@ def stock(opening, prices):
         total += still * (price["owned"] + price["bought"])
         available += price["bought"] * still
         remaining.append((w["id"], still, price["cash"] * still))
+    total -= sum(n for _, n in opening["food"].get("offered", []))
     require(total - available == opening["food"]["total"], "recovered other stock")
     return total, remaining
 

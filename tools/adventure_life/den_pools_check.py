@@ -20,7 +20,7 @@ def map7():
     return bridge()
 
 
-def observe(raw, before, v, control="standard"):
+def observe(raw, before, v, control="standard", absent=()):
     c = Counter(starts=1)
     require(
         v["key"] == before["key"] and v["from"] == stamp(before) and not v["eligible"],
@@ -91,7 +91,9 @@ def observe(raw, before, v, control="standard"):
         )
     wards = {q["id"]: q for q in s["roster"]}
     require(
-        set(wards) == set(table["ranks"]) | ({"bridge"} if initial["watch"] else set()),
+        set(wards)
+        == (set(table["ranks"]) - set(absent))
+        | ({"bridge"} if initial["watch"] else set()),
         "unknown garrison",
     )
     if initial["watch"]:
@@ -102,6 +104,8 @@ def observe(raw, before, v, control="standard"):
         )
         c["bridge"] += 1
     for k, p in table["ranks"].items():
+        if k in absent:
+            continue
         actor = wards[k]
         require(
             actor["point"] == p
